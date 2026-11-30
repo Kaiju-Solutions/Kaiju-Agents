@@ -11,6 +11,7 @@ namespace KaijuSolutions.Agents.Samples
         public bool drone;
         [Tooltip("World-space patrol destinations, visited in array order.")]
         public Vector3[] waypoints;
+        [SerializeField] private Material surfaceMaterial;
         private KaijuAgent agent;
         private NavMeshData mesh;
         private NavMeshDataInstance surface;
@@ -84,10 +85,16 @@ namespace KaijuSolutions.Agents.Samples
                 "Linked ramp" => new Color(0.16f, 0.46f, 0.82f),
                 _ => new Color(0.58f, 0.6f, 0.64f)
             };
-            var properties = new MaterialPropertyBlock();
-            properties.SetColor("_Color", color);
-            properties.SetColor("_BaseColor", color);
-            shape.GetComponent<Renderer>().SetPropertyBlock(properties);
+            var renderer = shape.GetComponent<Renderer>();
+            if (surfaceMaterial)
+            {
+                renderer.sharedMaterial = surfaceMaterial;
+                var properties = new MaterialPropertyBlock();
+                properties.SetColor("_BaseColor", color);
+                renderer.SetPropertyBlock(properties);
+            }
+            else if (SystemInfo.graphicsDeviceType != UnityEngine.Rendering.GraphicsDeviceType.Null)
+                renderer.sharedMaterial = KaijuAgents.GetMaterial(color);
             return shape;
         }
 

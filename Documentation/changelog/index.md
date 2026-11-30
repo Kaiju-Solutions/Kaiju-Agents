@@ -3,6 +3,7 @@
 ### 2.0.0
 
 - Target Unity 6.7 beta and Unity 7 alpha.
+- Use the Universal Render Pipeline for the project and all sample scenes, prefabs, and materials.
 - Schedule agent simulation in Entities and integrate steering velocities with Burst.
 - Use Unity CLI and Pipeline for scene authoring, navigation and skill installation.
 - Ship offline manuals and project-local skills for Codex, Claude, Gemini and Qwen.

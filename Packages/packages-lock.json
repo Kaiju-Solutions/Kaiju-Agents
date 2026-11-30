@@ -11,6 +11,7 @@
         "com.unity.entities": "6.7.0",
         "com.unity.burst": "2.0.0",
         "com.unity.mathematics": "1.4.0",
+        "com.unity.render-pipelines.universal": "17.7.0",
         "com.unity.pipeline": "1.0.1",
         "com.unity.nuget.newtonsoft-json": "3.2.2"
       }
@@ -55,7 +56,7 @@
       }
     },
     "com.unity.dt.app-ui": {
-      "version": "2.3.1",
+      "version": "2.3.2",
       "depth": 2,
       "source": "registry",
       "dependencies": {
@@ -87,6 +88,12 @@
     "com.unity.ext.nunit": {
       "version": "2.1.1",
       "depth": 1,
+      "source": "builtin",
+      "dependencies": {}
+    },
+    "com.unity.graph-authoring": {
+      "version": "1.0.0",
+      "depth": 2,
       "source": "builtin",
       "dependencies": {}
     },
@@ -164,8 +171,38 @@
       "source": "builtin",
       "dependencies": {}
     },
+    "com.unity.render-pipelines.core": {
+      "version": "17.7.0",
+      "depth": 1,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.burst": "1.8.14",
+        "com.unity.collections": "2.4.3",
+        "com.unity.modules.imgui": "1.0.0",
+        "com.unity.modules.jsonserialize": "1.0.0",
+        "com.unity.profiling.core": "1.0.3"
+      }
+    },
+    "com.unity.render-pipelines.universal": {
+      "version": "17.7.0",
+      "depth": 0,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.render-pipelines.core": "17.7.0",
+        "com.unity.shadergraph": "17.7.0",
+        "com.unity.render-pipelines.universal-config": "17.7.0"
+      }
+    },
+    "com.unity.render-pipelines.universal-config": {
+      "version": "17.7.0",
+      "depth": 1,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.render-pipelines.core": "17.7.0"
+      }
+    },
     "com.unity.scriptablebuildpipeline": {
-      "version": "4.0.2",
+      "version": "4.0.3",
       "depth": 2,
       "source": "registry",
       "dependencies": {
@@ -173,6 +210,23 @@
         "com.unity.modules.assetbundle": "1.0.0"
       },
       "url": "https://packages.unity.com"
+    },
+    "com.unity.searcher": {
+      "version": "4.9.5",
+      "depth": 2,
+      "source": "registry",
+      "dependencies": {},
+      "url": "https://packages.unity.com"
+    },
+    "com.unity.shadergraph": {
+      "version": "17.7.0",
+      "depth": 1,
+      "source": "builtin",
+      "dependencies": {
+        "com.unity.render-pipelines.core": "17.7.0",
+        "com.unity.searcher": "4.9.5",
+        "com.unity.graph-authoring": "1.0.0"
+      }
     },
     "com.unity.test-framework": {
       "version": "1.9.0",

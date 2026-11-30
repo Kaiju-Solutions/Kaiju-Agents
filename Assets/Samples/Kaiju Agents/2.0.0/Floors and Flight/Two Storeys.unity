@@ -151,6 +151,7 @@ MonoBehaviour:
   waypoints:
   - {x: -3, y: 4.08, z: 0}
   - {x: -3, y: 0.08, z: 0}
+  surfaceMaterial: {fileID: 2100000, guid: 3be1017265175e8479f174794c3426ae, type: 2}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

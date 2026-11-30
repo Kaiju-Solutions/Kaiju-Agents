@@ -19,17 +19,12 @@ namespace KaijuSolutions.Agents
         /// <summary>
         /// All materials cached.
         /// </summary>
-        private static readonly Dictionary<Color, Material> Materials = new();
+        private static readonly Dictionary<(Shader Shader, Color Color), Material> Materials = new();
         
         /// <summary>
-        /// Cached material mode.
+        /// Cached material smoothness.
         /// </summary>
-        private static readonly int Mode = Shader.PropertyToID("_Mode");
-        
-        /// <summary>
-        /// Cached material glossiness.
-        /// </summary>
-        private static readonly int Glossiness = Shader.PropertyToID("_Glossiness");
+        private static readonly int Smoothness = Shader.PropertyToID("_Smoothness");
         
         /// <summary>
         /// Cached material metallic.
@@ -53,20 +48,24 @@ namespace KaijuSolutions.Agents
         /// <returns>The material to use.</returns>
         public static Material GetMaterial(Color color)
         {
-            // Return the cached one if it exists.
-            if (Materials.TryGetValue(color, out Material material))
+            var pipeline = UnityEngine.Rendering.GraphicsSettings.currentRenderPipeline;
+            var shader = pipeline ? pipeline.defaultShader : Shader.Find("Universal Render Pipeline/Lit");
+            // A headless player can strip the active pipeline's shaders.
+            if (!shader) shader = Resources.GetBuiltinResource<Material>("Default-Material.mat").shader;
+            var key = (shader, color);
+            if (Materials.TryGetValue(key, out Material material) && material)
             {
                 return material;
             }
 #if UNITY_EDITOR
-            // Search for all materials.
-            foreach (string guid in AssetDatabase.FindAssets("t:Material"))
+            // Search authored project materials without picking up URP's internal templates.
+            foreach (string guid in AssetDatabase.FindAssets("t:Material", new[] { "Assets" }))
             {
                 // Try to load the material.
                 material = AssetDatabase.LoadAssetAtPath<Material>(AssetDatabase.GUIDToAssetPath(guid));
                     
                 // If the color matches, use it.
-                if (material == null || material.color != color)
+                if (!material || material.shader != shader || material.color != color)
                 {
                     continue;
                 }
@@ -74,48 +73,44 @@ namespace KaijuSolutions.Agents
                 // Cache the material.
                 if (Application.isPlaying)
                 {
-                    Materials.TryAdd(color, material);
+                    Materials[key] = material;
                 }
                 return material;
             }
 #endif
             // Otherwise, create a new material.
-            material = CreateMaterial(color);
+            material = CreateMaterial(shader, color);
 #if UNITY_EDITOR
             if (!Application.isPlaying && !EditorApplication.isCompiling && !EditorApplication.isUpdating && !EditorApplication.isPaused)
             {
                 // Create a safe name for the material.
                 string name = $"Material_{color.r:F3}_{color.g:F3}_{color.b:F3}_{color.a:F3}";
                 material.name = name;
-                AssetDatabase.CreateAsset(material, $"Assets/{name}.mat");
+                AssetDatabase.CreateAsset(material, AssetDatabase.GenerateUniqueAssetPath($"Assets/{name}.mat"));
                 return material;
             }
 #endif
-            Materials.TryAdd(color, material);
+            Materials[key] = material;
             return material;
         }
         
         /// <summary>
         /// Create a material.
         /// </summary>
+        /// <param name="shader">The default shader for the active render pipeline.</param>
         /// <param name="color">The color of the material.</param>
         /// <returns>The created material.</returns>
-        private static Material CreateMaterial(Color color)
+        private static Material CreateMaterial(Shader shader, Color color)
         {
-            var pipeline = UnityEngine.Rendering.GraphicsSettings.currentRenderPipeline;
-            var shader = pipeline && pipeline.defaultMaterial ? pipeline.defaultMaterial.shader : Shader.Find("Standard");
-            if (!shader) shader = Resources.GetBuiltinResource<Material>("Default-Material.mat").shader;
             Material material = new(shader)
             {
                 color = color
             };
             
             // Set to opaque with no smoothness or metallic properties.
-            if (material.HasProperty(Mode)) material.SetFloat(Mode, 0);
-            if (material.HasProperty(Glossiness)) material.SetFloat(Glossiness, 0);
+            if (material.HasProperty(Smoothness)) material.SetFloat(Smoothness, 0);
             if (material.HasProperty(Metallic)) material.SetFloat(Metallic, 0);
             material.name = $"Material {color.r} {color.g} {color.b} {color.a}";
-            Materials.Add(color, material);
             return material;
         }
 #if UNITY_EDITOR

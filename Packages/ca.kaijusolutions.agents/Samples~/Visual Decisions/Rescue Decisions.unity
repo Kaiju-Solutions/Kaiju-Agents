@@ -147,6 +147,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_Script: {fileID: 11500000, guid: e40141f70c48494e9a8e1ab4f9ed55df, type: 3}
   m_Name:
+  rescueMaterial: {fileID: 2100000, guid: 3be1017265175e8479f174794c3426ae, type: 2}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

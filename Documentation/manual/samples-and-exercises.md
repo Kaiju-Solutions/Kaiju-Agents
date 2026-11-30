@@ -6,7 +6,7 @@
 
 ### Materials
 
-The `Materials` sample simply contains [materials](https://docs.unity3d.com/Manual/class-Material.html "Materials") used throughout the other samples and [exercises](#exercises "Exercises"). If materials appear pink, from the top menu, go to `Window > Rendering > Render Pipeline Converter`, choose `Built-in to URP` or `Built-in to HDRP`, select all materials, click `Initialize Converters`, and lastly click `Convert Assets`.
+The `Materials` sample contains the shared URP Lit materials used across the samples and exercises. Activate a Universal Render Pipeline Asset in the importing project's Graphics settings. The Kaiju Agents development project already provides its own URP asset.
 
 ### Movement
 

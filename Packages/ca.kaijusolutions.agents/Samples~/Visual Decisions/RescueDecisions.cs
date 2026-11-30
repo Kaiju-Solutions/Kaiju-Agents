@@ -14,6 +14,7 @@ namespace KaijuSolutions.Agents.Samples
 {
     public sealed class RescueDecisions : MonoBehaviour, IGraphServiceProvider
     {
+        [SerializeField] private Material rescueMaterial;
         private GameObject survivor;
         private KaijuGraphRunner runner;
 
@@ -26,6 +27,7 @@ namespace KaijuSolutions.Agents.Samples
             SceneManager.MoveGameObjectToScene(light.gameObject, gameObject.scene);
             light.type = LightType.Directional;
             survivor = GameObject.CreatePrimitive(PrimitiveType.Cube);
+            if (rescueMaterial) survivor.GetComponent<Renderer>().sharedMaterial = rescueMaterial;
             SceneManager.MoveGameObjectToScene(survivor, gameObject.scene);
             survivor.name = "Survivor";
             survivor.transform.position = Vector3.right;
@@ -33,6 +35,7 @@ namespace KaijuSolutions.Agents.Samples
             gameObject.SetActive(false);
             gameObject.AddComponent<KaijuTransformAgent>();
             var drone = GameObject.CreatePrimitive(PrimitiveType.Sphere);
+            if (rescueMaterial) drone.GetComponent<Renderer>().sharedMaterial = rescueMaterial;
             drone.transform.SetParent(transform, false);
             drone.transform.localScale = Vector3.one * 0.5f;
 #if COM_UNITY_ML_AGENTS

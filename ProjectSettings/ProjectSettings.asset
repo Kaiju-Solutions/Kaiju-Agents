@@ -571,8 +571,8 @@ PlayerSettings:
   switchCaStoreFilePath: 
   switchStorageMode: 0
   switchStorageMounts: []
-  switchPersistentDataPathMountName:
-  switchTemporaryCachePathMountName:
+  switchPersistentDataPathMountName: 
+  switchTemporaryCachePathMountName: 
   ps4NPAgeRating: 12
   ps4NPTitleSecret: 
   ps4NPTrophyPackPath: 
@@ -682,7 +682,7 @@ PlayerSettings:
   webWasm2023: 0
   webEnableSubmoduleStrippingCompatibility: 0
   scriptingDefineSymbols:
-    Standalone:
+    Standalone: SENTIS_ANALYTICS_ENABLED;APP_UI_EDITOR_ONLY
   additionalCompilerArguments: {}
   platformArchitecture: {}
   scriptingBackend:
