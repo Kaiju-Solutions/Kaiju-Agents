@@ -30,7 +30,7 @@
       "url": "https://packages.unity.com"
     },
     "com.unity.ai.navigation": {
-      "version": "2.0.16",
+      "version": "2.0.17",
       "depth": 1,
       "source": "registry",
       "dependencies": {
@@ -56,7 +56,7 @@
       }
     },
     "com.unity.dt.app-ui": {
-      "version": "2.3.2",
+      "version": "2.3.3",
       "depth": 2,
       "source": "registry",
       "dependencies": {
@@ -98,14 +98,14 @@
       "dependencies": {}
     },
     "com.unity.ide.rider": {
-      "version": "3.1.1",
+      "version": "3.1.2",
       "depth": 0,
       "source": "registry",
       "dependencies": {},
       "url": "https://packages.unity.com"
     },
     "com.unity.ide.visualstudio": {
-      "version": "2.0.29",
+      "version": "2.0.30",
       "depth": 0,
       "source": "registry",
       "dependencies": {},
