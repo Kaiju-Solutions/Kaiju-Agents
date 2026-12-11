@@ -1,23 +1,50 @@
-# GraphBinding
+<a id="KaijuSolutions_Agents_Graphs_GraphBinding"></a>
 
-~~~csharp
+# Struct GraphBinding
+
+###### **Namespace**: [KaijuSolutions.Agents.Graphs](KaijuSolutions.Agents.Graphs.md "KaijuSolutions.Agents.Graphs")
+
+<a id="KaijuSolutions_Agents_Graphs_GraphBinding_syntax"></a>
+
+##### Syntax
+
+```csharp
+[Serializable]
 public struct GraphBinding
-~~~
+```
 
-[Package source](../../Runtime/Graphs/KaijuGraph.cs)
+<a id="fields"></a>
 
-<a id="KaijuSolutions_Agents_Graphs_GraphBinding_Parent"></a>
-
-### Parent
-
-~~~csharp
-public string Parent
-~~~
+### Fields
 
 <a id="KaijuSolutions_Agents_Graphs_GraphBinding_Child"></a>
 
-### Child
+#### Child
 
-~~~csharp
+##### Declaration
+
+```csharp
 public string Child
-~~~
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| System.String |  |
+
+<a id="KaijuSolutions_Agents_Graphs_GraphBinding_Parent"></a>
+
+#### Parent
+
+##### Declaration
+
+```csharp
+public string Parent
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| System.String |  |

@@ -1,9 +1,22 @@
-# TrooperAmmoAction
+<a id="KaijuSolutions_Agents_Exercises_CTF_TrooperAmmoAction"></a>
 
-An action for a Trooper and a AmmoPickups.
+# Delegate TrooperAmmoAction
 
-~~~csharp
-public delegate void TrooperAmmoAction ([NotNull] Trooper trooper, [NotNull] AmmoPickup ammo)
-~~~
+An action for a [Trooper](KaijuSolutions.Agents.Exercises.CTF.Trooper.md "Trooper") and a [AmmoPickup](KaijuSolutions.Agents.Exercises.CTF.AmmoPickup.md "AmmoPickup")s.
 
-[Package source](../../Samples~/Exercise%203%20-%20Capture%20the%20Flag/Trooper/TrooperCallbacks.cs)
+###### **Namespace**: [KaijuSolutions.Agents.Exercises.CTF](KaijuSolutions.Agents.Exercises.CTF.md "KaijuSolutions.Agents.Exercises.CTF")
+
+<a id="KaijuSolutions_Agents_Exercises_CTF_TrooperAmmoAction_syntax"></a>
+
+##### Syntax
+
+```csharp
+public delegate void TrooperAmmoAction(Trooper trooper, AmmoPickup ammo);
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [Trooper](KaijuSolutions.Agents.Exercises.CTF.Trooper.md "Trooper") | trooper | The [Trooper](KaijuSolutions.Agents.Exercises.CTF.Trooper.md "Trooper"). |
+| [AmmoPickup](KaijuSolutions.Agents.Exercises.CTF.AmmoPickup.md "AmmoPickup") | ammo | The [AmmoPickup](KaijuSolutions.Agents.Exercises.CTF.AmmoPickup.md "AmmoPickup"). |

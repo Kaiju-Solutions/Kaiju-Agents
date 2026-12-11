@@ -1,9 +1,21 @@
-# KaijuMovementAction
+<a id="KaijuSolutions_Agents_KaijuMovementAction"></a>
+
+# Delegate KaijuMovementAction
 
 An action for a movement.
 
-~~~csharp
-public delegate void KaijuMovementAction ([NotNull] KaijuMovement movement)
-~~~
+###### **Namespace**: [KaijuSolutions.Agents](KaijuSolutions.Agents.md "KaijuSolutions.Agents")
 
-[Package source](../../Runtime/KaijuAgentActions.cs)
+<a id="KaijuSolutions_Agents_KaijuMovementAction_syntax"></a>
+
+##### Syntax
+
+```csharp
+public delegate void KaijuMovementAction(KaijuMovement movement);
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement") | movement | The [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |

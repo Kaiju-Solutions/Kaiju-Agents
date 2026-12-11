@@ -1,9 +1,21 @@
-# KaijuBehaviourAction
+<a id="KaijuSolutions_Agents_KaijuBehaviourAction"></a>
+
+# Delegate KaijuBehaviourAction
 
 An action for a behaviour.
 
-~~~csharp
-public delegate void KaijuBehaviourAction ([NotNull] KaijuBehaviour behaviour)
-~~~
+###### **Namespace**: [KaijuSolutions.Agents](KaijuSolutions.Agents.md "KaijuSolutions.Agents")
 
-[Package source](../../Runtime/KaijuAgentActions.cs)
+<a id="KaijuSolutions_Agents_KaijuBehaviourAction_syntax"></a>
+
+##### Syntax
+
+```csharp
+public delegate void KaijuBehaviourAction(KaijuBehaviour behaviour);
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour") | behaviour | The [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour"). |

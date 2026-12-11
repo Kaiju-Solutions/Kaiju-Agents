@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
-set -eu
-python_bin=python3
-if ! python3 -c 'import sys' >/dev/null 2>&1; then
-    python_bin=python
+set -euo pipefail
+script_dir="$(CDPATH= cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+if ! command -v pwsh >/dev/null 2>&1; then
+    printf '%s\n' 'PowerShell 7.2 or newer (pwsh) is required. Install it before running this script.' >&2
+    exit 127
 fi
-exec "$python_bin" "$(dirname "$0")/Tools/api_reference.py" "$@"
+exec pwsh -NoLogo -NoProfile -NonInteractive -File "$script_dir/Convert-DocumentationApiToMarkdown.ps1" "$@"

@@ -1,232 +1,889 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>KaijuObstacleAvoidanceMovement | Kaiju Agents</title>
-  <link rel="icon" href="../favicon.ico">
-  <link rel="stylesheet" href="../styles/docfx.vendor.css">
-  <link rel="stylesheet" href="../styles/docfx.css">
-  <link rel="stylesheet" href="../styles/main.css">
-  <link rel="stylesheet" href="../styles/offline.css">
-  <script defer src="../styles/offline.js"></script>
-</head>
-<body id="top">
-  <div id="wrapper">
-    <header>
-      <nav class="navbar navbar-inverse" aria-label="Documentation">
-        <div class="container offline-navbar">
-          <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
-            <img id="logo" src="../logo.svg" alt="Kaiju Agents">
-          </a>
-          <ul class="nav navbar-nav"><li><a href="../index.html">Manual</a></li>
-<li class="active"><a href="../api/index.html" aria-current="page">Scripting API</a></li></ul>
-          <button type="button" id="theme-toggle" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode">
-            <span class="glyphicon glyphicon-adjust" aria-hidden="true"></span>
-          </button>
-        </div>
-      </nav>
-      <div class="subnav navbar navbar-default">
-        <div class="container">
-          <ol class="breadcrumb"><li>Kaiju Agents</li><li>Scripting API</li></ol>
-        </div>
-      </div>
-    </header>
-    <main class="container body-content">
-      <details class="offline-contents" open>
-        <summary>Scripting API contents</summary>
-        <nav class="sidenav" aria-label="Scripting API contents">
-          <div class="sidetoc">
-            <div class="toc"><ul class="nav level1"><li><a href="index.html">Scripting reference</a></li>
-<li><a href="KaijuSolutions.Agents.html">KaijuSolutions.Agents</a></li>
-<li><a href="KaijuSolutions.Agents.Actuators.html">KaijuSolutions.Agents.Actuators</a></li>
-<li><a href="KaijuSolutions.Agents.Editor.Graphs.html">KaijuSolutions.Agents.Editor.Graphs</a></li>
-<li><a href="KaijuSolutions.Agents.Exercises.CTF.html">KaijuSolutions.Agents.Exercises.CTF</a></li>
-<li><a href="KaijuSolutions.Agents.Exercises.Cleaner.html">KaijuSolutions.Agents.Exercises.Cleaner</a></li>
-<li><a href="KaijuSolutions.Agents.Exercises.Microbes.html">KaijuSolutions.Agents.Exercises.Microbes</a></li>
-<li><a href="KaijuSolutions.Agents.Extensions.html">KaijuSolutions.Agents.Extensions</a></li>
-<li><a href="KaijuSolutions.Agents.Graphs.html">KaijuSolutions.Agents.Graphs</a></li>
-<li><a href="KaijuSolutions.Agents.Graphs.GraphGuard.html">KaijuSolutions.Agents.Graphs.GraphGuard</a></li>
-<li><a href="KaijuSolutions.Agents.KaijuAgentsMatcher.html">KaijuSolutions.Agents.KaijuAgentsMatcher</a></li>
-<li><a href="KaijuSolutions.Agents.Learning.html">KaijuSolutions.Agents.Learning</a></li>
-<li><a href="KaijuSolutions.Agents.Movement.html">KaijuSolutions.Agents.Movement</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.html">KaijuSolutions.Agents.Pipeline.Editor</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.html">KaijuSolutions.Agents.Samples</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.BoxDestroyer.html">KaijuSolutions.Agents.Samples.BoxDestroyer</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.Keyboard.html">KaijuSolutions.Agents.Samples.Keyboard</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.Movement.html">KaijuSolutions.Agents.Samples.Movement</a></li>
-<li><a href="KaijuSolutions.Agents.Sensors.html">KaijuSolutions.Agents.Sensors</a></li></ul></div>
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Class KaijuObstacleAvoidanceMovement | Kaiju Agents</title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="Class KaijuObstacleAvoidanceMovement | Kaiju Agents ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
+                <img id="logo" class="svg" src="../logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
           </div>
         </nav>
-      </details>
-      <div class="article row grid-right">
-        <div class="col-md-10">
-          <article class="content wrap" id="_content"><h1 id="kaijuobstacleavoidancemovement">KaijuObstacleAvoidanceMovement</h1>
-<p>Obstacle avoidance steering behaviour.</p>
-<pre><code class="language-csharp">public class KaijuObstacleAvoidanceMovement : KaijuMovement
-</code></pre>
-<p><a href="../../Runtime/Movement/KaijuObstacleAvoidanceMovement.cs">Package source</a></p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_DefaultAvoidance"></a></p>
-<h3 id="defaultavoidance">DefaultAvoidance</h3>
-<pre><code class="language-csharp">public const float DefaultAvoidance
-</code></pre>
-<p>The default Avoidance for KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovements.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_DefaultDistance"></a></p>
-<h3 id="defaultdistance">DefaultDistance</h3>
-<pre><code class="language-csharp">public const float DefaultDistance
-</code></pre>
-<p>The default Distance for KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovements.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_DefaultSideDistance"></a></p>
-<h3 id="defaultsidedistance">DefaultSideDistance</h3>
-<pre><code class="language-csharp">public const float DefaultSideDistance
-</code></pre>
-<p>The default SideDistance for KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovements.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_DefaultAngle"></a></p>
-<h3 id="defaultangle">DefaultAngle</h3>
-<pre><code class="language-csharp">public const float DefaultAngle
-</code></pre>
-<p>The default Angle for KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovements.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_DefaultHeight"></a></p>
-<h3 id="defaultheight">DefaultHeight</h3>
-<pre><code class="language-csharp">public const float DefaultHeight
-</code></pre>
-<p>The default Height for KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovements.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_DefaultHorizontal"></a></p>
-<h3 id="defaulthorizontal">DefaultHorizontal</h3>
-<pre><code class="language-csharp">public const float DefaultHorizontal
-</code></pre>
-<p>The default Horizontal for KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovements.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Avoidance"></a></p>
-<h3 id="avoidance">Avoidance</h3>
-<pre><code class="language-csharp">public float Avoidance { get; set; }
-</code></pre>
-<p>The distance from a wall the KaijuSolutions.Agents.KaijuAgent should maintain.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Distance"></a></p>
-<h3 id="distance">Distance</h3>
-<pre><code class="language-csharp">public float Distance { get; set; }
-</code></pre>
-<p>The distance for rays.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_SideDistance"></a></p>
-<h3 id="sidedistance">SideDistance</h3>
-<pre><code class="language-csharp">public float SideDistance { get; set; }
-</code></pre>
-<p>The distance of the side rays. Zero or less will use the Distance.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Angle"></a></p>
-<h3 id="angle">Angle</h3>
-<pre><code class="language-csharp">public float Angle
-</code></pre>
-<p>The angle for rays.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Height"></a></p>
-<h3 id="height">Height</h3>
-<pre><code class="language-csharp">public float Height
-</code></pre>
-<p>The height offset for the rays.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Horizontal"></a></p>
-<h3 id="horizontal">Horizontal</h3>
-<pre><code class="language-csharp">public float Horizontal
-</code></pre>
-<p>The horizontal shift for the side rays.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Mask"></a></p>
-<h3 id="mask">Mask</h3>
-<pre><code class="language-csharp">public LayerMask Mask
-</code></pre>
-<p>While layers the rays should hit.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Hits"></a></p>
-<h3 id="hits">Hits</h3>
-<pre><code class="language-csharp">public IReadOnlyList&lt;RaycastHit&gt; Hits { get; }
-</code></pre>
-<p>The points hit by the rays.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Misses"></a></p>
-<h3 id="misses">Misses</h3>
-<pre><code class="language-csharp">public IReadOnlyList&lt;Vector3&gt; Misses { get; }
-</code></pre>
-<p>All points which were checked to hit but misses.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Get"></a></p>
-<h3 id="get">Get</h3>
-<pre><code class="language-csharp">public static KaijuObstacleAvoidanceMovement Get ([NotNull] KaijuAgent agent, float avoidance = DefaultAvoidance, float distance = DefaultDistance, float sideDistance = DefaultDistance, float angle = DefaultAngle, float height = DefaultHeight, float horizontal = DefaultHorizontal, float weight = DefaultWeight)
-</code></pre>
-<p>Get an obstacle avoidance movement.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_KaijuObstacleAvoidanceMovement"></a></p>
-<h3 id="kaijuobstacleavoidancemovement_1">KaijuObstacleAvoidanceMovement</h3>
-<pre><code class="language-csharp">public KaijuObstacleAvoidanceMovement ([NotNull] KaijuAgent agent, float avoidance = DefaultAvoidance, float distance = DefaultDistance, float sideDistance = DefaultDistance,float angle = DefaultAngle, float height = DefaultHeight, float horizontal = DefaultHorizontal, float weight = DefaultWeight)
-</code></pre>
-<p>Create an obstacle avoidance movement.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Initialize"></a></p>
-<h3 id="initialize">Initialize</h3>
-<pre><code class="language-csharp">protected void Initialize ([NotNull] KaijuAgent agent, float avoidance = DefaultAvoidance, float distance = DefaultDistance, float sideDistance = DefaultDistance,float angle = DefaultAngle, float height = DefaultHeight, float horizontal = DefaultHorizontal, float weight = DefaultWeight)
-</code></pre>
-<p>Initialize the KaijuSolutions.Agents.Movement.KaijuMovement.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Reset"></a></p>
-<h3 id="reset">Reset</h3>
-<pre><code class="language-csharp">protected override void Reset ()
-</code></pre>
-<p>Perform any needed reset operations.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Move"></a></p>
-<h3 id="move">Move</h3>
-<pre><code class="language-csharp">public override Vector2 Move (Vector2 position, float delta)
-</code></pre>
-<p>Get the KaijuSolutions.Agents.Movement.KaijuMovement.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_EditorVisualizationColor"></a></p>
-<h3 id="editorvisualizationcolor">EditorVisualizationColor</h3>
-<pre><code class="language-csharp">protected override Color EditorVisualizationColor ()
-</code></pre>
-<p>Get the color for visualizations.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_EditorRenderVisualizations"></a></p>
-<h3 id="editorrendervisualizations">EditorRenderVisualizations</h3>
-<pre><code class="language-csharp">protected override void EditorRenderVisualizations (Vector3 position)
-</code></pre>
-<p>Render the visualization of the KaijuSolutions.Agents.Movement.KaijuMovement. The position of the KaijuSolutions.Agents.Movement.KaijuMovement.Agent.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_ToString"></a></p>
-<h3 id="tostring">ToString</h3>
-<pre><code class="language-csharp">public override string ToString ()
-</code></pre>
-<p>Get a description of the object.</p></article>
-        </div>
-        <aside class="hidden-xs hidden-sm col-md-2">
-          <div class="sideaffix">
-            <nav class="bs-docs-sidebar affix" id="affix" aria-label="In this article">
-              <h5>In This Article</h5>
-              <input class="form-control" id="affix-filter" type="search" placeholder="Filter…" aria-label="Filter headings">
-              <ul class="nav"><li><a href="#defaultavoidance">DefaultAvoidance</a></li>
-<li><a href="#defaultdistance">DefaultDistance</a></li>
-<li><a href="#defaultsidedistance">DefaultSideDistance</a></li>
-<li><a href="#defaultangle">DefaultAngle</a></li>
-<li><a href="#defaultheight">DefaultHeight</a></li>
-<li><a href="#defaulthorizontal">DefaultHorizontal</a></li>
-<li><a href="#avoidance">Avoidance</a></li>
-<li><a href="#distance">Distance</a></li>
-<li><a href="#sidedistance">SideDistance</a></li>
-<li><a href="#angle">Angle</a></li>
-<li><a href="#height">Height</a></li>
-<li><a href="#horizontal">Horizontal</a></li>
-<li><a href="#mask">Mask</a></li>
-<li><a href="#hits">Hits</a></li>
-<li><a href="#misses">Misses</a></li>
-<li><a href="#get">Get</a></li>
-<li><a href="#kaijuobstacleavoidancemovement_1">KaijuObstacleAvoidanceMovement</a></li>
-<li><a href="#initialize">Initialize</a></li>
-<li><a href="#reset">Reset</a></li>
-<li><a href="#move">Move</a></li>
-<li><a href="#editorvisualizationcolor">EditorVisualizationColor</a></li>
-<li><a href="#editorrendervisualizations">EditorRenderVisualizations</a></li>
-<li><a href="#tostring">ToString</a></li></ul>
-            </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
           </div>
-        </aside>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
       </div>
-    </main>
-    <footer>
-      <div class="grad-bottom"></div>
-      <div class="footer"><div class="container">
-        <a href="https://kaijusolutions.ca">Kaiju Solutions Inc.</a>
-        <a href="#top" class="pull-right">Back to top</a>
-      </div></div>
-    </footer>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle" title="Show / Hide Table of Contents">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement">
+  
+  
+  <h1 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement" class="text-break">Class KaijuObstacleAvoidanceMovement
+  </h1>
+  <div class="markdown level0 summary"><p>Obstacle avoidance steering behaviour.</p>
+</div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="inheritance">
+    <h5>Inheritance</h5>
+    <div class="level0"><span class="xref">System.Object</span></div>
+    <div class="level1"><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a></div>
+    <div class="level2"><span class="xref">KaijuObstacleAvoidanceMovement</span></div>
   </div>
-</body>
+  <div class="inheritedMembers">
+    <h5>Inherited Members</h5>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_DefaultWeight" title="KaijuMovement.DefaultWeight">KaijuMovement.DefaultWeight</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_OnStarted" title="KaijuMovement.OnStarted">KaijuMovement.OnStarted</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_OnStartedGlobal" title="KaijuMovement.OnStartedGlobal">KaijuMovement.OnStartedGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_OnStopped" title="KaijuMovement.OnStopped">KaijuMovement.OnStopped</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_OnStoppedGlobal" title="KaijuMovement.OnStoppedGlobal">KaijuMovement.OnStoppedGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_OnPerformed" title="KaijuMovement.OnPerformed">KaijuMovement.OnPerformed</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_OnPerformedGlobal" title="KaijuMovement.OnPerformedGlobal">KaijuMovement.OnPerformedGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Agent" title="KaijuMovement.Agent">KaijuMovement.Agent</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Weight" title="KaijuMovement.Weight">KaijuMovement.Weight</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Initialize_KaijuSolutions_Agents_KaijuAgent_System_Single_" title="KaijuMovement.Initialize(KaijuAgent, float);">KaijuMovement.Initialize(KaijuAgent, Single)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Setup" title="KaijuMovement.Setup();">KaijuMovement.Setup()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Move3_Vector3_System_Single_" title="KaijuMovement.Move3(Vector3, float);">KaijuMovement.Move3(Vector3, Single)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Started" title="KaijuMovement.Started();">KaijuMovement.Started()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Stopped" title="KaijuMovement.Stopped();">KaijuMovement.Stopped()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Performed" title="KaijuMovement.Performed();">KaijuMovement.Performed()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Done" title="KaijuMovement.Done();">KaijuMovement.Done()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Return" title="KaijuMovement.Return();">KaijuMovement.Return()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_EditorVisualize_Vector3_" title="KaijuMovement.EditorVisualize(Vector3);">KaijuMovement.EditorVisualize(Vector3)</a>
+    </div>
+  </div>
+  <h6><strong>Namespace</strong>: <a class="xref" href="KaijuSolutions.Agents.Movement.html" title="KaijuSolutions.Agents.Movement">KaijuSolutions.Agents.Movement</a></h6>
+  
+  <h5 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_syntax">Syntax</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class KaijuObstacleAvoidanceMovement : KaijuMovement</code></pre>
+  </div>
+  <h3 id="constructors">Constructors
+  </h3>
+  <a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement__ctor_" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.#ctor*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement__ctor_KaijuSolutions_Agents_KaijuAgent_System_Single_System_Single_System_Single_System_Single_System_Single_System_Single_System_Single_" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.#ctor(KaijuSolutions.Agents.KaijuAgent,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single)">KaijuObstacleAvoidanceMovement(KaijuAgent, Single, Single, Single, Single, Single, Single, Single)</h4>
+  <div class="markdown level1 summary"><p>Create an obstacle avoidance movement.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public KaijuObstacleAvoidanceMovement(KaijuAgent agent, float avoidance = 2F, float distance = 5F, float sideDistance = 5F, float angle = 15F, float height = 1F, float horizontal = 0F, float weight = 1F)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a></td>
+        <td><span class="parametername">agent</span></td>
+        <td><p>The <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> this is assigned to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">avoidance</span></td>
+        <td><p>The distance from a wall the <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> should maintain.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">distance</span></td>
+        <td><p>The distance for rays.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">sideDistance</span></td>
+        <td><p>The distance of the side rays. Zero or less will use the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.html#KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Distance" title="KaijuObstacleAvoidanceMovement.Distance">Distance</a>.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">angle</span></td>
+        <td><p>The angle for side rays.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">height</span></td>
+        <td><p>The height offset for the rays.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">horizontal</span></td>
+        <td><p>The horizontal shift for the side rays.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">weight</span></td>
+        <td><p>The weight of this <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="fields">Fields
+  </h3>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Angle" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.Angle">Angle</h4>
+  <div class="markdown level1 summary"><p>The angle for rays.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Angle</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_DefaultAngle" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.DefaultAngle">DefaultAngle</h4>
+  <div class="markdown level1 summary"><p>The default <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.html#KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Angle" title="KaijuObstacleAvoidanceMovement.Angle">Angle</a> for <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.html" title="KaijuObstacleAvoidanceMovement">KaijuObstacleAvoidanceMovement</a>s.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const float DefaultAngle = 15F</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_DefaultAvoidance" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.DefaultAvoidance">DefaultAvoidance</h4>
+  <div class="markdown level1 summary"><p>The default <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.html#KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Avoidance" title="KaijuObstacleAvoidanceMovement.Avoidance">Avoidance</a> for <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.html" title="KaijuObstacleAvoidanceMovement">KaijuObstacleAvoidanceMovement</a>s.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const float DefaultAvoidance = 2F</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_DefaultDistance" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.DefaultDistance">DefaultDistance</h4>
+  <div class="markdown level1 summary"><p>The default <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.html#KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Distance" title="KaijuObstacleAvoidanceMovement.Distance">Distance</a> for <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.html" title="KaijuObstacleAvoidanceMovement">KaijuObstacleAvoidanceMovement</a>s.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const float DefaultDistance = 5F</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_DefaultHeight" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.DefaultHeight">DefaultHeight</h4>
+  <div class="markdown level1 summary"><p>The default <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.html#KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Height" title="KaijuObstacleAvoidanceMovement.Height">Height</a> for <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.html" title="KaijuObstacleAvoidanceMovement">KaijuObstacleAvoidanceMovement</a>s.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const float DefaultHeight = 1F</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_DefaultHorizontal" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.DefaultHorizontal">DefaultHorizontal</h4>
+  <div class="markdown level1 summary"><p>The default <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.html#KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Horizontal" title="KaijuObstacleAvoidanceMovement.Horizontal">Horizontal</a> for <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.html" title="KaijuObstacleAvoidanceMovement">KaijuObstacleAvoidanceMovement</a>s.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const float DefaultHorizontal = 0F</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_DefaultSideDistance" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.DefaultSideDistance">DefaultSideDistance</h4>
+  <div class="markdown level1 summary"><p>The default <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.html#KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_SideDistance" title="KaijuObstacleAvoidanceMovement.SideDistance">SideDistance</a> for <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.html" title="KaijuObstacleAvoidanceMovement">KaijuObstacleAvoidanceMovement</a>s.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const float DefaultSideDistance = 0F</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Height" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.Height">Height</h4>
+  <div class="markdown level1 summary"><p>The height offset for the rays.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Height</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Horizontal" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.Horizontal">Horizontal</h4>
+  <div class="markdown level1 summary"><p>The horizontal shift for the side rays.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Horizontal</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Mask" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.Mask">Mask</h4>
+  <div class="markdown level1 summary"><p>While layers the rays should hit.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LayerMask Mask</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">LayerMask</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="properties">Properties
+  </h3>
+  <a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Avoidance_" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.Avoidance*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Avoidance" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.Avoidance">Avoidance</h4>
+  <div class="markdown level1 summary"><p>The distance from a wall the <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> should maintain.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Avoidance { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Distance_" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.Distance*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Distance" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.Distance">Distance</h4>
+  <div class="markdown level1 summary"><p>The distance for rays.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Distance { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Hits_" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.Hits*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Hits" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.Hits">Hits</h4>
+  <div class="markdown level1 summary"><p>The points hit by the rays.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IReadOnlyList&lt;RaycastHit&gt; Hits { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Collections.Generic.IReadOnlyList</span>&lt;<span class="xref">RaycastHit</span>&gt;</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Misses_" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.Misses*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Misses" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.Misses">Misses</h4>
+  <div class="markdown level1 summary"><p>All points which were checked to hit but misses.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IReadOnlyList&lt;Vector3&gt; Misses { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Collections.Generic.IReadOnlyList</span>&lt;<span class="xref">Vector3</span>&gt;</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_SideDistance_" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.SideDistance*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_SideDistance" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.SideDistance">SideDistance</h4>
+  <div class="markdown level1 summary"><p>The distance of the side rays. Zero or less will use the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.html#KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Distance" title="KaijuObstacleAvoidanceMovement.Distance">Distance</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float SideDistance { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="methods">Methods
+  </h3>
+  <a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_EditorRenderVisualizations_" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.EditorRenderVisualizations*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_EditorRenderVisualizations_Vector3_" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.EditorRenderVisualizations(Vector3)">EditorRenderVisualizations(Vector3)</h4>
+  <div class="markdown level1 summary"><p>Render the visualization of the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.
+<param name="position">The position of the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Agent" title="KaijuMovement.Agent">Agent</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void EditorRenderVisualizations(Vector3 position)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector3</span></td>
+        <td><span class="parametername">position</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="overrides">Overrides</h5>
+  <div><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_EditorRenderVisualizations_Vector3_" title="KaijuMovement.EditorRenderVisualizations(Vector3);">KaijuMovement.EditorRenderVisualizations(Vector3)</a></div>
+  <a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_EditorVisualizationColor_" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.EditorVisualizationColor*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_EditorVisualizationColor" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.EditorVisualizationColor">EditorVisualizationColor()</h4>
+  <div class="markdown level1 summary"><p>Get the color for visualizations.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override Color EditorVisualizationColor()</code></pre>
+  </div>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Color</span></td>
+        <td><p>The color for visualizations</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="overrides">Overrides</h5>
+  <div><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_EditorVisualizationColor" title="KaijuMovement.EditorVisualizationColor();">KaijuMovement.EditorVisualizationColor()</a></div>
+  <a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Get_" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.Get*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Get_KaijuSolutions_Agents_KaijuAgent_System_Single_System_Single_System_Single_System_Single_System_Single_System_Single_System_Single_" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.Get(KaijuSolutions.Agents.KaijuAgent,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single)">Get(KaijuAgent, Single, Single, Single, Single, Single, Single, Single)</h4>
+  <div class="markdown level1 summary"><p>Get an obstacle avoidance movement.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static KaijuObstacleAvoidanceMovement Get(KaijuAgent agent, float avoidance = 2F, float distance = 5F, float sideDistance = 5F, float angle = 15F, float height = 1F, float horizontal = 0F, float weight = 1F)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a></td>
+        <td><span class="parametername">agent</span></td>
+        <td><p>The <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> this is assigned to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">avoidance</span></td>
+        <td><p>The distance from a wall the <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> should maintain.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">distance</span></td>
+        <td><p>The distance for rays.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">sideDistance</span></td>
+        <td><p>The distance of the side rays. Zero or less will use the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.html#KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Distance" title="KaijuObstacleAvoidanceMovement.Distance">Distance</a>.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">angle</span></td>
+        <td><p>The angle for side rays.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">height</span></td>
+        <td><p>The height offset for the rays.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">horizontal</span></td>
+        <td><p>The horizontal shift for the side rays.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">weight</span></td>
+        <td><p>The weight of this <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.html" title="KaijuObstacleAvoidanceMovement">KaijuObstacleAvoidanceMovement</a></td>
+        <td><p>Get an obstacle avoidance movement for the <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Initialize_" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.Initialize*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Initialize_KaijuSolutions_Agents_KaijuAgent_System_Single_System_Single_System_Single_System_Single_System_Single_System_Single_System_Single_" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.Initialize(KaijuSolutions.Agents.KaijuAgent,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single,System.Single)">Initialize(KaijuAgent, Single, Single, Single, Single, Single, Single, Single)</h4>
+  <div class="markdown level1 summary"><p>Initialize the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected void Initialize(KaijuAgent agent, float avoidance = 2F, float distance = 5F, float sideDistance = 5F, float angle = 15F, float height = 1F, float horizontal = 0F, float weight = 1F)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a></td>
+        <td><span class="parametername">agent</span></td>
+        <td><p>The <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> this is assigned to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">avoidance</span></td>
+        <td><p>The distance from a wall the <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> should maintain.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">distance</span></td>
+        <td><p>The distance for rays.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">sideDistance</span></td>
+        <td><p>The distance of the side rays. Zero or less will use the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.html#KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Distance" title="KaijuObstacleAvoidanceMovement.Distance">Distance</a>.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">angle</span></td>
+        <td><p>The angle for side rays.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">height</span></td>
+        <td><p>The height offset for the rays.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">horizontal</span></td>
+        <td><p>The horizontal shift for the side rays.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">weight</span></td>
+        <td><p>The weight of this <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Move_" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.Move*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Move_Vector2_System_Single_" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.Move(Vector2,System.Single)">Move(Vector2, Single)</h4>
+  <div class="markdown level1 summary"><p>Get the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override Vector2 Move(Vector2 position, float delta)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector2</span></td>
+        <td><span class="parametername">position</span></td>
+        <td><p>The position of the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Agent" title="KaijuMovement.Agent">Agent</a>.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">delta</span></td>
+        <td><p>The time step.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector2</span></td>
+        <td><p>The calculated move vector.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="overrides">Overrides</h5>
+  <div><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Move_Vector2_System_Single_" title="KaijuMovement.Move(Vector2, float);">KaijuMovement.Move(Vector2, Single)</a></div>
+  <a id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Reset_" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.Reset*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Reset" data-uid="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.Reset">Reset()</h4>
+  <div class="markdown level1 summary"><p>Perform any needed reset operations.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void Reset()</code></pre>
+  </div>
+  <h5 class="overrides">Overrides</h5>
+  <div><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Reset" title="KaijuMovement.Reset();">KaijuMovement.Reset()</a></div>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <input type="text" class="form-control" id="affix-filter" placeholder="Filter..." style="margin-bottom: 10px;" onkeyup="filterAffix()">
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top" title="Back to top">Back to top</a>
+            </span>
+            <a href="../license/index.html" title="License">MIT License © 2026</a> <a href="https://kaijusolutions.ca" title="Kaiju Solutions Inc." target="_blank">Kaiju Solutions Inc.</a>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript">if (window.location.protocol === 'file:') { document.write('<script type="text/javascript" src="../styles/lunr.min.js"><\/script><script type="text/javascript" src="../styles/offline.js"><\/script>'); }</script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
 </html>

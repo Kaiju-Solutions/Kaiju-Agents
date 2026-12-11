@@ -1,33 +1,67 @@
-# KaijuRangeSensor
+<a id="KaijuSolutions_Agents_KaijuRangeSensor"></a>
+
+# Struct KaijuRangeSensor
 
 Ground-plane range sensor. Reads target transforms before movement each fixed step.
 
-~~~csharp
-public struct KaijuRangeSensor : IComponentData
-~~~
+###### **Namespace**: [KaijuSolutions.Agents](KaijuSolutions.Agents.md "KaijuSolutions.Agents")
 
-[Package source](../../Runtime/KaijuSimulation.cs)
+<a id="KaijuSolutions_Agents_KaijuRangeSensor_syntax"></a>
 
-<a id="KaijuSolutions_Agents_KaijuRangeSensor_Target"></a>
+##### Syntax
 
-### Target
+```csharp
+public struct KaijuRangeSensor
+```
 
-~~~csharp
-public Entity Target
-~~~
+<a id="fields"></a>
 
-<a id="KaijuSolutions_Agents_KaijuRangeSensor_Radius"></a>
-
-### Radius
-
-~~~csharp
-public float Radius
-~~~
+### Fields
 
 <a id="KaijuSolutions_Agents_KaijuRangeSensor_Detected"></a>
 
-### Detected
+#### Detected
 
-~~~csharp
+##### Declaration
+
+```csharp
 public bool Detected
-~~~
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| System.Boolean |  |
+
+<a id="KaijuSolutions_Agents_KaijuRangeSensor_Radius"></a>
+
+#### Radius
+
+##### Declaration
+
+```csharp
+public float Radius
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| System.Single |  |
+
+<a id="KaijuSolutions_Agents_KaijuRangeSensor_Target"></a>
+
+#### Target
+
+##### Declaration
+
+```csharp
+public Entity Target
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| Entity |  |

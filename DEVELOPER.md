@@ -1,12 +1,12 @@
 # Developing and testing Kaiju Agents
 
-Install Python 3.11+ and the manual renderer with `python -m pip install -r Tools/requirements.txt`. On macOS and Linux use python3. Each root helper has Bash and PowerShell entry points and forwards arguments to the same Python implementation.
+Install Python 3.11+ for the project helpers, and PowerShell 7 and DocFX 2.59.4 to build documentation. On Windows Build-Documentation provisions DocFX in the local cache. On other systems pass a compatible DocFX executable with -DocFxPath.
 
 | Helper | Purpose |
 | --- | --- |
 | Sync-AgentGuidance | Copy repository instructions and packaged provider skills from their canonical sources. |
 | Check-CSharpStyle | Check C# indentation and directive placement, with optional --fix for the specified paths. |
-| Convert-DocumentationApiToMarkdown | Regenerate the Markdown scripting reference from the package sources. |
+| Convert-DocumentationApiToMarkdown | Convert the generated DocFX scripting reference to Markdown. Build-Documentation runs this automatically. |
 | Build-Documentation | Render the Markdown and HTML manual, public C# reference and illustrations into the package's Documentation~ directory. |
 | Prepare-Package | Refresh both generated deliverables. Pass --check to verify them without writing. |
 | Test-DocumentationLinks | Validate every local file and image link in the offline HTML. |
@@ -32,7 +32,7 @@ Open **Actions → Validate Kaiju Agents → Run workflow**. Both choices run th
 - **github-hosted** (default) provisions one Editor per standard Ubuntu 24.04 runner. Configure the Actions secret `UNITY_LICENSE_SERIAL` with a serial eligible for unattended activation. Dispatching this option installs the Editor and accepts its software terms on the temporary runner. The job returns the activated seat during cleanup. Standard runners are free for public repositories. Private repositories use the account’s included minutes and billing settings. [GitHub-hosted runner reference](https://docs.github.com/en/actions/reference/runners/github-hosted-runners)
 - **self-hosted** uses an available runner labeled `self-hosted`, `Windows` and `X64`. Install both Editors and their Windows standalone support, then activate Unity and accept each Editor’s terms under the runner service account. Set `UNITY_HUB_EDITORS` on the runner for a custom install location. The job uses that existing license. GitHub queues the job if the selected runner is offline.
 
-For interactive development open the project in the 6.7 Editor and use the [Pipeline command guide](Documentation/manual/pipeline.md). Edit manual content under Documentation/manual and run Build-Documentation to refresh the packaged HTML and Markdown. Both HTML editions use the Kaiju DocFX theme in Documentation/custom. The offline page template and vendored DocFX 2.59.4 styles are in Documentation/offline.
+For interactive development open the project in the 6.7 Editor and use the [Pipeline command guide](Documentation/manual/pipeline.md). Edit manual content under Documentation/manual and run Build-Documentation to refresh the packaged HTML and Markdown. Both HTML editions use the Kaiju DocFX theme in Documentation/custom. The website and package use the same DocFX build and offline support as Kaiju Multiplayer Engine.
 
 The minimal profile omits ML-Agents from the template manifest to exercise a consumer installation. Run it with --profile minimal.
 

@@ -1,29 +1,45 @@
-# AmmoVisionSensor
+<a id="KaijuSolutions_Agents_Exercises_CTF_AmmoVisionSensor"></a>
 
-Sensor for AmmoPickups.
+# Class AmmoVisionSensor
 
-~~~csharp
+Sensor for [AmmoPickup](KaijuSolutions.Agents.Exercises.CTF.AmmoPickup.md "AmmoPickup")s.
+
+##### Inheritance
+
+System.Object
+
+AmmoVisionSensor
+
+###### **Namespace**: [KaijuSolutions.Agents.Exercises.CTF](KaijuSolutions.Agents.Exercises.CTF.md "KaijuSolutions.Agents.Exercises.CTF")
+
+<a id="KaijuSolutions_Agents_Exercises_CTF_AmmoVisionSensor_syntax"></a>
+
+##### Syntax
+
+```csharp
 public class AmmoVisionSensor : KaijuVisionSensor<AmmoPickup>
-~~~
+```
 
-[Package source](../../Samples~/Exercise%203%20-%20Capture%20the%20Flag/Sensors/AmmoVisionSensor.cs)
+<a id="methods"></a>
+
+### Methods
+
+<a id="KaijuSolutions_Agents_Exercises_CTF_AmmoVisionSensor_DefaultObservables_"></a>
 
 <a id="KaijuSolutions_Agents_Exercises_CTF_AmmoVisionSensor_DefaultObservables"></a>
 
-### DefaultObservables
-
-~~~csharp
-protected override IEnumerable<AmmoPickup> DefaultObservables ()
-~~~
+#### DefaultObservables()
 
 If there are no explicitly defined observable objects, define how to query for default observables.
 
-<a id="KaijuSolutions_Agents_Exercises_CTF_AmmoVisionSensor_ToString"></a>
+##### Declaration
 
-### ToString
+```csharp
+protected override IEnumerable<AmmoPickup> DefaultObservables()
+```
 
-~~~csharp
-public override string ToString ()
-~~~
+##### Returns
 
-Get a description of the object.
+| Type | Description |
+| --- | --- |
+| System.Collections.Generic.IEnumerable&lt;[AmmoPickup](KaijuSolutions.Agents.Exercises.CTF.AmmoPickup.md "AmmoPickup")&gt; | All active [AmmoPickup](KaijuSolutions.Agents.Exercises.CTF.AmmoPickup.md "AmmoPickup")s. |

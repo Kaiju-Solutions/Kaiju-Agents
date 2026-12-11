@@ -1,89 +1,30 @@
-# KaijuAgentsMatcherMode
+<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcherMode"></a>
+
+# Enum KaijuAgentsMatcher.KaijuAgentsMatcherMode
 
 How for matchers to compare.
 
-~~~csharp
+###### **Namespace**: [KaijuSolutions.Agents](KaijuSolutions.Agents.md "KaijuSolutions.Agents")
+
+<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcherMode_syntax"></a>
+
+##### Syntax
+
+```csharp
 public enum KaijuAgentsMatcherMode
-~~~
+```
 
-[Package source](../../Runtime/KaijuAgentsMatcher.cs)
+<a id="fields"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcherMode_Equal"></a>
+### Fields
 
-### Equal
-
-~~~csharp
-Equal
-~~~
-
-Must be equal.
-
-<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcherMode_NotEqual"></a>
-
-### NotEqual
-
-~~~csharp
-NotEqual
-~~~
-
-Must be not equal.
-
-<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcherMode_Contains"></a>
-
-### Contains
-
-~~~csharp
-Contains
-~~~
-
-The KaijuAgentsMatcher.match must be contained within the value being compared against.
-
-<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcherMode_Contained"></a>
-
-### Contained
-
-~~~csharp
-Contained
-~~~
-
-The KaijuAgentsMatcher.match must contain value being compared against.
-
-<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcherMode_StartsWith"></a>
-
-### StartsWith
-
-~~~csharp
-StartsWith
-~~~
-
-The value being compared against must start with the KaijuAgentsMatcher.match.
-
-<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcherMode_StartedWith"></a>
-
-### StartedWith
-
-~~~csharp
-StartedWith
-~~~
-
-The KaijuAgentsMatcher.match must start with the value being compared against.
-
-<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcherMode_EndsWith"></a>
-
-### EndsWith
-
-~~~csharp
-EndsWith
-~~~
-
-The value being compared against must end with the KaijuAgentsMatcher.match.
-
-<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcherMode_EndedWith"></a>
-
-### EndedWith
-
-~~~csharp
-EndedWith
-~~~
-
-The KaijuAgentsMatcher.match must start with the value being compared against.
+| Name | Description |
+| --- | --- |
+| <a id="KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcherMode_Contained"></a>Contained | The KaijuSolutions.Agents.KaijuAgentsMatcher.match must contain value being compared against. |
+| <a id="KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcherMode_Contains"></a>Contains | The KaijuSolutions.Agents.KaijuAgentsMatcher.match must be contained within the value being compared against. |
+| <a id="KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcherMode_EndedWith"></a>EndedWith | The KaijuSolutions.Agents.KaijuAgentsMatcher.match must start with the value being compared against. |
+| <a id="KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcherMode_EndsWith"></a>EndsWith | The value being compared against must end with the KaijuSolutions.Agents.KaijuAgentsMatcher.match. |
+| <a id="KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcherMode_Equal"></a>Equal | Must be equal. |
+| <a id="KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcherMode_NotEqual"></a>NotEqual | Must be not equal. |
+| <a id="KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcherMode_StartedWith"></a>StartedWith | The KaijuSolutions.Agents.KaijuAgentsMatcher.match must start with the value being compared against. |
+| <a id="KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcherMode_StartsWith"></a>StartsWith | The value being compared against must start with the KaijuSolutions.Agents.KaijuAgentsMatcher.match. |

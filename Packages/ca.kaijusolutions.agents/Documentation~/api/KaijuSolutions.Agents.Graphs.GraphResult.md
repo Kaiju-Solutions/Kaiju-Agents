@@ -1,47 +1,25 @@
-# GraphResult
+<a id="KaijuSolutions_Agents_Graphs_GraphResult"></a>
 
-~~~csharp
+# Enum GraphResult
+
+###### **Namespace**: [KaijuSolutions.Agents.Graphs](KaijuSolutions.Agents.Graphs.md "KaijuSolutions.Agents.Graphs")
+
+<a id="KaijuSolutions_Agents_Graphs_GraphResult_syntax"></a>
+
+##### Syntax
+
+```csharp
 public enum GraphResult
-~~~
+```
 
-[Package source](../../Runtime/Graphs/KaijuGraph.cs)
+<a id="fields"></a>
 
-<a id="KaijuSolutions_Agents_Graphs_GraphResult_Running"></a>
+### Fields
 
-### Running
-
-~~~csharp
-Running
-~~~
-
-<a id="KaijuSolutions_Agents_Graphs_GraphResult_Succeeded"></a>
-
-### Succeeded
-
-~~~csharp
-Succeeded
-~~~
-
-<a id="KaijuSolutions_Agents_Graphs_GraphResult_Failed"></a>
-
-### Failed
-
-~~~csharp
-Failed
-~~~
-
-<a id="KaijuSolutions_Agents_Graphs_GraphResult_Cancelled"></a>
-
-### Cancelled
-
-~~~csharp
-Cancelled
-~~~
-
-<a id="KaijuSolutions_Agents_Graphs_GraphResult_TimedOut"></a>
-
-### TimedOut
-
-~~~csharp
-TimedOut
-~~~
+| Name | Description |
+| --- | --- |
+| <a id="KaijuSolutions_Agents_Graphs_GraphResult_Cancelled"></a>Cancelled |  |
+| <a id="KaijuSolutions_Agents_Graphs_GraphResult_Failed"></a>Failed |  |
+| <a id="KaijuSolutions_Agents_Graphs_GraphResult_Running"></a>Running |  |
+| <a id="KaijuSolutions_Agents_Graphs_GraphResult_Succeeded"></a>Succeeded |  |
+| <a id="KaijuSolutions_Agents_Graphs_GraphResult_TimedOut"></a>TimedOut |  |

@@ -1,67 +1,147 @@
-# KaijuLearningActuatorBase
+<a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase"></a>
 
-Base class for integrating all actuators with ML-Agents.
+# Class KaijuLearningActuatorBase
 
-~~~csharp
-public abstract class KaijuLearningActuatorBase : ActuatorComponent, IActuator
-~~~
+Base class for integrating all actuators with [ML-Agents](https://docs.unity3d.com/Packages/com.unity.ml-agents@latest "ML-Agents").
 
-[Package source](../../Runtime/Learning/KaijuLearningActuatorBase.cs)
+##### Inheritance
 
-<a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_OnActionReceived"></a>
+System.Object
 
-### OnActionReceived
+KaijuLearningActuatorBase
 
-~~~csharp
-public abstract void OnActionReceived (ActionBuffers actionBuffers)
-~~~
+[KaijuLearningActuator](KaijuSolutions.Agents.Learning.KaijuLearningActuator.md "KaijuLearningActuator")
 
-Method called in order to allow object to execute actions based on the actionBuffers contents. The structure of the contents in the actionBuffers are defined by the action spec.
+[KaijuLearningAgentActuator](KaijuSolutions.Agents.Learning.KaijuLearningAgentActuator.md "KaijuLearningAgentActuator")
 
-<a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_WriteDiscreteActionMask"></a>
+[KaijuLearningAttackActuator](KaijuSolutions.Agents.Learning.KaijuLearningAttackActuator.md "KaijuLearningAttackActuator")
 
-### WriteDiscreteActionMask
+###### **Namespace**: [KaijuSolutions.Agents.Learning](KaijuSolutions.Agents.Learning.md "KaijuSolutions.Agents.Learning")
 
-~~~csharp
-public abstract void WriteDiscreteActionMask (IDiscreteActionMask actionMask)
-~~~
+<a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_syntax"></a>
 
-Implement to modify the masks for discrete actions. When using discrete actions, the agent will not perform the masked action.
+##### Syntax
 
-<a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_Heuristic"></a>
+```csharp
+public abstract class KaijuLearningActuatorBase : ActuatorComponent
+```
 
-### Heuristic
+<a id="properties"></a>
 
-~~~csharp
-public abstract void Heuristic (in ActionBuffers actionBuffersOut)
-~~~
+### Properties
 
-Method called on objects which are expected to fill out the actionBuffersOut data structure. Object that implement this interface should be careful to be consistent in the placement of their actions in the actionBuffersOut data structure.
-
-<a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_ResetData"></a>
-
-### ResetData
-
-~~~csharp
-public virtual void ResetData ()
-~~~
-
-Resets the internal state of the actuator. This is called at the end of an Agent's episode. Most implementations can leave this empty.
-
-<a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_CreateActuators"></a>
-
-### CreateActuators
-
-~~~csharp
-public override IActuator[] CreateActuators ()
-~~~
+<a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_Name_"></a>
 
 <a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_Name"></a>
 
-### Name
-
-~~~csharp
-public string Name { get; }
-~~~
+#### Name
 
 Gets the name of this IActuator which will be used to sort it.
+
+##### Declaration
+
+```csharp
+public string Name { get; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.String |  |
+
+<a id="methods"></a>
+
+### Methods
+
+<a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_CreateActuators_"></a>
+
+<a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_CreateActuators"></a>
+
+#### CreateActuators()
+
+##### Declaration
+
+```csharp
+public override IActuator[] CreateActuators()
+```
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| IActuator[] |  |
+
+<a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_Heuristic_"></a>
+
+<a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_Heuristic_ActionBuffers__"></a>
+
+#### Heuristic(in ActionBuffers)
+
+Method called on objects which are expected to fill out the `actionBuffersOut` data structure. Object that implement this interface should be careful to be consistent in the placement of their actions in the `actionBuffersOut` data structure.
+
+##### Declaration
+
+```csharp
+public abstract void Heuristic(in ActionBuffers actionBuffersOut)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| ActionBuffers | actionBuffersOut | The action buffers data structure to be filled by the object implementing this interface. |
+
+<a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_OnActionReceived_"></a>
+
+<a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_OnActionReceived_ActionBuffers_"></a>
+
+#### OnActionReceived(ActionBuffers)
+
+Method called in order to allow object to execute actions based on the `actionBuffers` contents. The structure of the contents in the `actionBuffers` are defined by the action spec.
+
+##### Declaration
+
+```csharp
+public abstract void OnActionReceived(ActionBuffers actionBuffers)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| ActionBuffers | actionBuffers | The data structure containing the action buffers for this object. |
+
+<a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_ResetData_"></a>
+
+<a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_ResetData"></a>
+
+#### ResetData()
+
+Resets the internal state of the actuator. This is called at the end of an Agent's episode. Most implementations can leave this empty.
+
+##### Declaration
+
+```csharp
+public virtual void ResetData()
+```
+
+<a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_WriteDiscreteActionMask_"></a>
+
+<a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_WriteDiscreteActionMask_IDiscreteActionMask_"></a>
+
+#### WriteDiscreteActionMask(IDiscreteActionMask)
+
+Implement to modify the masks for discrete actions. When using discrete actions, the agent will not perform the masked action.
+
+##### Declaration
+
+```csharp
+public abstract void WriteDiscreteActionMask(IDiscreteActionMask actionMask)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| IDiscreteActionMask | actionMask | The action mask for the agent. |

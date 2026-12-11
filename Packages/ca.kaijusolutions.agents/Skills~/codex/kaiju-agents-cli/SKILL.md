@@ -3,7 +3,7 @@ name: kaiju-agents-cli
 description: Author Kaiju Agents scenes, prefabs and navigation surfaces through Unity CLI and the official Pipeline package.
 ---
 
-In the target Unity project's root run `unity status` and `unity command --query kaiju-agents`. For multiple Editors pin the project with --project-path. The command group accepts JSON options through --options. Read Documentation~/pipeline.md in the installed package for copyable shell examples.
+In the target Unity project's root run `unity status` and `unity command --query kaiju-agents`. For multiple Editors pin the project with --project-path. The command group accepts JSON options through --options. Read Documentation~/manual/pipeline.md in the installed package for copyable shell examples.
 
 Create a floor before baking navigation. Use place-wall for a carving obstacle, create-agent-prefab to create an asset under Assets, and place-agent to instantiate that prefab. The position object's y coordinate maps to scene Z. Use place-navmesh with build enabled or bake-navigation on existing surfaces. Save the edited scene through the Editor or Pipeline. Inspect the Console and scene after execution.
 

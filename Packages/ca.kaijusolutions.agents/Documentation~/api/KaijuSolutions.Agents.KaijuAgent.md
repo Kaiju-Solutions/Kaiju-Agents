@@ -1,1451 +1,3776 @@
-# KaijuAgent
+<a id="KaijuSolutions_Agents_KaijuAgent"></a>
+
+# Class KaijuAgent
 
 Base agent class.
 
-~~~csharp
+##### Inheritance
+
+System.Object
+
+[KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour")
+
+KaijuAgent
+
+[KaijuCharacterAgent](KaijuSolutions.Agents.KaijuCharacterAgent.md "KaijuCharacterAgent")
+
+[KaijuNavigationAgent](KaijuSolutions.Agents.KaijuNavigationAgent.md "KaijuNavigationAgent")
+
+[KaijuRadiusAgent](KaijuSolutions.Agents.KaijuRadiusAgent.md "KaijuRadiusAgent")
+
+##### Inherited Members
+
+[KaijuBehaviour.OnPreSetPosition](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetPosition "KaijuBehaviour.OnPreSetPosition")
+
+[KaijuBehaviour.OnPreSetPositionGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetPositionGlobal "KaijuBehaviour.OnPreSetPositionGlobal")
+
+[KaijuBehaviour.OnSetPosition](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetPosition "KaijuBehaviour.OnSetPosition")
+
+[KaijuBehaviour.OnSetPositionGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetPositionGlobal "KaijuBehaviour.OnSetPositionGlobal")
+
+[KaijuBehaviour.OnPreSetOrientation](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetOrientation "KaijuBehaviour.OnPreSetOrientation")
+
+[KaijuBehaviour.OnPreSetOrientationGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetOrientationGlobal "KaijuBehaviour.OnPreSetOrientationGlobal")
+
+[KaijuBehaviour.OnSetOrientation](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetOrientation "KaijuBehaviour.OnSetOrientation")
+
+[KaijuBehaviour.OnSetOrientationGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetOrientationGlobal "KaijuBehaviour.OnSetOrientationGlobal")
+
+[KaijuBehaviour.OnPreSetScale](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetScale "KaijuBehaviour.OnPreSetScale")
+
+[KaijuBehaviour.OnPreSetScaleGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetScaleGlobal "KaijuBehaviour.OnPreSetScaleGlobal")
+
+[KaijuBehaviour.OnSetScale](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetScale "KaijuBehaviour.OnSetScale")
+
+[KaijuBehaviour.OnSetScaleGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetScaleGlobal "KaijuBehaviour.OnSetScaleGlobal")
+
+[KaijuBehaviour.Position](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Position "KaijuBehaviour.Position")
+
+[KaijuBehaviour.Position3](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Position3 "KaijuBehaviour.Position3")
+
+[KaijuBehaviour.LocalPosition](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalPosition "KaijuBehaviour.LocalPosition")
+
+[KaijuBehaviour.LocalPosition3](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalPosition3 "KaijuBehaviour.LocalPosition3")
+
+[KaijuBehaviour.X](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_X "KaijuBehaviour.X")
+
+[KaijuBehaviour.LocalX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalX "KaijuBehaviour.LocalX")
+
+[KaijuBehaviour.Y](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Y "KaijuBehaviour.Y")
+
+[KaijuBehaviour.LocalY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalY "KaijuBehaviour.LocalY")
+
+[KaijuBehaviour.Z](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Z "KaijuBehaviour.Z")
+
+[KaijuBehaviour.LocalZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalZ "KaijuBehaviour.LocalZ")
+
+[KaijuBehaviour.Orientation](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Orientation "KaijuBehaviour.Orientation")
+
+[KaijuBehaviour.LocalOrientation](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientation "KaijuBehaviour.LocalOrientation")
+
+[KaijuBehaviour.OrientationAngles](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationAngles "KaijuBehaviour.OrientationAngles")
+
+[KaijuBehaviour.LocalOrientationAngles](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationAngles "KaijuBehaviour.LocalOrientationAngles")
+
+[KaijuBehaviour.OrientationQuaternion](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternion "KaijuBehaviour.OrientationQuaternion")
+
+[KaijuBehaviour.LocalOrientationQuaternion](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternion "KaijuBehaviour.LocalOrientationQuaternion")
+
+[KaijuBehaviour.OrientationX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationX "KaijuBehaviour.OrientationX")
+
+[KaijuBehaviour.LocalOrientationX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationX "KaijuBehaviour.LocalOrientationX")
+
+[KaijuBehaviour.OrientationY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationY "KaijuBehaviour.OrientationY")
+
+[KaijuBehaviour.LocalOrientationY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationY "KaijuBehaviour.LocalOrientationY")
+
+[KaijuBehaviour.OrientationZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationZ "KaijuBehaviour.OrientationZ")
+
+[KaijuBehaviour.LocalOrientationZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationZ "KaijuBehaviour.LocalOrientationZ")
+
+[KaijuBehaviour.OrientationQuaternionX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionX "KaijuBehaviour.OrientationQuaternionX")
+
+[KaijuBehaviour.LocalOrientationQuaternionX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionX "KaijuBehaviour.LocalOrientationQuaternionX")
+
+[KaijuBehaviour.OrientationQuaternionY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionY "KaijuBehaviour.OrientationQuaternionY")
+
+[KaijuBehaviour.LocalOrientationQuaternionY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionY "KaijuBehaviour.LocalOrientationQuaternionY")
+
+[KaijuBehaviour.OrientationQuaternionZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionZ "KaijuBehaviour.OrientationQuaternionZ")
+
+[KaijuBehaviour.LocalOrientationQuaternionZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionZ "KaijuBehaviour.LocalOrientationQuaternionZ")
+
+[KaijuBehaviour.OrientationQuaternionW](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionW "KaijuBehaviour.OrientationQuaternionW")
+
+[KaijuBehaviour.LocalOrientationQuaternionW](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionW "KaijuBehaviour.LocalOrientationQuaternionW")
+
+[KaijuBehaviour.LocalScale](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalScale "KaijuBehaviour.LocalScale")
+
+[KaijuBehaviour.LocalScaleX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalScaleX "KaijuBehaviour.LocalScaleX")
+
+[KaijuBehaviour.LocalScaleY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalScaleY "KaijuBehaviour.LocalScaleY")
+
+[KaijuBehaviour.LocalScaleZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalScaleZ "KaijuBehaviour.LocalScaleZ")
+
+[KaijuBehaviour.GlobalScale](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_GlobalScale "KaijuBehaviour.GlobalScale")
+
+[KaijuBehaviour.GlobalScaleX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_GlobalScaleX "KaijuBehaviour.GlobalScaleX")
+
+[KaijuBehaviour.GlobalScaleY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_GlobalScaleY "KaijuBehaviour.GlobalScaleY")
+
+[KaijuBehaviour.GlobalScaleZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_GlobalScaleZ "KaijuBehaviour.GlobalScaleZ")
+
+[KaijuBehaviour.LocalToWorld](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalToWorld "KaijuBehaviour.LocalToWorld")
+
+[KaijuBehaviour.WorldToLocal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_WorldToLocal "KaijuBehaviour.WorldToLocal")
+
+[KaijuBehaviour.Forward](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Forward "KaijuBehaviour.Forward")
+
+[KaijuBehaviour.Forward3](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Forward3 "KaijuBehaviour.Forward3")
+
+[KaijuBehaviour.Backwards](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Backwards "KaijuBehaviour.Backwards")
+
+[KaijuBehaviour.Up](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Up "KaijuBehaviour.Up")
+
+[KaijuBehaviour.Down](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Down "KaijuBehaviour.Down")
+
+[KaijuBehaviour.Right](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Right "KaijuBehaviour.Right")
+
+[KaijuBehaviour.Left](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Left "KaijuBehaviour.Left")
+
+[KaijuBehaviour.Parent](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Parent "KaijuBehaviour.Parent")
+
+[KaijuBehaviour.Root](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Root "KaijuBehaviour.Root")
+
+[KaijuBehaviour.ChildCount](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_ChildCount "KaijuBehaviour.ChildCount")
+
+[KaijuBehaviour.HasChanged](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_HasChanged "KaijuBehaviour.HasChanged")
+
+[KaijuBehaviour.HierarchyCount](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_HierarchyCount "KaijuBehaviour.HierarchyCount")
+
+[KaijuBehaviour.HierarchyCapacity](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_HierarchyCapacity "KaijuBehaviour.HierarchyCapacity")
+
+[KaijuBehaviour.Layer](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Layer "KaijuBehaviour.Layer")
+
+[KaijuBehaviour.ComponentCount](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_ComponentCount "KaijuBehaviour.ComponentCount")
+
+[KaijuBehaviour.ActiveInHierarchy](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_ActiveInHierarchy "KaijuBehaviour.ActiveInHierarchy")
+
+[KaijuBehaviour.ActiveSelf](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_ActiveSelf "KaijuBehaviour.ActiveSelf")
+
+[KaijuBehaviour.IsStatic](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_IsStatic "KaijuBehaviour.IsStatic")
+
+[KaijuBehaviour.Scene](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Scene "KaijuBehaviour.Scene")
+
+###### **Namespace**: [KaijuSolutions.Agents](KaijuSolutions.Agents.md "KaijuSolutions.Agents")
+
+<a id="KaijuSolutions_Agents_KaijuAgent_syntax"></a>
+
+##### Syntax
+
+```csharp
 public abstract class KaijuAgent : KaijuBehaviour
-~~~
+```
 
-[Package source](../../Runtime/KaijuAgent.cs)
+<a id="fields"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_OnMoveSpeed"></a>
-
-### OnMoveSpeed
-
-~~~csharp
-public event KaijuAction OnMoveSpeed
-~~~
-
-Movement speed changed callback.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnMoveSpeedGlobal"></a>
-
-### OnMoveSpeedGlobal
-
-~~~csharp
-public static event KaijuAgentAction OnMoveSpeedGlobal
-~~~
-
-Global movement speed changed callback.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnMoveAcceleration"></a>
-
-### OnMoveAcceleration
-
-~~~csharp
-public event KaijuAction OnMoveAcceleration
-~~~
-
-Movement acceleration changed callback.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnMoveAccelerationGlobal"></a>
-
-### OnMoveAccelerationGlobal
-
-~~~csharp
-public static event KaijuAgentAction OnMoveAccelerationGlobal
-~~~
-
-Global movement acceleration changed callback.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnLookSpeed"></a>
-
-### OnLookSpeed
-
-~~~csharp
-public event KaijuAction OnLookSpeed
-~~~
-
-Look speed changed callback.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnLookSpeedGlobal"></a>
-
-### OnLookSpeedGlobal
-
-~~~csharp
-public static event KaijuAgentAction OnLookSpeedGlobal
-~~~
-
-Global look speed changed callback.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnAutoRotate"></a>
-
-### OnAutoRotate
-
-~~~csharp
-public event KaijuAction OnAutoRotate
-~~~
-
-Autorotation changed callback.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnAutoRotateGlobal"></a>
-
-### OnAutoRotateGlobal
-
-~~~csharp
-public static event KaijuAgentAction OnAutoRotateGlobal
-~~~
-
-Global autorotation speed changed callback.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnLookTarget"></a>
-
-### OnLookTarget
-
-~~~csharp
-public event KaijuAction OnLookTarget
-~~~
-
-Callback for when the look target has been set.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnLookTargetGlobal"></a>
-
-### OnLookTargetGlobal
-
-~~~csharp
-public static event KaijuAgentAction OnLookTargetGlobal
-~~~
-
-Global callback for when the look target has been set.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnMove"></a>
-
-### OnMove
-
-~~~csharp
-public event KaijuAction OnMove
-~~~
-
-Callback for when this agent has moved.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnMoveGlobal"></a>
-
-### OnMoveGlobal
-
-~~~csharp
-public static event KaijuAgentAction OnMoveGlobal
-~~~
-
-Global callback for when this agent has moved.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnEnabled"></a>
-
-### OnEnabled
-
-~~~csharp
-public event KaijuAction OnEnabled
-~~~
-
-Callback for when this has finishing becoming enabled.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnEnabledGlobal"></a>
-
-### OnEnabledGlobal
-
-~~~csharp
-public static event KaijuAgentAction OnEnabledGlobal
-~~~
-
-Global callback for when this has finishing becoming enabled.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnDisabled"></a>
-
-### OnDisabled
-
-~~~csharp
-public event KaijuAction OnDisabled
-~~~
-
-Callback for when this has finishing becoming disabled.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnDisabledGlobal"></a>
-
-### OnDisabledGlobal
-
-~~~csharp
-public static event KaijuAgentAction OnDisabledGlobal
-~~~
-
-Global callback for when this has finishing becoming disabled.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnDestroyed"></a>
-
-### OnDestroyed
-
-~~~csharp
-public event KaijuAction OnDestroyed
-~~~
-
-Callback for when this has finishing becoming destroyed.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnDestroyedGlobal"></a>
-
-### OnDestroyedGlobal
-
-~~~csharp
-public static event KaijuAgentAction OnDestroyedGlobal
-~~~
-
-Global callback for when this has finishing becoming destroyed.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnMovementStarted"></a>
-
-### OnMovementStarted
-
-~~~csharp
-public event KaijuMovementAction OnMovementStarted
-~~~
-
-Callback for when a KaijuSolutions.Agents.Movement.KaijuMovement has started.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnMovementStopped"></a>
-
-### OnMovementStopped
-
-~~~csharp
-public event KaijuMovementAction OnMovementStopped
-~~~
-
-Callback for when a KaijuSolutions.Agents.Movement.KaijuMovement has stopped.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnMovementPerformed"></a>
-
-### OnMovementPerformed
-
-~~~csharp
-public event KaijuMovementAction OnMovementPerformed
-~~~
-
-Callback for when a KaijuSolutions.Agents.Movement.KaijuMovement has been performed.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnAutomaticSense"></a>
-
-### OnAutomaticSense
-
-~~~csharp
-public event KaijuAction OnAutomaticSense
-~~~
-
-Callback for when all automatic KaijuSolutions.Agents.Sensors.KaijuSensors have finished being executed.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnAutomaticSenseGlobal"></a>
-
-### OnAutomaticSenseGlobal
-
-~~~csharp
-public static event KaijuAgentAction OnAutomaticSenseGlobal
-~~~
-
-Global callback for when all automatic KaijuSolutions.Agents.Sensors.KaijuSensors have finished being executed.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnSense"></a>
-
-### OnSense
-
-~~~csharp
-public event KaijuSensorAction OnSense
-~~~
-
-Callback for when a KaijuSolutions.Agents.Sensors.KaijuSensor has been run.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnSensorEnabled"></a>
-
-### OnSensorEnabled
-
-~~~csharp
-public event KaijuSensorAction OnSensorEnabled
-~~~
-
-Callback for when a KaijuSolutions.Agents.Sensors.KaijuSensor has been enabled.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnSensorDisabled"></a>
-
-### OnSensorDisabled
-
-~~~csharp
-public event KaijuSensorAction OnSensorDisabled
-~~~
-
-Callback for when a KaijuSolutions.Agents.Sensors.KaijuSensor has been disabled.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnActuatorEnabled"></a>
-
-### OnActuatorEnabled
-
-~~~csharp
-public event KaijuActuatorAction OnActuatorEnabled
-~~~
-
-Callback for when an KaijuSolutions.Agents.Actuators.KaijuActuator has been enabled.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnActuatorDisabled"></a>
-
-### OnActuatorDisabled
-
-~~~csharp
-public event KaijuActuatorAction OnActuatorDisabled
-~~~
-
-Callback for when an KaijuSolutions.Agents.Actuators.KaijuActuator has been disabled.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnActuatorStarted"></a>
-
-### OnActuatorStarted
-
-~~~csharp
-public event KaijuActuatorAction OnActuatorStarted
-~~~
-
-Callback for when an KaijuSolutions.Agents.Actuators.KaijuActuator has started to execute.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnActuatorExecuting"></a>
-
-### OnActuatorExecuting
-
-~~~csharp
-public event KaijuActuatorAction OnActuatorExecuting
-~~~
-
-Callback for when an KaijuSolutions.Agents.Actuators.KaijuActuator is continuing to execute.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnActuatorDone"></a>
-
-### OnActuatorDone
-
-~~~csharp
-public event KaijuActuatorAction OnActuatorDone
-~~~
-
-Callback for when an KaijuSolutions.Agents.Actuators.KaijuActuator has successfully fully completed its action.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnActuatorInterrupted"></a>
-
-### OnActuatorInterrupted
-
-~~~csharp
-public event KaijuActuatorAction OnActuatorInterrupted
-~~~
-
-Callback for when an KaijuSolutions.Agents.Actuators.KaijuActuator has been interrupted during its execution, cancelling the execution.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_OnActuatorFailed"></a>
-
-### OnActuatorFailed
-
-~~~csharp
-public event KaijuActuatorAction OnActuatorFailed
-~~~
-
-Callback for when an KaijuSolutions.Agents.Actuators.KaijuActuator has failed its execution.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_PhysicsAgent"></a>
-
-### PhysicsAgent
-
-~~~csharp
-public virtual bool PhysicsAgent { get; }
-~~~
-
-If this agent should move with the physics system.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_MoveSpeed"></a>
-
-### MoveSpeed
-
-~~~csharp
-public float MoveSpeed { get; set; }
-~~~
-
-The maximum move speed of the agent in units per second.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_MoveAcceleration"></a>
-
-### MoveAcceleration
-
-~~~csharp
-public float MoveAcceleration { get; set; }
-~~~
-
-The maximum move acceleration of the agent in units per second. Setting to zero yields instant acceleration.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_LookSpeed"></a>
-
-### LookSpeed
-
-~~~csharp
-public float LookSpeed { get; set; }
-~~~
-
-The look speed of the agent in degrees per second.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_AutoRotate"></a>
-
-### AutoRotate
-
-~~~csharp
-public bool AutoRotate { get; set; }
-~~~
-
-If the agent should automatically rotate towards where it is moving when no look target is set.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_Sensors"></a>
-
-### Sensors
-
-~~~csharp
-public IReadOnlyCollection<KaijuSensor> Sensors { get; }
-~~~
-
-All KaijuSolutions.Agents.Sensors.KaijuSensors attached to this agent.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_SensorsCount"></a>
-
-### SensorsCount
-
-~~~csharp
-public int SensorsCount { get; }
-~~~
-
-The number of KaijuSolutions.Agents.Sensors.KaijuSensors attached to this agent.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_RegisterSensor"></a>
-
-### RegisterSensor
-
-~~~csharp
-public void RegisterSensor (KaijuSensor sensor)
-~~~
-
-Register a KaijuSolutions.Agents.Sensors.KaijuSensor. There is no point in manually calling this.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_UnregisterSensor"></a>
-
-### UnregisterSensor
-
-~~~csharp
-public void UnregisterSensor (KaijuSensor sensor)
-~~~
-
-Unregister a KaijuSolutions.Agents.Sensors.KaijuSensor. There is no point in manually calling this.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_Actuators"></a>
-
-### Actuators
-
-~~~csharp
-public IReadOnlyCollection<KaijuActuator> Actuators { get; }
-~~~
-
-All KaijuSolutions.Agents.Actuators.KaijuActuators attached to this agent.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorsCount"></a>
-
-### ActuatorsCount
-
-~~~csharp
-public int ActuatorsCount { get; }
-~~~
-
-The number of KaijuSolutions.Agents.Actuators.KaijuActuators attached to this agent.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_RegisterActuator"></a>
-
-### RegisterActuator
-
-~~~csharp
-public void RegisterActuator (KaijuActuator actuator)
-~~~
-
-Register an KaijuSolutions.Agents.Actuators.KaijuActuator. There is no point in manually calling this.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_UnregisterActuator"></a>
-
-### UnregisterActuator
-
-~~~csharp
-public void UnregisterActuator (KaijuActuator actuator)
-~~~
-
-Unregister an KaijuSolutions.Agents.Actuators.KaijuActuator. There is no point in manually calling this.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_Identifiers"></a>
-
-### Identifiers
-
-~~~csharp
-public IReadOnlyList<uint> Identifiers { get; }
-~~~
-
-Identifiers for this agent.
+### Fields
 
 <a id="KaijuSolutions_Agents_KaijuAgent_configuration"></a>
 
-### configuration
-
-~~~csharp
-public KaijuMovementConfiguration configuration
-~~~
+#### configuration
 
 The default movement values for this agent.
 
+##### Declaration
+
+```csharp
+public KaijuMovementConfiguration configuration
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| [KaijuMovementConfiguration](KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.md "KaijuMovementConfiguration") |  |
+
 <a id="KaijuSolutions_Agents_KaijuAgent_globalControl"></a>
 
-### globalControl
+#### globalControl
 
-~~~csharp
+Whether the manual [Control](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Control "KaijuAgent.Control") is in the direction the agent is facing, or based on global coordinates.
+
+##### Declaration
+
+```csharp
 public bool globalControl
-~~~
+```
 
-Whether the manual Control is in the direction the agent is facing, or based on global coordinates.
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| System.Boolean |  |
+
+<a id="properties"></a>
+
+### Properties
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Actuators_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Actuators"></a>
+
+#### Actuators
+
+All [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator")s attached to this agent.
+
+##### Declaration
+
+```csharp
+public IReadOnlyCollection<KaijuActuator> Actuators { get; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.Collections.Generic.IReadOnlyCollection&lt;KaijuActuator&gt; |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorsCount_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorsCount"></a>
+
+#### ActuatorsCount
+
+The number of [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator")s attached to this agent.
+
+##### Declaration
+
+```csharp
+public int ActuatorsCount { get; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.Int32 |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_AutoRotate_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_AutoRotate"></a>
+
+#### AutoRotate
+
+If the agent should automatically rotate towards where it is moving when no look target is set.
+
+##### Declaration
+
+```csharp
+public bool AutoRotate { get; set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.Boolean |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Control_"></a>
 
 <a id="KaijuSolutions_Agents_KaijuAgent_Control"></a>
 
-### Control
+#### Control
 
-~~~csharp
+The manual control vector for the agent's movement, with steering values ranging from negative one to positive one on each axis. This is multiplied by the [MoveSpeed](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_MoveSpeed "KaijuAgent.MoveSpeed").
+
+##### Declaration
+
+```csharp
 public Vector2 Control { get; set; }
-~~~
+```
 
-The manual control vector for the agent's movement, with steering values ranging from negative one to positive one on each axis. This is multiplied by the MoveSpeed.
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| Vector2 |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Control3_"></a>
 
 <a id="KaijuSolutions_Agents_KaijuAgent_Control3"></a>
 
-### Control3
+#### Control3
 
-~~~csharp
+The manual control vector for the agent's movement, with steering values ranging from negative one to positive one on each axis. This is multiplied by the [MoveSpeed](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_MoveSpeed "KaijuAgent.MoveSpeed").
+
+##### Declaration
+
+```csharp
 public Vector3 Control3 { get; set; }
-~~~
+```
 
-The manual control vector for the agent's movement, with steering values ranging from negative one to positive one on each axis. This is multiplied by the MoveSpeed.
+##### Property Value
 
-<a id="KaijuSolutions_Agents_KaijuAgent_Velocity"></a>
+| Type | Description |
+| --- | --- |
+| Vector3 |  |
 
-### Velocity
-
-~~~csharp
-public Vector2 Velocity { get; private set; }
-~~~
-
-The current velocity of the agent.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_Velocity3"></a>
-
-### Velocity3
-
-~~~csharp
-public Vector3 Velocity3 { get; }
-~~~
-
-The current velocity of the agent.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_RelativeVelocity"></a>
-
-### RelativeVelocity
-
-~~~csharp
-public Vector2 RelativeVelocity { get; }
-~~~
-
-The current velocity of the agent relative to the direction we are facing.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_RelativeVelocity3"></a>
-
-### RelativeVelocity3
-
-~~~csharp
-public Vector3 RelativeVelocity3 { get; }
-~~~
-
-The current velocity of the agent relative to the direction we are facing.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_MoveForward"></a>
-
-### MoveForward
-
-~~~csharp
-public Vector2 MoveForward { get; }
-~~~
-
-Get the forward direction of this agent along the X and Z axes based on how its moving. If moving, this is the direction of its velocity. Otherwise, it is the same as KaijuSolutions.Agents.KaijuBehaviour.Forward3.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_MoveForward3"></a>
-
-### MoveForward3
-
-~~~csharp
-public Vector3 MoveForward3 { get; }
-~~~
-
-Get the forward direction of this agent based on how its moving. If moving, this is the direction of its velocity. Otherwise, it is the same as KaijuSolutions.Agents.KaijuBehaviour.Forward3.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_Movements"></a>
-
-### Movements
-
-~~~csharp
-public IReadOnlyList<KaijuMovement> Movements { get; }
-~~~
-
-All movements the agent is currently performing.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_MovementsCount"></a>
-
-### MovementsCount
-
-~~~csharp
-public int MovementsCount { get; }
-~~~
-
-The total number movements the agent is currently performing.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_Moving"></a>
-
-### Moving
-
-~~~csharp
-public bool Moving { get; }
-~~~
-
-If there are any movements occuring.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_Spin"></a>
-
-### Spin
-
-~~~csharp
-public float? Spin { get; set; }
-~~~
-
-The manual spin control, ranging from negative one to positive one. Negative values mean a left spin and positive values mean a right spin, multiplied by the LookSpeed.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_LookAngle"></a>
-
-### LookAngle
-
-~~~csharp
-public float? LookAngle { get; set; }
-~~~
-
-The angle to look at relative to the global forward direction.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_LookVector"></a>
-
-### LookVector
-
-~~~csharp
-public Vector2? LookVector { get; set; }
-~~~
-
-The vector to look at.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_LookVector3"></a>
-
-### LookVector3
-
-~~~csharp
-public Vector3? LookVector3 { get; set; }
-~~~
-
-The vector to look at.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_LookTransform"></a>
-
-### LookTransform
-
-~~~csharp
-public Transform LookTransform { get; set; }
-~~~
-
-The transform to look at.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_LookGameObject"></a>
-
-### LookGameObject
-
-~~~csharp
-public GameObject LookGameObject { get; set; }
-~~~
-
-The GameObject to look at.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_LookComponent"></a>
-
-### LookComponent
-
-~~~csharp
-public Component LookComponent { set; }
-~~~
-
-The component to look at.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_TargetAgent"></a>
-
-### TargetAgent
-
-~~~csharp
-public KaijuAgent TargetAgent { get; set; }
-~~~
-
-The agent to move in relation to.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_TargetComponent"></a>
-
-### TargetComponent
-
-~~~csharp
-public Component TargetComponent { set; }
-~~~
-
-The component to look at.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_Looking"></a>
-
-### Looking
-
-~~~csharp
-public bool Looking { get; }
-~~~
-
-If the agent is currently looking at something.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_LookDistance"></a>
-
-### LookDistance
-
-~~~csharp
-public float LookDistance { get; }
-~~~
-
-Get the distance from the agent to the target which is being looked at.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_MovementWeights"></a>
-
-### MovementWeights
-
-~~~csharp
-public float MovementWeights { get; }
-~~~
-
-The total weight of all movements.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_GetRadius"></a>
-
-### GetRadius
-
-~~~csharp
-public abstract float GetRadius ()
-~~~
-
-Get the radius of an agent.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_Setup"></a>
-
-### Setup
-
-~~~csharp
-public virtual void Setup ()
-~~~
-
-Initialize the agent. There is no point in manually calling this.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_CalculateVelocity"></a>
-
-### CalculateVelocity
-
-~~~csharp
-public void CalculateVelocity (float delta)
-~~~
-
-Calculate the velocity for the next update. There is no point in manually calling this. The time step.
-
-<a id="KaijuSolutions_Agents_KaijuAgent_SimulationEntity"></a>
-
-### SimulationEntity
-
-~~~csharp
-public Entity SimulationEntity { get; private set; }
-~~~
-
-The simulation entity while this agent is registered in the default world.
+<a id="KaijuSolutions_Agents_KaijuAgent_FreeFlight_"></a>
 
 <a id="KaijuSolutions_Agents_KaijuAgent_FreeFlight"></a>
 
-### FreeFlight
+#### FreeFlight
 
-~~~csharp
-public KaijuFreeFlight FreeFlight { get; private set; }
-~~~
+##### Declaration
 
-<a id="KaijuSolutions_Agents_KaijuAgent_OnEnable"></a>
+```csharp
+public KaijuFreeFlight FreeFlight { get; }
+```
 
-### OnEnable
+##### Property Value
 
-~~~csharp
-protected virtual void OnEnable ()
-~~~
+| Type | Description |
+| --- | --- |
+| [KaijuFreeFlight](KaijuSolutions.Agents.KaijuFreeFlight.md "KaijuFreeFlight") |  |
 
-This function is called when the object becomes enabled and active.
+<a id="KaijuSolutions_Agents_KaijuAgent_Identifiers_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_OnDisable"></a>
+<a id="KaijuSolutions_Agents_KaijuAgent_Identifiers"></a>
 
-### OnDisable
+#### Identifiers
 
-~~~csharp
-protected virtual void OnDisable ()
-~~~
+Identifiers for this agent.
 
-This function is called when the behaviour becomes disabled.
+##### Declaration
 
-<a id="KaijuSolutions_Agents_KaijuAgent_Spawn"></a>
+```csharp
+public IReadOnlyList<uint> Identifiers { get; }
+```
 
-### Spawn
+##### Property Value
 
-~~~csharp
-public void Spawn ()
-~~~
+| Type | Description |
+| --- | --- |
+| System.Collections.Generic.IReadOnlyList&lt;System.UInt32&gt; |  |
 
-Spawn this agent if it is not currently spawned. There is no point in manually calling this.
+<a id="KaijuSolutions_Agents_KaijuAgent_LookAngle_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_Despawn"></a>
+<a id="KaijuSolutions_Agents_KaijuAgent_LookAngle"></a>
 
-### Despawn
+#### LookAngle
 
-~~~csharp
-public void Despawn ()
-~~~
+The angle to look at relative to the global forward direction.
 
-Despawn this agent.
+##### Declaration
 
-<a id="KaijuSolutions_Agents_KaijuAgent_ClearIdentifiers"></a>
+```csharp
+public float? LookAngle { get; set; }
+```
 
-### ClearIdentifiers
+##### Property Value
 
-~~~csharp
-public void ClearIdentifiers ()
-~~~
+| Type | Description |
+| --- | --- |
+| System.Nullable&lt;System.Single&gt; |  |
 
-Clear all identifiers.
+<a id="KaijuSolutions_Agents_KaijuAgent_LookComponent_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_HasIdentifier"></a>
+<a id="KaijuSolutions_Agents_KaijuAgent_LookComponent"></a>
 
-### HasIdentifier
+#### LookComponent
 
-~~~csharp
-public bool HasIdentifier (uint identifier)
-~~~
+The [component](https://docs.unity3d.com/Manual/Components.html "component") to look at.
 
-If this agent has an identifier.
+##### Declaration
 
-<a id="KaijuSolutions_Agents_KaijuAgent_HasAnyIdentifier"></a>
+```csharp
+public Component LookComponent { set; }
+```
 
-### HasAnyIdentifier
+##### Property Value
 
-~~~csharp
-public bool HasAnyIdentifier (IEnumerable<uint> collection)
-~~~
+| Type | Description |
+| --- | --- |
+| Component |  |
 
-If this agent has any one of a set of identifiers.
+<a id="KaijuSolutions_Agents_KaijuAgent_LookDistance_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_AddIdentifier"></a>
+<a id="KaijuSolutions_Agents_KaijuAgent_LookDistance"></a>
 
-### AddIdentifier
+#### LookDistance
 
-~~~csharp
-public bool AddIdentifier (uint identifier)
-~~~
+Get the distance from the agent to the target which is being looked at.
 
-Add an identifier to this agent.
+##### Declaration
 
-<a id="KaijuSolutions_Agents_KaijuAgent_AddIdentifiers"></a>
+```csharp
+public float LookDistance { get; }
+```
 
-### AddIdentifiers
+##### Property Value
 
-~~~csharp
-public bool AddIdentifiers (IEnumerable<uint> collection)
-~~~
+| Type | Description |
+| --- | --- |
+| System.Single |  |
 
-Add identifiers to this agent.
+<a id="KaijuSolutions_Agents_KaijuAgent_LookGameObject_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_RemoveIdentifier"></a>
+<a id="KaijuSolutions_Agents_KaijuAgent_LookGameObject"></a>
 
-### RemoveIdentifier
+#### LookGameObject
 
-~~~csharp
-public bool RemoveIdentifier (uint identifier)
-~~~
+The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") to look at.
 
-Remove an identifier from this agent.
+##### Declaration
 
-<a id="KaijuSolutions_Agents_KaijuAgent_RemoveIdentifiers"></a>
+```csharp
+public GameObject LookGameObject { get; set; }
+```
 
-### RemoveIdentifiers
+##### Property Value
 
-~~~csharp
-public bool RemoveIdentifiers (IEnumerable<uint> collection)
-~~~
+| Type | Description |
+| --- | --- |
+| GameObject |  |
 
-Remove identifiers from this agent.
+<a id="KaijuSolutions_Agents_KaijuAgent_Looking_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_SetIdentifier"></a>
+<a id="KaijuSolutions_Agents_KaijuAgent_Looking"></a>
 
-### SetIdentifier
+#### Looking
 
-~~~csharp
-public void SetIdentifier (uint identifier)
-~~~
+If the agent is currently looking at something.
 
-Set an identifier to this agent.
+##### Declaration
 
-<a id="KaijuSolutions_Agents_KaijuAgent_SetIdentifiers"></a>
+```csharp
+public bool Looking { get; }
+```
 
-### SetIdentifiers
+##### Property Value
 
-~~~csharp
-public void SetIdentifiers (IEnumerable<uint> collection)
-~~~
+| Type | Description |
+| --- | --- |
+| System.Boolean |  |
 
-If this agent has any one of a set of identifiers.
+<a id="KaijuSolutions_Agents_KaijuAgent_LookSpeed_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_Stop"></a>
+<a id="KaijuSolutions_Agents_KaijuAgent_LookSpeed"></a>
 
-### Stop
+#### LookSpeed
 
-~~~csharp
-public void Stop ()
-~~~
+The look speed of the agent in degrees per second.
 
-Stop all movement, including manual steering.
+##### Declaration
 
-~~~csharp
-public bool Stop (KaijuMovement movement)
-~~~
+```csharp
+public float LookSpeed { get; set; }
+```
 
-Stop a movement of this agent.
+##### Property Value
 
-~~~csharp
-public bool Stop <T> () where T : KaijuMovement
-~~~
+| Type | Description |
+| --- | --- |
+| System.Single |  |
 
-Stop all instances of a movement type. This checks for exact matches, not inherited classes.
+<a id="KaijuSolutions_Agents_KaijuAgent_LookTransform_"></a>
 
-~~~csharp
-public bool Stop (int index)
-~~~
+<a id="KaijuSolutions_Agents_KaijuAgent_LookTransform"></a>
 
-Stop a movement by the given index.
+#### LookTransform
 
-~~~csharp
-public int Stop (Vector2 v)
-~~~
+The [transform](https://docs.unity3d.com/Manual/class-transform.html "transform") to look at.
 
-Stop existing target movements in relation to a vector.
+##### Declaration
 
-~~~csharp
-public int Stop (Vector3 v)
-~~~
+```csharp
+public Transform LookTransform { get; set; }
+```
 
-Stop existing target movements in relation to a vector.
+##### Property Value
 
-~~~csharp
-public int Stop ([NotNull] GameObject go)
-~~~
+| Type | Description |
+| --- | --- |
+| Transform |  |
 
-Stop existing target movements in relation to a GameObject.
+<a id="KaijuSolutions_Agents_KaijuAgent_LookVector_"></a>
 
-~~~csharp
-public int Stop ([NotNull] Component c)
-~~~
+<a id="KaijuSolutions_Agents_KaijuAgent_LookVector"></a>
 
-Stop an existing target movement in relation to a component.
+#### LookVector
 
-<a id="KaijuSolutions_Agents_KaijuAgent_StopLooking"></a>
+The vector to look at.
 
-### StopLooking
+##### Declaration
 
-~~~csharp
-public void StopLooking ()
-~~~
+```csharp
+public Vector2? LookVector { get; set; }
+```
 
-Stop explicitly looking at a target.
+##### Property Value
 
-<a id="KaijuSolutions_Agents_KaijuAgent_Seek"></a>
+| Type | Description |
+| --- | --- |
+| System.Nullable&lt;Vector2&gt; |  |
 
-### Seek
+<a id="KaijuSolutions_Agents_KaijuAgent_LookVector3_"></a>
 
-~~~csharp
-public KaijuSeekMovement Seek (Vector2 target, float? distance = null, float? weight = null, bool? clear = null)
-~~~
+<a id="KaijuSolutions_Agents_KaijuAgent_LookVector3"></a>
 
-Seek to a target.
+#### LookVector3
 
-~~~csharp
-public KaijuSeekMovement Seek (Vector3 target, float? distance = null, float? weight = null, bool? clear = null)
-~~~
+The vector to look at.
 
-Seek to a target.
+##### Declaration
 
-~~~csharp
-public KaijuSeekMovement Seek ([NotNull] GameObject target, float? distance = null, float? weight = null, bool? clear = null)
-~~~
+```csharp
+public Vector3? LookVector3 { get; set; }
+```
 
-Seek to a target.
+##### Property Value
 
-~~~csharp
-public KaijuSeekMovement Seek ([NotNull] Component target, float? distance = null, float? weight = null, bool? clear = null)
-~~~
+| Type | Description |
+| --- | --- |
+| System.Nullable&lt;Vector3&gt; |  |
 
-Seek to a target.
+<a id="KaijuSolutions_Agents_KaijuAgent_MoveAcceleration_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_Pursue"></a>
+<a id="KaijuSolutions_Agents_KaijuAgent_MoveAcceleration"></a>
 
-### Pursue
+#### MoveAcceleration
 
-~~~csharp
-public KaijuPursueMovement Pursue (Vector2 target, float? distance = null, float? weight = null, bool? clear = null)
-~~~
+The maximum move acceleration of the agent in units per second. Setting to zero yields instant acceleration.
 
-Pursue to a target.
+##### Declaration
 
-~~~csharp
-public KaijuPursueMovement Pursue (Vector3 target, float? distance = null, float? weight = null, bool? clear = null)
-~~~
+```csharp
+public float MoveAcceleration { get; set; }
+```
 
-Pursue to a target.
+##### Property Value
 
-~~~csharp
-public KaijuPursueMovement Pursue ([NotNull] GameObject target, float? distance = null, float? weight = null, bool? clear = null)
-~~~
+| Type | Description |
+| --- | --- |
+| System.Single |  |
 
-Pursue to a target.
+<a id="KaijuSolutions_Agents_KaijuAgent_MoveForward_"></a>
 
-~~~csharp
-public KaijuPursueMovement Pursue ([NotNull] Component target, float? distance = null, float? weight = null, bool? clear = null)
-~~~
+<a id="KaijuSolutions_Agents_KaijuAgent_MoveForward"></a>
 
-Pursue to a target.
+#### MoveForward
 
-<a id="KaijuSolutions_Agents_KaijuAgent_Flee"></a>
+Get the forward direction of this agent along the X and Z axes based on how its moving. If moving, this is the direction of its velocity. Otherwise, it is the same as [Forward3](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Forward3 "KaijuBehaviour.Forward3").
 
-### Flee
+##### Declaration
 
-~~~csharp
-public KaijuFleeMovement Flee (Vector2 target, float? distance = null, float? weight = null, bool? clear = null)
-~~~
+```csharp
+public Vector2 MoveForward { get; }
+```
 
-Flee from a target.
+##### Property Value
 
-~~~csharp
-public KaijuFleeMovement Flee (Vector3 target, float? distance = null, float? weight = null, bool? clear = null)
-~~~
+| Type | Description |
+| --- | --- |
+| Vector2 |  |
 
-Flee from a target.
+<a id="KaijuSolutions_Agents_KaijuAgent_MoveForward3_"></a>
 
-~~~csharp
-public KaijuFleeMovement Flee ([NotNull] GameObject target, float? distance = null, float? weight = null, bool? clear = null)
-~~~
+<a id="KaijuSolutions_Agents_KaijuAgent_MoveForward3"></a>
 
-Flee from a target.
+#### MoveForward3
 
-~~~csharp
-public KaijuFleeMovement Flee ([NotNull] Component target, float? distance = null, float? weight = null, bool? clear = null)
-~~~
+Get the forward direction of this agent based on how its moving. If moving, this is the direction of its velocity. Otherwise, it is the same as [Forward3](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Forward3 "KaijuBehaviour.Forward3").
 
-Flee from a target.
+##### Declaration
 
-<a id="KaijuSolutions_Agents_KaijuAgent_Evade"></a>
+```csharp
+public Vector3 MoveForward3 { get; }
+```
 
-### Evade
+##### Property Value
 
-~~~csharp
-public KaijuEvadeMovement Evade (Vector2 target, float? distance = null, float? weight = null, bool? clear = null)
-~~~
+| Type | Description |
+| --- | --- |
+| Vector3 |  |
 
-Evade from a target.
+<a id="KaijuSolutions_Agents_KaijuAgent_Movements_"></a>
 
-~~~csharp
-public KaijuEvadeMovement Evade (Vector3 target, float? distance = null, float? weight = null, bool? clear = null)
-~~~
+<a id="KaijuSolutions_Agents_KaijuAgent_Movements"></a>
 
-Evade from a target.
+#### Movements
 
-~~~csharp
-public KaijuEvadeMovement Evade ([NotNull] GameObject target, float? distance = null, float? weight = null, bool? clear = null)
-~~~
+All movements the agent is currently performing.
 
-Evade from a target.
+##### Declaration
 
-~~~csharp
-public KaijuEvadeMovement Evade ([NotNull] Component target, float? distance = null, float? weight = null, bool? clear = null)
-~~~
+```csharp
+public IReadOnlyList<KaijuMovement> Movements { get; }
+```
 
-Evade from a target.
+##### Property Value
 
-<a id="KaijuSolutions_Agents_KaijuAgent_Wander"></a>
+| Type | Description |
+| --- | --- |
+| System.Collections.Generic.IReadOnlyList&lt;[KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement")&gt; |  |
 
-### Wander
+<a id="KaijuSolutions_Agents_KaijuAgent_MovementsCount_"></a>
 
-~~~csharp
-public KaijuWanderMovement Wander (float? distance = null, float? radius = null, float? weight = null, bool? clear = null)
-~~~
+<a id="KaijuSolutions_Agents_KaijuAgent_MovementsCount"></a>
 
-Wander.
+#### MovementsCount
 
-<a id="KaijuSolutions_Agents_KaijuAgent_Separation"></a>
+The total number movements the agent is currently performing.
 
-### Separation
+##### Declaration
 
-~~~csharp
-public KaijuSeparationMovement Separation (float? distance = null, float? coefficient = null, ICollection<uint> collection = null, float? weight = null, bool? clear = null)
-~~~
+```csharp
+public int MovementsCount { get; }
+```
 
-Separate from other agents.
+##### Property Value
 
-<a id="KaijuSolutions_Agents_KaijuAgent_ObstacleAvoidance"></a>
+| Type | Description |
+| --- | --- |
+| System.Int32 |  |
 
-### ObstacleAvoidance
+<a id="KaijuSolutions_Agents_KaijuAgent_MovementWeights_"></a>
 
-~~~csharp
-public KaijuObstacleAvoidanceMovement ObstacleAvoidance (float? avoidance = null, float? distance = null, float? sideDistance = null, float? angle = null, float? height = null, float? horizontal = null, float? weight = null, bool? clear = null)
-~~~
+<a id="KaijuSolutions_Agents_KaijuAgent_MovementWeights"></a>
 
-Avoid obstacles.
+#### MovementWeights
 
-<a id="KaijuSolutions_Agents_KaijuAgent_PathFollow"></a>
+The total weight of all movements.
 
-### PathFollow
+##### Declaration
 
-~~~csharp
-public KaijuPathFollowMovement PathFollow (Vector2 target, int areaMask = NavMesh.AllAreas, float? distance = null, float? autoCalculateDistance = 1, int collisionMask = KaijuMovementConfiguration.DefaultMask, QueryTriggerInteraction triggers = QueryTriggerInteraction.UseGlobal, float? weight = null, bool? clear = null)
-~~~
+```csharp
+public float MovementWeights { get; }
+```
 
-Path following.
+##### Property Value
 
-~~~csharp
-public KaijuPathFollowMovement PathFollow (Vector3 target, int areaMask = NavMesh.AllAreas, float? distance = null, float? autoCalculateDistance = 1, int collisionMask = KaijuMovementConfiguration.DefaultMask, QueryTriggerInteraction triggers = QueryTriggerInteraction.UseGlobal, float? weight = null, bool? clear = null)
-~~~
+| Type | Description |
+| --- | --- |
+| System.Single |  |
 
-Path following.
+<a id="KaijuSolutions_Agents_KaijuAgent_MoveSpeed_"></a>
 
-~~~csharp
-public KaijuPathFollowMovement PathFollow (Component target, int areaMask = NavMesh.AllAreas, float? distance = null, float? autoCalculateDistance = 1, int collisionMask = KaijuMovementConfiguration.DefaultMask, QueryTriggerInteraction triggers = QueryTriggerInteraction.UseGlobal, float? weight = null, bool? clear = null)
-~~~
+<a id="KaijuSolutions_Agents_KaijuAgent_MoveSpeed"></a>
 
-Path following.
+#### MoveSpeed
 
-~~~csharp
-public KaijuPathFollowMovement PathFollow (GameObject target, int areaMask = NavMesh.AllAreas, float? distance = null, float? autoCalculateDistance = 1, int collisionMask = KaijuMovementConfiguration.DefaultMask, QueryTriggerInteraction triggers = QueryTriggerInteraction.UseGlobal, float? weight = null, bool? clear = null)
-~~~
+The maximum move speed of the agent in units per second.
 
-Path following.
+##### Declaration
 
-~~~csharp
-public KaijuPathFollowMovement PathFollow (Vector2 target, NavMeshQueryFilter filter, float? distance = null, float? autoCalculateDistance = 1, int collisionMask = KaijuMovementConfiguration.DefaultMask, QueryTriggerInteraction triggers = QueryTriggerInteraction.UseGlobal, float? weight = null, bool? clear = null)
-~~~
+```csharp
+public float MoveSpeed { get; set; }
+```
 
-Path following.
+##### Property Value
 
-~~~csharp
-public KaijuPathFollowMovement PathFollow (Vector3 target, NavMeshQueryFilter filter, float? distance = null, float? autoCalculateDistance = 1, int collisionMask = KaijuMovementConfiguration.DefaultMask, QueryTriggerInteraction triggers = QueryTriggerInteraction.UseGlobal, float? weight = null, bool? clear = null)
-~~~
+| Type | Description |
+| --- | --- |
+| System.Single |  |
 
-Path following.
+<a id="KaijuSolutions_Agents_KaijuAgent_Moving_"></a>
 
-~~~csharp
-public KaijuPathFollowMovement PathFollow (Component target, NavMeshQueryFilter filter, float? distance = null, float? autoCalculateDistance = 1, int collisionMask = KaijuMovementConfiguration.DefaultMask, QueryTriggerInteraction triggers = QueryTriggerInteraction.UseGlobal, float? weight = null, bool? clear = null)
-~~~
+<a id="KaijuSolutions_Agents_KaijuAgent_Moving"></a>
 
-Path following.
+#### Moving
 
-~~~csharp
-public KaijuPathFollowMovement PathFollow (GameObject target, NavMeshQueryFilter filter, float? distance = null, float? autoCalculateDistance = 1, int collisionMask = KaijuMovementConfiguration.DefaultMask, QueryTriggerInteraction triggers = QueryTriggerInteraction.UseGlobal, float? weight = null, bool? clear = null)
-~~~
+If there are any movements occuring.
 
-Path following.
+##### Declaration
 
-<a id="KaijuSolutions_Agents_KaijuAgent_OnValidate"></a>
+```csharp
+public bool Moving { get; }
+```
 
-### OnValidate
+##### Property Value
 
-~~~csharp
-protected virtual void OnValidate ()
-~~~
+| Type | Description |
+| --- | --- |
+| System.Boolean |  |
 
-Editor-only function that Unity calls when the script is loaded or a value changes in the Inspector.
+<a id="KaijuSolutions_Agents_KaijuAgent_PhysicsAgent_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_EditorVisualize"></a>
+<a id="KaijuSolutions_Agents_KaijuAgent_PhysicsAgent"></a>
 
-### EditorVisualize
+#### PhysicsAgent
 
-~~~csharp
-public void EditorVisualize (bool text)
-~~~
+If this agent should move with the physics system.
 
-Visualize this agent in the editor. There is no point in manually calling this.
+##### Declaration
 
-<a id="KaijuSolutions_Agents_KaijuAgent_Move"></a>
+```csharp
+public virtual bool PhysicsAgent { get; }
+```
 
-### Move
+##### Property Value
 
-~~~csharp
-public abstract void Move (float delta)
-~~~
+| Type | Description |
+| --- | --- |
+| System.Boolean |  |
 
-Perform agent movement. There is no point in manually calling this.
+<a id="KaijuSolutions_Agents_KaijuAgent_RelativeVelocity_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_GetSensor"></a>
+<a id="KaijuSolutions_Agents_KaijuAgent_RelativeVelocity"></a>
 
-### GetSensor
+#### RelativeVelocity
 
-~~~csharp
-public T GetSensor <T> (ISet<T> ignore = null, bool automatic = true) where T : KaijuSensor
-~~~
+The current velocity of the agent relative to the direction we are facing.
 
-Get a KaijuSolutions.Agents.Sensors.KaijuSensor of a given type.
+##### Declaration
 
-<a id="KaijuSolutions_Agents_KaijuAgent_GetSensors"></a>
+```csharp
+public Vector2 RelativeVelocity { get; }
+```
 
-### GetSensors
+##### Property Value
 
-~~~csharp
-public HashSet<T> GetSensors <T> (bool automatic = true) where T : KaijuSensor
-~~~
+| Type | Description |
+| --- | --- |
+| Vector2 |  |
 
-Get all KaijuSolutions.Agents.Sensors.KaijuSensor of a given type.
+<a id="KaijuSolutions_Agents_KaijuAgent_RelativeVelocity3_"></a>
 
-~~~csharp
-public int GetSensors <T> ([NotNull] ISet<T> sensors, bool automatic = true) where T : KaijuSensor
-~~~
+<a id="KaijuSolutions_Agents_KaijuAgent_RelativeVelocity3"></a>
 
-Get all KaijuSolutions.Agents.Sensors.KaijuSensor of a given type.
+#### RelativeVelocity3
 
-<a id="KaijuSolutions_Agents_KaijuAgent_GetActuator"></a>
+The current velocity of the agent relative to the direction we are facing.
 
-### GetActuator
+##### Declaration
 
-~~~csharp
-public T GetActuator <T> (ISet<T> ignore = null) where T : KaijuActuator
-~~~
+```csharp
+public Vector3 RelativeVelocity3 { get; }
+```
 
-Get a KaijuSolutions.Agents.Actuators.KaijuActuator of a given type.
+##### Property Value
 
-<a id="KaijuSolutions_Agents_KaijuAgent_GetActuators"></a>
+| Type | Description |
+| --- | --- |
+| Vector3 |  |
 
-### GetActuators
+<a id="KaijuSolutions_Agents_KaijuAgent_Sensors_"></a>
 
-~~~csharp
-public HashSet<T> GetActuators <T> () where T : KaijuActuator
-~~~
+<a id="KaijuSolutions_Agents_KaijuAgent_Sensors"></a>
 
-Get all KaijuSolutions.Agents.Actuators.KaijuActuator of a given type.
+#### Sensors
 
-~~~csharp
-public int GetActuators <T> ([NotNull] ISet<T> actuators) where T : KaijuActuator
-~~~
+All [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")s attached to this agent.
 
-Get all KaijuSolutions.Agents.Actuators.KaijuActuator of a given type.
+##### Declaration
 
-<a id="KaijuSolutions_Agents_KaijuAgent_Sense"></a>
+```csharp
+public IReadOnlyCollection<KaijuSensor> Sensors { get; }
+```
 
-### Sense
+##### Property Value
 
-~~~csharp
-public int Sense <T> (ICollection<T> sensors = null, bool automatic = false) where T : KaijuSensor
-~~~
+| Type | Description |
+| --- | --- |
+| System.Collections.Generic.IReadOnlyCollection&lt;KaijuSensor&gt; |  |
 
-Manually run all KaijuSolutions.Agents.Sensors.KaijuSensors of a type attached to this agent.
+<a id="KaijuSolutions_Agents_KaijuAgent_SensorsCount_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_SenseAutomatic"></a>
+<a id="KaijuSolutions_Agents_KaijuAgent_SensorsCount"></a>
 
-### SenseAutomatic
+#### SensorsCount
 
-~~~csharp
-public void SenseAutomatic ()
-~~~
+The number of [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")s attached to this agent.
 
-Execute all automatically-running KaijuSolutions.Agents.Sensors.KaijuSensors. There is no point in manually calling this.
+##### Declaration
 
-<a id="KaijuSolutions_Agents_KaijuAgent_SensorRun"></a>
+```csharp
+public int SensorsCount { get; }
+```
 
-### SensorRun
+##### Property Value
 
-~~~csharp
-public void SensorRun ([NotNull] KaijuSensor sensor)
-~~~
+| Type | Description |
+| --- | --- |
+| System.Int32 |  |
 
-Called by a KaijuSolutions.Agents.Sensors.KaijuSensor when it has been run. There is no point in manually calling this.
+<a id="KaijuSolutions_Agents_KaijuAgent_SimulationEntity_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_SimulationEntity"></a>
+
+#### SimulationEntity
+
+The simulation entity while this agent is registered in the default world.
+
+##### Declaration
+
+```csharp
+public Entity SimulationEntity { get; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| Entity |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Spin_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Spin"></a>
+
+#### Spin
+
+The manual spin control, ranging from negative one to positive one. Negative values mean a left spin and positive values mean a right spin, multiplied by the [LookSpeed](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_LookSpeed "KaijuAgent.LookSpeed").
+
+##### Declaration
+
+```csharp
+public float? Spin { get; set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.Nullable&lt;System.Single&gt; |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_TargetAgent_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_TargetAgent"></a>
+
+#### TargetAgent
+
+The agent to move in relation to.
+
+##### Declaration
+
+```csharp
+public KaijuAgent TargetAgent { get; set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_TargetComponent_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_TargetComponent"></a>
+
+#### TargetComponent
+
+The [component](https://docs.unity3d.com/Manual/Components.html "component") to look at.
+
+##### Declaration
+
+```csharp
+public Component TargetComponent { set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| Component |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Velocity_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Velocity"></a>
+
+#### Velocity
+
+The current velocity of the agent.
+
+##### Declaration
+
+```csharp
+public Vector2 Velocity { get; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| Vector2 |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Velocity3_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Velocity3"></a>
+
+#### Velocity3
+
+The current velocity of the agent.
+
+##### Declaration
+
+```csharp
+public Vector3 Velocity3 { get; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| Vector3 |  |
+
+<a id="methods"></a>
+
+### Methods
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Act_"></a>
 
 <a id="KaijuSolutions_Agents_KaijuAgent_Act"></a>
 
-### Act
+#### Act()
 
-~~~csharp
-public void Act ()
-~~~
+Execute all [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator")s. There is no point in manually calling this.
 
-Execute all KaijuSolutions.Agents.Actuators.KaijuActuators. There is no point in manually calling this.
+##### Declaration
 
-<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorStarted"></a>
+```csharp
+public void Act()
+```
 
-### ActuatorStarted
+<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorDone_"></a>
 
-~~~csharp
-public void ActuatorStarted (KaijuActuator actuator)
-~~~
+<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorDone_KaijuActuator_"></a>
 
-Allow for KaijuSolutions.Agents.Actuators.KaijuActuators to trigger that they have started. There is no point in manually calling this.
+#### ActuatorDone(KaijuActuator)
 
-<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorExecuting"></a>
+Allow for [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator")s to trigger that they are done. There is no point in manually calling this.
 
-### ActuatorExecuting
+##### Declaration
 
-~~~csharp
-public void ActuatorExecuting (KaijuActuator actuator)
-~~~
+```csharp
+public void ActuatorDone(KaijuActuator actuator)
+```
 
-Allow for KaijuSolutions.Agents.Actuators.KaijuActuators to trigger that they are executing. There is no point in manually calling this.
+##### Parameters
 
-<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorDone"></a>
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
 
-### ActuatorDone
+<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorExecuting_"></a>
 
-~~~csharp
-public void ActuatorDone (KaijuActuator actuator)
-~~~
+<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorExecuting_KaijuActuator_"></a>
 
-Allow for KaijuSolutions.Agents.Actuators.KaijuActuators to trigger that they are done. There is no point in manually calling this.
+#### ActuatorExecuting(KaijuActuator)
 
-<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorInterrupted"></a>
+Allow for [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator")s to trigger that they are executing. There is no point in manually calling this.
 
-### ActuatorInterrupted
+##### Declaration
 
-~~~csharp
-public void ActuatorInterrupted (KaijuActuator actuator)
-~~~
+```csharp
+public void ActuatorExecuting(KaijuActuator actuator)
+```
 
-Allow for KaijuSolutions.Agents.Actuators.KaijuActuators to trigger that they were interrupted. There is no point in manually calling this.
+##### Parameters
 
-<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorFailed"></a>
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
 
-### ActuatorFailed
+<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorFailed_"></a>
 
-~~~csharp
-public void ActuatorFailed (KaijuActuator actuator)
-~~~
+<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorFailed_KaijuActuator_"></a>
 
-Allow for KaijuSolutions.Agents.Actuators.KaijuActuators to trigger that they failed. There is no point in manually calling this.
+#### ActuatorFailed(KaijuActuator)
 
-<a id="KaijuSolutions_Agents_KaijuAgent_Look"></a>
+Allow for [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator")s to trigger that they failed. There is no point in manually calling this.
 
-### Look
+##### Declaration
 
-~~~csharp
-public void Look (float delta)
-~~~
+```csharp
+public void ActuatorFailed(KaijuActuator actuator)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorInterrupted_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorInterrupted_KaijuActuator_"></a>
+
+#### ActuatorInterrupted(KaijuActuator)
+
+Allow for [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator")s to trigger that they were interrupted. There is no point in manually calling this.
+
+##### Declaration
+
+```csharp
+public void ActuatorInterrupted(KaijuActuator actuator)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorStarted_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorStarted_KaijuActuator_"></a>
+
+#### ActuatorStarted(KaijuActuator)
+
+Allow for [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator")s to trigger that they have started. There is no point in manually calling this.
+
+##### Declaration
+
+```csharp
+public void ActuatorStarted(KaijuActuator actuator)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_AddIdentifier_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_AddIdentifier_System_UInt32_"></a>
+
+#### AddIdentifier(UInt32)
+
+Add an identifier to this agent.
+
+##### Declaration
+
+```csharp
+public bool AddIdentifier(uint identifier)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.UInt32 | identifier | The identifier to set. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Boolean | If the identifier was added. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_AddIdentifiers_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_AddIdentifiers_System_Collections_Generic_IEnumerable_System_UInt32__"></a>
+
+#### AddIdentifiers(IEnumerable&lt;UInt32&gt;)
+
+Add identifiers to this agent.
+
+##### Declaration
+
+```csharp
+public bool AddIdentifiers(IEnumerable<uint> collection)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Collections.Generic.IEnumerable&lt;System.UInt32&gt; | collection | The identifiers to add. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Boolean | If any of the identifiers were added. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_CalculateVelocity_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_CalculateVelocity_System_Single_"></a>
+
+#### CalculateVelocity(Single)
+
+Calculate the velocity for the next update. There is no point in manually calling this. The time step.
+
+##### Declaration
+
+```csharp
+public void CalculateVelocity(float delta)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Single | delta |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_ClearIdentifiers_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_ClearIdentifiers"></a>
+
+#### ClearIdentifiers()
+
+Clear all identifiers.
+
+##### Declaration
+
+```csharp
+public void ClearIdentifiers()
+```
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Despawn_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Despawn"></a>
+
+#### Despawn()
+
+Despawn this agent.
+
+##### Declaration
+
+```csharp
+public void Despawn()
+```
+
+<a id="KaijuSolutions_Agents_KaijuAgent_EditorVisualize_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_EditorVisualize_System_Boolean_"></a>
+
+#### EditorVisualize(Boolean)
+
+Visualize this agent in the editor. There is no point in manually calling this.
+
+##### Declaration
+
+```csharp
+public void EditorVisualize(bool text)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Boolean | text | If the text for this agent should be visualized. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Evade_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Evade_Component_System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### Evade(Component, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Evade from a target.
+
+##### Declaration
+
+```csharp
+public KaijuEvadeMovement Evade(Component target, float? distance = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Component | target | The target. |
+| System.Nullable&lt;System.Single&gt; | distance | At what distance from the target should the evade be considered successful. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuEvadeMovement](KaijuSolutions.Agents.Movement.KaijuEvadeMovement.md "KaijuEvadeMovement") | The evade movement to the target. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Evade_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Evade_GameObject_System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### Evade(GameObject, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Evade from a target.
+
+##### Declaration
+
+```csharp
+public KaijuEvadeMovement Evade(GameObject target, float? distance = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| GameObject | target | The target. |
+| System.Nullable&lt;System.Single&gt; | distance | At what distance from the target should the evade be considered successful. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuEvadeMovement](KaijuSolutions.Agents.Movement.KaijuEvadeMovement.md "KaijuEvadeMovement") | The evade movement to the target. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Evade_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Evade_Vector2_System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### Evade(Vector2, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Evade from a target.
+
+##### Declaration
+
+```csharp
+public KaijuEvadeMovement Evade(Vector2 target, float? distance = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector2 | target | The target. |
+| System.Nullable&lt;System.Single&gt; | distance | At what distance from the target should the evade be considered successful. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuEvadeMovement](KaijuSolutions.Agents.Movement.KaijuEvadeMovement.md "KaijuEvadeMovement") | The pursue movement to the target. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Evade_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Evade_Vector3_System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### Evade(Vector3, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Evade from a target.
+
+##### Declaration
+
+```csharp
+public KaijuEvadeMovement Evade(Vector3 target, float? distance = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector3 | target | The target. |
+| System.Nullable&lt;System.Single&gt; | distance | At what distance from the target should the evade be considered successful. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuEvadeMovement](KaijuSolutions.Agents.Movement.KaijuEvadeMovement.md "KaijuEvadeMovement") | The evade movement to the target. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Flee_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Flee_Component_System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### Flee(Component, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Flee from a target.
+
+##### Declaration
+
+```csharp
+public KaijuFleeMovement Flee(Component target, float? distance = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Component | target | The target. |
+| System.Nullable&lt;System.Single&gt; | distance | At what distance from the target should the flee be considered successful. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuFleeMovement](KaijuSolutions.Agents.Movement.KaijuFleeMovement.md "KaijuFleeMovement") | The flee movement to the target. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Flee_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Flee_GameObject_System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### Flee(GameObject, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Flee from a target.
+
+##### Declaration
+
+```csharp
+public KaijuFleeMovement Flee(GameObject target, float? distance = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| GameObject | target | The target. |
+| System.Nullable&lt;System.Single&gt; | distance | At what distance from the target should the flee be considered successful. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuFleeMovement](KaijuSolutions.Agents.Movement.KaijuFleeMovement.md "KaijuFleeMovement") | The flee movement to the target. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Flee_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Flee_Vector2_System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### Flee(Vector2, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Flee from a target.
+
+##### Declaration
+
+```csharp
+public KaijuFleeMovement Flee(Vector2 target, float? distance = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector2 | target | The target. |
+| System.Nullable&lt;System.Single&gt; | distance | At what distance from the target should the flee be considered successful. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuFleeMovement](KaijuSolutions.Agents.Movement.KaijuFleeMovement.md "KaijuFleeMovement") | The flee movement to the target. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Flee_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Flee_Vector3_System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### Flee(Vector3, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Flee from a target.
+
+##### Declaration
+
+```csharp
+public KaijuFleeMovement Flee(Vector3 target, float? distance = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector3 | target | The target. |
+| System.Nullable&lt;System.Single&gt; | distance | At what distance from the target should the flee be considered successful. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuFleeMovement](KaijuSolutions.Agents.Movement.KaijuFleeMovement.md "KaijuFleeMovement") | The flee movement to the target. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_GetActuator_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_GetActuator__1_System_Collections_Generic_ISet___0__"></a>
+
+#### GetActuator&lt;T&gt;(ISet&lt;T&gt;)
+
+Get a [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") of a given type.
+
+##### Declaration
+
+```csharp
+public T GetActuator<T>(ISet<T> ignore = null)
+    where T : KaijuActuator
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Collections.Generic.ISet&lt;T&gt; | ignore | The optional set of [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator")s to ignore from this search, meaning only a [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") not in this set can be returned. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| T | The first [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") found of the given type or NULL if there are none found. |
+
+##### Type Parameters
+
+| Name | Description |
+| --- | --- |
+| T | The type of [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_GetActuators_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_GetActuators__1"></a>
+
+#### GetActuators&lt;T&gt;()
+
+Get all [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") of a given type.
+
+##### Declaration
+
+```csharp
+public HashSet<T> GetActuators<T>()
+    where T : KaijuActuator
+```
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| HashSet&lt;T&gt; | The set of [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator")s found. |
+
+##### Type Parameters
+
+| Name | Description |
+| --- | --- |
+| T | The type of [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_GetActuators_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_GetActuators__1_System_Collections_Generic_ISet___0__"></a>
+
+#### GetActuators&lt;T&gt;(ISet&lt;T&gt;)
+
+Get all [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") of a given type.
+
+##### Declaration
+
+```csharp
+public int GetActuators<T>(ISet<T> actuators)
+    where T : KaijuActuator
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Collections.Generic.ISet&lt;T&gt; | actuators | The set of [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator")s to add the found [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator")s to. If you wish to have this cleared, you must manually do so before. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Int32 | The number of [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator")s added to the set. |
+
+##### Type Parameters
+
+| Name | Description |
+| --- | --- |
+| T | The type of [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_GetRadius_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_GetRadius"></a>
+
+#### GetRadius()
+
+Get the radius of an agent.
+
+##### Declaration
+
+```csharp
+public abstract float GetRadius()
+```
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Single | The radius of the agent. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_GetSensor_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_GetSensor__1_System_Collections_Generic_ISet___0__System_Boolean_"></a>
+
+#### GetSensor&lt;T&gt;(ISet&lt;T&gt;, Boolean)
+
+Get a [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") of a given type.
+
+##### Declaration
+
+```csharp
+public T GetSensor<T>(ISet<T> ignore = null, bool automatic = true)
+    where T : KaijuSensor
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Collections.Generic.ISet&lt;T&gt; | ignore | The optional set of [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")s to ignore from this search, meaning only a [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") not in this set can be returned. |
+| System.Boolean | automatic | If you also want to allow the return of automatic [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")s, which are automatically run in [SenseAutomatic()](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_SenseAutomatic "KaijuAgent.SenseAutomatic();"). |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| T | The first [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") found of the given type or NULL if there are none found. |
+
+##### Type Parameters
+
+| Name | Description |
+| --- | --- |
+| T | The type of [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_GetSensors_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_GetSensors__1_System_Boolean_"></a>
+
+#### GetSensors&lt;T&gt;(Boolean)
+
+Get all [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") of a given type.
+
+##### Declaration
+
+```csharp
+public HashSet<T> GetSensors<T>(bool automatic = true)
+    where T : KaijuSensor
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Boolean | automatic | If you also want to allow the return of automatic [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")s, which are automatically run in [SenseAutomatic()](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_SenseAutomatic "KaijuAgent.SenseAutomatic();"). |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| HashSet&lt;T&gt; | The set of [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")s found. |
+
+##### Type Parameters
+
+| Name | Description |
+| --- | --- |
+| T | The type of [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_GetSensors_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_GetSensors__1_System_Collections_Generic_ISet___0__System_Boolean_"></a>
+
+#### GetSensors&lt;T&gt;(ISet&lt;T&gt;, Boolean)
+
+Get all [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") of a given type.
+
+##### Declaration
+
+```csharp
+public int GetSensors<T>(ISet<T> sensors, bool automatic = true)
+    where T : KaijuSensor
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Collections.Generic.ISet&lt;T&gt; | sensors | The set of [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")s to add the found [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")s to. If you wish to have this cleared, you must manually do so before. |
+| System.Boolean | automatic | If you also want to allow the return of automatic [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")s, which are automatically run in [SenseAutomatic()](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_SenseAutomatic "KaijuAgent.SenseAutomatic();"). |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Int32 | The number of [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")s added to the set. |
+
+##### Type Parameters
+
+| Name | Description |
+| --- | --- |
+| T | The type of [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_HasAnyIdentifier_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_HasAnyIdentifier_System_Collections_Generic_IEnumerable_System_UInt32__"></a>
+
+#### HasAnyIdentifier(IEnumerable&lt;UInt32&gt;)
+
+If this agent has any one of a set of identifiers.
+
+##### Declaration
+
+```csharp
+public bool HasAnyIdentifier(IEnumerable<uint> collection)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Collections.Generic.IEnumerable&lt;System.UInt32&gt; | collection | The identifiers to check. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Boolean | If this agent has any one of a set of identifiers. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_HasIdentifier_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_HasIdentifier_System_UInt32_"></a>
+
+#### HasIdentifier(UInt32)
+
+If this agent has an identifier.
+
+##### Declaration
+
+```csharp
+public bool HasIdentifier(uint identifier)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.UInt32 | identifier | The identifier to check. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Boolean | If this agent has the identifier. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Look_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Look_System_Single_"></a>
+
+#### Look(Single)
 
 Handle look actions. There is no point in manually calling this.
 
-<a id="KaijuSolutions_Agents_KaijuAgent_ToString"></a>
+##### Declaration
 
-### ToString
+```csharp
+public void Look(float delta)
+```
 
-~~~csharp
-public override string ToString ()
-~~~
+##### Parameters
 
-Get a description of the object.
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Single | delta | The time step. |
 
-~~~csharp
-public static implicit operator KaijuAgent ([NotNull] GameObject o)
-~~~
+<a id="KaijuSolutions_Agents_KaijuAgent_Move_"></a>
 
-Implicit conversion from a GameObject.
+<a id="KaijuSolutions_Agents_KaijuAgent_Move_System_Single_"></a>
 
-~~~csharp
-public static implicit operator KaijuAgent ([NotNull] Transform t)
-~~~
+#### Move(Single)
 
-Implicit conversion from a transform.
+Perform agent movement. There is no point in manually calling this.
 
-~~~csharp
-public static implicit operator KaijuController ([NotNull] KaijuAgent a)
-~~~
+##### Declaration
 
-Implicit conversion to a KaijuSolutions.Agents.KaijuController.
+```csharp
+public abstract void Move(float delta)
+```
 
-~~~csharp
-public static implicit operator KaijuGlobalController ([NotNull] KaijuAgent a)
-~~~
+##### Parameters
 
-Implicit conversion to a KaijuSolutions.Agents.KaijuGlobalController.
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Single | delta | The time step. |
 
-~~~csharp
-public static implicit operator short ([NotNull] KaijuAgent a)
-~~~
+<a id="KaijuSolutions_Agents_KaijuAgent_ObstacleAvoidance_"></a>
 
-Implicit conversion to a short integer based on the number of Movements.
+<a id="KaijuSolutions_Agents_KaijuAgent_ObstacleAvoidance_System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
 
-~~~csharp
-public static implicit operator short? ([NotNull] KaijuAgent a)
-~~~
+#### ObstacleAvoidance(Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
 
-Implicit conversion to a nullable short integer based on the number of Movements.
+Avoid obstacles.
 
-~~~csharp
-public static implicit operator ushort ([NotNull] KaijuAgent a)
-~~~
+##### Declaration
 
-Implicit conversion to an unsigned short integer based on the number of Movements.
+```csharp
+public KaijuObstacleAvoidanceMovement ObstacleAvoidance(float? avoidance = null, float? distance = null, float? sideDistance = null, float? angle = null, float? height = null, float? horizontal = null, float? weight = null, bool? clear = null)
+```
 
-~~~csharp
-public static implicit operator ushort? ([NotNull] KaijuAgent a)
-~~~
+##### Parameters
 
-Implicit conversion to a nullable unsigned short integer based on the number of Movements.
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Nullable&lt;System.Single&gt; | avoidance | The distance from a wall the agent should maintain. |
+| System.Nullable&lt;System.Single&gt; | distance | The distance for rays. |
+| System.Nullable&lt;System.Single&gt; | sideDistance | The distance of the side rays. Zero or less will use the [Distance](KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.md#KaijuSolutions_Agents_Movement_KaijuObstacleAvoidanceMovement_Distance "KaijuObstacleAvoidanceMovement.Distance"). |
+| System.Nullable&lt;System.Single&gt; | angle | The angle for side rays. |
+| System.Nullable&lt;System.Single&gt; | height | The height offset for the rays. |
+| System.Nullable&lt;System.Single&gt; | horizontal | The horizontal shift for the side rays. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
 
-~~~csharp
-public static implicit operator int ([NotNull] KaijuAgent a)
-~~~
+##### Returns
 
-Implicit conversion to an integer based on the number of Movements.
+| Type | Description |
+| --- | --- |
+| [KaijuObstacleAvoidanceMovement](KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.md "KaijuObstacleAvoidanceMovement") |  |
 
-~~~csharp
-public static implicit operator int? ([NotNull] KaijuAgent a)
-~~~
+<a id="KaijuSolutions_Agents_KaijuAgent_PathFollow_"></a>
 
-Implicit conversion to a nullable integer based on the number of Movements.
+<a id="KaijuSolutions_Agents_KaijuAgent_PathFollow_Component_NavMeshQueryFilter_System_Nullable_System_Single__System_Nullable_System_Single__System_Int32_QueryTriggerInteraction_System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
 
-~~~csharp
-public static implicit operator uint ([NotNull] KaijuAgent a)
-~~~
+#### PathFollow(Component, NavMeshQueryFilter, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Int32, QueryTriggerInteraction, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
 
-Implicit conversion to an unsigned integer based on the number of Movements.
+Path following.
 
-~~~csharp
-public static implicit operator uint? ([NotNull] KaijuAgent a)
-~~~
+##### Declaration
 
-Implicit conversion to a nullable unsigned integer based on the number of Movements.
+```csharp
+public KaijuPathFollowMovement PathFollow(Component target, NavMeshQueryFilter filter, float? distance = null, float? autoCalculateDistance = 1F, int collisionMask = -5, QueryTriggerInteraction triggers = null, float? weight = null, bool? clear = null)
+```
 
-~~~csharp
-public static implicit operator long ([NotNull] KaijuAgent a)
-~~~
+##### Parameters
 
-Implicit conversion to a long integer based on the number of Movements.
+| Type | Name | Description |
+| --- | --- | --- |
+| Component | target | The position to pathfind to. |
+| NavMeshQueryFilter | filter | Filter for the navigation calculations. |
+| System.Nullable&lt;System.Single&gt; | distance | The distance from the target to consider this movement done. |
+| System.Nullable&lt;System.Single&gt; | autoCalculateDistance | The distance to automatically recalculate the path from, with NULL not performing recalculations automatically. |
+| System.Int32 | collisionMask | The collision mask for string-pulling line-of-sight checks. |
+| QueryTriggerInteraction | triggers | How line-of-sight checks should handle triggers. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
 
-~~~csharp
-public static implicit operator long? ([NotNull] KaijuAgent a)
-~~~
+##### Returns
 
-Implicit conversion to a nullable long integer based on the number of Movements.
+| Type | Description |
+| --- | --- |
+| [KaijuPathFollowMovement](KaijuSolutions.Agents.Movement.KaijuPathFollowMovement.md "KaijuPathFollowMovement") |  |
 
-~~~csharp
-public static implicit operator ulong ([NotNull] KaijuAgent a)
-~~~
+<a id="KaijuSolutions_Agents_KaijuAgent_PathFollow_"></a>
 
-Implicit conversion to an unsigned long integer based on the number of Movements.
+<a id="KaijuSolutions_Agents_KaijuAgent_PathFollow_Component_System_Int32_System_Nullable_System_Single__System_Nullable_System_Single__System_Int32_QueryTriggerInteraction_System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
 
-~~~csharp
-public static implicit operator ulong? ([NotNull] KaijuAgent a)
-~~~
+#### PathFollow(Component, Int32, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Int32, QueryTriggerInteraction, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
 
-Implicit conversion to a nullable unsigned long integer based on the number of Movements.
+Path following.
+
+##### Declaration
+
+```csharp
+public KaijuPathFollowMovement PathFollow(Component target, int areaMask = default(int), float? distance = null, float? autoCalculateDistance = 1F, int collisionMask = -5, QueryTriggerInteraction triggers = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Component | target | The position to pathfind to. |
+| System.Int32 | areaMask | A bitfield mask specifying which navigation mesh areas can be used for the path. |
+| System.Nullable&lt;System.Single&gt; | distance | The distance from the target to consider this movement done. |
+| System.Nullable&lt;System.Single&gt; | autoCalculateDistance | The distance to automatically recalculate the path from, with NULL not performing recalculations automatically. |
+| System.Int32 | collisionMask | The collision mask for string-pulling line-of-sight checks. |
+| QueryTriggerInteraction | triggers | How line-of-sight checks should handle triggers. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuPathFollowMovement](KaijuSolutions.Agents.Movement.KaijuPathFollowMovement.md "KaijuPathFollowMovement") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_PathFollow_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_PathFollow_GameObject_NavMeshQueryFilter_System_Nullable_System_Single__System_Nullable_System_Single__System_Int32_QueryTriggerInteraction_System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### PathFollow(GameObject, NavMeshQueryFilter, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Int32, QueryTriggerInteraction, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Path following.
+
+##### Declaration
+
+```csharp
+public KaijuPathFollowMovement PathFollow(GameObject target, NavMeshQueryFilter filter, float? distance = null, float? autoCalculateDistance = 1F, int collisionMask = -5, QueryTriggerInteraction triggers = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| GameObject | target | The position to pathfind to. |
+| NavMeshQueryFilter | filter | Filter for the navigation calculations. |
+| System.Nullable&lt;System.Single&gt; | distance | The distance from the target to consider this movement done. |
+| System.Nullable&lt;System.Single&gt; | autoCalculateDistance | The distance to automatically recalculate the path from, with NULL not performing recalculations automatically. |
+| System.Int32 | collisionMask | The collision mask for string-pulling line-of-sight checks. |
+| QueryTriggerInteraction | triggers | How line-of-sight checks should handle triggers. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuPathFollowMovement](KaijuSolutions.Agents.Movement.KaijuPathFollowMovement.md "KaijuPathFollowMovement") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_PathFollow_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_PathFollow_GameObject_System_Int32_System_Nullable_System_Single__System_Nullable_System_Single__System_Int32_QueryTriggerInteraction_System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### PathFollow(GameObject, Int32, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Int32, QueryTriggerInteraction, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Path following.
+
+##### Declaration
+
+```csharp
+public KaijuPathFollowMovement PathFollow(GameObject target, int areaMask = default(int), float? distance = null, float? autoCalculateDistance = 1F, int collisionMask = -5, QueryTriggerInteraction triggers = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| GameObject | target | The position to pathfind to. |
+| System.Int32 | areaMask | A bitfield mask specifying which navigation mesh areas can be used for the path. |
+| System.Nullable&lt;System.Single&gt; | distance | The distance from the target to consider this movement done. |
+| System.Nullable&lt;System.Single&gt; | autoCalculateDistance | The distance to automatically recalculate the path from, with NULL not performing recalculations automatically. |
+| System.Int32 | collisionMask | The collision mask for string-pulling line-of-sight checks. |
+| QueryTriggerInteraction | triggers | How line-of-sight checks should handle triggers. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuPathFollowMovement](KaijuSolutions.Agents.Movement.KaijuPathFollowMovement.md "KaijuPathFollowMovement") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_PathFollow_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_PathFollow_Vector2_NavMeshQueryFilter_System_Nullable_System_Single__System_Nullable_System_Single__System_Int32_QueryTriggerInteraction_System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### PathFollow(Vector2, NavMeshQueryFilter, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Int32, QueryTriggerInteraction, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Path following.
+
+##### Declaration
+
+```csharp
+public KaijuPathFollowMovement PathFollow(Vector2 target, NavMeshQueryFilter filter, float? distance = null, float? autoCalculateDistance = 1F, int collisionMask = -5, QueryTriggerInteraction triggers = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector2 | target | The position to pathfind to. |
+| NavMeshQueryFilter | filter | Filter for the navigation calculations. |
+| System.Nullable&lt;System.Single&gt; | distance | The distance from the target to consider this movement done. |
+| System.Nullable&lt;System.Single&gt; | autoCalculateDistance | The distance to automatically recalculate the path from, with NULL not performing recalculations automatically. |
+| System.Int32 | collisionMask | The collision mask for string-pulling line-of-sight checks. |
+| QueryTriggerInteraction | triggers | How line-of-sight checks should handle triggers. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuPathFollowMovement](KaijuSolutions.Agents.Movement.KaijuPathFollowMovement.md "KaijuPathFollowMovement") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_PathFollow_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_PathFollow_Vector2_System_Int32_System_Nullable_System_Single__System_Nullable_System_Single__System_Int32_QueryTriggerInteraction_System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### PathFollow(Vector2, Int32, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Int32, QueryTriggerInteraction, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Path following.
+
+##### Declaration
+
+```csharp
+public KaijuPathFollowMovement PathFollow(Vector2 target, int areaMask = default(int), float? distance = null, float? autoCalculateDistance = 1F, int collisionMask = -5, QueryTriggerInteraction triggers = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector2 | target | The position to pathfind to. |
+| System.Int32 | areaMask | A bitfield mask specifying which navigation mesh areas can be used for the path. |
+| System.Nullable&lt;System.Single&gt; | distance | The distance from the target to consider this movement done. |
+| System.Nullable&lt;System.Single&gt; | autoCalculateDistance | The distance to automatically recalculate the path from, with NULL not performing recalculations automatically. |
+| System.Int32 | collisionMask | The collision mask for string-pulling line-of-sight checks. |
+| QueryTriggerInteraction | triggers | How line-of-sight checks should handle triggers. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuPathFollowMovement](KaijuSolutions.Agents.Movement.KaijuPathFollowMovement.md "KaijuPathFollowMovement") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_PathFollow_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_PathFollow_Vector3_NavMeshQueryFilter_System_Nullable_System_Single__System_Nullable_System_Single__System_Int32_QueryTriggerInteraction_System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### PathFollow(Vector3, NavMeshQueryFilter, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Int32, QueryTriggerInteraction, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Path following.
+
+##### Declaration
+
+```csharp
+public KaijuPathFollowMovement PathFollow(Vector3 target, NavMeshQueryFilter filter, float? distance = null, float? autoCalculateDistance = 1F, int collisionMask = -5, QueryTriggerInteraction triggers = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector3 | target | The position to pathfind to. |
+| NavMeshQueryFilter | filter | Filter for the navigation calculations. |
+| System.Nullable&lt;System.Single&gt; | distance | The distance from the target to consider this movement done. |
+| System.Nullable&lt;System.Single&gt; | autoCalculateDistance | The distance to automatically recalculate the path from, with NULL not performing recalculations automatically. |
+| System.Int32 | collisionMask | The collision mask for string-pulling line-of-sight checks. |
+| QueryTriggerInteraction | triggers | How line-of-sight checks should handle triggers. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuPathFollowMovement](KaijuSolutions.Agents.Movement.KaijuPathFollowMovement.md "KaijuPathFollowMovement") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_PathFollow_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_PathFollow_Vector3_System_Int32_System_Nullable_System_Single__System_Nullable_System_Single__System_Int32_QueryTriggerInteraction_System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### PathFollow(Vector3, Int32, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Int32, QueryTriggerInteraction, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Path following.
+
+##### Declaration
+
+```csharp
+public KaijuPathFollowMovement PathFollow(Vector3 target, int areaMask = default(int), float? distance = null, float? autoCalculateDistance = 1F, int collisionMask = -5, QueryTriggerInteraction triggers = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector3 | target | The position to pathfind to. |
+| System.Int32 | areaMask | A bitfield mask specifying which navigation mesh areas can be used for the path. |
+| System.Nullable&lt;System.Single&gt; | distance | The distance from the target to consider this movement done. |
+| System.Nullable&lt;System.Single&gt; | autoCalculateDistance | The distance to automatically recalculate the path from, with NULL not performing recalculations automatically. |
+| System.Int32 | collisionMask | The collision mask for string-pulling line-of-sight checks. |
+| QueryTriggerInteraction | triggers | How line-of-sight checks should handle triggers. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuPathFollowMovement](KaijuSolutions.Agents.Movement.KaijuPathFollowMovement.md "KaijuPathFollowMovement") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Pursue_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Pursue_Component_System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### Pursue(Component, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Pursue to a target.
+
+##### Declaration
+
+```csharp
+public KaijuPursueMovement Pursue(Component target, float? distance = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Component | target | The target. |
+| System.Nullable&lt;System.Single&gt; | distance | At what distance from the target should the pursue be considered successful. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuPursueMovement](KaijuSolutions.Agents.Movement.KaijuPursueMovement.md "KaijuPursueMovement") | The pursue movement to the target. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Pursue_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Pursue_GameObject_System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### Pursue(GameObject, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Pursue to a target.
+
+##### Declaration
+
+```csharp
+public KaijuPursueMovement Pursue(GameObject target, float? distance = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| GameObject | target | The target. |
+| System.Nullable&lt;System.Single&gt; | distance | At what distance from the target should the pursue be considered successful. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuPursueMovement](KaijuSolutions.Agents.Movement.KaijuPursueMovement.md "KaijuPursueMovement") | The pursue movement to the target. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Pursue_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Pursue_Vector2_System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### Pursue(Vector2, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Pursue to a target.
+
+##### Declaration
+
+```csharp
+public KaijuPursueMovement Pursue(Vector2 target, float? distance = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector2 | target | The target. |
+| System.Nullable&lt;System.Single&gt; | distance | At what distance from the target should the pursue be considered successful. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuPursueMovement](KaijuSolutions.Agents.Movement.KaijuPursueMovement.md "KaijuPursueMovement") | The pursue movement to the target. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Pursue_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Pursue_Vector3_System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### Pursue(Vector3, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Pursue to a target.
+
+##### Declaration
+
+```csharp
+public KaijuPursueMovement Pursue(Vector3 target, float? distance = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector3 | target | The target. |
+| System.Nullable&lt;System.Single&gt; | distance | At what distance from the target should the pursue be considered successful. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuPursueMovement](KaijuSolutions.Agents.Movement.KaijuPursueMovement.md "KaijuPursueMovement") | The pursue movement to the target. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_RegisterActuator_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_RegisterActuator_KaijuActuator_"></a>
+
+#### RegisterActuator(KaijuActuator)
+
+Register an [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). There is no point in manually calling this.
+
+##### Declaration
+
+```csharp
+public void RegisterActuator(KaijuActuator actuator)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator")s to register. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_RegisterSensor_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_RegisterSensor_KaijuSensor_"></a>
+
+#### RegisterSensor(KaijuSensor)
+
+Register a [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor"). There is no point in manually calling this.
+
+##### Declaration
+
+```csharp
+public void RegisterSensor(KaijuSensor sensor)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuSensor | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") to register. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_RemoveIdentifier_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_RemoveIdentifier_System_UInt32_"></a>
+
+#### RemoveIdentifier(UInt32)
+
+Remove an identifier from this agent.
+
+##### Declaration
+
+```csharp
+public bool RemoveIdentifier(uint identifier)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.UInt32 | identifier | The identifier to remove. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Boolean | If the identifier was removed. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_RemoveIdentifiers_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_RemoveIdentifiers_System_Collections_Generic_IEnumerable_System_UInt32__"></a>
+
+#### RemoveIdentifiers(IEnumerable&lt;UInt32&gt;)
+
+Remove identifiers from this agent.
+
+##### Declaration
+
+```csharp
+public bool RemoveIdentifiers(IEnumerable<uint> collection)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Collections.Generic.IEnumerable&lt;System.UInt32&gt; | collection | The identifiers to remove. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Boolean | If any of the identifiers were removed. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Seek_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Seek_Component_System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### Seek(Component, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Seek to a target.
+
+##### Declaration
+
+```csharp
+public KaijuSeekMovement Seek(Component target, float? distance = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Component | target | The target. |
+| System.Nullable&lt;System.Single&gt; | distance | At what distance from the target should the seek be considered successful. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuSeekMovement](KaijuSolutions.Agents.Movement.KaijuSeekMovement.md "KaijuSeekMovement") | The seek movement to the target. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Seek_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Seek_GameObject_System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### Seek(GameObject, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Seek to a target.
+
+##### Declaration
+
+```csharp
+public KaijuSeekMovement Seek(GameObject target, float? distance = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| GameObject | target | The target. |
+| System.Nullable&lt;System.Single&gt; | distance | At what distance from the target should the seek be considered successful. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuSeekMovement](KaijuSolutions.Agents.Movement.KaijuSeekMovement.md "KaijuSeekMovement") | The seek movement to the target. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Seek_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Seek_Vector2_System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### Seek(Vector2, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Seek to a target.
+
+##### Declaration
+
+```csharp
+public KaijuSeekMovement Seek(Vector2 target, float? distance = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector2 | target | The target. |
+| System.Nullable&lt;System.Single&gt; | distance | At what distance from the target should the seek be considered successful. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuSeekMovement](KaijuSolutions.Agents.Movement.KaijuSeekMovement.md "KaijuSeekMovement") | The seek movement to the target. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Seek_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Seek_Vector3_System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### Seek(Vector3, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Seek to a target.
+
+##### Declaration
+
+```csharp
+public KaijuSeekMovement Seek(Vector3 target, float? distance = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector3 | target | The target. |
+| System.Nullable&lt;System.Single&gt; | distance | At what distance from the target should the seek be considered successful. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuSeekMovement](KaijuSolutions.Agents.Movement.KaijuSeekMovement.md "KaijuSeekMovement") | The seek movement to the target. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Sense_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Sense__1_System_Collections_Generic_ICollection___0__System_Boolean_"></a>
+
+#### Sense&lt;T&gt;(ICollection&lt;T&gt;, Boolean)
+
+Manually run all [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")s of a type attached to this agent.
+
+##### Declaration
+
+```csharp
+public int Sense<T>(ICollection<T> sensors = null, bool automatic = false)
+    where T : KaijuSensor
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Collections.Generic.ICollection&lt;T&gt; | sensors | The optional set of [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")s to add the executed [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")s to. If you wish to have this cleared, you must manually do so before. |
+| System.Boolean | automatic | If you also want to run automatic [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")s, which are automatically run in [SenseAutomatic()](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_SenseAutomatic "KaijuAgent.SenseAutomatic();"). |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Int32 | The number of [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")s which were run. |
+
+##### Type Parameters
+
+| Name | Description |
+| --- | --- |
+| T | The type of [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_SenseAutomatic_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_SenseAutomatic"></a>
+
+#### SenseAutomatic()
+
+Execute all automatically-running [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")s. There is no point in manually calling this.
+
+##### Declaration
+
+```csharp
+public void SenseAutomatic()
+```
+
+<a id="KaijuSolutions_Agents_KaijuAgent_SensorRun_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_SensorRun_KaijuSensor_"></a>
+
+#### SensorRun(KaijuSensor)
+
+Called by a [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") when it has been run. There is no point in manually calling this.
+
+##### Declaration
+
+```csharp
+public void SensorRun(KaijuSensor sensor)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuSensor | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") which has been run. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Separation_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Separation_System_Nullable_System_Single__System_Nullable_System_Single__System_Collections_Generic_ICollection_System_UInt32__System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### Separation(Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, ICollection&lt;UInt32&gt;, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Separate from other agents.
+
+##### Declaration
+
+```csharp
+public KaijuSeparationMovement Separation(float? distance = null, float? coefficient = null, ICollection<uint> collection = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Nullable&lt;System.Single&gt; | distance | The distance to avoid other agents from. |
+| System.Nullable&lt;System.Single&gt; | coefficient | The coefficient to use for inverse square law separation. Zero will use linear separation. |
+| System.Collections.Generic.ICollection&lt;System.UInt32&gt; | collection | What types of agents to avoid. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuSeparationMovement](KaijuSolutions.Agents.Movement.KaijuSeparationMovement.md "KaijuSeparationMovement") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_SetIdentifier_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_SetIdentifier_System_UInt32_"></a>
+
+#### SetIdentifier(UInt32)
+
+Set an identifier to this agent.
+
+##### Declaration
+
+```csharp
+public void SetIdentifier(uint identifier)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.UInt32 | identifier | The identifier to set. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_SetIdentifiers_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_SetIdentifiers_System_Collections_Generic_IEnumerable_System_UInt32__"></a>
+
+#### SetIdentifiers(IEnumerable&lt;UInt32&gt;)
+
+If this agent has any one of a set of identifiers.
+
+##### Declaration
+
+```csharp
+public void SetIdentifiers(IEnumerable<uint> collection)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Collections.Generic.IEnumerable&lt;System.UInt32&gt; | collection | The identifiers to check. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Setup_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Setup"></a>
+
+#### Setup()
+
+Initialize the agent. There is no point in manually calling this.
+
+##### Declaration
+
+```csharp
+public virtual void Setup()
+```
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Spawn_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Spawn"></a>
+
+#### Spawn()
+
+Spawn this agent if it is not currently spawned. There is no point in manually calling this.
+
+##### Declaration
+
+```csharp
+public void Spawn()
+```
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Stop_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Stop"></a>
+
+#### Stop()
+
+Stop all movement, including manual steering.
+
+##### Declaration
+
+```csharp
+public void Stop()
+```
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Stop_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Stop_Component_"></a>
+
+#### Stop(Component)
+
+Stop an existing target movement in relation to a [component](https://docs.unity3d.com/Manual/Components.html "component").
+
+##### Declaration
+
+```csharp
+public int Stop(Component c)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Component | c | The [component](https://docs.unity3d.com/Manual/Components.html "component") to stop moving in relation to. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Int32 | The number of target movements which were stopped. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Stop_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Stop_GameObject_"></a>
+
+#### Stop(GameObject)
+
+Stop existing target movements in relation to a [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject").
+
+##### Declaration
+
+```csharp
+public int Stop(GameObject go)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| GameObject | go | The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") to stop moving in relation to. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Int32 | The number of target movements which were stopped. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Stop_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Stop_KaijuSolutions_Agents_Movement_KaijuMovement_"></a>
+
+#### Stop(KaijuMovement)
+
+Stop a movement of this agent.
+
+##### Declaration
+
+```csharp
+public bool Stop(KaijuMovement movement)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement") | movement | The movement to stop. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Boolean | True if this movement has been stopped, otherwise this movement was not a part of this agent and was not stopped. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Stop_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Stop_System_Int32_"></a>
+
+#### Stop(Int32)
+
+Stop a movement by the given index.
+
+##### Declaration
+
+```csharp
+public bool Stop(int index)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Int32 | index | The index to stop. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Boolean | If the movement was stopped, with a failure indicating the index was out of bounds. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Stop_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Stop_Vector2_"></a>
+
+#### Stop(Vector2)
+
+Stop existing target movements in relation to a vector.
+
+##### Declaration
+
+```csharp
+public int Stop(Vector2 v)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector2 | v | The vector to stop moving in relation to. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Int32 | The number of target movements which were stopped. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Stop_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Stop_Vector3_"></a>
+
+#### Stop(Vector3)
+
+Stop existing target movements in relation to a vector.
+
+##### Declaration
+
+```csharp
+public int Stop(Vector3 v)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector3 | v | The vector to stop moving in relation to. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Int32 | The number of target movements which were stopped. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Stop_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Stop__1"></a>
+
+#### Stop&lt;T&gt;()
+
+Stop all instances of a movement type. This checks for exact matches, not inherited classes.
+
+##### Declaration
+
+```csharp
+public bool Stop<T>()
+    where T : KaijuMovement
+```
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Boolean | True if any instances were stopped. |
+
+##### Type Parameters
+
+| Name | Description |
+| --- | --- |
+| T | The type of movement to stop. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_StopLooking_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_StopLooking"></a>
+
+#### StopLooking()
+
+Stop explicitly looking at a target.
+
+##### Declaration
+
+```csharp
+public void StopLooking()
+```
+
+<a id="KaijuSolutions_Agents_KaijuAgent_UnregisterActuator_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_UnregisterActuator_KaijuActuator_"></a>
+
+#### UnregisterActuator(KaijuActuator)
+
+Unregister an [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). There is no point in manually calling this.
+
+##### Declaration
+
+```csharp
+public void UnregisterActuator(KaijuActuator actuator)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuActuator | actuator | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") to unregister. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_UnregisterSensor_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_UnregisterSensor_KaijuSensor_"></a>
+
+#### UnregisterSensor(KaijuSensor)
+
+Unregister a [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor"). There is no point in manually calling this.
+
+##### Declaration
+
+```csharp
+public void UnregisterSensor(KaijuSensor sensor)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuSensor | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") to unregister. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Wander_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_Wander_System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Single__System_Nullable_System_Boolean__"></a>
+
+#### Wander(Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)
+
+Wander.
+
+##### Declaration
+
+```csharp
+public KaijuWanderMovement Wander(float? distance = null, float? radius = null, float? weight = null, bool? clear = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Nullable&lt;System.Single&gt; | distance | How far out to generate the wander circle. |
+| System.Nullable&lt;System.Single&gt; | radius | The radius of the wander circle. |
+| System.Nullable&lt;System.Single&gt; | weight | The weight of this movement. |
+| System.Nullable&lt;System.Boolean&gt; | clear | If this should clear all other current movement and become the only one the agent is performing. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuWanderMovement](KaijuSolutions.Agents.Movement.KaijuWanderMovement.md "KaijuWanderMovement") | The wander movement. |
+
+<a id="events"></a>
+
+### Events
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnActuatorDisabled"></a>
+
+#### OnActuatorDisabled
+
+Callback for when an [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") has been disabled.
+
+##### Declaration
+
+```csharp
+public event KaijuActuatorAction OnActuatorDisabled
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuActuatorAction](KaijuSolutions.Agents.KaijuActuatorAction.md "KaijuActuatorAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnActuatorDone"></a>
+
+#### OnActuatorDone
+
+Callback for when an [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") has successfully fully completed its action.
+
+##### Declaration
+
+```csharp
+public event KaijuActuatorAction OnActuatorDone
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuActuatorAction](KaijuSolutions.Agents.KaijuActuatorAction.md "KaijuActuatorAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnActuatorEnabled"></a>
+
+#### OnActuatorEnabled
+
+Callback for when an [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") has been enabled.
+
+##### Declaration
+
+```csharp
+public event KaijuActuatorAction OnActuatorEnabled
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuActuatorAction](KaijuSolutions.Agents.KaijuActuatorAction.md "KaijuActuatorAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnActuatorExecuting"></a>
+
+#### OnActuatorExecuting
+
+Callback for when an [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") is continuing to execute.
+
+##### Declaration
+
+```csharp
+public event KaijuActuatorAction OnActuatorExecuting
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuActuatorAction](KaijuSolutions.Agents.KaijuActuatorAction.md "KaijuActuatorAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnActuatorFailed"></a>
+
+#### OnActuatorFailed
+
+Callback for when an [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") has failed its execution.
+
+##### Declaration
+
+```csharp
+public event KaijuActuatorAction OnActuatorFailed
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuActuatorAction](KaijuSolutions.Agents.KaijuActuatorAction.md "KaijuActuatorAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnActuatorInterrupted"></a>
+
+#### OnActuatorInterrupted
+
+Callback for when an [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") has been interrupted during its execution, cancelling the execution.
+
+##### Declaration
+
+```csharp
+public event KaijuActuatorAction OnActuatorInterrupted
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuActuatorAction](KaijuSolutions.Agents.KaijuActuatorAction.md "KaijuActuatorAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnActuatorStarted"></a>
+
+#### OnActuatorStarted
+
+Callback for when an [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") has started to execute.
+
+##### Declaration
+
+```csharp
+public event KaijuActuatorAction OnActuatorStarted
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuActuatorAction](KaijuSolutions.Agents.KaijuActuatorAction.md "KaijuActuatorAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnAutomaticSense"></a>
+
+#### OnAutomaticSense
+
+Callback for when all automatic [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")s have finished being executed.
+
+##### Declaration
+
+```csharp
+public event KaijuAction OnAutomaticSense
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuAction](KaijuSolutions.Agents.KaijuAction.md "KaijuAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnAutomaticSenseGlobal"></a>
+
+#### OnAutomaticSenseGlobal
+
+Global callback for when all automatic [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")s have finished being executed.
+
+##### Declaration
+
+```csharp
+public static event KaijuAgentAction OnAutomaticSenseGlobal
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuAgentAction](KaijuSolutions.Agents.KaijuAgentAction.md "KaijuAgentAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnAutoRotate"></a>
+
+#### OnAutoRotate
+
+Autorotation changed callback.
+
+##### Declaration
+
+```csharp
+public event KaijuAction OnAutoRotate
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuAction](KaijuSolutions.Agents.KaijuAction.md "KaijuAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnAutoRotateGlobal"></a>
+
+#### OnAutoRotateGlobal
+
+Global autorotation speed changed callback.
+
+##### Declaration
+
+```csharp
+public static event KaijuAgentAction OnAutoRotateGlobal
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuAgentAction](KaijuSolutions.Agents.KaijuAgentAction.md "KaijuAgentAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnDestroyed"></a>
+
+#### OnDestroyed
+
+Callback for when this has finishing becoming destroyed.
+
+##### Declaration
+
+```csharp
+public event KaijuAction OnDestroyed
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuAction](KaijuSolutions.Agents.KaijuAction.md "KaijuAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnDestroyedGlobal"></a>
+
+#### OnDestroyedGlobal
+
+Global callback for when this has finishing becoming destroyed.
+
+##### Declaration
+
+```csharp
+public static event KaijuAgentAction OnDestroyedGlobal
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuAgentAction](KaijuSolutions.Agents.KaijuAgentAction.md "KaijuAgentAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnDisabled"></a>
+
+#### OnDisabled
+
+Callback for when this has finishing becoming disabled.
+
+##### Declaration
+
+```csharp
+public event KaijuAction OnDisabled
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuAction](KaijuSolutions.Agents.KaijuAction.md "KaijuAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnDisabledGlobal"></a>
+
+#### OnDisabledGlobal
+
+Global callback for when this has finishing becoming disabled.
+
+##### Declaration
+
+```csharp
+public static event KaijuAgentAction OnDisabledGlobal
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuAgentAction](KaijuSolutions.Agents.KaijuAgentAction.md "KaijuAgentAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnEnabled"></a>
+
+#### OnEnabled
+
+Callback for when this has finishing becoming enabled.
+
+##### Declaration
+
+```csharp
+public event KaijuAction OnEnabled
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuAction](KaijuSolutions.Agents.KaijuAction.md "KaijuAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnEnabledGlobal"></a>
+
+#### OnEnabledGlobal
+
+Global callback for when this has finishing becoming enabled.
+
+##### Declaration
+
+```csharp
+public static event KaijuAgentAction OnEnabledGlobal
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuAgentAction](KaijuSolutions.Agents.KaijuAgentAction.md "KaijuAgentAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnLookSpeed"></a>
+
+#### OnLookSpeed
+
+Look speed changed callback.
+
+##### Declaration
+
+```csharp
+public event KaijuAction OnLookSpeed
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuAction](KaijuSolutions.Agents.KaijuAction.md "KaijuAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnLookSpeedGlobal"></a>
+
+#### OnLookSpeedGlobal
+
+Global look speed changed callback.
+
+##### Declaration
+
+```csharp
+public static event KaijuAgentAction OnLookSpeedGlobal
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuAgentAction](KaijuSolutions.Agents.KaijuAgentAction.md "KaijuAgentAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnLookTarget"></a>
+
+#### OnLookTarget
+
+Callback for when the look target has been set.
+
+##### Declaration
+
+```csharp
+public event KaijuAction OnLookTarget
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuAction](KaijuSolutions.Agents.KaijuAction.md "KaijuAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnLookTargetGlobal"></a>
+
+#### OnLookTargetGlobal
+
+Global callback for when the look target has been set.
+
+##### Declaration
+
+```csharp
+public static event KaijuAgentAction OnLookTargetGlobal
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuAgentAction](KaijuSolutions.Agents.KaijuAgentAction.md "KaijuAgentAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnMove"></a>
+
+#### OnMove
+
+Callback for when this agent has moved.
+
+##### Declaration
+
+```csharp
+public event KaijuAction OnMove
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuAction](KaijuSolutions.Agents.KaijuAction.md "KaijuAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnMoveAcceleration"></a>
+
+#### OnMoveAcceleration
+
+Movement acceleration changed callback.
+
+##### Declaration
+
+```csharp
+public event KaijuAction OnMoveAcceleration
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuAction](KaijuSolutions.Agents.KaijuAction.md "KaijuAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnMoveAccelerationGlobal"></a>
+
+#### OnMoveAccelerationGlobal
+
+Global movement acceleration changed callback.
+
+##### Declaration
+
+```csharp
+public static event KaijuAgentAction OnMoveAccelerationGlobal
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuAgentAction](KaijuSolutions.Agents.KaijuAgentAction.md "KaijuAgentAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnMoveGlobal"></a>
+
+#### OnMoveGlobal
+
+Global callback for when this agent has moved.
+
+##### Declaration
+
+```csharp
+public static event KaijuAgentAction OnMoveGlobal
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuAgentAction](KaijuSolutions.Agents.KaijuAgentAction.md "KaijuAgentAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnMovementPerformed"></a>
+
+#### OnMovementPerformed
+
+Callback for when a [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement") has been performed.
+
+##### Declaration
+
+```csharp
+public event KaijuMovementAction OnMovementPerformed
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuMovementAction](KaijuSolutions.Agents.KaijuMovementAction.md "KaijuMovementAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnMovementStarted"></a>
+
+#### OnMovementStarted
+
+Callback for when a [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement") has started.
+
+##### Declaration
+
+```csharp
+public event KaijuMovementAction OnMovementStarted
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuMovementAction](KaijuSolutions.Agents.KaijuMovementAction.md "KaijuMovementAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnMovementStopped"></a>
+
+#### OnMovementStopped
+
+Callback for when a [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement") has stopped.
+
+##### Declaration
+
+```csharp
+public event KaijuMovementAction OnMovementStopped
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuMovementAction](KaijuSolutions.Agents.KaijuMovementAction.md "KaijuMovementAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnMoveSpeed"></a>
+
+#### OnMoveSpeed
+
+Movement speed changed callback.
+
+##### Declaration
+
+```csharp
+public event KaijuAction OnMoveSpeed
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuAction](KaijuSolutions.Agents.KaijuAction.md "KaijuAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnMoveSpeedGlobal"></a>
+
+#### OnMoveSpeedGlobal
+
+Global movement speed changed callback.
+
+##### Declaration
+
+```csharp
+public static event KaijuAgentAction OnMoveSpeedGlobal
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuAgentAction](KaijuSolutions.Agents.KaijuAgentAction.md "KaijuAgentAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnSense"></a>
+
+#### OnSense
+
+Callback for when a [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") has been run.
+
+##### Declaration
+
+```csharp
+public event KaijuSensorAction OnSense
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuSensorAction](KaijuSolutions.Agents.KaijuSensorAction.md "KaijuSensorAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnSensorDisabled"></a>
+
+#### OnSensorDisabled
+
+Callback for when a [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") has been disabled.
+
+##### Declaration
+
+```csharp
+public event KaijuSensorAction OnSensorDisabled
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuSensorAction](KaijuSolutions.Agents.KaijuSensorAction.md "KaijuSensorAction") |  |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_OnSensorEnabled"></a>
+
+#### OnSensorEnabled
+
+Callback for when a [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") has been enabled.
+
+##### Declaration
+
+```csharp
+public event KaijuSensorAction OnSensorEnabled
+```
+
+##### Event Type
+
+| Type | Description |
+| --- | --- |
+| [KaijuSensorAction](KaijuSolutions.Agents.KaijuSensorAction.md "KaijuSensorAction") |  |
+
+<a id="operators"></a>
+
+### Operators
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_GameObject__KaijuSolutions_Agents_KaijuAgent"></a>
+
+#### Implicit(GameObject to KaijuAgent)
+
+Implicit conversion from a [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject").
+
+##### Declaration
+
+```csharp
+public static implicit operator KaijuAgent(GameObject o)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| GameObject | o | The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject"). |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | The agent attached to the [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") if there was one. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_KaijuSolutions_Agents_KaijuAgent__KaijuSolutions_Agents_KaijuController"></a>
+
+#### Implicit(KaijuAgent to KaijuController)
+
+Implicit conversion to a [KaijuController](KaijuSolutions.Agents.KaijuController.md "KaijuController").
+
+##### Declaration
+
+```csharp
+public static implicit operator KaijuController(KaijuAgent a)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | a | The agent. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuController](KaijuSolutions.Agents.KaijuController.md "KaijuController") | The [KaijuController](KaijuSolutions.Agents.KaijuController.md "KaijuController") attached to the agent if there was one. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_KaijuSolutions_Agents_KaijuAgent__KaijuSolutions_Agents_KaijuGlobalController"></a>
+
+#### Implicit(KaijuAgent to KaijuGlobalController)
+
+Implicit conversion to a [KaijuGlobalController](KaijuSolutions.Agents.KaijuGlobalController.md "KaijuGlobalController").
+
+##### Declaration
+
+```csharp
+public static implicit operator KaijuGlobalController(KaijuAgent a)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | a | The agent. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuGlobalController](KaijuSolutions.Agents.KaijuGlobalController.md "KaijuGlobalController") | The [KaijuGlobalController](KaijuSolutions.Agents.KaijuGlobalController.md "KaijuGlobalController") attached to the agent if there was one. |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_KaijuSolutions_Agents_KaijuAgent__System_Int16"></a>
+
+#### Implicit(KaijuAgent to Int16)
+
+Implicit conversion to a short integer based on the number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements").
+
+##### Declaration
+
+```csharp
+public static implicit operator short (KaijuAgent a)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | a | The agent. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Int16 | The number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_KaijuSolutions_Agents_KaijuAgent__System_Int32"></a>
+
+#### Implicit(KaijuAgent to Int32)
+
+Implicit conversion to an integer based on the number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements").
+
+##### Declaration
+
+```csharp
+public static implicit operator int (KaijuAgent a)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | a | The agent. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Int32 | The number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_KaijuSolutions_Agents_KaijuAgent__System_Int64"></a>
+
+#### Implicit(KaijuAgent to Int64)
+
+Implicit conversion to a long integer based on the number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements").
+
+##### Declaration
+
+```csharp
+public static implicit operator long (KaijuAgent a)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | a | The agent. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Int64 | The number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_KaijuSolutions_Agents_KaijuAgent__System_Nullable_System_Int16_"></a>
+
+#### Implicit(KaijuAgent to Nullable&lt;Int16&gt;)
+
+Implicit conversion to a nullable short integer based on the number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements").
+
+##### Declaration
+
+```csharp
+public static implicit operator short? (KaijuAgent a)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | a | The agent. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Nullable&lt;System.Int16&gt; | The number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_KaijuSolutions_Agents_KaijuAgent__System_Nullable_System_Int32_"></a>
+
+#### Implicit(KaijuAgent to Nullable&lt;Int32&gt;)
+
+Implicit conversion to a nullable integer based on the number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements").
+
+##### Declaration
+
+```csharp
+public static implicit operator int? (KaijuAgent a)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | a | The agent. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Nullable&lt;System.Int32&gt; | The number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_KaijuSolutions_Agents_KaijuAgent__System_Nullable_System_Int64_"></a>
+
+#### Implicit(KaijuAgent to Nullable&lt;Int64&gt;)
+
+Implicit conversion to a nullable long integer based on the number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements").
+
+##### Declaration
+
+```csharp
+public static implicit operator long? (KaijuAgent a)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | a | The agent. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Nullable&lt;System.Int64&gt; | The number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_KaijuSolutions_Agents_KaijuAgent__System_Nullable_System_UInt16_"></a>
+
+#### Implicit(KaijuAgent to Nullable&lt;UInt16&gt;)
+
+Implicit conversion to a nullable unsigned short integer based on the number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements").
+
+##### Declaration
+
+```csharp
+public static implicit operator ushort? (KaijuAgent a)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | a | The agent. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Nullable&lt;System.UInt16&gt; | The number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_KaijuSolutions_Agents_KaijuAgent__System_Nullable_System_UInt32_"></a>
+
+#### Implicit(KaijuAgent to Nullable&lt;UInt32&gt;)
+
+Implicit conversion to a nullable unsigned integer based on the number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements").
+
+##### Declaration
+
+```csharp
+public static implicit operator uint? (KaijuAgent a)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | a | The agent. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Nullable&lt;System.UInt32&gt; | The number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_KaijuSolutions_Agents_KaijuAgent__System_Nullable_System_UInt64_"></a>
+
+#### Implicit(KaijuAgent to Nullable&lt;UInt64&gt;)
+
+Implicit conversion to a nullable unsigned long integer based on the number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements").
+
+##### Declaration
+
+```csharp
+public static implicit operator ulong? (KaijuAgent a)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | a | The agent. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Nullable&lt;System.UInt64&gt; | The number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_KaijuSolutions_Agents_KaijuAgent__System_UInt16"></a>
+
+#### Implicit(KaijuAgent to UInt16)
+
+Implicit conversion to an unsigned short integer based on the number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements").
+
+##### Declaration
+
+```csharp
+public static implicit operator ushort (KaijuAgent a)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | a | The agent. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.UInt16 | The number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_KaijuSolutions_Agents_KaijuAgent__System_UInt32"></a>
+
+#### Implicit(KaijuAgent to UInt32)
+
+Implicit conversion to an unsigned integer based on the number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements").
+
+##### Declaration
+
+```csharp
+public static implicit operator uint (KaijuAgent a)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | a | The agent. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.UInt32 | The number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_KaijuSolutions_Agents_KaijuAgent__System_UInt64"></a>
+
+#### Implicit(KaijuAgent to UInt64)
+
+Implicit conversion to an unsigned long integer based on the number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements").
+
+##### Declaration
+
+```csharp
+public static implicit operator ulong (KaijuAgent a)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | a | The agent. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.UInt64 | The number of [Movements](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Movements "KaijuAgent.Movements"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgent_op_Implicit_Transform__KaijuSolutions_Agents_KaijuAgent"></a>
+
+#### Implicit(Transform to KaijuAgent)
+
+Implicit conversion from a [transform](https://docs.unity3d.com/Manual/class-transform.html "transform").
+
+##### Declaration
+
+```csharp
+public static implicit operator KaijuAgent(Transform t)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Transform | t | The [transform](https://docs.unity3d.com/Manual/class-transform.html "transform"). |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | The agent attached to the [transform](https://docs.unity3d.com/Manual/class-transform.html "transform") if there was one. |

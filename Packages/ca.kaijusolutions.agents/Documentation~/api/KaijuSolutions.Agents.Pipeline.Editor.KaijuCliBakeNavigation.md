@@ -1,25 +1,67 @@
-# KaijuCliBakeNavigation
+<a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuCliBakeNavigation"></a>
+
+# Class KaijuCliBakeNavigation
 
 Pipeline tool to build all active NavMesh Surfaces in the active scenes.
 
-~~~csharp
+##### Inheritance
+
+System.Object
+
+KaijuCliBakeNavigation
+
+###### **Namespace**: [KaijuSolutions.Agents.Pipeline.Editor](KaijuSolutions.Agents.Pipeline.Editor.md "KaijuSolutions.Agents.Pipeline.Editor")
+
+<a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuCliBakeNavigation_syntax"></a>
+
+##### Syntax
+
+```csharp
 public static class KaijuCliBakeNavigation
-~~~
+```
 
-[Package source](../../Editor/Pipeline/KaijuCliBakeNavigation.cs)
+<a id="methods"></a>
 
-<a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuCliBakeNavigation_CheckRoute"></a>
+### Methods
 
-### CheckRoute
+<a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuCliBakeNavigation_CheckRoute_"></a>
 
-~~~csharp
-public static object CheckRoute ([CliArg("options", "JSON with start and goal XYZ, optional agentTypeID, areaMask, snapDistance.")] string options)
-~~~
+<a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuCliBakeNavigation_CheckRoute_System_String_"></a>
+
+#### CheckRoute(String)
+
+##### Declaration
+
+```csharp
+public static object CheckRoute(string options)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.String | options |  |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Object |  |
+
+<a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuCliBakeNavigation_Run_"></a>
 
 <a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuCliBakeNavigation_Run"></a>
 
-### Run
+#### Run()
 
-~~~csharp
-public static string Run ()
-~~~
+##### Declaration
+
+```csharp
+public static string Run()
+```
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.String |  |

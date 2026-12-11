@@ -1,55 +1,26 @@
-# Relation
+<a id="KaijuSolutions_Agents_Graphs_GraphGuard_Relation"></a>
 
-~~~csharp
+# Enum GraphGuard.Relation
+
+###### **Namespace**: [KaijuSolutions.Agents.Graphs](KaijuSolutions.Agents.Graphs.md "KaijuSolutions.Agents.Graphs")
+
+<a id="KaijuSolutions_Agents_Graphs_GraphGuard_Relation_syntax"></a>
+
+##### Syntax
+
+```csharp
 public enum Relation
-~~~
+```
 
-[Package source](../../Runtime/Graphs/KaijuGraph.cs)
+<a id="fields"></a>
 
-<a id="KaijuSolutions_Agents_Graphs_GraphGuard_Relation_Equal"></a>
+### Fields
 
-### Equal
-
-~~~csharp
-Equal
-~~~
-
-<a id="KaijuSolutions_Agents_Graphs_GraphGuard_Relation_NotEqual"></a>
-
-### NotEqual
-
-~~~csharp
-NotEqual
-~~~
-
-<a id="KaijuSolutions_Agents_Graphs_GraphGuard_Relation_Less"></a>
-
-### Less
-
-~~~csharp
-Less
-~~~
-
-<a id="KaijuSolutions_Agents_Graphs_GraphGuard_Relation_LessOrEqual"></a>
-
-### LessOrEqual
-
-~~~csharp
-LessOrEqual
-~~~
-
-<a id="KaijuSolutions_Agents_Graphs_GraphGuard_Relation_Greater"></a>
-
-### Greater
-
-~~~csharp
-Greater
-~~~
-
-<a id="KaijuSolutions_Agents_Graphs_GraphGuard_Relation_GreaterOrEqual"></a>
-
-### GreaterOrEqual
-
-~~~csharp
-GreaterOrEqual
-~~~
+| Name | Description |
+| --- | --- |
+| <a id="KaijuSolutions_Agents_Graphs_GraphGuard_Relation_Equal"></a>Equal |  |
+| <a id="KaijuSolutions_Agents_Graphs_GraphGuard_Relation_Greater"></a>Greater |  |
+| <a id="KaijuSolutions_Agents_Graphs_GraphGuard_Relation_GreaterOrEqual"></a>GreaterOrEqual |  |
+| <a id="KaijuSolutions_Agents_Graphs_GraphGuard_Relation_Less"></a>Less |  |
+| <a id="KaijuSolutions_Agents_Graphs_GraphGuard_Relation_LessOrEqual"></a>LessOrEqual |  |
+| <a id="KaijuSolutions_Agents_Graphs_GraphGuard_Relation_NotEqual"></a>NotEqual |  |

@@ -1,173 +1,543 @@
-# KaijuEvadeMovement
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement"></a>
+
+# Class KaijuEvadeMovement
 
 Evade steering behaviour.
 
-~~~csharp
-public class KaijuEvadeMovement : KaijuFleeMovement
-~~~
+##### Inheritance
 
-[Package source](../../Runtime/Movement/KaijuEvadeMovement.cs)
+System.Object
+
+[KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement")
+
+[KaijuTargetMovement](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md "KaijuTargetMovement")
+
+[KaijuLeavingMovement](KaijuSolutions.Agents.Movement.KaijuLeavingMovement.md "KaijuLeavingMovement")
+
+[KaijuFleeMovement](KaijuSolutions.Agents.Movement.KaijuFleeMovement.md "KaijuFleeMovement")
+
+KaijuEvadeMovement
+
+##### Inherited Members
+
+[KaijuLeavingMovement.DefaultDistance](KaijuSolutions.Agents.Movement.KaijuLeavingMovement.md#KaijuSolutions_Agents_Movement_KaijuLeavingMovement_DefaultDistance "KaijuLeavingMovement.DefaultDistance")
+
+[KaijuLeavingMovement.Done()](KaijuSolutions.Agents.Movement.KaijuLeavingMovement.md#KaijuSolutions_Agents_Movement_KaijuLeavingMovement_Done "KaijuLeavingMovement.Done();")
+
+[KaijuTargetMovement.Target](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_Target "KaijuTargetMovement.Target")
+
+[KaijuTargetMovement.Target3](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_Target3 "KaijuTargetMovement.Target3")
+
+[KaijuTargetMovement.TargetTransform](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_TargetTransform "KaijuTargetMovement.TargetTransform")
+
+[KaijuTargetMovement.TargetGameObject](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_TargetGameObject "KaijuTargetMovement.TargetGameObject")
+
+[KaijuTargetMovement.TargetAgent](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_TargetAgent "KaijuTargetMovement.TargetAgent")
+
+[KaijuTargetMovement.TargetComponent](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_TargetComponent "KaijuTargetMovement.TargetComponent")
+
+[KaijuTargetMovement.Distance](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_Distance "KaijuTargetMovement.Distance")
+
+[KaijuTargetMovement.CurrentDistance](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_CurrentDistance "KaijuTargetMovement.CurrentDistance")
+
+[KaijuTargetMovement.CurrentDistance3](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_CurrentDistance3 "KaijuTargetMovement.CurrentDistance3")
+
+[KaijuTargetMovement.Initialize(KaijuAgent, Vector2, Single, Single)](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_Initialize_KaijuSolutions_Agents_KaijuAgent_Vector2_System_Single_System_Single_ "KaijuTargetMovement.Initialize(KaijuAgent, Vector2, float, float);")
+
+[KaijuTargetMovement.Initialize(KaijuAgent, Vector3, Single, Single)](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_Initialize_KaijuSolutions_Agents_KaijuAgent_Vector3_System_Single_System_Single_ "KaijuTargetMovement.Initialize(KaijuAgent, Vector3, float, float);")
+
+[KaijuTargetMovement.Initialize(KaijuAgent, GameObject, Single, Single)](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_Initialize_KaijuSolutions_Agents_KaijuAgent_GameObject_System_Single_System_Single_ "KaijuTargetMovement.Initialize(KaijuAgent, GameObject, float, float);")
+
+[KaijuTargetMovement.Initialize(KaijuAgent, Component, Single, Single)](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_Initialize_KaijuSolutions_Agents_KaijuAgent_Component_System_Single_System_Single_ "KaijuTargetMovement.Initialize(KaijuAgent, Component, float, float);")
+
+[KaijuTargetMovement.Move(Vector2, Single)](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_Move_Vector2_System_Single_ "KaijuTargetMovement.Move(Vector2, float);")
+
+[KaijuTargetMovement.RenderDistance(Vector3)](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_RenderDistance_Vector3_ "KaijuTargetMovement.RenderDistance(Vector3);")
+
+[KaijuMovement.DefaultWeight](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_DefaultWeight "KaijuMovement.DefaultWeight")
+
+[KaijuMovement.OnStarted](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_OnStarted "KaijuMovement.OnStarted")
+
+[KaijuMovement.OnStartedGlobal](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_OnStartedGlobal "KaijuMovement.OnStartedGlobal")
+
+[KaijuMovement.OnStopped](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_OnStopped "KaijuMovement.OnStopped")
+
+[KaijuMovement.OnStoppedGlobal](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_OnStoppedGlobal "KaijuMovement.OnStoppedGlobal")
+
+[KaijuMovement.OnPerformed](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_OnPerformed "KaijuMovement.OnPerformed")
+
+[KaijuMovement.OnPerformedGlobal](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_OnPerformedGlobal "KaijuMovement.OnPerformedGlobal")
+
+[KaijuMovement.Agent](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Agent "KaijuMovement.Agent")
+
+[KaijuMovement.Weight](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Weight "KaijuMovement.Weight")
+
+[KaijuMovement.Initialize(KaijuAgent, Single)](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Initialize_KaijuSolutions_Agents_KaijuAgent_System_Single_ "KaijuMovement.Initialize(KaijuAgent, float);")
+
+[KaijuMovement.Started()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Started "KaijuMovement.Started();")
+
+[KaijuMovement.Stopped()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Stopped "KaijuMovement.Stopped();")
+
+[KaijuMovement.Performed()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Performed "KaijuMovement.Performed();")
+
+[KaijuMovement.Return()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Return "KaijuMovement.Return();")
+
+[KaijuMovement.EditorVisualize(Vector3)](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_EditorVisualize_Vector3_ "KaijuMovement.EditorVisualize(Vector3);")
+
+###### **Namespace**: [KaijuSolutions.Agents.Movement](KaijuSolutions.Agents.Movement.md "KaijuSolutions.Agents.Movement")
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_syntax"></a>
+
+##### Syntax
+
+```csharp
+public class KaijuEvadeMovement : KaijuFleeMovement
+```
+
+<a id="constructors"></a>
+
+### Constructors
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement__ctor_"></a>
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement__ctor_KaijuSolutions_Agents_KaijuAgent_Component_System_Single_System_Single_"></a>
+
+#### KaijuEvadeMovement(KaijuAgent, Component, Single, Single)
+
+Create an evade movement.
+
+##### Declaration
+
+```csharp
+public KaijuEvadeMovement(KaijuAgent agent, Component target, float distance = 20F, float weight = 1F)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
+| Component | target | The [component](https://docs.unity3d.com/Manual/Components.html "component") to evade from. |
+| System.Single | distance | The distance from the target to consider this movement done. |
+| System.Single | weight | The weight of this [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement__ctor_"></a>
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement__ctor_KaijuSolutions_Agents_KaijuAgent_GameObject_System_Single_System_Single_"></a>
+
+#### KaijuEvadeMovement(KaijuAgent, GameObject, Single, Single)
+
+Create an evade movement.
+
+##### Declaration
+
+```csharp
+public KaijuEvadeMovement(KaijuAgent agent, GameObject target, float distance = 20F, float weight = 1F)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
+| GameObject | target | The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") to evade from. |
+| System.Single | distance | The distance from the target to consider this movement done. |
+| System.Single | weight | The weight of this [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement__ctor_"></a>
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement__ctor_KaijuSolutions_Agents_KaijuAgent_Vector2_System_Single_System_Single_"></a>
+
+#### KaijuEvadeMovement(KaijuAgent, Vector2, Single, Single)
+
+Create an evade movement.
+
+##### Declaration
+
+```csharp
+public KaijuEvadeMovement(KaijuAgent agent, Vector2 target, float distance = 20F, float weight = 1F)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
+| Vector2 | target | The position to evade from. |
+| System.Single | distance | The distance from the target to consider this movement done. |
+| System.Single | weight | The weight of this [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement__ctor_"></a>
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement__ctor_KaijuSolutions_Agents_KaijuAgent_Vector3_System_Single_System_Single_"></a>
+
+#### KaijuEvadeMovement(KaijuAgent, Vector3, Single, Single)
+
+Create an evade movement.
+
+##### Declaration
+
+```csharp
+public KaijuEvadeMovement(KaijuAgent agent, Vector3 target, float distance = 20F, float weight = 1F)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
+| Vector3 | target | The position to evade from. |
+| System.Single | distance | The distance from the target to consider this movement done. |
+| System.Single | weight | The weight of this [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |
+
+<a id="fields"></a>
+
+### Fields
 
 <a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Previous"></a>
 
-### Previous
+#### Previous
 
-~~~csharp
+The previous position of the [Target](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_Target "KaijuTargetMovement.Target").
+
+##### Declaration
+
+```csharp
 public Vector2 Previous
-~~~
+```
 
-The previous position of the KaijuSolutions.Agents.Movement.KaijuTargetMovement.Target.
+##### Field Value
 
-<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Previous3"></a>
+| Type | Description |
+| --- | --- |
+| Vector2 |  |
 
-### Previous3
+<a id="properties"></a>
 
-~~~csharp
-public Vector3 Previous3 { get; set; }
-~~~
+### Properties
 
-The previous position of the KaijuSolutions.Agents.Movement.KaijuTargetMovement.Target.
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Future_"></a>
 
 <a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Future"></a>
 
-### Future
+#### Future
 
-~~~csharp
-public Vector2 Future { get; private set; }
-~~~
+The predicted future [Target](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_Target "KaijuTargetMovement.Target").
 
-The predicted future KaijuSolutions.Agents.Movement.KaijuTargetMovement.Target.
+##### Declaration
+
+```csharp
+public Vector2 Future { get; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| Vector2 |  |
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Future3_"></a>
 
 <a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Future3"></a>
 
-### Future3
+#### Future3
 
-~~~csharp
+The predicted future [Target](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_Target "KaijuTargetMovement.Target").
+
+##### Declaration
+
+```csharp
 public Vector3 Future3 { get; }
-~~~
+```
 
-The predicted future KaijuSolutions.Agents.Movement.KaijuTargetMovement.Target.
+##### Property Value
 
-<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Get"></a>
+| Type | Description |
+| --- | --- |
+| Vector3 |  |
 
-### Get
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Previous3_"></a>
 
-~~~csharp
-public new static KaijuEvadeMovement Get ([NotNull] KaijuAgent agent, Vector2 target, float distance = DefaultDistance, float weight = DefaultWeight)
-~~~
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Previous3"></a>
 
-Get an evade movement.
+#### Previous3
 
-~~~csharp
-public new static KaijuEvadeMovement Get ([NotNull] KaijuAgent agent, Vector3 target, float distance = DefaultDistance, float weight = DefaultWeight)
-~~~
+The previous position of the [Target](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_Target "KaijuTargetMovement.Target").
 
-Get an evade movement.
+##### Declaration
 
-~~~csharp
-public new static KaijuEvadeMovement Get ([NotNull] KaijuAgent agent, [NotNull] GameObject target, float distance = DefaultDistance, float weight = DefaultWeight)
-~~~
+```csharp
+public Vector3 Previous3 { get; set; }
+```
 
-Get an evade movement.
+##### Property Value
 
-~~~csharp
-public new static KaijuEvadeMovement Get ([NotNull] KaijuAgent agent, [NotNull] Component target, float distance = DefaultDistance, float weight = DefaultWeight)
-~~~
+| Type | Description |
+| --- | --- |
+| Vector3 |  |
 
-Get an evade movement.
+<a id="methods"></a>
 
-<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_KaijuEvadeMovement"></a>
+### Methods
 
-### KaijuEvadeMovement
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Calculate_"></a>
 
-~~~csharp
-public KaijuEvadeMovement ([NotNull] KaijuAgent agent, Vector2 target, float distance = DefaultDistance, float weight = DefaultWeight)
-~~~
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Calculate_Vector2_System_Single_Vector2_System_Single_"></a>
 
-Create an evade movement.
-
-~~~csharp
-public KaijuEvadeMovement ([NotNull] KaijuAgent agent, Vector3 target, float distance = DefaultDistance, float weight = DefaultWeight)
-~~~
-
-Create an evade movement.
-
-~~~csharp
-public KaijuEvadeMovement ([NotNull] KaijuAgent agent, [NotNull] GameObject target, float distance = DefaultDistance, float weight = DefaultWeight)
-~~~
-
-Create an evade movement.
-
-~~~csharp
-public KaijuEvadeMovement ([NotNull] KaijuAgent agent, [NotNull] Component target, float distance = DefaultDistance, float weight = DefaultWeight)
-~~~
-
-Create an evade movement.
-
-<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Setup"></a>
-
-### Setup
-
-~~~csharp
-protected override void Setup ()
-~~~
-
-Handle any additional setup.
-
-<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Reset"></a>
-
-### Reset
-
-~~~csharp
-protected override void Reset ()
-~~~
-
-Perform any needed reset operations.
-
-<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Move3"></a>
-
-### Move3
-
-~~~csharp
-public override Vector3 Move3 (Vector3 position, float delta)
-~~~
-
-<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Calculate"></a>
-
-### Calculate
-
-~~~csharp
-protected override Vector2 Calculate (Vector2 position, float speed, Vector2 target, float delta)
-~~~
+#### Calculate(Vector2, Single, Vector2, Single)
 
 Calculate the movement.
 
+##### Declaration
+
+```csharp
+protected override Vector2 Calculate(Vector2 position, float speed, Vector2 target, float delta)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector2 | position | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")'s current position. |
+| System.Single | speed | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")'s maximum movement speed. |
+| Vector2 | target | The position to move in relation to. |
+| System.Single | delta | The time step. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| Vector2 | The calculated move vector. |
+
+##### Overrides
+
+[KaijuFleeMovement.Calculate(Vector2, Single, Vector2, Single)](KaijuSolutions.Agents.Movement.KaijuFleeMovement.md#KaijuSolutions_Agents_Movement_KaijuFleeMovement_Calculate_Vector2_System_Single_Vector2_System_Single_ "KaijuFleeMovement.Calculate(Vector2, float, Vector2, float);")
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_EditorRenderVisualizations_"></a>
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_EditorRenderVisualizations_Vector3_"></a>
+
+#### EditorRenderVisualizations(Vector3)
+
+Render the visualization of the [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). The position of the [Agent](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Agent "KaijuMovement.Agent").
+
+##### Declaration
+
+```csharp
+protected override void EditorRenderVisualizations(Vector3 position)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector3 | position |  |
+
+##### Overrides
+
+[KaijuTargetMovement.EditorRenderVisualizations(Vector3)](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_EditorRenderVisualizations_Vector3_ "KaijuTargetMovement.EditorRenderVisualizations(Vector3);")
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_EditorVisualizationColor_"></a>
+
 <a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_EditorVisualizationColor"></a>
 
-### EditorVisualizationColor
-
-~~~csharp
-protected override Color EditorVisualizationColor ()
-~~~
+#### EditorVisualizationColor()
 
 Get the color for visualizations.
 
-<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_EditorRenderVisualizations"></a>
+##### Declaration
 
-### EditorRenderVisualizations
+```csharp
+protected override Color EditorVisualizationColor()
+```
 
-~~~csharp
-protected override void EditorRenderVisualizations (Vector3 position)
-~~~
+##### Returns
 
-Render the visualization of the KaijuSolutions.Agents.Movement.KaijuMovement. The position of the KaijuSolutions.Agents.Movement.KaijuMovement.Agent.
+| Type | Description |
+| --- | --- |
+| Color | The color for visualizations |
 
-<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_ToString"></a>
+##### Overrides
 
-### ToString
+[KaijuFleeMovement.EditorVisualizationColor()](KaijuSolutions.Agents.Movement.KaijuFleeMovement.md#KaijuSolutions_Agents_Movement_KaijuFleeMovement_EditorVisualizationColor "KaijuFleeMovement.EditorVisualizationColor();")
 
-~~~csharp
-public override string ToString ()
-~~~
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Get_"></a>
 
-Get a description of the object.
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Get_KaijuSolutions_Agents_KaijuAgent_Component_System_Single_System_Single_"></a>
+
+#### Get(KaijuAgent, Component, Single, Single)
+
+Get an evade movement.
+
+##### Declaration
+
+```csharp
+public static KaijuEvadeMovement Get(KaijuAgent agent, Component target, float distance = 20F, float weight = 1F)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this will be assigned to. |
+| Component | target | The target. |
+| System.Single | distance | At what distance from the target should the evade be considered successful. |
+| System.Single | weight | The weight of this [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuEvadeMovement](KaijuSolutions.Agents.Movement.KaijuEvadeMovement.md "KaijuEvadeMovement") | Get an evade movement for the [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent"). |
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Get_"></a>
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Get_KaijuSolutions_Agents_KaijuAgent_GameObject_System_Single_System_Single_"></a>
+
+#### Get(KaijuAgent, GameObject, Single, Single)
+
+Get an evade movement.
+
+##### Declaration
+
+```csharp
+public static KaijuEvadeMovement Get(KaijuAgent agent, GameObject target, float distance = 20F, float weight = 1F)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this will be assigned to. |
+| GameObject | target | The target. |
+| System.Single | distance | At what distance from the target should the evade be considered successful. |
+| System.Single | weight | The weight of this [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuEvadeMovement](KaijuSolutions.Agents.Movement.KaijuEvadeMovement.md "KaijuEvadeMovement") | Get an evade movement for the [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent"). |
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Get_"></a>
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Get_KaijuSolutions_Agents_KaijuAgent_Vector2_System_Single_System_Single_"></a>
+
+#### Get(KaijuAgent, Vector2, Single, Single)
+
+Get an evade movement.
+
+##### Declaration
+
+```csharp
+public static KaijuEvadeMovement Get(KaijuAgent agent, Vector2 target, float distance = 20F, float weight = 1F)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this will be assigned to. |
+| Vector2 | target | The target. |
+| System.Single | distance | At what distance from the target should the evade be considered successful. |
+| System.Single | weight | The weight of this [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuEvadeMovement](KaijuSolutions.Agents.Movement.KaijuEvadeMovement.md "KaijuEvadeMovement") | Get an evade movement for the [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent"). |
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Get_"></a>
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Get_KaijuSolutions_Agents_KaijuAgent_Vector3_System_Single_System_Single_"></a>
+
+#### Get(KaijuAgent, Vector3, Single, Single)
+
+Get an evade movement.
+
+##### Declaration
+
+```csharp
+public static KaijuEvadeMovement Get(KaijuAgent agent, Vector3 target, float distance = 20F, float weight = 1F)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this will be assigned to. |
+| Vector3 | target | The target. |
+| System.Single | distance | At what distance from the target should the evade be considered successful. |
+| System.Single | weight | The weight of this [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuEvadeMovement](KaijuSolutions.Agents.Movement.KaijuEvadeMovement.md "KaijuEvadeMovement") | Get an evade movement for the [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent"). |
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Move3_"></a>
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Move3_Vector3_System_Single_"></a>
+
+#### Move3(Vector3, Single)
+
+##### Declaration
+
+```csharp
+public override Vector3 Move3(Vector3 position, float delta)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector3 | position |  |
+| System.Single | delta |  |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| Vector3 |  |
+
+##### Overrides
+
+[KaijuFleeMovement.Move3(Vector3, Single)](KaijuSolutions.Agents.Movement.KaijuFleeMovement.md#KaijuSolutions_Agents_Movement_KaijuFleeMovement_Move3_Vector3_System_Single_ "KaijuFleeMovement.Move3(Vector3, float);")
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Reset_"></a>
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Reset"></a>
+
+#### Reset()
+
+Perform any needed reset operations.
+
+##### Declaration
+
+```csharp
+protected override void Reset()
+```
+
+##### Overrides
+
+[KaijuTargetMovement.Reset()](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_Reset "KaijuTargetMovement.Reset();")
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Setup_"></a>
+
+<a id="KaijuSolutions_Agents_Movement_KaijuEvadeMovement_Setup"></a>
+
+#### Setup()
+
+Handle any additional setup.
+
+##### Declaration
+
+```csharp
+protected override void Setup()
+```
+
+##### Overrides
+
+[KaijuMovement.Setup()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Setup "KaijuMovement.Setup();")

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Changelog | Kaiju Agents</title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="Changelog | Kaiju Agents ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="../toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
+                <img id="logo" class="svg" src="../logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        <div class="article row grid">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="">
+<h1 id="changelog">Changelog</h1>
+
+<h3 id="200">2.0.0</h3>
+<ul>
+<li>Target Unity 6.7 beta and Unity 7 alpha.</li>
+<li>Use the Universal Render Pipeline for the project and all sample scenes, prefabs, and materials.</li>
+<li>Schedule agent simulation in Entities and integrate steering velocities with Burst.</li>
+<li>Use Unity CLI and Pipeline for scene authoring, navigation and skill installation.</li>
+<li>Ship offline manuals and project-local skills for Codex, Claude, Gemini and Qwen.</li>
+<li>Author state machines, nested state machines, behavior trees, Utility AI, GOAP and HTN in Unity Graph Toolkit. Graphs can call each other, invoke C# and run optional ML-Agents policies.</li>
+<li><strong>Breaking change.</strong> Visual decision graphs replace the legacy Utility brain and Unity Behavior integration.</li>
+<li>Add multi-floor surface routes, opt-in flight, spatial vision, and the Floors and Flight samples.</li>
+<li>Isolate prefab pools by source, index nearby vision candidates, and expose strict route inspection and XYZ placement through Unity Pipeline.</li>
+<li>Preview skill upgrades, validate clean package installations, and benchmark mixed ECS and GameObject populations.</li>
+</ul>
+<h3 id="141">1.4.1</h3>
+<ul>
+<li>Fixed <a href="../api/KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_observables" title="KaijuVisionSensor.observables"><code>KaijuVisionSensor.observables</code></a> being wrongly exposed for serialization.</li>
+</ul>
+<h3 id="140">1.4.0</h3>
+<ul>
+<li>Support for <a href="https://www.coplay.dev" title="Coplay" target="_blank">Coplay</a>&#39;s <a href="https://github.com/CoplayDev/unity-mcp" title="Unity MCP" target="_blank">Unity MCP</a>.</li>
+</ul>
+<h3 id="132">1.3.2</h3>
+<ul>
+<li>Fixed exporting error related to the <code>KaijuUtlityCurveConsideration</code>.</li>
+</ul>
+<h3 id="131">1.3.1</h3>
+<ul>
+<li>Improved clarity on the <a href="../manual/ml-agents.html" title="Unity ML-Agents">Unity ML-Agents integration</a>.</li>
+<li>Fixed documentation generation errors.</li>
+</ul>
+<h3 id="130">1.3.0</h3>
+<ul>
+<li>Added <a href="../manual/ml-agents.html" title="Unity ML-Agents">Integration with Unity ML-Agents</a>.</li>
+</ul>
+<h3 id="121">1.2.1</h3>
+<ul>
+<li>Improved documentation and fixed help links.</li>
+<li>Added additional events to the <a href="../manual/microbes.html" title="Microbes">&quot;Microbes&quot; exercise</a>.</li>
+<li>Added relative steering control to agents.</li>
+</ul>
+<h3 id="120">1.2.0</h3>
+<ul>
+<li>Moved Unity Behavior integration and utility AI extension directly into this package.</li>
+<li>Adjusted package naming from <code>com.kaijusolutions.agents</code> to <code>ca.kaijusolutions.agents</code> in preparation for future releases using <a href="https://assetstore.unity.com/publishing/upm-publishing" title="Unity Package Manager (UPM) Publishing on the Asset Store" target="_blank">Unity Package Manager (UPM) publishing on the Asset Store</a>. Due to this change, you must first remove and then add Kaiju Agents back into your project.</li>
+</ul>
+<h3 id="117">1.1.7</h3>
+<ul>
+<li>Added support for <a href="https://docs.unity3d.com/6000.4/Documentation/Manual/WhatsNewUnity64.html" title="Unity 6.4" target="_blank">Unity 6.4</a>.</li>
+</ul>
+<h3 id="116">1.1.6</h3>
+<ul>
+<li>Added built-in package dependencies.</li>
+</ul>
+<h3 id="115">1.1.5</h3>
+<ul>
+<li>Fixed a bug where <a href="../manual/capture-the-flag.html#flag" title="Flag">flags</a> in the <a href="../manual/capture-the-flag.html" title="Capture the Flag">&quot;Capture the Flag&quot; exercise</a> could change their base position at runtime when a trooper carrying them was eliminated.</li>
+</ul>
+<h3 id="114">1.1.4</h3>
+<ul>
+<li>Ensure <a href="../manual/capture-the-flag.html#flag" title="Flag">flags</a> in the <a href="../manual/capture-the-flag.html" title="Capture the Flag">&quot;Capture the Flag&quot; exercise</a> do not transfer between agents when already being carried.</li>
+</ul>
+<h3 id="113">1.1.3</h3>
+<ul>
+<li>Fixed <a href="../manual/sensors.html" title="Sensors">sensors</a> and <a href="../manual/actuators.html" title="Actuators">actuators</a> not registering properly at startup of <a href="../manual/controllers.html" title="Controllers">controllers</a>.</li>
+<li>Creating a rigidbody <a href="../manual/agents.html" title="Agents">agent</a> with <a href="../api/KaijuSolutions.Agents.KaijuAgents.html#KaijuSolutions_Agents_KaijuAgents_Spawn_KaijuSolutions_Agents_KaijuAgentType_System_Nullable_Vector3__System_Nullable_Quaternion__System_Boolean_KaijuSolutions_Agents_KaijuAgent_System_String_System_Nullable_Color__System_Nullable_Color__System_Collections_Generic_ICollection_System_String__" title="KaijuAgents.Spawn(KaijuAgentType, Nullable&lt;Vector3&gt;, Nullable&lt;Quaternion&gt;, Boolean, KaijuAgent, String, Nullable&lt;Color&gt;, Nullable&lt;Color&gt;, ICollection&lt;String&gt;)"><code>KaijuAgents.Spawn(KaijuAgentType, Nullable&lt;Vector3&gt;, Nullable&lt;Quaternion&gt;, Boolean, KaijuAgent, String, Nullable&lt;Color&gt;, Nullable&lt;Color&gt;, ICollection&lt;String&gt;)</code></a> now matches the capsule collider with their visual shape.</li>
+<li>Extended the <a href="../manual/capture-the-flag.html#trooper" title="Trooper">trooper</a> and <a href="../manual/capture-the-flag.html#flag" title="Flag">flag</a> APIs of the <a href="../manual/capture-the-flag.html" title="Capture the Flag">&quot;Capture the Flag&quot; exercise</a>.</li>
+</ul>
+<h3 id="112">1.1.2</h3>
+<ul>
+<li>Fixed the <a href="../api/KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_lineOfSight" title="KaijuVisionSensor - lineOfSight">line-of-sight option</a> on the <a href="../api/KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html" title="KaijuVisionSensor"><code>KaijuVisionSensor</code></a>.</li>
+</ul>
+<h3 id="111">1.1.1</h3>
+<ul>
+<li>Fixed the <a href="../manual/capture-the-flag.html" title="Capture the Flag">&quot;Capture the Flag&quot; exercise</a>&#39;s <a href="../api/KaijuSolutions.Agents.Exercises.CTF.FlagVisionSensor.html" title="FlagVisionSensor"><code>FlagVisionSensor</code></a> displaying as a <a href="../api/KaijuSolutions.Agents.Exercises.CTF.HealthVisionSensor.html" title="HealthVisionSensor"><code>HealthVisionSensor</code></a> in the inspector.</li>
+</ul>
+<h3 id="110">1.1.0</h3>
+<ul>
+<li>Added extended functionality to the <a href="../manual/sensors.html#vision-sensor" title="KaijuVisionSensor"><code>KaijuVisionSensor</code></a> and <a href="../manual/sensors.html#vision-sensor" title="KaijuCastSensor"><code>KaijuCastSensor</code></a>.</li>
+</ul>
+<h3 id="104">1.0.4</h3>
+<ul>
+<li>Fixed area movements not considering <a href="../api/KaijuSolutions.Agents.Movement.KaijuAreaMovement.html#KaijuSolutions_Agents_Movement_KaijuAreaMovement_Identifiers" title="KaijuAreaMovement - Identifiers">identifiers</a> properly.</li>
+<li>Added <a href="../api/KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.html#KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_Identifiers" title="KaijuMovementConfiguration - Identifiers">identifiers to movement configurations</a>.</li>
+</ul>
+<h3 id="103">1.0.3</h3>
+<ul>
+<li>Ensured always playing when out of focus to allow for testing agents in the background.</li>
+</ul>
+<h3 id="102">1.0.2</h3>
+<ul>
+<li>Fixed potential infinite loop when listening for a movement to stop, and then starting a new movement during said listening callback.</li>
+</ul>
+<h3 id="101">1.0.1</h3>
+<ul>
+<li>Fixed errors with exporting builds.</li>
+<li>Fixed scene reloading errors for the <a href="../manual/microbes.html" title="Microbes">&quot;Microbes&quot; exercise</a>.</li>
+</ul>
+<h3 id="100">1.0.0</h3>
+<ul>
+<li>Initial release.</li>
+</ul>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <input type="text" class="form-control" id="affix-filter" placeholder="Filter..." style="margin-bottom: 10px;" onkeyup="filterAffix()">
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top" title="Back to top">Back to top</a>
+            </span>
+            <a href="../license/index.html" title="License">MIT License © 2026</a> <a href="https://kaijusolutions.ca" title="Kaiju Solutions Inc." target="_blank">Kaiju Solutions Inc.</a>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript">if (window.location.protocol === 'file:') { document.write('<script type="text/javascript" src="../styles/lunr.min.js"><\/script><script type="text/javascript" src="../styles/offline.js"><\/script>'); }</script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

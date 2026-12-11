@@ -1,15 +1,47 @@
-# GraphTraceCommand
+<a id="KaijuSolutions_Agents_Editor_Graphs_GraphTraceCommand"></a>
 
-~~~csharp
+# Class GraphTraceCommand
+
+##### Inheritance
+
+System.Object
+
+GraphTraceCommand
+
+###### **Namespace**: [KaijuSolutions.Agents.Editor.Graphs](KaijuSolutions.Agents.Editor.Graphs.md "KaijuSolutions.Agents.Editor.Graphs")
+
+<a id="KaijuSolutions_Agents_Editor_Graphs_GraphTraceCommand_syntax"></a>
+
+##### Syntax
+
+```csharp
 public static class GraphTraceCommand
-~~~
+```
 
-[Package source](../../Editor/Graphs/GraphTraceCommand.cs)
+<a id="methods"></a>
 
-<a id="KaijuSolutions_Agents_Editor_Graphs_GraphTraceCommand_Trace"></a>
+### Methods
 
-### Trace
+<a id="KaijuSolutions_Agents_Editor_Graphs_GraphTraceCommand_Trace_"></a>
 
-~~~csharp
-public static object Trace ([CliArg("options", "JSON with operation=start/read/stop, scene hierarchy path and optional ticks.")] string options)
-~~~
+<a id="KaijuSolutions_Agents_Editor_Graphs_GraphTraceCommand_Trace_System_String_"></a>
+
+#### Trace(String)
+
+##### Declaration
+
+```csharp
+public static object Trace(string options)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.String | options |  |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Object |  |

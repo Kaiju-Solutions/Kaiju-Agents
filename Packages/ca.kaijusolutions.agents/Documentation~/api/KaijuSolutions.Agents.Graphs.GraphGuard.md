@@ -1,66 +1,136 @@
-# GraphGuard
+<a id="KaijuSolutions_Agents_Graphs_GraphGuard"></a>
 
-~~~csharp
+# Class GraphGuard
+
+##### Inheritance
+
+System.Object
+
+GraphGuard
+
+###### **Namespace**: [KaijuSolutions.Agents.Graphs](KaijuSolutions.Agents.Graphs.md "KaijuSolutions.Agents.Graphs")
+
+<a id="KaijuSolutions_Agents_Graphs_GraphGuard_syntax"></a>
+
+##### Syntax
+
+```csharp
+[Serializable]
 public class GraphGuard
-~~~
+```
 
-[Package source](../../Runtime/Graphs/KaijuGraph.cs)
+<a id="fields"></a>
 
-<a id="KaijuSolutions_Agents_Graphs_GraphGuard_Kind"></a>
-
-### Kind
-
-~~~csharp
-public Test Kind
-~~~
-
-<a id="KaijuSolutions_Agents_Graphs_GraphGuard_Key"></a>
-
-### Key
-
-~~~csharp
-public string Key
-~~~
-
-<a id="KaijuSolutions_Agents_Graphs_GraphGuard_Expected"></a>
-
-### Expected
-
-~~~csharp
-public bool Expected
-~~~
+### Fields
 
 <a id="KaijuSolutions_Agents_Graphs_GraphGuard_Comparison"></a>
 
-### Comparison
+#### Comparison
 
-~~~csharp
-public Relation Comparison
-~~~
+##### Declaration
+
+```csharp
+public GraphGuard.Relation Comparison
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| [GraphGuard.Relation](KaijuSolutions.Agents.Graphs.GraphGuard.Relation.md "GraphGuard.Relation") |  |
+
+<a id="KaijuSolutions_Agents_Graphs_GraphGuard_Expected"></a>
+
+#### Expected
+
+##### Declaration
+
+```csharp
+public bool Expected
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| System.Boolean |  |
+
+<a id="KaijuSolutions_Agents_Graphs_GraphGuard_Key"></a>
+
+#### Key
+
+##### Declaration
+
+```csharp
+public string Key
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| System.String |  |
+
+<a id="KaijuSolutions_Agents_Graphs_GraphGuard_Kind"></a>
+
+#### Kind
+
+##### Declaration
+
+```csharp
+public GraphGuard.Test Kind
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| [GraphGuard.Test](KaijuSolutions.Agents.Graphs.GraphGuard.Test.md "GraphGuard.Test") |  |
 
 <a id="KaijuSolutions_Agents_Graphs_GraphGuard_Operand"></a>
 
-### Operand
+#### Operand
 
-~~~csharp
+##### Declaration
+
+```csharp
 public GraphValue Operand
-~~~
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| [GraphValue](KaijuSolutions.Agents.Graphs.GraphValue.md "GraphValue") |  |
 
 <a id="KaijuSolutions_Agents_Graphs_GraphGuard_Result"></a>
 
-### Result
+#### Result
 
-~~~csharp
+##### Declaration
+
+```csharp
 public GraphResult Result
-~~~
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| [GraphResult](KaijuSolutions.Agents.Graphs.GraphResult.md "GraphResult") |  |
 
 <a id="KaijuSolutions_Agents_Graphs_GraphGuard_Terms"></a>
 
-### Terms
+#### Terms
 
-~~~csharp
+##### Declaration
+
+```csharp
 public GraphGuard[] Terms
-~~~
+```
 
-- [Relation](KaijuSolutions.Agents.Graphs.GraphGuard.Relation.md)
-- [Test](KaijuSolutions.Agents.Graphs.GraphGuard.Test.md)
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| [GraphGuard](KaijuSolutions.Agents.Graphs.GraphGuard.md "GraphGuard")[] |  |

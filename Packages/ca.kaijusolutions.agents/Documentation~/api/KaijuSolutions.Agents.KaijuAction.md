@@ -1,9 +1,15 @@
-# KaijuAction
+<a id="KaijuSolutions_Agents_KaijuAction"></a>
+
+# Delegate KaijuAction
 
 An empty action.
 
-~~~csharp
-public delegate void KaijuAction ()
-~~~
+###### **Namespace**: [KaijuSolutions.Agents](KaijuSolutions.Agents.md "KaijuSolutions.Agents")
 
-[Package source](../../Runtime/KaijuAgentActions.cs)
+<a id="KaijuSolutions_Agents_KaijuAction_syntax"></a>
+
+##### Syntax
+
+```csharp
+public delegate void KaijuAction();
+```

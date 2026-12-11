@@ -1,274 +1,931 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>KaijuMovementConfiguration | Kaiju Agents</title>
-  <link rel="icon" href="../favicon.ico">
-  <link rel="stylesheet" href="../styles/docfx.vendor.css">
-  <link rel="stylesheet" href="../styles/docfx.css">
-  <link rel="stylesheet" href="../styles/main.css">
-  <link rel="stylesheet" href="../styles/offline.css">
-  <script defer src="../styles/offline.js"></script>
-</head>
-<body id="top">
-  <div id="wrapper">
-    <header>
-      <nav class="navbar navbar-inverse" aria-label="Documentation">
-        <div class="container offline-navbar">
-          <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
-            <img id="logo" src="../logo.svg" alt="Kaiju Agents">
-          </a>
-          <ul class="nav navbar-nav"><li><a href="../index.html">Manual</a></li>
-<li class="active"><a href="../api/index.html" aria-current="page">Scripting API</a></li></ul>
-          <button type="button" id="theme-toggle" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode">
-            <span class="glyphicon glyphicon-adjust" aria-hidden="true"></span>
-          </button>
-        </div>
-      </nav>
-      <div class="subnav navbar navbar-default">
-        <div class="container">
-          <ol class="breadcrumb"><li>Kaiju Agents</li><li>Scripting API</li></ol>
-        </div>
-      </div>
-    </header>
-    <main class="container body-content">
-      <details class="offline-contents" open>
-        <summary>Scripting API contents</summary>
-        <nav class="sidenav" aria-label="Scripting API contents">
-          <div class="sidetoc">
-            <div class="toc"><ul class="nav level1"><li><a href="index.html">Scripting reference</a></li>
-<li><a href="KaijuSolutions.Agents.html">KaijuSolutions.Agents</a></li>
-<li><a href="KaijuSolutions.Agents.Actuators.html">KaijuSolutions.Agents.Actuators</a></li>
-<li><a href="KaijuSolutions.Agents.Editor.Graphs.html">KaijuSolutions.Agents.Editor.Graphs</a></li>
-<li><a href="KaijuSolutions.Agents.Exercises.CTF.html">KaijuSolutions.Agents.Exercises.CTF</a></li>
-<li><a href="KaijuSolutions.Agents.Exercises.Cleaner.html">KaijuSolutions.Agents.Exercises.Cleaner</a></li>
-<li><a href="KaijuSolutions.Agents.Exercises.Microbes.html">KaijuSolutions.Agents.Exercises.Microbes</a></li>
-<li><a href="KaijuSolutions.Agents.Extensions.html">KaijuSolutions.Agents.Extensions</a></li>
-<li><a href="KaijuSolutions.Agents.Graphs.html">KaijuSolutions.Agents.Graphs</a></li>
-<li><a href="KaijuSolutions.Agents.Graphs.GraphGuard.html">KaijuSolutions.Agents.Graphs.GraphGuard</a></li>
-<li><a href="KaijuSolutions.Agents.KaijuAgentsMatcher.html">KaijuSolutions.Agents.KaijuAgentsMatcher</a></li>
-<li><a href="KaijuSolutions.Agents.Learning.html">KaijuSolutions.Agents.Learning</a></li>
-<li><a href="KaijuSolutions.Agents.Movement.html">KaijuSolutions.Agents.Movement</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.html">KaijuSolutions.Agents.Pipeline.Editor</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.html">KaijuSolutions.Agents.Samples</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.BoxDestroyer.html">KaijuSolutions.Agents.Samples.BoxDestroyer</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.Keyboard.html">KaijuSolutions.Agents.Samples.Keyboard</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.Movement.html">KaijuSolutions.Agents.Samples.Movement</a></li>
-<li><a href="KaijuSolutions.Agents.Sensors.html">KaijuSolutions.Agents.Sensors</a></li></ul></div>
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Class KaijuMovementConfiguration | Kaiju Agents</title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="Class KaijuMovementConfiguration | Kaiju Agents ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
+                <img id="logo" class="svg" src="../logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
           </div>
         </nav>
-      </details>
-      <div class="article row grid-right">
-        <div class="col-md-10">
-          <article class="content wrap" id="_content"><h1 id="kaijumovementconfiguration">KaijuMovementConfiguration</h1>
-<p>Allow for defining KaijuSolutions.Agents.Movement.KaijuMovement settings for KaijuSolutions.Agents.KaijuAgents to use as default values.</p>
-<pre><code class="language-csharp">public class KaijuMovementConfiguration : ScriptableObject
-</code></pre>
-<p><a href="../../Runtime/Movement/KaijuMovementConfiguration.cs">Package source</a></p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_DefaultMask"></a></p>
-<h3 id="defaultmask">DefaultMask</h3>
-<pre><code class="language-csharp">public const int DefaultMask
-</code></pre>
-<p>The default collision layer mask.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_Weight"></a></p>
-<h3 id="weight">Weight</h3>
-<pre><code class="language-csharp">public float Weight { get; set; }
-</code></pre>
-<p>The default weight of all KaijuSolutions.Agents.Movement.KaijuMovements.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_clear"></a></p>
-<h3 id="clear">clear</h3>
-<pre><code class="language-csharp">public bool clear
-</code></pre>
-<p>The default behaviour for if new KaijuSolutions.Agents.Movement.KaijuMovements should clear all other current KaijuSolutions.Agents.Movement.KaijuMovements and become the only one the KaijuSolutions.Agents.KaijuAgent is performing.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_ApproachingDistance"></a></p>
-<h3 id="approachingdistance">ApproachingDistance</h3>
-<pre><code class="language-csharp">public float ApproachingDistance { get; set; }
-</code></pre>
-<p>The default distance at which we can consider KaijuSolutions.Agents.Movement.KaijuSeekMovement, KaijuSolutions.Agents.Movement.KaijuPursueMovement, and KaijuSolutions.Agents.Movement.KaijuPathFollowMovement behaviours done.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_LeavingDistance"></a></p>
-<h3 id="leavingdistance">LeavingDistance</h3>
-<pre><code class="language-csharp">public float LeavingDistance { get; set; }
-</code></pre>
-<p>The default distance at which we can consider KaijuSolutions.Agents.Movement.KaijuFleeMovement and KaijuSolutions.Agents.Movement.KaijuEvadeMovement behaviours done.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_WanderDistance"></a></p>
-<h3 id="wanderdistance">WanderDistance</h3>
-<pre><code class="language-csharp">public float WanderDistance { get; set; }
-</code></pre>
-<p>How far out to generate the KaijuSolutions.Agents.Movement.KaijuWanderMovement circles by default.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_WanderRadius"></a></p>
-<h3 id="wanderradius">WanderRadius</h3>
-<pre><code class="language-csharp">public float WanderRadius { get; set; }
-</code></pre>
-<p>The radius of the KaijuSolutions.Agents.Movement.KaijuWanderMovement circles by default.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_SeparationDistance"></a></p>
-<h3 id="separationdistance">SeparationDistance</h3>
-<pre><code class="language-csharp">public float SeparationDistance { get; set; }
-</code></pre>
-<p>The default distance to interact with other KaijuSolutions.Agents.KaijuAgents from.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_SeparationCoefficient"></a></p>
-<h3 id="separationcoefficient">SeparationCoefficient</h3>
-<pre><code class="language-csharp">public float SeparationCoefficient { get; set; }
-</code></pre>
-<p>The default distance to interact with other KaijuSolutions.Agents.KaijuAgents from.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_Identifiers"></a></p>
-<h3 id="identifiers">Identifiers</h3>
-<pre><code class="language-csharp">public IReadOnlyList&lt;uint&gt; Identifiers { get; }
-</code></pre>
-<p>Identifiers for KaijuSolutions.Agents.KaijuAgents when separating.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_ClearIdentifiers"></a></p>
-<h3 id="clearidentifiers">ClearIdentifiers</h3>
-<pre><code class="language-csharp">public void ClearIdentifiers ()
-</code></pre>
-<p>Clear all identifiers.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_HasIdentifier"></a></p>
-<h3 id="hasidentifier">HasIdentifier</h3>
-<pre><code class="language-csharp">public bool HasIdentifier (uint identifier)
-</code></pre>
-<p>If this agent has an identifier.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_HasAnyIdentifier"></a></p>
-<h3 id="hasanyidentifier">HasAnyIdentifier</h3>
-<pre><code class="language-csharp">public bool HasAnyIdentifier (IEnumerable&lt;uint&gt; collection)
-</code></pre>
-<p>If this agent has any one of a set of identifiers.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_AddIdentifier"></a></p>
-<h3 id="addidentifier">AddIdentifier</h3>
-<pre><code class="language-csharp">public bool AddIdentifier (uint identifier)
-</code></pre>
-<p>Add an identifier to this agent.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_AddIdentifiers"></a></p>
-<h3 id="addidentifiers">AddIdentifiers</h3>
-<pre><code class="language-csharp">public bool AddIdentifiers (IEnumerable&lt;uint&gt; collection)
-</code></pre>
-<p>Add identifiers to this agent.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_RemoveIdentifier"></a></p>
-<h3 id="removeidentifier">RemoveIdentifier</h3>
-<pre><code class="language-csharp">public bool RemoveIdentifier (uint identifier)
-</code></pre>
-<p>Remove an identifier from this agent.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_RemoveIdentifiers"></a></p>
-<h3 id="removeidentifiers">RemoveIdentifiers</h3>
-<pre><code class="language-csharp">public bool RemoveIdentifiers (IEnumerable&lt;uint&gt; collection)
-</code></pre>
-<p>Remove identifiers from this agent.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_SetIdentifier"></a></p>
-<h3 id="setidentifier">SetIdentifier</h3>
-<pre><code class="language-csharp">public void SetIdentifier (uint identifier)
-</code></pre>
-<p>Set an identifier to this agent.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_SetIdentifiers"></a></p>
-<h3 id="setidentifiers">SetIdentifiers</h3>
-<pre><code class="language-csharp">public void SetIdentifiers (IEnumerable&lt;uint&gt; collection)
-</code></pre>
-<p>If this agent has any one of a set of identifiers.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_Avoidance"></a></p>
-<h3 id="avoidance">Avoidance</h3>
-<pre><code class="language-csharp">public float Avoidance { get; set; }
-</code></pre>
-<p>The default distance from a wall the KaijuSolutions.Agents.KaijuAgent should maintain.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_AvoidanceDistance"></a></p>
-<h3 id="avoidancedistance">AvoidanceDistance</h3>
-<pre><code class="language-csharp">public float AvoidanceDistance { get; set; }
-</code></pre>
-<p>The default distance for rays.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_AvoidanceSideDistance"></a></p>
-<h3 id="avoidancesidedistance">AvoidanceSideDistance</h3>
-<pre><code class="language-csharp">public float AvoidanceSideDistance { get; set; }
-</code></pre>
-<p>The default distance of the side rays. Zero or less will use the AvoidanceDistance.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_avoidanceAngle"></a></p>
-<h3 id="avoidanceangle">avoidanceAngle</h3>
-<pre><code class="language-csharp">public float avoidanceAngle
-</code></pre>
-<p>The default angle for rays.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_avoidanceHeight"></a></p>
-<h3 id="avoidanceheight">avoidanceHeight</h3>
-<pre><code class="language-csharp">public float avoidanceHeight
-</code></pre>
-<p>The default height offset for the rays.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_avoidanceHorizontal"></a></p>
-<h3 id="avoidancehorizontal">avoidanceHorizontal</h3>
-<pre><code class="language-csharp">public float avoidanceHorizontal
-</code></pre>
-<p>The default horizontal shift for the side rays.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_areaMask"></a></p>
-<h3 id="areamask">areaMask</h3>
-<pre><code class="language-csharp">public int areaMask
-</code></pre>
-<p>The default bitfield mask specifying which navigation mesh areas can be used for the path.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_collisionMask"></a></p>
-<h3 id="collisionmask">collisionMask</h3>
-<pre><code class="language-csharp">public LayerMask collisionMask
-</code></pre>
-<p>The default layers to use for KaijuSolutions.Agents.Movement.KaijuPathFollowMovement string-pulling and KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_collisionTriggers"></a></p>
-<h3 id="collisiontriggers">collisionTriggers</h3>
-<pre><code class="language-csharp">public QueryTriggerInteraction collisionTriggers
-</code></pre>
-<p>How string-pulling should consider triggers by default.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_PathAutoCalculateDistance"></a></p>
-<h3 id="pathautocalculatedistance">PathAutoCalculateDistance</h3>
-<pre><code class="language-csharp">public float PathAutoCalculateDistance { get; set; }
-</code></pre>
-<p>The default distance to automatically recalculate the path from.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_ToString"></a></p>
-<h3 id="tostring">ToString</h3>
-<pre><code class="language-csharp">public override string ToString ()
-</code></pre>
-<p>Get a description of the object.</p></article>
-        </div>
-        <aside class="hidden-xs hidden-sm col-md-2">
-          <div class="sideaffix">
-            <nav class="bs-docs-sidebar affix" id="affix" aria-label="In this article">
-              <h5>In This Article</h5>
-              <input class="form-control" id="affix-filter" type="search" placeholder="Filter…" aria-label="Filter headings">
-              <ul class="nav"><li><a href="#defaultmask">DefaultMask</a></li>
-<li><a href="#weight">Weight</a></li>
-<li><a href="#clear">clear</a></li>
-<li><a href="#approachingdistance">ApproachingDistance</a></li>
-<li><a href="#leavingdistance">LeavingDistance</a></li>
-<li><a href="#wanderdistance">WanderDistance</a></li>
-<li><a href="#wanderradius">WanderRadius</a></li>
-<li><a href="#separationdistance">SeparationDistance</a></li>
-<li><a href="#separationcoefficient">SeparationCoefficient</a></li>
-<li><a href="#identifiers">Identifiers</a></li>
-<li><a href="#clearidentifiers">ClearIdentifiers</a></li>
-<li><a href="#hasidentifier">HasIdentifier</a></li>
-<li><a href="#hasanyidentifier">HasAnyIdentifier</a></li>
-<li><a href="#addidentifier">AddIdentifier</a></li>
-<li><a href="#addidentifiers">AddIdentifiers</a></li>
-<li><a href="#removeidentifier">RemoveIdentifier</a></li>
-<li><a href="#removeidentifiers">RemoveIdentifiers</a></li>
-<li><a href="#setidentifier">SetIdentifier</a></li>
-<li><a href="#setidentifiers">SetIdentifiers</a></li>
-<li><a href="#avoidance">Avoidance</a></li>
-<li><a href="#avoidancedistance">AvoidanceDistance</a></li>
-<li><a href="#avoidancesidedistance">AvoidanceSideDistance</a></li>
-<li><a href="#avoidanceangle">avoidanceAngle</a></li>
-<li><a href="#avoidanceheight">avoidanceHeight</a></li>
-<li><a href="#avoidancehorizontal">avoidanceHorizontal</a></li>
-<li><a href="#areamask">areaMask</a></li>
-<li><a href="#collisionmask">collisionMask</a></li>
-<li><a href="#collisiontriggers">collisionTriggers</a></li>
-<li><a href="#pathautocalculatedistance">PathAutoCalculateDistance</a></li>
-<li><a href="#tostring">ToString</a></li></ul>
-            </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
           </div>
-        </aside>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
       </div>
-    </main>
-    <footer>
-      <div class="grad-bottom"></div>
-      <div class="footer"><div class="container">
-        <a href="https://kaijusolutions.ca">Kaiju Solutions Inc.</a>
-        <a href="#top" class="pull-right">Back to top</a>
-      </div></div>
-    </footer>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle" title="Show / Hide Table of Contents">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration">
+  
+  
+  <h1 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration" class="text-break">Class KaijuMovementConfiguration
+  </h1>
+  <div class="markdown level0 summary"><p>Allow for defining <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a> settings for <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>s to use as default values.</p>
+</div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="inheritance">
+    <h5>Inheritance</h5>
+    <div class="level0"><span class="xref">System.Object</span></div>
+    <div class="level1"><span class="xref">KaijuMovementConfiguration</span></div>
   </div>
-</body>
+  <h6><strong>Namespace</strong>: <a class="xref" href="KaijuSolutions.Agents.Movement.html" title="KaijuSolutions.Agents.Movement">KaijuSolutions.Agents.Movement</a></h6>
+  
+  <h5 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_syntax">Syntax</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class KaijuMovementConfiguration : ScriptableObject</code></pre>
+  </div>
+  <h3 id="fields">Fields
+  </h3>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_areaMask" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.areaMask">areaMask</h4>
+  <div class="markdown level1 summary"><p>The default bitfield mask specifying which navigation mesh areas can be used for the path.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int areaMask</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Int32</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_avoidanceAngle" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.avoidanceAngle">avoidanceAngle</h4>
+  <div class="markdown level1 summary"><p>The default angle for rays.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float avoidanceAngle</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_avoidanceHeight" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.avoidanceHeight">avoidanceHeight</h4>
+  <div class="markdown level1 summary"><p>The default height offset for the rays.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float avoidanceHeight</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_avoidanceHorizontal" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.avoidanceHorizontal">avoidanceHorizontal</h4>
+  <div class="markdown level1 summary"><p>The default horizontal shift for the side rays.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float avoidanceHorizontal</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_clear" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.clear">clear</h4>
+  <div class="markdown level1 summary"><p>The default behaviour for if new <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>s should clear all other current <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>s and become the only one the <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> is performing.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool clear</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_collisionMask" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.collisionMask">collisionMask</h4>
+  <div class="markdown level1 summary"><p>The default layers to use for <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuPathFollowMovement.html" title="KaijuPathFollowMovement">KaijuPathFollowMovement</a> string-pulling and <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuObstacleAvoidanceMovement.html" title="KaijuObstacleAvoidanceMovement">KaijuObstacleAvoidanceMovement</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public LayerMask collisionMask</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">LayerMask</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_collisionTriggers" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.collisionTriggers">collisionTriggers</h4>
+  <div class="markdown level1 summary"><p>How string-pulling should consider triggers by default.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public QueryTriggerInteraction collisionTriggers</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">QueryTriggerInteraction</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_DefaultMask" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.DefaultMask">DefaultMask</h4>
+  <div class="markdown level1 summary"><p>The default collision layer mask.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const int DefaultMask = -5</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Int32</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="properties">Properties
+  </h3>
+  <a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_ApproachingDistance_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.ApproachingDistance*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_ApproachingDistance" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.ApproachingDistance">ApproachingDistance</h4>
+  <div class="markdown level1 summary"><p>The default distance at which we can consider <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuSeekMovement.html" title="KaijuSeekMovement">KaijuSeekMovement</a>, <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuPursueMovement.html" title="KaijuPursueMovement">KaijuPursueMovement</a>, and <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuPathFollowMovement.html" title="KaijuPathFollowMovement">KaijuPathFollowMovement</a> behaviours done.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float ApproachingDistance { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_Avoidance_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.Avoidance*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_Avoidance" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.Avoidance">Avoidance</h4>
+  <div class="markdown level1 summary"><p>The default distance from a wall the <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> should maintain.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Avoidance { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_AvoidanceDistance_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.AvoidanceDistance*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_AvoidanceDistance" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.AvoidanceDistance">AvoidanceDistance</h4>
+  <div class="markdown level1 summary"><p>The default distance for rays.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float AvoidanceDistance { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_AvoidanceSideDistance_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.AvoidanceSideDistance*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_AvoidanceSideDistance" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.AvoidanceSideDistance">AvoidanceSideDistance</h4>
+  <div class="markdown level1 summary"><p>The default distance of the side rays. Zero or less will use the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.html#KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_AvoidanceDistance" title="KaijuMovementConfiguration.AvoidanceDistance">AvoidanceDistance</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float AvoidanceSideDistance { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_Identifiers_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.Identifiers*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_Identifiers" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.Identifiers">Identifiers</h4>
+  <div class="markdown level1 summary"><p>Identifiers for <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>s when separating.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IReadOnlyList&lt;uint&gt; Identifiers { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Collections.Generic.IReadOnlyList</span>&lt;<span class="xref">System.UInt32</span>&gt;</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_LeavingDistance_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.LeavingDistance*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_LeavingDistance" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.LeavingDistance">LeavingDistance</h4>
+  <div class="markdown level1 summary"><p>The default distance at which we can consider <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuFleeMovement.html" title="KaijuFleeMovement">KaijuFleeMovement</a> and <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuEvadeMovement.html" title="KaijuEvadeMovement">KaijuEvadeMovement</a> behaviours done.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float LeavingDistance { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_PathAutoCalculateDistance_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.PathAutoCalculateDistance*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_PathAutoCalculateDistance" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.PathAutoCalculateDistance">PathAutoCalculateDistance</h4>
+  <div class="markdown level1 summary"><p>The default distance to automatically recalculate the path from.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float PathAutoCalculateDistance { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_SeparationCoefficient_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.SeparationCoefficient*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_SeparationCoefficient" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.SeparationCoefficient">SeparationCoefficient</h4>
+  <div class="markdown level1 summary"><p>The default distance to interact with other <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>s from.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float SeparationCoefficient { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_SeparationDistance_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.SeparationDistance*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_SeparationDistance" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.SeparationDistance">SeparationDistance</h4>
+  <div class="markdown level1 summary"><p>The default distance to interact with other <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>s from.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float SeparationDistance { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_WanderDistance_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.WanderDistance*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_WanderDistance" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.WanderDistance">WanderDistance</h4>
+  <div class="markdown level1 summary"><p>How far out to generate the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuWanderMovement.html" title="KaijuWanderMovement">KaijuWanderMovement</a> circles by default.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float WanderDistance { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_WanderRadius_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.WanderRadius*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_WanderRadius" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.WanderRadius">WanderRadius</h4>
+  <div class="markdown level1 summary"><p>The radius of the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuWanderMovement.html" title="KaijuWanderMovement">KaijuWanderMovement</a> circles by default.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float WanderRadius { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_Weight_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.Weight*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_Weight" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.Weight">Weight</h4>
+  <div class="markdown level1 summary"><p>The default weight of all <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>s.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Weight { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="methods">Methods
+  </h3>
+  <a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_AddIdentifier_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.AddIdentifier*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_AddIdentifier_System_UInt32_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.AddIdentifier(System.UInt32)">AddIdentifier(UInt32)</h4>
+  <div class="markdown level1 summary"><p>Add an identifier to this agent.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool AddIdentifier(uint identifier)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.UInt32</span></td>
+        <td><span class="parametername">identifier</span></td>
+        <td><p>The identifier to set.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td><p>If the identifier was added.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_AddIdentifiers_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.AddIdentifiers*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_AddIdentifiers_System_Collections_Generic_IEnumerable_System_UInt32__" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.AddIdentifiers(System.Collections.Generic.IEnumerable{System.UInt32})">AddIdentifiers(IEnumerable&lt;UInt32&gt;)</h4>
+  <div class="markdown level1 summary"><p>Add identifiers to this agent.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool AddIdentifiers(IEnumerable&lt;uint&gt; collection)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Collections.Generic.IEnumerable</span>&lt;<span class="xref">System.UInt32</span>&gt;</td>
+        <td><span class="parametername">collection</span></td>
+        <td><p>The identifiers to add.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td><p>If any of the identifiers were added.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_ClearIdentifiers_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.ClearIdentifiers*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_ClearIdentifiers" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.ClearIdentifiers">ClearIdentifiers()</h4>
+  <div class="markdown level1 summary"><p>Clear all identifiers.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void ClearIdentifiers()</code></pre>
+  </div>
+  <a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_HasAnyIdentifier_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.HasAnyIdentifier*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_HasAnyIdentifier_System_Collections_Generic_IEnumerable_System_UInt32__" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.HasAnyIdentifier(System.Collections.Generic.IEnumerable{System.UInt32})">HasAnyIdentifier(IEnumerable&lt;UInt32&gt;)</h4>
+  <div class="markdown level1 summary"><p>If this agent has any one of a set of identifiers.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool HasAnyIdentifier(IEnumerable&lt;uint&gt; collection)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Collections.Generic.IEnumerable</span>&lt;<span class="xref">System.UInt32</span>&gt;</td>
+        <td><span class="parametername">collection</span></td>
+        <td><p>The identifiers to check.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td><p>If this agent has any one of a set of identifiers.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_HasIdentifier_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.HasIdentifier*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_HasIdentifier_System_UInt32_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.HasIdentifier(System.UInt32)">HasIdentifier(UInt32)</h4>
+  <div class="markdown level1 summary"><p>If this agent has an identifier.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool HasIdentifier(uint identifier)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.UInt32</span></td>
+        <td><span class="parametername">identifier</span></td>
+        <td><p>The identifier to check.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td><p>If this agent has the identifier.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_RemoveIdentifier_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.RemoveIdentifier*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_RemoveIdentifier_System_UInt32_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.RemoveIdentifier(System.UInt32)">RemoveIdentifier(UInt32)</h4>
+  <div class="markdown level1 summary"><p>Remove an identifier from this agent.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool RemoveIdentifier(uint identifier)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.UInt32</span></td>
+        <td><span class="parametername">identifier</span></td>
+        <td><p>The identifier to remove.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td><p>If the identifier was removed.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_RemoveIdentifiers_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.RemoveIdentifiers*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_RemoveIdentifiers_System_Collections_Generic_IEnumerable_System_UInt32__" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.RemoveIdentifiers(System.Collections.Generic.IEnumerable{System.UInt32})">RemoveIdentifiers(IEnumerable&lt;UInt32&gt;)</h4>
+  <div class="markdown level1 summary"><p>Remove identifiers from this agent.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool RemoveIdentifiers(IEnumerable&lt;uint&gt; collection)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Collections.Generic.IEnumerable</span>&lt;<span class="xref">System.UInt32</span>&gt;</td>
+        <td><span class="parametername">collection</span></td>
+        <td><p>The identifiers to remove.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td><p>If any of the identifiers were removed.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_SetIdentifier_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.SetIdentifier*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_SetIdentifier_System_UInt32_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.SetIdentifier(System.UInt32)">SetIdentifier(UInt32)</h4>
+  <div class="markdown level1 summary"><p>Set an identifier to this agent.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetIdentifier(uint identifier)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.UInt32</span></td>
+        <td><span class="parametername">identifier</span></td>
+        <td><p>The identifier to set.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_SetIdentifiers_" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.SetIdentifiers*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuMovementConfiguration_SetIdentifiers_System_Collections_Generic_IEnumerable_System_UInt32__" data-uid="KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.SetIdentifiers(System.Collections.Generic.IEnumerable{System.UInt32})">SetIdentifiers(IEnumerable&lt;UInt32&gt;)</h4>
+  <div class="markdown level1 summary"><p>If this agent has any one of a set of identifiers.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void SetIdentifiers(IEnumerable&lt;uint&gt; collection)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Collections.Generic.IEnumerable</span>&lt;<span class="xref">System.UInt32</span>&gt;</td>
+        <td><span class="parametername">collection</span></td>
+        <td><p>The identifiers to check.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <input type="text" class="form-control" id="affix-filter" placeholder="Filter..." style="margin-bottom: 10px;" onkeyup="filterAffix()">
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top" title="Back to top">Back to top</a>
+            </span>
+            <a href="../license/index.html" title="License">MIT License © 2026</a> <a href="https://kaijusolutions.ca" title="Kaiju Solutions Inc." target="_blank">Kaiju Solutions Inc.</a>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript">if (window.location.protocol === 'file:') { document.write('<script type="text/javascript" src="../styles/lunr.min.js"><\/script><script type="text/javascript" src="../styles/offline.js"><\/script>'); }</script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
 </html>

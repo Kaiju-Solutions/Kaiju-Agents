@@ -1,23 +1,47 @@
-# KaijuFrameSimulationSystem
+<a id="KaijuSolutions_Agents_KaijuFrameSimulationSystem"></a>
 
-~~~csharp
-public partial class KaijuFrameSimulationSystem : SystemBase
-~~~
+# Class KaijuFrameSimulationSystem
 
-[Package source](../../Runtime/KaijuSimulation.cs)
+##### Inheritance
+
+System.Object
+
+KaijuFrameSimulationSystem
+
+###### **Namespace**: [KaijuSolutions.Agents](KaijuSolutions.Agents.md "KaijuSolutions.Agents")
+
+<a id="KaijuSolutions_Agents_KaijuFrameSimulationSystem_syntax"></a>
+
+##### Syntax
+
+```csharp
+public class KaijuFrameSimulationSystem : SystemBase
+```
+
+<a id="methods"></a>
+
+### Methods
+
+<a id="KaijuSolutions_Agents_KaijuFrameSimulationSystem_OnCreate_"></a>
 
 <a id="KaijuSolutions_Agents_KaijuFrameSimulationSystem_OnCreate"></a>
 
-### OnCreate
+#### OnCreate()
 
-~~~csharp
-protected override void OnCreate ()
-~~~
+##### Declaration
+
+```csharp
+protected override void OnCreate()
+```
+
+<a id="KaijuSolutions_Agents_KaijuFrameSimulationSystem_OnUpdate_"></a>
 
 <a id="KaijuSolutions_Agents_KaijuFrameSimulationSystem_OnUpdate"></a>
 
-### OnUpdate
+#### OnUpdate()
 
-~~~csharp
-protected override void OnUpdate ()
-~~~
+##### Declaration
+
+```csharp
+protected override void OnUpdate()
+```

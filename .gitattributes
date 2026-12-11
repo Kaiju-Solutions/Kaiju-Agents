@@ -3,3 +3,5 @@
 *.py text eol=lf
 *.md text eol=lf
 *.html text eol=lf
+# Preserve DocFX's generated HTML formatting.
+Packages/ca.kaijusolutions.agents/Documentation~/**/*.html whitespace=-blank-at-eol

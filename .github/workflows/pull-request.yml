@@ -10,7 +10,6 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.13'
-      - run: python -m pip install -r Tools/requirements.txt
       - run: python Tools/csharp_style.py
       - run: python Tools/prepare.py --check
       - run: python -m unittest discover -s Tools -p "test_*.py"

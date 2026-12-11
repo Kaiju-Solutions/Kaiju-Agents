@@ -1,79 +1,116 @@
-# BlasterActuator
+<a id="KaijuSolutions_Agents_Exercises_CTF_BlasterActuator"></a>
 
-The blaster for use by Troopers.
+# Class BlasterActuator
 
-~~~csharp
+The blaster for use by [Trooper](KaijuSolutions.Agents.Exercises.CTF.Trooper.md "Trooper")s.
+
+##### Inheritance
+
+System.Object
+
+BlasterActuator
+
+###### **Namespace**: [KaijuSolutions.Agents.Exercises.CTF](KaijuSolutions.Agents.Exercises.CTF.md "KaijuSolutions.Agents.Exercises.CTF")
+
+<a id="KaijuSolutions_Agents_Exercises_CTF_BlasterActuator_syntax"></a>
+
+##### Syntax
+
+```csharp
 public class BlasterActuator : KaijuAttackActuator
-~~~
+```
 
-[Package source](../../Samples~/Exercise%203%20-%20Capture%20the%20Flag/Trooper/BlasterActuator.cs)
+<a id="properties"></a>
+
+### Properties
+
+<a id="KaijuSolutions_Agents_Exercises_CTF_BlasterActuator_Ammo_"></a>
 
 <a id="KaijuSolutions_Agents_Exercises_CTF_BlasterActuator_Ammo"></a>
 
-### Ammo
-
-~~~csharp
-public int Ammo { get; set; }
-~~~
+#### Ammo
 
 The ammo for this blaster.
 
-<a id="KaijuSolutions_Agents_Exercises_CTF_BlasterActuator_OnEnable"></a>
+##### Declaration
 
-### OnEnable
+```csharp
+public int Ammo { get; set; }
+```
 
-~~~csharp
-protected override void OnEnable ()
-~~~
+##### Property Value
 
-This function is called when the object becomes enabled and active.
+| Type | Description |
+| --- | --- |
+| System.Int32 |  |
 
-<a id="KaijuSolutions_Agents_Exercises_CTF_BlasterActuator_OnDisable"></a>
+<a id="methods"></a>
 
-### OnDisable
+### Methods
 
-~~~csharp
-protected override void OnDisable ()
-~~~
+<a id="KaijuSolutions_Agents_Exercises_CTF_BlasterActuator_HandleHit_"></a>
 
-This function is called when the behaviour becomes disabled.
+<a id="KaijuSolutions_Agents_Exercises_CTF_BlasterActuator_HandleHit_RaycastHit_Transform_"></a>
 
-<a id="KaijuSolutions_Agents_Exercises_CTF_BlasterActuator_PreConditions"></a>
-
-### PreConditions
-
-~~~csharp
-protected override bool PreConditions ()
-~~~
-
-Any conditions which must be passed to begin running the actuator. This does not need to account for the KaijuSolutions.Agents.Actuators.KaijuAttackActuator.Charge or KaijuSolutions.Agents.Actuators.KaijuAttackActuator.Cooldown.
-
-<a id="KaijuSolutions_Agents_Exercises_CTF_BlasterActuator_PostActions"></a>
-
-### PostActions
-
-~~~csharp
-protected override void PostActions (bool success)
-~~~
-
-Any final actions to perform after the actuator has performed.
-
-<a id="KaijuSolutions_Agents_Exercises_CTF_BlasterActuator_HandleHit"></a>
-
-### HandleHit
-
-~~~csharp
-protected override bool HandleHit (RaycastHit hit, Transform t)
-~~~
+#### HandleHit(RaycastHit, Transform)
 
 Handle the hit logic.
 
-<a id="KaijuSolutions_Agents_Exercises_CTF_BlasterActuator_ToString"></a>
+##### Declaration
 
-### ToString
+```csharp
+protected override bool HandleHit(RaycastHit hit, Transform t)
+```
 
-~~~csharp
-public override string ToString ()
-~~~
+##### Parameters
 
-Get a description of the object.
+| Type | Name | Description |
+| --- | --- | --- |
+| RaycastHit | hit | The hit details. |
+| Transform | t | The transform currently being checked. This may not be the same as the one in the hit parameter in the case of checking parents. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Boolean | If the attack was a success or not. |
+
+<a id="KaijuSolutions_Agents_Exercises_CTF_BlasterActuator_PostActions_"></a>
+
+<a id="KaijuSolutions_Agents_Exercises_CTF_BlasterActuator_PostActions_System_Boolean_"></a>
+
+#### PostActions(Boolean)
+
+Any final actions to perform after the actuator has performed.
+
+##### Declaration
+
+```csharp
+protected override void PostActions(bool success)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Boolean | success | If it succeeded or not. |
+
+<a id="KaijuSolutions_Agents_Exercises_CTF_BlasterActuator_PreConditions_"></a>
+
+<a id="KaijuSolutions_Agents_Exercises_CTF_BlasterActuator_PreConditions"></a>
+
+#### PreConditions()
+
+Any conditions which must be passed to begin running the actuator. This does not need to account for the [Charge](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md#KaijuSolutions_Agents_Actuators_KaijuAttackActuator_Charge "KaijuAttackActuator.Charge") or [Cooldown](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md#KaijuSolutions_Agents_Actuators_KaijuAttackActuator_Cooldown "KaijuAttackActuator.Cooldown").
+
+##### Declaration
+
+```csharp
+protected override bool PreConditions()
+```
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Boolean | If the conditions to run this were passed. |

@@ -1,31 +1,23 @@
-# KaijuSteeringMode
+<a id="KaijuSolutions_Agents_KaijuSteeringMode"></a>
 
-~~~csharp
+# Enum KaijuSteeringMode
+
+###### **Namespace**: [KaijuSolutions.Agents](KaijuSolutions.Agents.md "KaijuSolutions.Agents")
+
+<a id="KaijuSolutions_Agents_KaijuSteeringMode_syntax"></a>
+
+##### Syntax
+
+```csharp
 public enum KaijuSteeringMode : byte
-~~~
+```
 
-[Package source](../../Runtime/KaijuSimulation.cs)
+<a id="fields"></a>
 
-<a id="KaijuSolutions_Agents_KaijuSteeringMode_Velocity"></a>
+### Fields
 
-### Velocity
-
-~~~csharp
-Velocity
-~~~
-
-<a id="KaijuSolutions_Agents_KaijuSteeringMode_Seek"></a>
-
-### Seek
-
-~~~csharp
-Seek
-~~~
-
-<a id="KaijuSolutions_Agents_KaijuSteeringMode_Flee"></a>
-
-### Flee
-
-~~~csharp
-Flee
-~~~
+| Name | Description |
+| --- | --- |
+| <a id="KaijuSolutions_Agents_KaijuSteeringMode_Flee"></a>Flee |  |
+| <a id="KaijuSolutions_Agents_KaijuSteeringMode_Seek"></a>Seek |  |
+| <a id="KaijuSolutions_Agents_KaijuSteeringMode_Velocity"></a>Velocity |  |

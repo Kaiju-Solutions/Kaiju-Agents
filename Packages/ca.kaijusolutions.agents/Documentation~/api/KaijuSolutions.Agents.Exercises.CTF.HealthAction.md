@@ -1,9 +1,21 @@
-# HealthAction
+<a id="KaijuSolutions_Agents_Exercises_CTF_HealthAction"></a>
 
-An action for a HealthPickups.
+# Delegate HealthAction
 
-~~~csharp
-public delegate void HealthAction ([NotNull] HealthPickup health)
-~~~
+An action for a [HealthPickup](KaijuSolutions.Agents.Exercises.CTF.HealthPickup.md "HealthPickup")s.
 
-[Package source](../../Samples~/Exercise%203%20-%20Capture%20the%20Flag/Trooper/TrooperCallbacks.cs)
+###### **Namespace**: [KaijuSolutions.Agents.Exercises.CTF](KaijuSolutions.Agents.Exercises.CTF.md "KaijuSolutions.Agents.Exercises.CTF")
+
+<a id="KaijuSolutions_Agents_Exercises_CTF_HealthAction_syntax"></a>
+
+##### Syntax
+
+```csharp
+public delegate void HealthAction(HealthPickup health);
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [HealthPickup](KaijuSolutions.Agents.Exercises.CTF.HealthPickup.md "HealthPickup") | health | The [HealthPickup](KaijuSolutions.Agents.Exercises.CTF.HealthPickup.md "HealthPickup"). |

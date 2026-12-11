@@ -1,353 +1,863 @@
-# KaijuGlobalController
+<a id="KaijuSolutions_Agents_KaijuGlobalController"></a>
 
-Base class to inherit for easy interaction with all KaijuSolutions.Agents.KaijuAgents in the scene. Simply override the methods you need to use callbacks without needing to worry about binding. If you override either OnEnable or OnDisable, you must call their respective base methods for binding and cleanup.
+# Class KaijuGlobalController
 
-~~~csharp
+Base class to inherit for easy interaction with all [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s in the scene. Simply override the methods you need to use callbacks without needing to worry about binding. If you override either [OnEnable](https://docs.unity3d.com/ScriptReference/MonoBehaviour.OnEnable.html "OnEnable") or [OnDisable](https://docs.unity3d.com/ScriptReference/MonoBehaviour.OnDisable.html "OnDisable"), you must call their respective base methods for binding and cleanup.
+
+##### Inheritance
+
+System.Object
+
+[KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour")
+
+KaijuGlobalController
+
+[CaptureTheFlagManager](KaijuSolutions.Agents.Exercises.CTF.CaptureTheFlagManager.md "CaptureTheFlagManager")
+
+[KaijuDeveloperUI](KaijuSolutions.Agents.KaijuDeveloperUI.md "KaijuDeveloperUI")
+
+##### Inherited Members
+
+[KaijuBehaviour.OnPreSetPosition](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetPosition "KaijuBehaviour.OnPreSetPosition")
+
+[KaijuBehaviour.OnPreSetPositionGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetPositionGlobal "KaijuBehaviour.OnPreSetPositionGlobal")
+
+[KaijuBehaviour.OnSetPosition](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetPosition "KaijuBehaviour.OnSetPosition")
+
+[KaijuBehaviour.OnSetPositionGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetPositionGlobal "KaijuBehaviour.OnSetPositionGlobal")
+
+[KaijuBehaviour.OnPreSetOrientation](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetOrientation "KaijuBehaviour.OnPreSetOrientation")
+
+[KaijuBehaviour.OnPreSetOrientationGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetOrientationGlobal "KaijuBehaviour.OnPreSetOrientationGlobal")
+
+[KaijuBehaviour.OnSetOrientation](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetOrientation "KaijuBehaviour.OnSetOrientation")
+
+[KaijuBehaviour.OnSetOrientationGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetOrientationGlobal "KaijuBehaviour.OnSetOrientationGlobal")
+
+[KaijuBehaviour.OnPreSetScale](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetScale "KaijuBehaviour.OnPreSetScale")
+
+[KaijuBehaviour.OnPreSetScaleGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetScaleGlobal "KaijuBehaviour.OnPreSetScaleGlobal")
+
+[KaijuBehaviour.OnSetScale](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetScale "KaijuBehaviour.OnSetScale")
+
+[KaijuBehaviour.OnSetScaleGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetScaleGlobal "KaijuBehaviour.OnSetScaleGlobal")
+
+[KaijuBehaviour.Position](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Position "KaijuBehaviour.Position")
+
+[KaijuBehaviour.Position3](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Position3 "KaijuBehaviour.Position3")
+
+[KaijuBehaviour.LocalPosition](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalPosition "KaijuBehaviour.LocalPosition")
+
+[KaijuBehaviour.LocalPosition3](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalPosition3 "KaijuBehaviour.LocalPosition3")
+
+[KaijuBehaviour.X](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_X "KaijuBehaviour.X")
+
+[KaijuBehaviour.LocalX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalX "KaijuBehaviour.LocalX")
+
+[KaijuBehaviour.Y](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Y "KaijuBehaviour.Y")
+
+[KaijuBehaviour.LocalY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalY "KaijuBehaviour.LocalY")
+
+[KaijuBehaviour.Z](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Z "KaijuBehaviour.Z")
+
+[KaijuBehaviour.LocalZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalZ "KaijuBehaviour.LocalZ")
+
+[KaijuBehaviour.Orientation](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Orientation "KaijuBehaviour.Orientation")
+
+[KaijuBehaviour.LocalOrientation](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientation "KaijuBehaviour.LocalOrientation")
+
+[KaijuBehaviour.OrientationAngles](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationAngles "KaijuBehaviour.OrientationAngles")
+
+[KaijuBehaviour.LocalOrientationAngles](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationAngles "KaijuBehaviour.LocalOrientationAngles")
+
+[KaijuBehaviour.OrientationQuaternion](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternion "KaijuBehaviour.OrientationQuaternion")
+
+[KaijuBehaviour.LocalOrientationQuaternion](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternion "KaijuBehaviour.LocalOrientationQuaternion")
+
+[KaijuBehaviour.OrientationX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationX "KaijuBehaviour.OrientationX")
+
+[KaijuBehaviour.LocalOrientationX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationX "KaijuBehaviour.LocalOrientationX")
+
+[KaijuBehaviour.OrientationY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationY "KaijuBehaviour.OrientationY")
+
+[KaijuBehaviour.LocalOrientationY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationY "KaijuBehaviour.LocalOrientationY")
+
+[KaijuBehaviour.OrientationZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationZ "KaijuBehaviour.OrientationZ")
+
+[KaijuBehaviour.LocalOrientationZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationZ "KaijuBehaviour.LocalOrientationZ")
+
+[KaijuBehaviour.OrientationQuaternionX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionX "KaijuBehaviour.OrientationQuaternionX")
+
+[KaijuBehaviour.LocalOrientationQuaternionX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionX "KaijuBehaviour.LocalOrientationQuaternionX")
+
+[KaijuBehaviour.OrientationQuaternionY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionY "KaijuBehaviour.OrientationQuaternionY")
+
+[KaijuBehaviour.LocalOrientationQuaternionY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionY "KaijuBehaviour.LocalOrientationQuaternionY")
+
+[KaijuBehaviour.OrientationQuaternionZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionZ "KaijuBehaviour.OrientationQuaternionZ")
+
+[KaijuBehaviour.LocalOrientationQuaternionZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionZ "KaijuBehaviour.LocalOrientationQuaternionZ")
+
+[KaijuBehaviour.OrientationQuaternionW](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionW "KaijuBehaviour.OrientationQuaternionW")
+
+[KaijuBehaviour.LocalOrientationQuaternionW](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionW "KaijuBehaviour.LocalOrientationQuaternionW")
+
+[KaijuBehaviour.LocalScale](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalScale "KaijuBehaviour.LocalScale")
+
+[KaijuBehaviour.LocalScaleX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalScaleX "KaijuBehaviour.LocalScaleX")
+
+[KaijuBehaviour.LocalScaleY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalScaleY "KaijuBehaviour.LocalScaleY")
+
+[KaijuBehaviour.LocalScaleZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalScaleZ "KaijuBehaviour.LocalScaleZ")
+
+[KaijuBehaviour.GlobalScale](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_GlobalScale "KaijuBehaviour.GlobalScale")
+
+[KaijuBehaviour.GlobalScaleX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_GlobalScaleX "KaijuBehaviour.GlobalScaleX")
+
+[KaijuBehaviour.GlobalScaleY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_GlobalScaleY "KaijuBehaviour.GlobalScaleY")
+
+[KaijuBehaviour.GlobalScaleZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_GlobalScaleZ "KaijuBehaviour.GlobalScaleZ")
+
+[KaijuBehaviour.LocalToWorld](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalToWorld "KaijuBehaviour.LocalToWorld")
+
+[KaijuBehaviour.WorldToLocal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_WorldToLocal "KaijuBehaviour.WorldToLocal")
+
+[KaijuBehaviour.Forward](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Forward "KaijuBehaviour.Forward")
+
+[KaijuBehaviour.Forward3](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Forward3 "KaijuBehaviour.Forward3")
+
+[KaijuBehaviour.Backwards](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Backwards "KaijuBehaviour.Backwards")
+
+[KaijuBehaviour.Up](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Up "KaijuBehaviour.Up")
+
+[KaijuBehaviour.Down](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Down "KaijuBehaviour.Down")
+
+[KaijuBehaviour.Right](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Right "KaijuBehaviour.Right")
+
+[KaijuBehaviour.Left](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Left "KaijuBehaviour.Left")
+
+[KaijuBehaviour.Parent](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Parent "KaijuBehaviour.Parent")
+
+[KaijuBehaviour.Root](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Root "KaijuBehaviour.Root")
+
+[KaijuBehaviour.ChildCount](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_ChildCount "KaijuBehaviour.ChildCount")
+
+[KaijuBehaviour.HasChanged](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_HasChanged "KaijuBehaviour.HasChanged")
+
+[KaijuBehaviour.HierarchyCount](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_HierarchyCount "KaijuBehaviour.HierarchyCount")
+
+[KaijuBehaviour.HierarchyCapacity](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_HierarchyCapacity "KaijuBehaviour.HierarchyCapacity")
+
+[KaijuBehaviour.Layer](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Layer "KaijuBehaviour.Layer")
+
+[KaijuBehaviour.ComponentCount](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_ComponentCount "KaijuBehaviour.ComponentCount")
+
+[KaijuBehaviour.ActiveInHierarchy](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_ActiveInHierarchy "KaijuBehaviour.ActiveInHierarchy")
+
+[KaijuBehaviour.ActiveSelf](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_ActiveSelf "KaijuBehaviour.ActiveSelf")
+
+[KaijuBehaviour.IsStatic](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_IsStatic "KaijuBehaviour.IsStatic")
+
+[KaijuBehaviour.Scene](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Scene "KaijuBehaviour.Scene")
+
+###### **Namespace**: [KaijuSolutions.Agents](KaijuSolutions.Agents.md "KaijuSolutions.Agents")
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_syntax"></a>
+
+##### Syntax
+
+```csharp
 public abstract class KaijuGlobalController : KaijuBehaviour
-~~~
+```
 
-[Package source](../../Runtime/KaijuGlobalController.cs)
+<a id="methods"></a>
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnEnable"></a>
+### Methods
 
-### OnEnable
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnActuatorDisabled_"></a>
 
-~~~csharp
-protected virtual void OnEnable ()
-~~~
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnActuatorDisabled_KaijuActuator_"></a>
 
-This function is called when the object becomes enabled and active.
+#### OnActuatorDisabled(KaijuActuator)
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnDisable"></a>
+Global callback for when a [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") has finishing becoming disabled.
 
-### OnDisable
+##### Declaration
 
-~~~csharp
-protected virtual void OnDisable ()
-~~~
+```csharp
+protected virtual void OnActuatorDisabled(KaijuActuator actuator)
+```
 
-This function is called when the behaviour becomes disabled.
+##### Parameters
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAllPreSetPosition"></a>
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
 
-### OnAllPreSetPosition
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnActuatorDone_"></a>
 
-~~~csharp
-protected virtual void OnAllPreSetPosition ([NotNull] KaijuBehaviour behaviour)
-~~~
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnActuatorDone_KaijuActuator_"></a>
 
-Global callback for before a KaijuSolutions.Agents.KaijuBehaviour's position has been set.
+#### OnActuatorDone(KaijuActuator)
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAllSetPosition"></a>
+Global callback for when a [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") has successfully fully completed its action.
 
-### OnAllSetPosition
+##### Declaration
 
-~~~csharp
-protected virtual void OnAllSetPosition ([NotNull] KaijuBehaviour behaviour)
-~~~
+```csharp
+protected virtual void OnActuatorDone(KaijuActuator actuator)
+```
 
-Global callback for when the KaijuSolutions.Agents.KaijuBehaviour's position has been set.
+##### Parameters
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAllPreSetOrientation"></a>
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
 
-### OnAllPreSetOrientation
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnActuatorEnabled_"></a>
 
-~~~csharp
-protected virtual void OnAllPreSetOrientation ([NotNull] KaijuBehaviour behaviour)
-~~~
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnActuatorEnabled_KaijuActuator_"></a>
 
-Global callback for before the KaijuSolutions.Agents.KaijuBehaviour's orientation has been set.
+#### OnActuatorEnabled(KaijuActuator)
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAllSetOrientation"></a>
+Global callback for when a [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") has finishing becoming enabled.
 
-### OnAllSetOrientation
+##### Declaration
 
-~~~csharp
-protected virtual void OnAllSetOrientation ([NotNull] KaijuBehaviour behaviour)
-~~~
+```csharp
+protected virtual void OnActuatorEnabled(KaijuActuator actuator)
+```
 
-Global callback for when the KaijuSolutions.Agents.KaijuBehaviour's orientation has been set.
+##### Parameters
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAllPreSetScale"></a>
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
 
-### OnAllPreSetScale
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnActuatorExecuting_"></a>
 
-~~~csharp
-protected virtual void OnAllPreSetScale ([NotNull] KaijuBehaviour behaviour)
-~~~
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnActuatorExecuting_KaijuActuator_"></a>
 
-Global callback for before the KaijuSolutions.Agents.KaijuBehaviour's scale has been set.
+#### OnActuatorExecuting(KaijuActuator)
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAllSetScale"></a>
+Global callback for when a [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") is continuing to execute.
 
-### OnAllSetScale
+##### Declaration
 
-~~~csharp
-protected virtual void OnAllSetScale ([NotNull] KaijuBehaviour behaviour)
-~~~
+```csharp
+protected virtual void OnActuatorExecuting(KaijuActuator actuator)
+```
 
-Global callback for when the KaijuSolutions.Agents.KaijuBehaviour's scale has been set.
+##### Parameters
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentMoveSpeed"></a>
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
 
-### OnAgentMoveSpeed
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnActuatorFailed_"></a>
 
-~~~csharp
-protected virtual void OnAgentMoveSpeed (KaijuAgent agent)
-~~~
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnActuatorFailed_KaijuActuator_"></a>
 
-Global movement speed changed callback for an KaijuSolutions.Agents.KaijuAgent
+#### OnActuatorFailed(KaijuActuator)
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentMoveAcceleration"></a>
+Global callback for when a [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") has failed its execution.
 
-### OnAgentMoveAcceleration
+##### Declaration
 
-~~~csharp
-protected virtual void OnAgentMoveAcceleration (KaijuAgent agent)
-~~~
+```csharp
+protected virtual void OnActuatorFailed(KaijuActuator actuator)
+```
 
-Global movement acceleration changed callback for an KaijuSolutions.Agents.KaijuAgent
+##### Parameters
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentLookSpeed"></a>
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
 
-### OnAgentLookSpeed
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnActuatorInterrupted_"></a>
 
-~~~csharp
-protected virtual void OnAgentLookSpeed (KaijuAgent agent)
-~~~
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnActuatorInterrupted_KaijuActuator_"></a>
 
-Global look speed changed callback for an KaijuSolutions.Agents.KaijuAgent
+#### OnActuatorInterrupted(KaijuActuator)
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentAutoRotate"></a>
+Global callback for when a [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") has been interrupted during its execution, cancelling the execution.
 
-### OnAgentAutoRotate
+##### Declaration
 
-~~~csharp
-protected virtual void OnAgentAutoRotate (KaijuAgent agent)
-~~~
+```csharp
+protected virtual void OnActuatorInterrupted(KaijuActuator actuator)
+```
 
-Global autorotation changed callback for an KaijuSolutions.Agents.KaijuAgent
+##### Parameters
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentLookTarget"></a>
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
 
-### OnAgentLookTarget
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnActuatorStarted_"></a>
 
-~~~csharp
-protected virtual void OnAgentLookTarget (KaijuAgent agent)
-~~~
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnActuatorStarted_KaijuActuator_"></a>
 
-Global callback for when the look target has been set for an KaijuSolutions.Agents.KaijuAgent.
+#### OnActuatorStarted(KaijuActuator)
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentMove"></a>
+Global callback for when a [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") has started to execute.
 
-### OnAgentMove
+##### Declaration
 
-~~~csharp
-protected virtual void OnAgentMove (KaijuAgent agent)
-~~~
+```csharp
+protected virtual void OnActuatorStarted(KaijuActuator actuator)
+```
 
-Global callback for when an KaijuSolutions.Agents.KaijuAgent has moved.
+##### Parameters
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentEnabled"></a>
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
 
-### OnAgentEnabled
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentAutomaticSense_"></a>
 
-~~~csharp
-protected virtual void OnAgentEnabled (KaijuAgent agent)
-~~~
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentAutomaticSense_KaijuSolutions_Agents_KaijuAgent_"></a>
 
-Global callback for when the a KaijuSolutions.Agents.KaijuAgent has finishing becoming enabled.
+#### OnAgentAutomaticSense(KaijuAgent)
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentDisabled"></a>
+Global callback for when all automatic [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")s have finished being executed for a [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent").
 
-### OnAgentDisabled
+##### Declaration
 
-~~~csharp
-protected virtual void OnAgentDisabled (KaijuAgent agent)
-~~~
+```csharp
+protected virtual void OnAgentAutomaticSense(KaijuAgent agent)
+```
 
-Global callback for when a KaijuSolutions.Agents.KaijuAgent has finishing becoming disabled.
+##### Parameters
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentDestroyed"></a>
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent"). |
 
-### OnAgentDestroyed
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentAutoRotate_"></a>
 
-~~~csharp
-protected virtual void OnAgentDestroyed (KaijuAgent agent)
-~~~
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentAutoRotate_KaijuSolutions_Agents_KaijuAgent_"></a>
 
-Global callback for when a KaijuSolutions.Agents.KaijuAgent has finishing becoming destroyed.
+#### OnAgentAutoRotate(KaijuAgent)
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentAutomaticSense"></a>
+Global autorotation changed callback for an [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")
 
-### OnAgentAutomaticSense
+##### Declaration
 
-~~~csharp
-protected virtual void OnAgentAutomaticSense (KaijuAgent agent)
-~~~
+```csharp
+protected virtual void OnAgentAutoRotate(KaijuAgent agent)
+```
 
-Global callback for when all automatic KaijuSolutions.Agents.Sensors.KaijuSensors have finished being executed for a KaijuSolutions.Agents.KaijuAgent.
+##### Parameters
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnMovementStarted"></a>
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent"). |
 
-### OnMovementStarted
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentDestroyed_"></a>
 
-~~~csharp
-protected virtual void OnMovementStarted ([NotNull] KaijuMovement movement)
-~~~
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentDestroyed_KaijuSolutions_Agents_KaijuAgent_"></a>
 
-Global callback for a KaijuSolutions.Agents.Movement.KaijuMovement starting.
+#### OnAgentDestroyed(KaijuAgent)
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnMovementStopped"></a>
+Global callback for when a [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") has finishing becoming destroyed.
 
-### OnMovementStopped
+##### Declaration
 
-~~~csharp
-protected virtual void OnMovementStopped ([NotNull] KaijuMovement movement)
-~~~
+```csharp
+protected virtual void OnAgentDestroyed(KaijuAgent agent)
+```
 
-Global callback for a KaijuSolutions.Agents.Movement.KaijuMovement stopping.
+##### Parameters
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnMovementPerformed"></a>
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent"). |
 
-### OnMovementPerformed
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentDisabled_"></a>
 
-~~~csharp
-protected virtual void OnMovementPerformed ([NotNull] KaijuMovement movement)
-~~~
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentDisabled_KaijuSolutions_Agents_KaijuAgent_"></a>
 
-Global callback for a KaijuSolutions.Agents.Movement.KaijuMovement being performed.
+#### OnAgentDisabled(KaijuAgent)
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnSensorSense"></a>
+Global callback for when a [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") has finishing becoming disabled.
 
-### OnSensorSense
+##### Declaration
 
-~~~csharp
-protected virtual void OnSensorSense ([NotNull] KaijuSensor sensor)
-~~~
+```csharp
+protected virtual void OnAgentDisabled(KaijuAgent agent)
+```
 
-Global callback for when a KaijuSolutions.Agents.Sensors.KaijuSensor has been run.
+##### Parameters
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnSensorEnabled"></a>
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent"). |
 
-### OnSensorEnabled
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentEnabled_"></a>
 
-~~~csharp
-protected virtual void OnSensorEnabled ([NotNull] KaijuSensor sensor)
-~~~
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentEnabled_KaijuSolutions_Agents_KaijuAgent_"></a>
 
-Global callback for when a KaijuSolutions.Agents.Sensors.KaijuSensor has been enabled.
+#### OnAgentEnabled(KaijuAgent)
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnSensorDisabled"></a>
+Global callback for when the a [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") has finishing becoming enabled.
 
-### OnSensorDisabled
+##### Declaration
 
-~~~csharp
-protected virtual void OnSensorDisabled ([NotNull] KaijuSensor sensor)
-~~~
+```csharp
+protected virtual void OnAgentEnabled(KaijuAgent agent)
+```
 
-Global callback for when a KaijuSolutions.Agents.Sensors.KaijuSensor has been disabled.
+##### Parameters
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnActuatorStarted"></a>
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent"). |
 
-### OnActuatorStarted
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentLookSpeed_"></a>
 
-~~~csharp
-protected virtual void OnActuatorStarted ([NotNull] KaijuActuator actuator)
-~~~
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentLookSpeed_KaijuSolutions_Agents_KaijuAgent_"></a>
 
-Global callback for when a KaijuSolutions.Agents.Actuators.KaijuActuator has started to execute.
+#### OnAgentLookSpeed(KaijuAgent)
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnActuatorExecuting"></a>
+Global look speed changed callback for an [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")
 
-### OnActuatorExecuting
+##### Declaration
 
-~~~csharp
-protected virtual void OnActuatorExecuting ([NotNull] KaijuActuator actuator)
-~~~
+```csharp
+protected virtual void OnAgentLookSpeed(KaijuAgent agent)
+```
 
-Global callback for when a KaijuSolutions.Agents.Actuators.KaijuActuator is continuing to execute.
+##### Parameters
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnActuatorDone"></a>
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent"). |
 
-### OnActuatorDone
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentLookTarget_"></a>
 
-~~~csharp
-protected virtual void OnActuatorDone ([NotNull] KaijuActuator actuator)
-~~~
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentLookTarget_KaijuSolutions_Agents_KaijuAgent_"></a>
 
-Global callback for when a KaijuSolutions.Agents.Actuators.KaijuActuator has successfully fully completed its action.
+#### OnAgentLookTarget(KaijuAgent)
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnActuatorInterrupted"></a>
+Global callback for when the look target has been set for an [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent").
 
-### OnActuatorInterrupted
+##### Declaration
 
-~~~csharp
-protected virtual void OnActuatorInterrupted ([NotNull] KaijuActuator actuator)
-~~~
+```csharp
+protected virtual void OnAgentLookTarget(KaijuAgent agent)
+```
 
-Global callback for when a KaijuSolutions.Agents.Actuators.KaijuActuator has been interrupted during its execution, cancelling the execution.
+##### Parameters
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnActuatorFailed"></a>
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent"). |
 
-### OnActuatorFailed
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentMove_"></a>
 
-~~~csharp
-protected virtual void OnActuatorFailed ([NotNull] KaijuActuator actuator)
-~~~
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentMove_KaijuSolutions_Agents_KaijuAgent_"></a>
 
-Global callback for when a KaijuSolutions.Agents.Actuators.KaijuActuator has failed its execution.
+#### OnAgentMove(KaijuAgent)
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnActuatorEnabled"></a>
+Global callback for when an [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") has moved.
 
-### OnActuatorEnabled
+##### Declaration
 
-~~~csharp
-protected virtual void OnActuatorEnabled ([NotNull] KaijuActuator actuator)
-~~~
+```csharp
+protected virtual void OnAgentMove(KaijuAgent agent)
+```
 
-Global callback for when a KaijuSolutions.Agents.Actuators.KaijuActuator has finishing becoming enabled.
+##### Parameters
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_OnActuatorDisabled"></a>
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent"). |
 
-### OnActuatorDisabled
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentMoveAcceleration_"></a>
 
-~~~csharp
-protected virtual void OnActuatorDisabled ([NotNull] KaijuActuator actuator)
-~~~
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentMoveAcceleration_KaijuSolutions_Agents_KaijuAgent_"></a>
 
-Global callback for when a KaijuSolutions.Agents.Actuators.KaijuActuator has finishing becoming disabled.
+#### OnAgentMoveAcceleration(KaijuAgent)
 
-<a id="KaijuSolutions_Agents_KaijuGlobalController_ToString"></a>
+Global movement acceleration changed callback for an [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")
 
-### ToString
+##### Declaration
 
-~~~csharp
-public override string ToString ()
-~~~
+```csharp
+protected virtual void OnAgentMoveAcceleration(KaijuAgent agent)
+```
 
-Get a description of the object.
+##### Parameters
 
-~~~csharp
-public static implicit operator KaijuGlobalController ([NotNull] GameObject o)
-~~~
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent"). |
 
-Implicit conversion from a GameObject.
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentMoveSpeed_"></a>
 
-~~~csharp
-public static implicit operator KaijuGlobalController ([NotNull] Transform t)
-~~~
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAgentMoveSpeed_KaijuSolutions_Agents_KaijuAgent_"></a>
 
-Implicit conversion from a transform.
+#### OnAgentMoveSpeed(KaijuAgent)
 
-~~~csharp
-public static implicit operator KaijuGlobalController ([NotNull] KaijuAgent a)
-~~~
+Global movement speed changed callback for an [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")
 
-Implicit conversion from a KaijuSolutions.Agents.KaijuAgent.
+##### Declaration
 
-~~~csharp
-public static implicit operator KaijuAgent ([NotNull] KaijuGlobalController c)
-~~~
+```csharp
+protected virtual void OnAgentMoveSpeed(KaijuAgent agent)
+```
 
-Implicit conversion to a KaijuSolutions.Agents.KaijuAgent.
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent"). |
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAllPreSetOrientation_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAllPreSetOrientation_KaijuSolutions_Agents_KaijuBehaviour_"></a>
+
+#### OnAllPreSetOrientation(KaijuBehaviour)
+
+Global callback for before the [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour")'s orientation has been set.
+
+##### Declaration
+
+```csharp
+protected virtual void OnAllPreSetOrientation(KaijuBehaviour behaviour)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour") | behaviour | The [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour"). |
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAllPreSetPosition_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAllPreSetPosition_KaijuSolutions_Agents_KaijuBehaviour_"></a>
+
+#### OnAllPreSetPosition(KaijuBehaviour)
+
+Global callback for before a [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour")'s position has been set.
+
+##### Declaration
+
+```csharp
+protected virtual void OnAllPreSetPosition(KaijuBehaviour behaviour)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour") | behaviour | The [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour"). |
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAllPreSetScale_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAllPreSetScale_KaijuSolutions_Agents_KaijuBehaviour_"></a>
+
+#### OnAllPreSetScale(KaijuBehaviour)
+
+Global callback for before the [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour")'s scale has been set.
+
+##### Declaration
+
+```csharp
+protected virtual void OnAllPreSetScale(KaijuBehaviour behaviour)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour") | behaviour | The [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour"). |
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAllSetOrientation_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAllSetOrientation_KaijuSolutions_Agents_KaijuBehaviour_"></a>
+
+#### OnAllSetOrientation(KaijuBehaviour)
+
+Global callback for when the [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour")'s orientation has been set.
+
+##### Declaration
+
+```csharp
+protected virtual void OnAllSetOrientation(KaijuBehaviour behaviour)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour") | behaviour | The [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour"). |
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAllSetPosition_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAllSetPosition_KaijuSolutions_Agents_KaijuBehaviour_"></a>
+
+#### OnAllSetPosition(KaijuBehaviour)
+
+Global callback for when the [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour")'s position has been set.
+
+##### Declaration
+
+```csharp
+protected virtual void OnAllSetPosition(KaijuBehaviour behaviour)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour") | behaviour | The [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour"). |
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAllSetScale_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnAllSetScale_KaijuSolutions_Agents_KaijuBehaviour_"></a>
+
+#### OnAllSetScale(KaijuBehaviour)
+
+Global callback for when the [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour")'s scale has been set.
+
+##### Declaration
+
+```csharp
+protected virtual void OnAllSetScale(KaijuBehaviour behaviour)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour") | behaviour | The [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour"). |
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnMovementPerformed_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnMovementPerformed_KaijuSolutions_Agents_Movement_KaijuMovement_"></a>
+
+#### OnMovementPerformed(KaijuMovement)
+
+Global callback for a [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement") being performed.
+
+##### Declaration
+
+```csharp
+protected virtual void OnMovementPerformed(KaijuMovement movement)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement") | movement | The [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnMovementStarted_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnMovementStarted_KaijuSolutions_Agents_Movement_KaijuMovement_"></a>
+
+#### OnMovementStarted(KaijuMovement)
+
+Global callback for a [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement") starting.
+
+##### Declaration
+
+```csharp
+protected virtual void OnMovementStarted(KaijuMovement movement)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement") | movement | The [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnMovementStopped_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnMovementStopped_KaijuSolutions_Agents_Movement_KaijuMovement_"></a>
+
+#### OnMovementStopped(KaijuMovement)
+
+Global callback for a [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement") stopping.
+
+##### Declaration
+
+```csharp
+protected virtual void OnMovementStopped(KaijuMovement movement)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement") | movement | The [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnSensorDisabled_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnSensorDisabled_KaijuSensor_"></a>
+
+#### OnSensorDisabled(KaijuSensor)
+
+Global callback for when a [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") has been disabled.
+
+##### Declaration
+
+```csharp
+protected virtual void OnSensorDisabled(KaijuSensor sensor)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuSensor | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor"). |
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnSensorEnabled_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnSensorEnabled_KaijuSensor_"></a>
+
+#### OnSensorEnabled(KaijuSensor)
+
+Global callback for when a [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") has been enabled.
+
+##### Declaration
+
+```csharp
+protected virtual void OnSensorEnabled(KaijuSensor sensor)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuSensor | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor"). |
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnSensorSense_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_OnSensorSense_KaijuSensor_"></a>
+
+#### OnSensorSense(KaijuSensor)
+
+Global callback for when a [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") has been run.
+
+##### Declaration
+
+```csharp
+protected virtual void OnSensorSense(KaijuSensor sensor)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuSensor | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor"). |
+
+<a id="operators"></a>
+
+### Operators
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_op_Implicit_GameObject__KaijuSolutions_Agents_KaijuGlobalController"></a>
+
+#### Implicit(GameObject to KaijuGlobalController)
+
+Implicit conversion from a [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject").
+
+##### Declaration
+
+```csharp
+public static implicit operator KaijuGlobalController(GameObject o)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| GameObject | o | The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject"). |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuGlobalController](KaijuSolutions.Agents.KaijuGlobalController.md "KaijuGlobalController") | The global controller attached to the [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") if there was one. |
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_op_Implicit_KaijuSolutions_Agents_KaijuAgent__KaijuSolutions_Agents_KaijuGlobalController"></a>
+
+#### Implicit(KaijuAgent to KaijuGlobalController)
+
+Implicit conversion from a [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent").
+
+##### Declaration
+
+```csharp
+public static implicit operator KaijuGlobalController(KaijuAgent a)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | a | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent"). |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuGlobalController](KaijuSolutions.Agents.KaijuGlobalController.md "KaijuGlobalController") | The global controller attached to the [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") if there was one. |
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_op_Implicit_KaijuSolutions_Agents_KaijuGlobalController__KaijuSolutions_Agents_KaijuAgent"></a>
+
+#### Implicit(KaijuGlobalController to KaijuAgent)
+
+Implicit conversion to a [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent").
+
+##### Declaration
+
+```csharp
+public static implicit operator KaijuAgent(KaijuGlobalController c)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuGlobalController](KaijuSolutions.Agents.KaijuGlobalController.md "KaijuGlobalController") | c | The [KaijuGlobalController](KaijuSolutions.Agents.KaijuGlobalController.md "KaijuGlobalController"). |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") attached to the [KaijuGlobalController](KaijuSolutions.Agents.KaijuGlobalController.md "KaijuGlobalController") if there was one. |
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuGlobalController_op_Implicit_Transform__KaijuSolutions_Agents_KaijuGlobalController"></a>
+
+#### Implicit(Transform to KaijuGlobalController)
+
+Implicit conversion from a [transform](https://docs.unity3d.com/Manual/class-transform.html "transform").
+
+##### Declaration
+
+```csharp
+public static implicit operator KaijuGlobalController(Transform t)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Transform | t | The [transform](https://docs.unity3d.com/Manual/class-transform.html "transform"). |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuGlobalController](KaijuSolutions.Agents.KaijuGlobalController.md "KaijuGlobalController") | The global controller attached to the [transform](https://docs.unity3d.com/Manual/class-transform.html "transform") if there was one. |

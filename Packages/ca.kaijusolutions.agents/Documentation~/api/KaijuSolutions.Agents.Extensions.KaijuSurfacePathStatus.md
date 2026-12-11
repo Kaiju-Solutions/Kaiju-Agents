@@ -1,47 +1,25 @@
-# KaijuSurfacePathStatus
+<a id="KaijuSolutions_Agents_Extensions_KaijuSurfacePathStatus"></a>
 
-~~~csharp
+# Enum KaijuSurfacePathStatus
+
+###### **Namespace**: [KaijuSolutions.Agents.Extensions](KaijuSolutions.Agents.Extensions.md "KaijuSolutions.Agents.Extensions")
+
+<a id="KaijuSolutions_Agents_Extensions_KaijuSurfacePathStatus_syntax"></a>
+
+##### Syntax
+
+```csharp
 public enum KaijuSurfacePathStatus
-~~~
+```
 
-[Package source](../../Runtime/Extensions/KaijuAgentsFindPath.cs)
+<a id="fields"></a>
 
-<a id="KaijuSolutions_Agents_Extensions_KaijuSurfacePathStatus_UnmappedStart"></a>
+### Fields
 
-### UnmappedStart
-
-~~~csharp
-UnmappedStart
-~~~
-
-<a id="KaijuSolutions_Agents_Extensions_KaijuSurfacePathStatus_UnmappedGoal"></a>
-
-### UnmappedGoal
-
-~~~csharp
-UnmappedGoal
-~~~
-
-<a id="KaijuSolutions_Agents_Extensions_KaijuSurfacePathStatus_Invalid"></a>
-
-### Invalid
-
-~~~csharp
-Invalid
-~~~
-
-<a id="KaijuSolutions_Agents_Extensions_KaijuSurfacePathStatus_Partial"></a>
-
-### Partial
-
-~~~csharp
-Partial
-~~~
-
-<a id="KaijuSolutions_Agents_Extensions_KaijuSurfacePathStatus_Complete"></a>
-
-### Complete
-
-~~~csharp
-Complete
-~~~
+| Name | Description |
+| --- | --- |
+| <a id="KaijuSolutions_Agents_Extensions_KaijuSurfacePathStatus_Complete"></a>Complete |  |
+| <a id="KaijuSolutions_Agents_Extensions_KaijuSurfacePathStatus_Invalid"></a>Invalid |  |
+| <a id="KaijuSolutions_Agents_Extensions_KaijuSurfacePathStatus_Partial"></a>Partial |  |
+| <a id="KaijuSolutions_Agents_Extensions_KaijuSurfacePathStatus_UnmappedGoal"></a>UnmappedGoal |  |
+| <a id="KaijuSolutions_Agents_Extensions_KaijuSurfacePathStatus_UnmappedStart"></a>UnmappedStart |  |

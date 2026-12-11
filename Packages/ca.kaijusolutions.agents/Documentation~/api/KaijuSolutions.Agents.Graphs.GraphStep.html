@@ -1,218 +1,684 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GraphStep | Kaiju Agents</title>
-  <link rel="icon" href="../favicon.ico">
-  <link rel="stylesheet" href="../styles/docfx.vendor.css">
-  <link rel="stylesheet" href="../styles/docfx.css">
-  <link rel="stylesheet" href="../styles/main.css">
-  <link rel="stylesheet" href="../styles/offline.css">
-  <script defer src="../styles/offline.js"></script>
-</head>
-<body id="top">
-  <div id="wrapper">
-    <header>
-      <nav class="navbar navbar-inverse" aria-label="Documentation">
-        <div class="container offline-navbar">
-          <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
-            <img id="logo" src="../logo.svg" alt="Kaiju Agents">
-          </a>
-          <ul class="nav navbar-nav"><li><a href="../index.html">Manual</a></li>
-<li class="active"><a href="../api/index.html" aria-current="page">Scripting API</a></li></ul>
-          <button type="button" id="theme-toggle" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode">
-            <span class="glyphicon glyphicon-adjust" aria-hidden="true"></span>
-          </button>
-        </div>
-      </nav>
-      <div class="subnav navbar navbar-default">
-        <div class="container">
-          <ol class="breadcrumb"><li>Kaiju Agents</li><li>Scripting API</li></ol>
-        </div>
-      </div>
-    </header>
-    <main class="container body-content">
-      <details class="offline-contents" open>
-        <summary>Scripting API contents</summary>
-        <nav class="sidenav" aria-label="Scripting API contents">
-          <div class="sidetoc">
-            <div class="toc"><ul class="nav level1"><li><a href="index.html">Scripting reference</a></li>
-<li><a href="KaijuSolutions.Agents.html">KaijuSolutions.Agents</a></li>
-<li><a href="KaijuSolutions.Agents.Actuators.html">KaijuSolutions.Agents.Actuators</a></li>
-<li><a href="KaijuSolutions.Agents.Editor.Graphs.html">KaijuSolutions.Agents.Editor.Graphs</a></li>
-<li><a href="KaijuSolutions.Agents.Exercises.CTF.html">KaijuSolutions.Agents.Exercises.CTF</a></li>
-<li><a href="KaijuSolutions.Agents.Exercises.Cleaner.html">KaijuSolutions.Agents.Exercises.Cleaner</a></li>
-<li><a href="KaijuSolutions.Agents.Exercises.Microbes.html">KaijuSolutions.Agents.Exercises.Microbes</a></li>
-<li><a href="KaijuSolutions.Agents.Extensions.html">KaijuSolutions.Agents.Extensions</a></li>
-<li><a href="KaijuSolutions.Agents.Graphs.html">KaijuSolutions.Agents.Graphs</a></li>
-<li><a href="KaijuSolutions.Agents.Graphs.GraphGuard.html">KaijuSolutions.Agents.Graphs.GraphGuard</a></li>
-<li><a href="KaijuSolutions.Agents.KaijuAgentsMatcher.html">KaijuSolutions.Agents.KaijuAgentsMatcher</a></li>
-<li><a href="KaijuSolutions.Agents.Learning.html">KaijuSolutions.Agents.Learning</a></li>
-<li><a href="KaijuSolutions.Agents.Movement.html">KaijuSolutions.Agents.Movement</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.html">KaijuSolutions.Agents.Pipeline.Editor</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.html">KaijuSolutions.Agents.Samples</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.BoxDestroyer.html">KaijuSolutions.Agents.Samples.BoxDestroyer</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.Keyboard.html">KaijuSolutions.Agents.Samples.Keyboard</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.Movement.html">KaijuSolutions.Agents.Samples.Movement</a></li>
-<li><a href="KaijuSolutions.Agents.Sensors.html">KaijuSolutions.Agents.Sensors</a></li></ul></div>
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Class GraphStep | Kaiju Agents</title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="Class GraphStep | Kaiju Agents ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
+                <img id="logo" class="svg" src="../logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
           </div>
         </nav>
-      </details>
-      <div class="article row grid-right">
-        <div class="col-md-10">
-          <article class="content wrap" id="_content"><h1 id="graphstep">GraphStep</h1>
-<pre><code class="language-csharp">public sealed class GraphStep
-</code></pre>
-<p><a href="../../Runtime/Graphs/KaijuGraph.cs">Package source</a></p>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_Id"></a></p>
-<h3 id="id">Id</h3>
-<pre><code class="language-csharp">public Hash128 Id
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_Op"></a></p>
-<h3 id="op">Op</h3>
-<pre><code class="language-csharp">public GraphOp Op
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_Label"></a></p>
-<h3 id="label">Label</h3>
-<pre><code class="language-csharp">public string Label
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_Key"></a></p>
-<h3 id="key">Key</h3>
-<pre><code class="language-csharp">public string Key
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_Children"></a></p>
-<h3 id="children">Children</h3>
-<pre><code class="language-csharp">public int[] Children
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_Completion"></a></p>
-<h3 id="completion">Completion</h3>
-<pre><code class="language-csharp">public StateCompletion Completion
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_Transitions"></a></p>
-<h3 id="transitions">Transitions</h3>
-<pre><code class="language-csharp">public GraphTransition[] Transitions
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_Graph"></a></p>
-<h3 id="graph">Graph</h3>
-<pre><code class="language-csharp">public KaijuGraph Graph
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_Bindings"></a></p>
-<h3 id="bindings">Bindings</h3>
-<pre><code class="language-csharp">public GraphBinding[] Bindings
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_Guard"></a></p>
-<h3 id="guard">Guard</h3>
-<pre><code class="language-csharp">public GraphGuard Guard
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_Eligibility"></a></p>
-<h3 id="eligibility">Eligibility</h3>
-<pre><code class="language-csharp">public GraphGuard Eligibility
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_Scorer"></a></p>
-<h3 id="scorer">Scorer</h3>
-<pre><code class="language-csharp">public string Scorer
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_Score"></a></p>
-<h3 id="score">Score</h3>
-<pre><code class="language-csharp">public GraphScore Score
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_EnterAction"></a></p>
-<h3 id="enteraction">EnterAction</h3>
-<pre><code class="language-csharp">public string EnterAction
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_ExitAction"></a></p>
-<h3 id="exitaction">ExitAction</h3>
-<pre><code class="language-csharp">public string ExitAction
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_Reactive"></a></p>
-<h3 id="reactive">Reactive</h3>
-<pre><code class="language-csharp">public bool Reactive
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_Duration"></a></p>
-<h3 id="duration">Duration</h3>
-<pre><code class="language-csharp">public float Duration
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_Timeout"></a></p>
-<h3 id="timeout">Timeout</h3>
-<pre><code class="language-csharp">public float Timeout
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_SwitchMargin"></a></p>
-<h3 id="switchmargin">SwitchMargin</h3>
-<pre><code class="language-csharp">public float SwitchMargin
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_Considerations"></a></p>
-<h3 id="considerations">Considerations</h3>
-<pre><code class="language-csharp">public GraphConsideration[] Considerations
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_Preconditions"></a></p>
-<h3 id="preconditions">Preconditions</h3>
-<pre><code class="language-csharp">public GraphFact[] Preconditions
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_Effects"></a></p>
-<h3 id="effects">Effects</h3>
-<pre><code class="language-csharp">public GraphFact[] Effects
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_BaseScore"></a></p>
-<h3 id="basescore">BaseScore</h3>
-<pre><code class="language-csharp">public float BaseScore
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_Cost"></a></p>
-<h3 id="cost">Cost</h3>
-<pre><code class="language-csharp">public float Cost
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Graphs_GraphStep_Retries"></a></p>
-<h3 id="retries">Retries</h3>
-<pre><code class="language-csharp">public int Retries
-</code></pre></article>
-        </div>
-        <aside class="hidden-xs hidden-sm col-md-2">
-          <div class="sideaffix">
-            <nav class="bs-docs-sidebar affix" id="affix" aria-label="In this article">
-              <h5>In This Article</h5>
-              <input class="form-control" id="affix-filter" type="search" placeholder="Filter…" aria-label="Filter headings">
-              <ul class="nav"><li><a href="#id">Id</a></li>
-<li><a href="#op">Op</a></li>
-<li><a href="#label">Label</a></li>
-<li><a href="#key">Key</a></li>
-<li><a href="#children">Children</a></li>
-<li><a href="#completion">Completion</a></li>
-<li><a href="#transitions">Transitions</a></li>
-<li><a href="#graph">Graph</a></li>
-<li><a href="#bindings">Bindings</a></li>
-<li><a href="#guard">Guard</a></li>
-<li><a href="#eligibility">Eligibility</a></li>
-<li><a href="#scorer">Scorer</a></li>
-<li><a href="#score">Score</a></li>
-<li><a href="#enteraction">EnterAction</a></li>
-<li><a href="#exitaction">ExitAction</a></li>
-<li><a href="#reactive">Reactive</a></li>
-<li><a href="#duration">Duration</a></li>
-<li><a href="#timeout">Timeout</a></li>
-<li><a href="#switchmargin">SwitchMargin</a></li>
-<li><a href="#considerations">Considerations</a></li>
-<li><a href="#preconditions">Preconditions</a></li>
-<li><a href="#effects">Effects</a></li>
-<li><a href="#basescore">BaseScore</a></li>
-<li><a href="#cost">Cost</a></li>
-<li><a href="#retries">Retries</a></li></ul>
-            </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
           </div>
-        </aside>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
       </div>
-    </main>
-    <footer>
-      <div class="grad-bottom"></div>
-      <div class="footer"><div class="container">
-        <a href="https://kaijusolutions.ca">Kaiju Solutions Inc.</a>
-        <a href="#top" class="pull-right">Back to top</a>
-      </div></div>
-    </footer>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle" title="Show / Hide Table of Contents">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="KaijuSolutions.Agents.Graphs.GraphStep">
+  
+  
+  <h1 id="KaijuSolutions_Agents_Graphs_GraphStep" data-uid="KaijuSolutions.Agents.Graphs.GraphStep" class="text-break">Class GraphStep
+  </h1>
+  <div class="markdown level0 summary"></div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="inheritance">
+    <h5>Inheritance</h5>
+    <div class="level0"><span class="xref">System.Object</span></div>
+    <div class="level1"><span class="xref">GraphStep</span></div>
   </div>
-</body>
+  <h6><strong>Namespace</strong>: <a class="xref" href="KaijuSolutions.Agents.Graphs.html" title="KaijuSolutions.Agents.Graphs">KaijuSolutions.Agents.Graphs</a></h6>
+  
+  <h5 id="KaijuSolutions_Agents_Graphs_GraphStep_syntax">Syntax</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">[Serializable]
+public sealed class GraphStep</code></pre>
+  </div>
+  <h3 id="fields">Fields
+  </h3>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_BaseScore" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.BaseScore">BaseScore</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float BaseScore</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_Bindings" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.Bindings">Bindings</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GraphBinding[] Bindings</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Graphs.GraphBinding.html" title="GraphBinding">GraphBinding</a>[]</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_Children" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.Children">Children</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int[] Children</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Int32</span>[]</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_Completion" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.Completion">Completion</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public StateCompletion Completion</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Graphs.StateCompletion.html" title="StateCompletion">StateCompletion</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_Considerations" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.Considerations">Considerations</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GraphConsideration[] Considerations</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Graphs.GraphConsideration.html" title="GraphConsideration">GraphConsideration</a>[]</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_Cost" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.Cost">Cost</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Cost</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_Duration" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.Duration">Duration</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Duration</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_Effects" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.Effects">Effects</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GraphFact[] Effects</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Graphs.GraphFact.html" title="GraphFact">GraphFact</a>[]</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_Eligibility" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.Eligibility">Eligibility</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GraphGuard Eligibility</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Graphs.GraphGuard.html" title="GraphGuard">GraphGuard</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_EnterAction" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.EnterAction">EnterAction</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string EnterAction</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.String</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_ExitAction" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.ExitAction">ExitAction</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string ExitAction</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.String</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_Graph" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.Graph">Graph</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public KaijuGraph Graph</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Graphs.KaijuGraph.html" title="KaijuGraph">KaijuGraph</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_Guard" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.Guard">Guard</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GraphGuard Guard</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Graphs.GraphGuard.html" title="GraphGuard">GraphGuard</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_Id" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.Id">Id</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Hash128 Id</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Hash128</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_Key" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.Key">Key</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string Key</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.String</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_Label" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.Label">Label</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string Label</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.String</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_Op" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.Op">Op</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GraphOp Op</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Graphs.GraphOp.html" title="GraphOp">GraphOp</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_Preconditions" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.Preconditions">Preconditions</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GraphFact[] Preconditions</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Graphs.GraphFact.html" title="GraphFact">GraphFact</a>[]</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_Reactive" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.Reactive">Reactive</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool Reactive</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_Retries" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.Retries">Retries</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Retries</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Int32</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_Score" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.Score">Score</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GraphScore Score</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Graphs.GraphScore.html" title="GraphScore">GraphScore</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_Scorer" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.Scorer">Scorer</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string Scorer</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.String</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_SwitchMargin" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.SwitchMargin">SwitchMargin</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float SwitchMargin</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_Timeout" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.Timeout">Timeout</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Timeout</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Graphs_GraphStep_Transitions" data-uid="KaijuSolutions.Agents.Graphs.GraphStep.Transitions">Transitions</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GraphTransition[] Transitions</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Graphs.GraphTransition.html" title="GraphTransition">GraphTransition</a>[]</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <input type="text" class="form-control" id="affix-filter" placeholder="Filter..." style="margin-bottom: 10px;" onkeyup="filterAffix()">
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top" title="Back to top">Back to top</a>
+            </span>
+            <a href="../license/index.html" title="License">MIT License © 2026</a> <a href="https://kaijusolutions.ca" title="Kaiju Solutions Inc." target="_blank">Kaiju Solutions Inc.</a>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript">if (window.location.protocol === 'file:') { document.write('<script type="text/javascript" src="../styles/lunr.min.js"><\/script><script type="text/javascript" src="../styles/offline.js"><\/script>'); }</script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
 </html>

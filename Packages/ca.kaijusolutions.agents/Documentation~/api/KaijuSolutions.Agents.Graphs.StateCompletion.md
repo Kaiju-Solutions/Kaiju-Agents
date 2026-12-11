@@ -1,39 +1,24 @@
-# StateCompletion
+<a id="KaijuSolutions_Agents_Graphs_StateCompletion"></a>
 
-~~~csharp
+# Enum StateCompletion
+
+###### **Namespace**: [KaijuSolutions.Agents.Graphs](KaijuSolutions.Agents.Graphs.md "KaijuSolutions.Agents.Graphs")
+
+<a id="KaijuSolutions_Agents_Graphs_StateCompletion_syntax"></a>
+
+##### Syntax
+
+```csharp
 public enum StateCompletion
-~~~
+```
 
-[Package source](../../Runtime/Graphs/KaijuGraph.cs)
+<a id="fields"></a>
 
-<a id="KaijuSolutions_Agents_Graphs_StateCompletion_Automatic"></a>
+### Fields
 
-### Automatic
-
-~~~csharp
-Automatic
-~~~
-
-<a id="KaijuSolutions_Agents_Graphs_StateCompletion_StayActive"></a>
-
-### StayActive
-
-~~~csharp
-StayActive
-~~~
-
-<a id="KaijuSolutions_Agents_Graphs_StateCompletion_Succeed"></a>
-
-### Succeed
-
-~~~csharp
-Succeed
-~~~
-
-<a id="KaijuSolutions_Agents_Graphs_StateCompletion_Fail"></a>
-
-### Fail
-
-~~~csharp
-Fail
-~~~
+| Name | Description |
+| --- | --- |
+| <a id="KaijuSolutions_Agents_Graphs_StateCompletion_Automatic"></a>Automatic |  |
+| <a id="KaijuSolutions_Agents_Graphs_StateCompletion_Fail"></a>Fail |  |
+| <a id="KaijuSolutions_Agents_Graphs_StateCompletion_StayActive"></a>StayActive |  |
+| <a id="KaijuSolutions_Agents_Graphs_StateCompletion_Succeed"></a>Succeed |  |

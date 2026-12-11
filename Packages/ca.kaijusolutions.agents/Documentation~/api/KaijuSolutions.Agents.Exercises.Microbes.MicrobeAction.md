@@ -1,9 +1,21 @@
-# MicrobeAction
+<a id="KaijuSolutions_Agents_Exercises_Microbes_MicrobeAction"></a>
 
-An action for a Microbe.
+# Delegate MicrobeAction
 
-~~~csharp
-public delegate void MicrobeAction ([NotNull] Microbe microbe)
-~~~
+An action for a [Microbe](KaijuSolutions.Agents.Exercises.Microbes.Microbe.md "Microbe").
 
-[Package source](../../Samples~/Exercise%202%20-%20Microbes/Microbe/MicrobeCallbacks.cs)
+###### **Namespace**: [KaijuSolutions.Agents.Exercises.Microbes](KaijuSolutions.Agents.Exercises.Microbes.md "KaijuSolutions.Agents.Exercises.Microbes")
+
+<a id="KaijuSolutions_Agents_Exercises_Microbes_MicrobeAction_syntax"></a>
+
+##### Syntax
+
+```csharp
+public delegate void MicrobeAction(Microbe microbe);
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [Microbe](KaijuSolutions.Agents.Exercises.Microbes.Microbe.md "Microbe") | microbe | The [Microbe](KaijuSolutions.Agents.Exercises.Microbes.Microbe.md "Microbe"). |

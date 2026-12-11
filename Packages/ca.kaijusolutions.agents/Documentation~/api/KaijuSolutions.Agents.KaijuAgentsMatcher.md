@@ -1,79 +1,205 @@
-# KaijuAgentsMatcher
+<a id="KaijuSolutions_Agents_KaijuAgentsMatcher"></a>
+
+# Class KaijuAgentsMatcher
 
 Helper to allow for matching and comparing objects.
 
-~~~csharp
+##### Inheritance
+
+System.Object
+
+KaijuAgentsMatcher
+
+###### **Namespace**: [KaijuSolutions.Agents](KaijuSolutions.Agents.md "KaijuSolutions.Agents")
+
+<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_syntax"></a>
+
+##### Syntax
+
+```csharp
+[Serializable]
 public class KaijuAgentsMatcher
-~~~
+```
 
-[Package source](../../Runtime/KaijuAgentsMatcher.cs)
+<a id="constructors"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_Match"></a>
+### Constructors
 
-### Match
+<a id="KaijuSolutions_Agents_KaijuAgentsMatcher__ctor_"></a>
 
-~~~csharp
-public string Match { get; set; }
-~~~
+<a id="KaijuSolutions_Agents_KaijuAgentsMatcher__ctor_System_String_KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcherMode_"></a>
 
-The string the match against.
-
-<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_mode"></a>
-
-### mode
-
-~~~csharp
-public KaijuAgentsMatcherMode mode
-~~~
-
-The mode for how to compare the match value.
-
-<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcher"></a>
-
-### KaijuAgentsMatcher
-
-~~~csharp
-public KaijuAgentsMatcher (string match = "", KaijuAgentsMatcherMode mode = KaijuAgentsMatcherMode.Equal)
-~~~
+#### KaijuAgentsMatcher(String, KaijuAgentsMatcher.KaijuAgentsMatcherMode)
 
 Create a matcher.
 
-<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_Matched"></a>
+##### Declaration
 
-### Matched
+```csharp
+public KaijuAgentsMatcher(string match = "", KaijuAgentsMatcher.KaijuAgentsMatcherMode mode = KaijuAgentsMatcher.KaijuAgentsMatcherMode.Equal)
+```
 
-~~~csharp
-public bool Matched ([NotNull] string value)
-~~~
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.String | match | The string to match against. |
+| [KaijuAgentsMatcher.KaijuAgentsMatcherMode](KaijuSolutions.Agents.KaijuAgentsMatcher.KaijuAgentsMatcherMode.md "KaijuAgentsMatcher.KaijuAgentsMatcherMode") | mode | The mode for how to compare the KaijuSolutions.Agents.KaijuAgentsMatcher.match. |
+
+<a id="fields"></a>
+
+### Fields
+
+<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_mode"></a>
+
+#### mode
+
+The mode for how to compare the KaijuSolutions.Agents.KaijuAgentsMatcher.match value.
+
+##### Declaration
+
+```csharp
+public KaijuAgentsMatcher.KaijuAgentsMatcherMode mode
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| [KaijuAgentsMatcher.KaijuAgentsMatcherMode](KaijuSolutions.Agents.KaijuAgentsMatcher.KaijuAgentsMatcherMode.md "KaijuAgentsMatcher.KaijuAgentsMatcherMode") |  |
+
+<a id="properties"></a>
+
+### Properties
+
+<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_Match_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_Match"></a>
+
+#### Match
+
+The string the match against.
+
+##### Declaration
+
+```csharp
+public string Match { get; set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.String |  |
+
+<a id="methods"></a>
+
+### Methods
+
+<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_Matched_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_Matched_System_String_"></a>
+
+#### Matched(String)
 
 Get if this is a match.
 
-<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_ToString"></a>
+##### Declaration
 
-### ToString
+```csharp
+public bool Matched(string value)
+```
 
-~~~csharp
-public override string ToString ()
-~~~
+##### Parameters
 
-Get a description of the object.
+| Type | Name | Description |
+| --- | --- | --- |
+| System.String | value | The value to match against. |
 
-~~~csharp
-public static implicit operator string ([NotNull] KaijuAgentsMatcher m)
-~~~
+##### Returns
 
-Implicit conversion to a string from the Match.
+| Type | Description |
+| --- | --- |
+| System.Boolean | If the value matches the KaijuSolutions.Agents.KaijuAgentsMatcher.match parameter given the [mode](KaijuSolutions.Agents.KaijuAgentsMatcher.md#KaijuSolutions_Agents_KaijuAgentsMatcher_mode "KaijuAgentsMatcher.mode"). |
 
-~~~csharp
-public static implicit operator KaijuAgentsMatcherMode ([NotNull] KaijuAgentsMatcher m)
-~~~
+<a id="operators"></a>
 
-Implicit conversion to a KaijuAgentsMatcherMode from the mode.
+### Operators
 
-~~~csharp
-public static implicit operator KaijuAgentsMatcherMode? ([NotNull] KaijuAgentsMatcher m)
-~~~
+<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_op_Implicit_"></a>
 
-Implicit conversion to a nullable KaijuAgentsMatcherMode from the mode.
+<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_op_Implicit_KaijuSolutions_Agents_KaijuAgentsMatcher__KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcherMode"></a>
 
-- [KaijuAgentsMatcherMode](KaijuSolutions.Agents.KaijuAgentsMatcher.KaijuAgentsMatcherMode.md)
+#### Implicit(KaijuAgentsMatcher to KaijuAgentsMatcher.KaijuAgentsMatcherMode)
+
+Implicit conversion to a [KaijuAgentsMatcher.KaijuAgentsMatcherMode](KaijuSolutions.Agents.KaijuAgentsMatcher.KaijuAgentsMatcherMode.md "KaijuAgentsMatcher.KaijuAgentsMatcherMode") from the [mode](KaijuSolutions.Agents.KaijuAgentsMatcher.md#KaijuSolutions_Agents_KaijuAgentsMatcher_mode "KaijuAgentsMatcher.mode").
+
+##### Declaration
+
+```csharp
+public static implicit operator KaijuAgentsMatcher.KaijuAgentsMatcherMode(KaijuAgentsMatcher m)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgentsMatcher](KaijuSolutions.Agents.KaijuAgentsMatcher.md "KaijuAgentsMatcher") | m | The matcher. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuAgentsMatcher.KaijuAgentsMatcherMode](KaijuSolutions.Agents.KaijuAgentsMatcher.KaijuAgentsMatcherMode.md "KaijuAgentsMatcher.KaijuAgentsMatcherMode") | The [KaijuAgentsMatcher.KaijuAgentsMatcherMode](KaijuSolutions.Agents.KaijuAgentsMatcher.KaijuAgentsMatcherMode.md "KaijuAgentsMatcher.KaijuAgentsMatcherMode") from the [mode](KaijuSolutions.Agents.KaijuAgentsMatcher.md#KaijuSolutions_Agents_KaijuAgentsMatcher_mode "KaijuAgentsMatcher.mode"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_op_Implicit_KaijuSolutions_Agents_KaijuAgentsMatcher__System_Nullable_KaijuSolutions_Agents_KaijuAgentsMatcher_KaijuAgentsMatcherMode_"></a>
+
+#### Implicit(KaijuAgentsMatcher to Nullable&lt;KaijuAgentsMatcher.KaijuAgentsMatcherMode&gt;)
+
+Implicit conversion to a nullable [KaijuAgentsMatcher.KaijuAgentsMatcherMode](KaijuSolutions.Agents.KaijuAgentsMatcher.KaijuAgentsMatcherMode.md "KaijuAgentsMatcher.KaijuAgentsMatcherMode") from the [mode](KaijuSolutions.Agents.KaijuAgentsMatcher.md#KaijuSolutions_Agents_KaijuAgentsMatcher_mode "KaijuAgentsMatcher.mode").
+
+##### Declaration
+
+```csharp
+public static implicit operator KaijuAgentsMatcher.KaijuAgentsMatcherMode? (KaijuAgentsMatcher m)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgentsMatcher](KaijuSolutions.Agents.KaijuAgentsMatcher.md "KaijuAgentsMatcher") | m | The matcher. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Nullable&lt;[KaijuAgentsMatcher.KaijuAgentsMatcherMode](KaijuSolutions.Agents.KaijuAgentsMatcher.KaijuAgentsMatcherMode.md "KaijuAgentsMatcher.KaijuAgentsMatcherMode")&gt; | The [KaijuAgentsMatcher.KaijuAgentsMatcherMode](KaijuSolutions.Agents.KaijuAgentsMatcher.KaijuAgentsMatcherMode.md "KaijuAgentsMatcher.KaijuAgentsMatcherMode") from the [mode](KaijuSolutions.Agents.KaijuAgentsMatcher.md#KaijuSolutions_Agents_KaijuAgentsMatcher_mode "KaijuAgentsMatcher.mode"). |
+
+<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_KaijuAgentsMatcher_op_Implicit_KaijuSolutions_Agents_KaijuAgentsMatcher__System_String"></a>
+
+#### Implicit(KaijuAgentsMatcher to String)
+
+Implicit conversion to a string from the [Match](KaijuSolutions.Agents.KaijuAgentsMatcher.md#KaijuSolutions_Agents_KaijuAgentsMatcher_Match "KaijuAgentsMatcher.Match").
+
+##### Declaration
+
+```csharp
+public static implicit operator string (KaijuAgentsMatcher m)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgentsMatcher](KaijuSolutions.Agents.KaijuAgentsMatcher.md "KaijuAgentsMatcher") | m | The matcher. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.String | The string from the [Match](KaijuSolutions.Agents.KaijuAgentsMatcher.md#KaijuSolutions_Agents_KaijuAgentsMatcher_Match "KaijuAgentsMatcher.Match"). |

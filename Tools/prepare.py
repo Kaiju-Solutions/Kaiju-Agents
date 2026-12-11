@@ -2,6 +2,7 @@
 import argparse
 import json
 from pathlib import Path
+import subprocess
 
 
 def check_samples():
@@ -23,7 +24,6 @@ def check_samples():
 
 
 if __name__ == "__main__":
-    from documentation import build
     from guidance import sync
     from documentation_links import check as check_links
 
@@ -32,5 +32,7 @@ if __name__ == "__main__":
     check = parser.parse_args().check
     check_samples()
     sync(check)
-    build(check)
+    if not check:
+        root = Path(__file__).resolve().parents[1]
+        subprocess.run(["pwsh", "-NoProfile", "-File", str(root / "Build-Documentation.ps1")], check=True)
     check_links()

@@ -1,15 +1,41 @@
-# RescueDecisions
+<a id="KaijuSolutions_Agents_Samples_RescueDecisions"></a>
 
-~~~csharp
-public sealed class RescueDecisions : MonoBehaviour, IGraphServiceProvider
-~~~
+# Class RescueDecisions
 
-[Package source](../../Samples~/Visual%20Decisions/RescueDecisions.cs)
+##### Inheritance
 
-<a id="KaijuSolutions_Agents_Samples_RescueDecisions_Register"></a>
+System.Object
 
-### Register
+RescueDecisions
 
-~~~csharp
-public void Register (GraphServices services)
-~~~
+###### **Namespace**: [KaijuSolutions.Agents.Samples](KaijuSolutions.Agents.Samples.md "KaijuSolutions.Agents.Samples")
+
+<a id="KaijuSolutions_Agents_Samples_RescueDecisions_syntax"></a>
+
+##### Syntax
+
+```csharp
+public sealed class RescueDecisions : MonoBehaviour
+```
+
+<a id="methods"></a>
+
+### Methods
+
+<a id="KaijuSolutions_Agents_Samples_RescueDecisions_Register_"></a>
+
+<a id="KaijuSolutions_Agents_Samples_RescueDecisions_Register_GraphServices_"></a>
+
+#### Register(GraphServices)
+
+##### Declaration
+
+```csharp
+public void Register(GraphServices services)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| GraphServices | services |  |

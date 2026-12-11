@@ -1,9 +1,21 @@
-# FlagAction
+<a id="KaijuSolutions_Agents_Exercises_CTF_FlagAction"></a>
 
-An action for a Flags.
+# Delegate FlagAction
 
-~~~csharp
-public delegate void FlagAction ([NotNull] Flag flag)
-~~~
+An action for a [Flag](KaijuSolutions.Agents.Exercises.CTF.Flag.md "Flag")s.
 
-[Package source](../../Samples~/Exercise%203%20-%20Capture%20the%20Flag/Trooper/TrooperCallbacks.cs)
+###### **Namespace**: [KaijuSolutions.Agents.Exercises.CTF](KaijuSolutions.Agents.Exercises.CTF.md "KaijuSolutions.Agents.Exercises.CTF")
+
+<a id="KaijuSolutions_Agents_Exercises_CTF_FlagAction_syntax"></a>
+
+##### Syntax
+
+```csharp
+public delegate void FlagAction(Flag flag);
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [Flag](KaijuSolutions.Agents.Exercises.CTF.Flag.md "Flag") | flag | The [Flag](KaijuSolutions.Agents.Exercises.CTF.Flag.md "Flag"). |

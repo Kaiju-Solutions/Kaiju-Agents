@@ -1,39 +1,81 @@
-# GraphLocation
+<a id="KaijuSolutions_Agents_Graphs_GraphLocation"></a>
 
-~~~csharp
+# Struct GraphLocation
+
+###### **Namespace**: [KaijuSolutions.Agents.Graphs](KaijuSolutions.Agents.Graphs.md "KaijuSolutions.Agents.Graphs")
+
+<a id="KaijuSolutions_Agents_Graphs_GraphLocation_syntax"></a>
+
+##### Syntax
+
+```csharp
 public readonly struct GraphLocation
-~~~
+```
 
-[Package source](../../Runtime/Graphs/GraphExecution.cs)
+<a id="fields"></a>
+
+### Fields
 
 <a id="KaijuSolutions_Agents_Graphs_GraphLocation_Graph"></a>
 
-### Graph
+#### Graph
 
-~~~csharp
+##### Declaration
+
+```csharp
 public readonly KaijuGraph Graph
-~~~
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| [KaijuGraph](KaijuSolutions.Agents.Graphs.KaijuGraph.md "KaijuGraph") |  |
 
 <a id="KaijuSolutions_Agents_Graphs_GraphLocation_Node"></a>
 
-### Node
+#### Node
 
-~~~csharp
+##### Declaration
+
+```csharp
 public readonly UnityEngine.Hash128 Node
-~~~
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| UnityEngine.Hash128 |  |
 
 <a id="KaijuSolutions_Agents_Graphs_GraphLocation_Operation"></a>
 
-### Operation
+#### Operation
 
-~~~csharp
+##### Declaration
+
+```csharp
 public readonly GraphOp Operation
-~~~
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| [GraphOp](KaijuSolutions.Agents.Graphs.GraphOp.md "GraphOp") |  |
 
 <a id="KaijuSolutions_Agents_Graphs_GraphLocation_Service"></a>
 
-### Service
+#### Service
 
-~~~csharp
+##### Declaration
+
+```csharp
 public readonly string Service
-~~~
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| System.String |  |

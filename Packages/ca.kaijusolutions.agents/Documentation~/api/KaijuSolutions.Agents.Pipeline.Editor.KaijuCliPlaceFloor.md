@@ -1,19 +1,49 @@
-# KaijuCliPlaceFloor
+<a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuCliPlaceFloor"></a>
+
+# Class KaijuCliPlaceFloor
 
 Pipeline tool to place a basic floor in the scene. This is based on the default "Quad" collider, rotated properly to be a floor, and has no renderer attached to it. Floors are set to be static by default.
 
-~~~csharp
+##### Inheritance
+
+System.Object
+
+KaijuCliPlaceFloor
+
+###### **Namespace**: [KaijuSolutions.Agents.Pipeline.Editor](KaijuSolutions.Agents.Pipeline.Editor.md "KaijuSolutions.Agents.Pipeline.Editor")
+
+<a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuCliPlaceFloor_syntax"></a>
+
+##### Syntax
+
+```csharp
 public static class KaijuCliPlaceFloor
-~~~
+```
 
-[Package source](../../Editor/Pipeline/KaijuCliPlaceFloor.cs)
+<a id="methods"></a>
 
-<a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuCliPlaceFloor_Run"></a>
+### Methods
 
-### Run
+<a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuCliPlaceFloor_Run_"></a>
 
-~~~csharp
-public static string Run ([CliArg("options", "JSON object with name, position {x,y} or worldPosition {x,y,z}, scale, outerWalls.")] string options = "{}")
-~~~
+<a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuCliPlaceFloor_Run_System_String_"></a>
 
-- [Parameters](KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor.Parameters.md)
+#### Run(String)
+
+##### Declaration
+
+```csharp
+public static string Run(string options = "{}")
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.String | options |  |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.String |  |

@@ -1,23 +1,47 @@
-# KaijuDecisionSystem
+<a id="KaijuSolutions_Agents_KaijuDecisionSystem"></a>
 
-~~~csharp
-public partial class KaijuDecisionSystem : SystemBase
-~~~
+# Class KaijuDecisionSystem
 
-[Package source](../../Runtime/KaijuSimulation.cs)
+##### Inheritance
+
+System.Object
+
+KaijuDecisionSystem
+
+###### **Namespace**: [KaijuSolutions.Agents](KaijuSolutions.Agents.md "KaijuSolutions.Agents")
+
+<a id="KaijuSolutions_Agents_KaijuDecisionSystem_syntax"></a>
+
+##### Syntax
+
+```csharp
+public class KaijuDecisionSystem : SystemBase
+```
+
+<a id="methods"></a>
+
+### Methods
+
+<a id="KaijuSolutions_Agents_KaijuDecisionSystem_OnCreate_"></a>
 
 <a id="KaijuSolutions_Agents_KaijuDecisionSystem_OnCreate"></a>
 
-### OnCreate
+#### OnCreate()
 
-~~~csharp
-protected override void OnCreate ()
-~~~
+##### Declaration
+
+```csharp
+protected override void OnCreate()
+```
+
+<a id="KaijuSolutions_Agents_KaijuDecisionSystem_OnUpdate_"></a>
 
 <a id="KaijuSolutions_Agents_KaijuDecisionSystem_OnUpdate"></a>
 
-### OnUpdate
+#### OnUpdate()
 
-~~~csharp
-protected override void OnUpdate ()
-~~~
+##### Declaration
+
+```csharp
+protected override void OnUpdate()
+```

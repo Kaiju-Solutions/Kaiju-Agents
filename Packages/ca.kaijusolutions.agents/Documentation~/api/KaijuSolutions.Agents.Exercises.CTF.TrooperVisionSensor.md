@@ -1,49 +1,71 @@
-# TrooperVisionSensor
+<a id="KaijuSolutions_Agents_Exercises_CTF_TrooperVisionSensor"></a>
 
-Sensor to get all Troopers.
+# Class TrooperVisionSensor
 
-~~~csharp
+Sensor to get all [Trooper](KaijuSolutions.Agents.Exercises.CTF.Trooper.md "Trooper")s.
+
+##### Inheritance
+
+System.Object
+
+TrooperVisionSensor
+
+[TrooperEnemyVisionSensor](KaijuSolutions.Agents.Exercises.CTF.TrooperEnemyVisionSensor.md "TrooperEnemyVisionSensor")
+
+[TrooperTeamVisionSensor](KaijuSolutions.Agents.Exercises.CTF.TrooperTeamVisionSensor.md "TrooperTeamVisionSensor")
+
+###### **Namespace**: [KaijuSolutions.Agents.Exercises.CTF](KaijuSolutions.Agents.Exercises.CTF.md "KaijuSolutions.Agents.Exercises.CTF")
+
+<a id="KaijuSolutions_Agents_Exercises_CTF_TrooperVisionSensor_syntax"></a>
+
+##### Syntax
+
+```csharp
 public class TrooperVisionSensor : KaijuVisionSensor<Trooper>
-~~~
+```
 
-[Package source](../../Samples~/Exercise%203%20-%20Capture%20the%20Flag/Sensors/TrooperVisionSensor.cs)
+<a id="fields"></a>
+
+### Fields
 
 <a id="KaijuSolutions_Agents_Exercises_CTF_TrooperVisionSensor_Attached"></a>
 
-### Attached
+#### Attached
 
-~~~csharp
+The [Trooper](KaijuSolutions.Agents.Exercises.CTF.Trooper.md "Trooper") this is attached to.
+
+##### Declaration
+
+```csharp
 protected Trooper Attached
-~~~
+```
 
-The Trooper this is attached to.
+##### Field Value
 
-<a id="KaijuSolutions_Agents_Exercises_CTF_TrooperVisionSensor_OnEnable"></a>
+| Type | Description |
+| --- | --- |
+| [Trooper](KaijuSolutions.Agents.Exercises.CTF.Trooper.md "Trooper") |  |
 
-### OnEnable
+<a id="methods"></a>
 
-~~~csharp
-protected override void OnEnable ()
-~~~
+### Methods
 
-This function is called when the object becomes enabled and active.
+<a id="KaijuSolutions_Agents_Exercises_CTF_TrooperVisionSensor_DefaultObservables_"></a>
 
 <a id="KaijuSolutions_Agents_Exercises_CTF_TrooperVisionSensor_DefaultObservables"></a>
 
-### DefaultObservables
-
-~~~csharp
-protected override IEnumerable<Trooper> DefaultObservables ()
-~~~
+#### DefaultObservables()
 
 If there are no explicitly defined observable objects, define how to query for default observables.
 
-<a id="KaijuSolutions_Agents_Exercises_CTF_TrooperVisionSensor_ToString"></a>
+##### Declaration
 
-### ToString
+```csharp
+protected override IEnumerable<Trooper> DefaultObservables()
+```
 
-~~~csharp
-public override string ToString ()
-~~~
+##### Returns
 
-Get a description of the object.
+| Type | Description |
+| --- | --- |
+| System.Collections.Generic.IEnumerable&lt;[Trooper](KaijuSolutions.Agents.Exercises.CTF.Trooper.md "Trooper")&gt; | All active [Trooper](KaijuSolutions.Agents.Exercises.CTF.Trooper.md "Trooper")s. |

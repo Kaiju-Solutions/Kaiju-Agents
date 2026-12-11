@@ -1,9 +1,21 @@
-# KaijuAgentAction
+<a id="KaijuSolutions_Agents_KaijuAgentAction"></a>
 
-An action for an KaijuSolutions.Agents.KaijuAgent.
+# Delegate KaijuAgentAction
 
-~~~csharp
-public delegate void KaijuAgentAction ([NotNull] KaijuAgent agent)
-~~~
+An action for an [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent").
 
-[Package source](../../Runtime/KaijuAgentActions.cs)
+###### **Namespace**: [KaijuSolutions.Agents](KaijuSolutions.Agents.md "KaijuSolutions.Agents")
+
+<a id="KaijuSolutions_Agents_KaijuAgentAction_syntax"></a>
+
+##### Syntax
+
+```csharp
+public delegate void KaijuAgentAction(KaijuAgent agent);
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent"). |

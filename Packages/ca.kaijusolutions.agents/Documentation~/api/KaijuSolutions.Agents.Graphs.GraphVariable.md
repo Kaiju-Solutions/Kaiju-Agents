@@ -1,31 +1,66 @@
-# GraphVariable
+<a id="KaijuSolutions_Agents_Graphs_GraphVariable"></a>
 
-~~~csharp
+# Struct GraphVariable
+
+###### **Namespace**: [KaijuSolutions.Agents.Graphs](KaijuSolutions.Agents.Graphs.md "KaijuSolutions.Agents.Graphs")
+
+<a id="KaijuSolutions_Agents_Graphs_GraphVariable_syntax"></a>
+
+##### Syntax
+
+```csharp
+[Serializable]
 public struct GraphVariable
-~~~
+```
 
-[Package source](../../Runtime/Graphs/KaijuGraph.cs)
+<a id="fields"></a>
 
-<a id="KaijuSolutions_Agents_Graphs_GraphVariable_Name"></a>
-
-### Name
-
-~~~csharp
-public string Name
-~~~
+### Fields
 
 <a id="KaijuSolutions_Agents_Graphs_GraphVariable_Access"></a>
 
-### Access
+#### Access
 
-~~~csharp
+##### Declaration
+
+```csharp
 public GraphAccess Access
-~~~
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| [GraphAccess](KaijuSolutions.Agents.Graphs.GraphAccess.md "GraphAccess") |  |
 
 <a id="KaijuSolutions_Agents_Graphs_GraphVariable_Default"></a>
 
-### Default
+#### Default
 
-~~~csharp
+##### Declaration
+
+```csharp
 public GraphValue Default
-~~~
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| [GraphValue](KaijuSolutions.Agents.Graphs.GraphValue.md "GraphValue") |  |
+
+<a id="KaijuSolutions_Agents_Graphs_GraphVariable_Name"></a>
+
+#### Name
+
+##### Declaration
+
+```csharp
+public string Name
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| System.String |  |

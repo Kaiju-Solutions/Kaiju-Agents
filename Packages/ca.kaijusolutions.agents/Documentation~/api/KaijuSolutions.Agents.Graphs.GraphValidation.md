@@ -1,15 +1,41 @@
-# GraphValidation
+<a id="KaijuSolutions_Agents_Graphs_GraphValidation"></a>
 
-~~~csharp
+# Class GraphValidation
+
+##### Inheritance
+
+System.Object
+
+GraphValidation
+
+###### **Namespace**: [KaijuSolutions.Agents.Graphs](KaijuSolutions.Agents.Graphs.md "KaijuSolutions.Agents.Graphs")
+
+<a id="KaijuSolutions_Agents_Graphs_GraphValidation_syntax"></a>
+
+##### Syntax
+
+```csharp
 public static class GraphValidation
-~~~
+```
 
-[Package source](../../Runtime/Graphs/GraphValidation.cs)
+<a id="methods"></a>
 
-<a id="KaijuSolutions_Agents_Graphs_GraphValidation_Validate"></a>
+### Methods
 
-### Validate
+<a id="KaijuSolutions_Agents_Graphs_GraphValidation_Validate_"></a>
 
-~~~csharp
-public static void Validate (KaijuGraph graph)
-~~~
+<a id="KaijuSolutions_Agents_Graphs_GraphValidation_Validate_KaijuSolutions_Agents_Graphs_KaijuGraph_"></a>
+
+#### Validate(KaijuGraph)
+
+##### Declaration
+
+```csharp
+public static void Validate(KaijuGraph graph)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuGraph](KaijuSolutions.Agents.Graphs.KaijuGraph.md "KaijuGraph") | graph |  |

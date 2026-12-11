@@ -1,23 +1,73 @@
-# KaijuSkillInstaller
+<a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuSkillInstaller"></a>
 
-~~~csharp
+# Class KaijuSkillInstaller
+
+##### Inheritance
+
+System.Object
+
+KaijuSkillInstaller
+
+###### **Namespace**: [KaijuSolutions.Agents.Pipeline.Editor](KaijuSolutions.Agents.Pipeline.Editor.md "KaijuSolutions.Agents.Pipeline.Editor")
+
+<a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuSkillInstaller_syntax"></a>
+
+##### Syntax
+
+```csharp
 public static class KaijuSkillInstaller
-~~~
+```
 
-[Package source](../../Editor/Pipeline/KaijuSkillInstaller.cs)
+<a id="methods"></a>
 
-<a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuSkillInstaller_Install"></a>
+### Methods
 
-### Install
+<a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuSkillInstaller_Install_"></a>
 
-~~~csharp
-public static string Install (string provider)
-~~~
+<a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuSkillInstaller_Install_System_String_"></a>
 
-<a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuSkillInstaller_InstallSkills"></a>
+#### Install(String)
 
-### InstallSkills
+##### Declaration
 
-~~~csharp
-public static object InstallSkills ([CliArg("provider", "codex, claude, gemini or qwen")] string provider, [CliArg("check", "Preview file status without writing")] bool check = false, [CliArg("force", "Replace locally modified skill files")] bool force = false)
-~~~
+```csharp
+public static string Install(string provider)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.String | provider |  |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.String |  |
+
+<a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuSkillInstaller_InstallSkills_"></a>
+
+<a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuSkillInstaller_InstallSkills_System_String_System_Boolean_System_Boolean_"></a>
+
+#### InstallSkills(String, Boolean, Boolean)
+
+##### Declaration
+
+```csharp
+public static object InstallSkills(string provider, bool check = false, bool force = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.String | provider |  |
+| System.Boolean | check |  |
+| System.Boolean | force |  |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Object |  |

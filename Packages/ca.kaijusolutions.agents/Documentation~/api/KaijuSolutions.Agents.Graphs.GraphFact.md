@@ -1,39 +1,88 @@
-# GraphFact
+<a id="KaijuSolutions_Agents_Graphs_GraphFact"></a>
 
-~~~csharp
+# Struct GraphFact
+
+###### **Namespace**: [KaijuSolutions.Agents.Graphs](KaijuSolutions.Agents.Graphs.md "KaijuSolutions.Agents.Graphs")
+
+<a id="KaijuSolutions_Agents_Graphs_GraphFact_syntax"></a>
+
+##### Syntax
+
+```csharp
+[Serializable]
 public struct GraphFact
-~~~
+```
 
-[Package source](../../Runtime/Graphs/KaijuGraph.cs)
+<a id="fields"></a>
+
+### Fields
 
 <a id="KaijuSolutions_Agents_Graphs_GraphFact_Key"></a>
 
-### Key
+#### Key
 
-~~~csharp
+##### Declaration
+
+```csharp
 public string Key
-~~~
+```
 
-<a id="KaijuSolutions_Agents_Graphs_GraphFact_Value"></a>
+##### Field Value
 
-### Value
-
-~~~csharp
-public bool Value
-~~~
+| Type | Description |
+| --- | --- |
+| System.String |  |
 
 <a id="KaijuSolutions_Agents_Graphs_GraphFact_TypedValue"></a>
 
-### TypedValue
+#### TypedValue
 
-~~~csharp
+##### Declaration
+
+```csharp
 public GraphValue TypedValue
-~~~
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| [GraphValue](KaijuSolutions.Agents.Graphs.GraphValue.md "GraphValue") |  |
+
+<a id="KaijuSolutions_Agents_Graphs_GraphFact_Value"></a>
+
+#### Value
+
+##### Declaration
+
+```csharp
+public bool Value
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| System.Boolean |  |
+
+<a id="properties"></a>
+
+### Properties
+
+<a id="KaijuSolutions_Agents_Graphs_GraphFact_Expected_"></a>
 
 <a id="KaijuSolutions_Agents_Graphs_GraphFact_Expected"></a>
 
-### Expected
+#### Expected
 
-~~~csharp
-public GraphValue Expected { get; }
-~~~
+##### Declaration
+
+```csharp
+public readonly GraphValue Expected { get; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| [GraphValue](KaijuSolutions.Agents.Graphs.GraphValue.md "GraphValue") |  |

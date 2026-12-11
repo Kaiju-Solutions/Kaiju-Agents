@@ -1,9 +1,22 @@
-# TrooperHealthAction
+<a id="KaijuSolutions_Agents_Exercises_CTF_TrooperHealthAction"></a>
 
-An action for a Trooper and a HealthPickups.
+# Delegate TrooperHealthAction
 
-~~~csharp
-public delegate void TrooperHealthAction ([NotNull] Trooper trooper, [NotNull] HealthPickup health)
-~~~
+An action for a [Trooper](KaijuSolutions.Agents.Exercises.CTF.Trooper.md "Trooper") and a [HealthPickup](KaijuSolutions.Agents.Exercises.CTF.HealthPickup.md "HealthPickup")s.
 
-[Package source](../../Samples~/Exercise%203%20-%20Capture%20the%20Flag/Trooper/TrooperCallbacks.cs)
+###### **Namespace**: [KaijuSolutions.Agents.Exercises.CTF](KaijuSolutions.Agents.Exercises.CTF.md "KaijuSolutions.Agents.Exercises.CTF")
+
+<a id="KaijuSolutions_Agents_Exercises_CTF_TrooperHealthAction_syntax"></a>
+
+##### Syntax
+
+```csharp
+public delegate void TrooperHealthAction(Trooper trooper, HealthPickup health);
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [Trooper](KaijuSolutions.Agents.Exercises.CTF.Trooper.md "Trooper") | trooper | The [Trooper](KaijuSolutions.Agents.Exercises.CTF.Trooper.md "Trooper"). |
+| [HealthPickup](KaijuSolutions.Agents.Exercises.CTF.HealthPickup.md "HealthPickup") | health | The [HealthPickup](KaijuSolutions.Agents.Exercises.CTF.HealthPickup.md "HealthPickup"). |

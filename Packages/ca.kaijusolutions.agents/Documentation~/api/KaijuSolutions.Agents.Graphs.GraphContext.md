@@ -1,71 +1,195 @@
-# GraphContext
+<a id="KaijuSolutions_Agents_Graphs_GraphContext"></a>
 
-~~~csharp
+# Class GraphContext
+
+##### Inheritance
+
+System.Object
+
+GraphContext
+
+##### Implements
+
+[IReadOnlyGraphContext](KaijuSolutions.Agents.Graphs.IReadOnlyGraphContext.md "IReadOnlyGraphContext")
+
+###### **Namespace**: [KaijuSolutions.Agents.Graphs](KaijuSolutions.Agents.Graphs.md "KaijuSolutions.Agents.Graphs")
+
+<a id="KaijuSolutions_Agents_Graphs_GraphContext_syntax"></a>
+
+##### Syntax
+
+```csharp
 public sealed class GraphContext : IReadOnlyGraphContext
-~~~
+```
 
-[Package source](../../Runtime/Graphs/GraphExecution.cs)
+<a id="properties"></a>
 
-<a id="KaijuSolutions_Agents_Graphs_GraphContext_Execution"></a>
+### Properties
 
-### Execution
-
-~~~csharp
-public GraphExecution Execution { get; }
-~~~
+<a id="KaijuSolutions_Agents_Graphs_GraphContext_Entity_"></a>
 
 <a id="KaijuSolutions_Agents_Graphs_GraphContext_Entity"></a>
 
-### Entity
+#### Entity
 
-~~~csharp
+##### Declaration
+
+```csharp
 public Entity Entity { get; }
-~~~
+```
 
-<a id="KaijuSolutions_Agents_Graphs_GraphContext_World"></a>
+##### Property Value
 
-### World
+| Type | Description |
+| --- | --- |
+| Entity |  |
 
-~~~csharp
-public World World { get; }
-~~~
+<a id="KaijuSolutions_Agents_Graphs_GraphContext_Execution_"></a>
+
+<a id="KaijuSolutions_Agents_Graphs_GraphContext_Execution"></a>
+
+#### Execution
+
+##### Declaration
+
+```csharp
+public GraphExecution Execution { get; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| [GraphExecution](KaijuSolutions.Agents.Graphs.GraphExecution.md "GraphExecution") |  |
+
+<a id="KaijuSolutions_Agents_Graphs_GraphContext_IsActive_"></a>
 
 <a id="KaijuSolutions_Agents_Graphs_GraphContext_IsActive"></a>
 
-### IsActive
+#### IsActive
 
-~~~csharp
+##### Declaration
+
+```csharp
 public bool IsActive { get; }
-~~~
+```
 
-<a id="KaijuSolutions_Agents_Graphs_GraphContext_Signal"></a>
+##### Property Value
 
-### Signal
+| Type | Description |
+| --- | --- |
+| System.Boolean |  |
 
-~~~csharp
-public void Signal (string name)
-~~~
+<a id="KaijuSolutions_Agents_Graphs_GraphContext_World_"></a>
 
-<a id="KaijuSolutions_Agents_Graphs_GraphContext_Get"></a>
+<a id="KaijuSolutions_Agents_Graphs_GraphContext_World"></a>
 
-### Get
+#### World
 
-~~~csharp
-public GraphValue Get (string key)
-~~~
+##### Declaration
 
-<a id="KaijuSolutions_Agents_Graphs_GraphContext_TrySet"></a>
+```csharp
+public World World { get; }
+```
 
-### TrySet
+##### Property Value
 
-~~~csharp
-public bool TrySet (string key, GraphValue value)
-~~~
+| Type | Description |
+| --- | --- |
+| World |  |
 
-<a id="KaijuSolutions_Agents_Graphs_GraphContext_Set"></a>
+<a id="methods"></a>
 
-### Set
+### Methods
 
-~~~csharp
-public void Set (string key, GraphValue value)
-~~~
+<a id="KaijuSolutions_Agents_Graphs_GraphContext_Get_"></a>
+
+<a id="KaijuSolutions_Agents_Graphs_GraphContext_Get_System_String_"></a>
+
+#### Get(String)
+
+##### Declaration
+
+```csharp
+public GraphValue Get(string key)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.String | key |  |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [GraphValue](KaijuSolutions.Agents.Graphs.GraphValue.md "GraphValue") |  |
+
+<a id="KaijuSolutions_Agents_Graphs_GraphContext_Set_"></a>
+
+<a id="KaijuSolutions_Agents_Graphs_GraphContext_Set_System_String_KaijuSolutions_Agents_Graphs_GraphValue_"></a>
+
+#### Set(String, GraphValue)
+
+##### Declaration
+
+```csharp
+public void Set(string key, GraphValue value)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.String | key |  |
+| [GraphValue](KaijuSolutions.Agents.Graphs.GraphValue.md "GraphValue") | value |  |
+
+<a id="KaijuSolutions_Agents_Graphs_GraphContext_Signal_"></a>
+
+<a id="KaijuSolutions_Agents_Graphs_GraphContext_Signal_System_String_"></a>
+
+#### Signal(String)
+
+##### Declaration
+
+```csharp
+public void Signal(string name)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.String | name |  |
+
+<a id="KaijuSolutions_Agents_Graphs_GraphContext_TrySet_"></a>
+
+<a id="KaijuSolutions_Agents_Graphs_GraphContext_TrySet_System_String_KaijuSolutions_Agents_Graphs_GraphValue_"></a>
+
+#### TrySet(String, GraphValue)
+
+##### Declaration
+
+```csharp
+public bool TrySet(string key, GraphValue value)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.String | key |  |
+| [GraphValue](KaijuSolutions.Agents.Graphs.GraphValue.md "GraphValue") | value |  |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Boolean |  |
+
+<a id="implements"></a>
+
+### Implements
+
+[IReadOnlyGraphContext](KaijuSolutions.Agents.Graphs.IReadOnlyGraphContext.md "IReadOnlyGraphContext")

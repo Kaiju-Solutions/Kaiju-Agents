@@ -1,465 +1,1415 @@
-# KaijuVisionSensor
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1"></a>
 
-KaijuSolutions.Agents.Sensors.KaijuSensor to allow for visual detection of a component type.
+# Class KaijuVisionSensor&lt;T&gt;
 
-~~~csharp
-public abstract class KaijuVisionSensor <T> : KaijuSensor where T : Component
-~~~
+[KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") to allow for visual detection of a [component](https://docs.unity3d.com/Manual/Components.html "component") type.
 
-[Package source](../../Runtime/Sensors/KaijuVisionSensor.cs)
+##### Inheritance
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Distance"></a>
+System.Object
 
-### Distance
+[KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour")
 
-~~~csharp
-public float Distance { get; set; }
-~~~
+[KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")
 
-How far vision can extend.
+KaijuVisionSensor&lt;T&gt;
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_spatialVision"></a>
+[KaijuAgentsVisionSensor](KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.md "KaijuAgentsVisionSensor")
 
-### spatialVision
+[KaijuEverythingVisionSensor](KaijuSolutions.Agents.Sensors.KaijuEverythingVisionSensor.md "KaijuEverythingVisionSensor")
 
-~~~csharp
-public bool spatialVision
-~~~
+##### Inherited Members
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Angle"></a>
+[KaijuSensor.OnSense](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_OnSense "KaijuSensor.OnSense")
 
-### Angle
+[KaijuSensor.OnSenseGlobal](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_OnSenseGlobal "KaijuSensor.OnSenseGlobal")
 
-~~~csharp
-public float Angle { get; set; }
-~~~
+[KaijuSensor.OnEnabled](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_OnEnabled "KaijuSensor.OnEnabled")
 
-What angle the vision detection should cover.
+[KaijuSensor.OnEnabledGlobal](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_OnEnabledGlobal "KaijuSensor.OnEnabledGlobal")
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_lineOfSight"></a>
+[KaijuSensor.OnDisabled](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_OnDisabled "KaijuSensor.OnDisabled")
 
-### lineOfSight
+[KaijuSensor.OnDisabledGlobal](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_OnDisabledGlobal "KaijuSensor.OnDisabledGlobal")
 
-~~~csharp
-public bool lineOfSight
-~~~
+[KaijuSensor.automatic](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_automatic "KaijuSensor.automatic")
 
-If line-of-sight checks should be made for the vision. Turning off line-of-sight checks will return items within the view arc based on the angle and distance.
+[KaijuSensor.Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent")
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Radius"></a>
+[KaijuSensor.Sense()](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Sense "KaijuSensor.Sense();")
 
-### Radius
+[KaijuBehaviour.OnPreSetPosition](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetPosition "KaijuBehaviour.OnPreSetPosition")
 
-~~~csharp
-public float Radius { get; set; }
-~~~
+[KaijuBehaviour.OnPreSetPositionGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetPositionGlobal "KaijuBehaviour.OnPreSetPositionGlobal")
 
-The radius of the line-of-sight checks.
+[KaijuBehaviour.OnSetPosition](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetPosition "KaijuBehaviour.OnSetPosition")
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_offset"></a>
+[KaijuBehaviour.OnSetPositionGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetPositionGlobal "KaijuBehaviour.OnSetPositionGlobal")
 
-### offset
+[KaijuBehaviour.OnPreSetOrientation](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetOrientation "KaijuBehaviour.OnPreSetOrientation")
 
-~~~csharp
-public float offset
-~~~
+[KaijuBehaviour.OnPreSetOrientationGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetOrientationGlobal "KaijuBehaviour.OnPreSetOrientationGlobal")
 
-Any vertical offset to add to the line-of-sight checks. This can be useful if you for instance have targets which are a few units high but their origins are at their bases.
+[KaijuBehaviour.OnSetOrientation](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetOrientation "KaijuBehaviour.OnSetOrientation")
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_mask"></a>
+[KaijuBehaviour.OnSetOrientationGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetOrientationGlobal "KaijuBehaviour.OnSetOrientationGlobal")
 
-### mask
+[KaijuBehaviour.OnPreSetScale](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetScale "KaijuBehaviour.OnPreSetScale")
 
-~~~csharp
-public LayerMask mask
-~~~
+[KaijuBehaviour.OnPreSetScaleGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetScaleGlobal "KaijuBehaviour.OnPreSetScaleGlobal")
 
-What layers to collide with on the line-of-sight checks.
+[KaijuBehaviour.OnSetScale](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetScale "KaijuBehaviour.OnSetScale")
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_triggers"></a>
+[KaijuBehaviour.OnSetScaleGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetScaleGlobal "KaijuBehaviour.OnSetScaleGlobal")
 
-### triggers
+[KaijuBehaviour.Position](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Position "KaijuBehaviour.Position")
 
-~~~csharp
-public QueryTriggerInteraction triggers
-~~~
+[KaijuBehaviour.Position3](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Position3 "KaijuBehaviour.Position3")
 
-How line-of-sight checks should handle hitting triggers.
+[KaijuBehaviour.LocalPosition](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalPosition "KaijuBehaviour.LocalPosition")
+
+[KaijuBehaviour.LocalPosition3](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalPosition3 "KaijuBehaviour.LocalPosition3")
+
+[KaijuBehaviour.X](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_X "KaijuBehaviour.X")
+
+[KaijuBehaviour.LocalX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalX "KaijuBehaviour.LocalX")
+
+[KaijuBehaviour.Y](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Y "KaijuBehaviour.Y")
+
+[KaijuBehaviour.LocalY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalY "KaijuBehaviour.LocalY")
+
+[KaijuBehaviour.Z](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Z "KaijuBehaviour.Z")
+
+[KaijuBehaviour.LocalZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalZ "KaijuBehaviour.LocalZ")
+
+[KaijuBehaviour.Orientation](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Orientation "KaijuBehaviour.Orientation")
+
+[KaijuBehaviour.LocalOrientation](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientation "KaijuBehaviour.LocalOrientation")
+
+[KaijuBehaviour.OrientationAngles](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationAngles "KaijuBehaviour.OrientationAngles")
+
+[KaijuBehaviour.LocalOrientationAngles](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationAngles "KaijuBehaviour.LocalOrientationAngles")
+
+[KaijuBehaviour.OrientationQuaternion](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternion "KaijuBehaviour.OrientationQuaternion")
+
+[KaijuBehaviour.LocalOrientationQuaternion](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternion "KaijuBehaviour.LocalOrientationQuaternion")
+
+[KaijuBehaviour.OrientationX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationX "KaijuBehaviour.OrientationX")
+
+[KaijuBehaviour.LocalOrientationX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationX "KaijuBehaviour.LocalOrientationX")
+
+[KaijuBehaviour.OrientationY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationY "KaijuBehaviour.OrientationY")
+
+[KaijuBehaviour.LocalOrientationY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationY "KaijuBehaviour.LocalOrientationY")
+
+[KaijuBehaviour.OrientationZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationZ "KaijuBehaviour.OrientationZ")
+
+[KaijuBehaviour.LocalOrientationZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationZ "KaijuBehaviour.LocalOrientationZ")
+
+[KaijuBehaviour.OrientationQuaternionX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionX "KaijuBehaviour.OrientationQuaternionX")
+
+[KaijuBehaviour.LocalOrientationQuaternionX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionX "KaijuBehaviour.LocalOrientationQuaternionX")
+
+[KaijuBehaviour.OrientationQuaternionY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionY "KaijuBehaviour.OrientationQuaternionY")
+
+[KaijuBehaviour.LocalOrientationQuaternionY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionY "KaijuBehaviour.LocalOrientationQuaternionY")
+
+[KaijuBehaviour.OrientationQuaternionZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionZ "KaijuBehaviour.OrientationQuaternionZ")
+
+[KaijuBehaviour.LocalOrientationQuaternionZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionZ "KaijuBehaviour.LocalOrientationQuaternionZ")
+
+[KaijuBehaviour.OrientationQuaternionW](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionW "KaijuBehaviour.OrientationQuaternionW")
+
+[KaijuBehaviour.LocalOrientationQuaternionW](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionW "KaijuBehaviour.LocalOrientationQuaternionW")
+
+[KaijuBehaviour.LocalScale](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalScale "KaijuBehaviour.LocalScale")
+
+[KaijuBehaviour.LocalScaleX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalScaleX "KaijuBehaviour.LocalScaleX")
+
+[KaijuBehaviour.LocalScaleY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalScaleY "KaijuBehaviour.LocalScaleY")
+
+[KaijuBehaviour.LocalScaleZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalScaleZ "KaijuBehaviour.LocalScaleZ")
+
+[KaijuBehaviour.GlobalScale](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_GlobalScale "KaijuBehaviour.GlobalScale")
+
+[KaijuBehaviour.GlobalScaleX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_GlobalScaleX "KaijuBehaviour.GlobalScaleX")
+
+[KaijuBehaviour.GlobalScaleY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_GlobalScaleY "KaijuBehaviour.GlobalScaleY")
+
+[KaijuBehaviour.GlobalScaleZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_GlobalScaleZ "KaijuBehaviour.GlobalScaleZ")
+
+[KaijuBehaviour.LocalToWorld](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalToWorld "KaijuBehaviour.LocalToWorld")
+
+[KaijuBehaviour.WorldToLocal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_WorldToLocal "KaijuBehaviour.WorldToLocal")
+
+[KaijuBehaviour.Forward](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Forward "KaijuBehaviour.Forward")
+
+[KaijuBehaviour.Forward3](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Forward3 "KaijuBehaviour.Forward3")
+
+[KaijuBehaviour.Backwards](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Backwards "KaijuBehaviour.Backwards")
+
+[KaijuBehaviour.Up](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Up "KaijuBehaviour.Up")
+
+[KaijuBehaviour.Down](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Down "KaijuBehaviour.Down")
+
+[KaijuBehaviour.Right](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Right "KaijuBehaviour.Right")
+
+[KaijuBehaviour.Left](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Left "KaijuBehaviour.Left")
+
+[KaijuBehaviour.Parent](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Parent "KaijuBehaviour.Parent")
+
+[KaijuBehaviour.Root](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Root "KaijuBehaviour.Root")
+
+[KaijuBehaviour.ChildCount](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_ChildCount "KaijuBehaviour.ChildCount")
+
+[KaijuBehaviour.HasChanged](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_HasChanged "KaijuBehaviour.HasChanged")
+
+[KaijuBehaviour.HierarchyCount](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_HierarchyCount "KaijuBehaviour.HierarchyCount")
+
+[KaijuBehaviour.HierarchyCapacity](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_HierarchyCapacity "KaijuBehaviour.HierarchyCapacity")
+
+[KaijuBehaviour.Layer](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Layer "KaijuBehaviour.Layer")
+
+[KaijuBehaviour.ComponentCount](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_ComponentCount "KaijuBehaviour.ComponentCount")
+
+[KaijuBehaviour.ActiveInHierarchy](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_ActiveInHierarchy "KaijuBehaviour.ActiveInHierarchy")
+
+[KaijuBehaviour.ActiveSelf](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_ActiveSelf "KaijuBehaviour.ActiveSelf")
+
+[KaijuBehaviour.IsStatic](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_IsStatic "KaijuBehaviour.IsStatic")
+
+[KaijuBehaviour.Scene](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Scene "KaijuBehaviour.Scene")
+
+###### **Namespace**: [KaijuSolutions.Agents.Sensors](KaijuSolutions.Agents.Sensors.md "KaijuSolutions.Agents.Sensors")
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_syntax"></a>
+
+##### Syntax
+
+```csharp
+public abstract class KaijuVisionSensor<T> : KaijuSensor where T : Component
+```
+
+##### Type Parameters
+
+| Name | Description |
+| --- | --- |
+| T | The type of [component](https://docs.unity3d.com/Manual/Components.html "component"). |
+
+<a id="fields"></a>
+
+### Fields
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_editorColor"></a>
 
-### editorColor
-
-~~~csharp
-public Color editorColor
-~~~
+#### editorColor
 
 The visualizations color in the editor.
 
+##### Declaration
+
+```csharp
+public Color editorColor
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| Color |  |
+
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_editorFromAgent"></a>
 
-### editorFromAgent
+#### editorFromAgent
 
-~~~csharp
+If the visualizations in the editor for the line-of-sight checks should come from the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent")'s position or from the [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")'s position. The range and view arc are always drawn from the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent")'s Y height and the [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")'s X and Z positions.
+
+##### Declaration
+
+```csharp
 public bool editorFromAgent
-~~~
+```
 
-If the visualizations in the editor for the line-of-sight checks should come from the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent's position or from the KaijuSolutions.Agents.Sensors.KaijuSensor's position. The range and view arc are always drawn from the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent's Y height and the KaijuSolutions.Agents.Sensors.KaijuSensor's X and Z positions.
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| System.Boolean |  |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_lineOfSight"></a>
+
+#### lineOfSight
+
+If line-of-sight checks should be made for the vision. Turning off line-of-sight checks will return items within the view arc based on the angle and distance.
+
+##### Declaration
+
+```csharp
+public bool lineOfSight
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| System.Boolean |  |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_mask"></a>
+
+#### mask
+
+What layers to collide with on the line-of-sight checks.
+
+##### Declaration
+
+```csharp
+public LayerMask mask
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| LayerMask |  |
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_observables"></a>
 
-### observables
-
-~~~csharp
-public IEnumerable<T> observables
-~~~
+#### observables
 
 The objects which this can detect.
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_HasObserved"></a>
+##### Declaration
 
-### HasObserved
+```csharp
+[NonSerialized]
+public IEnumerable<T> observables
+```
 
-~~~csharp
-public bool HasObserved { get; }
-~~~
+##### Field Value
 
-If at least one instance has been Observed.
+| Type | Description |
+| --- | --- |
+| System.Collections.Generic.IEnumerable&lt;T&gt; |  |
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_ObservedCount"></a>
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_offset"></a>
 
-### ObservedCount
+#### offset
 
-~~~csharp
-public int ObservedCount { get; }
-~~~
+Any vertical offset to add to the line-of-sight checks. This can be useful if you for instance have targets which are a few units high but their origins are at their bases.
 
-The number of Observed items.
+##### Declaration
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed"></a>
+```csharp
+public float offset
+```
 
-### Observed
+##### Field Value
 
-~~~csharp
-public IReadOnlyCollection<T> Observed { get; }
-~~~
+| Type | Description |
+| --- | --- |
+| System.Single |  |
 
-All observed items.
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_spatialVision"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Nearest"></a>
+#### spatialVision
 
-### Nearest
+##### Declaration
 
-~~~csharp
-public T Nearest (out float nearest, bool normalize = false)
-~~~
+```csharp
+public bool spatialVision
+```
 
-The nearest Observed instance to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent.
+##### Field Value
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Nearest3"></a>
+| Type | Description |
+| --- | --- |
+| System.Boolean |  |
 
-### Nearest3
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_triggers"></a>
 
-~~~csharp
-public T Nearest3 (out float nearest, bool normalize = false)
-~~~
+#### triggers
 
-The nearest Observed instance across all axes to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent.
+How line-of-sight checks should handle hitting triggers.
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Farthest"></a>
+##### Declaration
 
-### Farthest
+```csharp
+public QueryTriggerInteraction triggers
+```
 
-~~~csharp
-public T Farthest (out float farthest, bool normalize = false)
-~~~
+##### Field Value
 
-The farthest Observed instance to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent.
+| Type | Description |
+| --- | --- |
+| QueryTriggerInteraction |  |
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Farthest3"></a>
+<a id="properties"></a>
 
-### Farthest3
+### Properties
 
-~~~csharp
-public T Farthest3 (out float farthest, bool normalize = false)
-~~~
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Angle_"></a>
 
-The farthest Observed instance across all axes to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent.
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Angle"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_NearestPosition"></a>
+#### Angle
 
-### NearestPosition
+What angle the vision detection should cover.
 
-~~~csharp
-public Vector2 NearestPosition (bool normalize = false)
-~~~
+##### Declaration
 
-The nearest Observed instance position to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent.
+```csharp
+public float Angle { get; set; }
+```
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_NearestPosition3"></a>
+##### Property Value
 
-### NearestPosition3
+| Type | Description |
+| --- | --- |
+| System.Single |  |
 
-~~~csharp
-public Vector3 NearestPosition3 (bool normalize = false)
-~~~
-
-The nearest Observed instance position to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent.
-
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_FarthestPosition"></a>
-
-### FarthestPosition
-
-~~~csharp
-public Vector2 FarthestPosition (bool normalize = false)
-~~~
-
-The farthest Observed instance position to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent.
-
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_FarthestPosition3"></a>
-
-### FarthestPosition3
-
-~~~csharp
-public Vector3 FarthestPosition3 (bool normalize = false)
-~~~
-
-The farthest Observed instance position to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent.
-
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance"></a>
-
-### SortDistance
-
-~~~csharp
-public T[] SortDistance (bool farthest = false, KaijuAngleSortMode? mode = null)
-~~~
-
-Sort Observed instances by distance to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent.
-
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3"></a>
-
-### SortDistance3
-
-~~~csharp
-public T[] SortDistance3 (bool farthest = false, KaijuAngleSortMode? mode = null)
-~~~
-
-Sort Observed instances by distance across all axes to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent.
-
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAngle"></a>
-
-### SortAngle
-
-~~~csharp
-public T[] SortAngle (KaijuAngleSortMode mode = KaijuAngleSortMode.Magnitude, bool? farthest = false)
-~~~
-
-Sort Observed instances by angle to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent.
-
-~~~csharp
-public int SortDistance ([NotNull] T[] cache, bool farthest = false, KaijuAngleSortMode? mode = null)
-~~~
-
-Sort Observed instances by distance to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent, keeping only the first instances which fit into a cache.
-
-~~~csharp
-public int SortDistance3 ([NotNull] T[] cache, bool farthest = false, KaijuAngleSortMode? mode = null)
-~~~
-
-Sort Observed instances by distance across all axes to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent, keeping only the first instances which fit into a cache.
-
-~~~csharp
-public int SortAngle ([NotNull] T[] cache, KaijuAngleSortMode mode = KaijuAngleSortMode.Magnitude, bool? farthest = false)
-~~~
-
-Sort Observed instances by angle to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent, keeping only the first instances which fit into a cache.
-
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition"></a>
-
-### SortDistancePosition
-
-~~~csharp
-public Vector2[] SortDistancePosition (bool farthest = false, KaijuAngleSortMode? mode = null, bool normalize = false)
-~~~
-
-Sort Observed instances by distance to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent.
-
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition3"></a>
-
-### SortDistancePosition3
-
-~~~csharp
-public Vector3[] SortDistancePosition3 (bool farthest = false, KaijuAngleSortMode? mode = null, bool normalize = false)
-~~~
-
-Sort Observed instances by distance to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent.
-
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position"></a>
-
-### SortDistance3Position
-
-~~~csharp
-public Vector2[] SortDistance3Position (bool farthest = false, KaijuAngleSortMode? mode = null, bool normalize = false)
-~~~
-
-Sort Observed instances by distance across all axes to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent.
-
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position3"></a>
-
-### SortDistance3Position3
-
-~~~csharp
-public Vector3[] SortDistance3Position3 (bool farthest = false, KaijuAngleSortMode? mode = null, bool normalize = false)
-~~~
-
-Sort Observed instances by distance across all axes to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent.
-
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition"></a>
-
-### SortAnglePosition
-
-~~~csharp
-public Vector2[] SortAnglePosition (KaijuAngleSortMode mode = KaijuAngleSortMode.Magnitude, bool? farthest = false, bool normalize = false)
-~~~
-
-Sort Observed instances by angle to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent.
-
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition3"></a>
-
-### SortAnglePosition3
-
-~~~csharp
-public Vector3[] SortAnglePosition3 (KaijuAngleSortMode mode = KaijuAngleSortMode.Magnitude, bool? farthest = false, bool normalize = false)
-~~~
-
-Sort Observed instances by angle to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent.
-
-~~~csharp
-public int SortDistancePosition ([NotNull] Vector2[] cache, bool farthest = false, KaijuAngleSortMode? mode = null, bool normalize = false)
-~~~
-
-Sort Observed instances by distance to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent, keeping only the first instances which fit into a cache.
-
-~~~csharp
-public int SortDistancePosition ([NotNull] Vector3[] cache, bool farthest = false, KaijuAngleSortMode? mode = null, bool normalize = false)
-~~~
-
-Sort Observed instances by distance to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent, keeping only the first instances which fit into a cache.
-
-~~~csharp
-public int SortDistance3Position ([NotNull] Vector2[] cache, bool farthest = false, KaijuAngleSortMode? mode = null, bool normalize = false)
-~~~
-
-Sort Observed instances by distance across all axes to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent, keeping only the first instances which fit into a cache.
-
-~~~csharp
-public int SortDistance3Position ([NotNull] Vector3[] cache, bool farthest = false, KaijuAngleSortMode? mode = null, bool normalize = false)
-~~~
-
-Sort Observed instances by distance across all axes to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent, keeping only the first instances which fit into a cache.
-
-~~~csharp
-public int SortAnglePosition ([NotNull] Vector2[] cache, KaijuAngleSortMode mode = KaijuAngleSortMode.Magnitude, bool? farthest = false, bool normalize = false)
-~~~
-
-Sort Observed instances by angle to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent, keeping only the first instances which fit into a cache.
-
-~~~csharp
-public int SortAnglePosition3 ([NotNull] Vector3[] cache, KaijuAngleSortMode mode = KaijuAngleSortMode.Magnitude, bool? farthest = false, bool normalize = false)
-~~~
-
-Sort Observed instances by angle to the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent, keeping only the first instances which fit into a cache.
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_CandidatesExamined_"></a>
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_CandidatesExamined"></a>
 
-### CandidatesExamined
+#### CandidatesExamined
 
-~~~csharp
-public int CandidatesExamined { get; private set; }
-~~~
+##### Declaration
+
+```csharp
+public int CandidatesExamined { get; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.Int32 |  |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Distance_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Distance"></a>
+
+#### Distance
+
+How far vision can extend.
+
+##### Declaration
+
+```csharp
+public float Distance { get; set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.Single |  |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_HasObserved_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_HasObserved"></a>
+
+#### HasObserved
+
+If at least one instance has been [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed").
+
+##### Declaration
+
+```csharp
+public bool HasObserved { get; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.Boolean |  |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed"></a>
+
+#### Observed
+
+All observed items.
+
+##### Declaration
+
+```csharp
+public IReadOnlyCollection<T> Observed { get; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.Collections.Generic.IReadOnlyCollection&lt;T&gt; |  |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_ObservedCount_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_ObservedCount"></a>
+
+#### ObservedCount
+
+The number of [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") items.
+
+##### Declaration
+
+```csharp
+public int ObservedCount { get; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.Int32 |  |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Radius_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Radius"></a>
+
+#### Radius
+
+The radius of the line-of-sight checks.
+
+##### Declaration
+
+```csharp
+public float Radius { get; set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.Single |  |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SightQueries_"></a>
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SightQueries"></a>
 
-### SightQueries
+#### SightQueries
 
-~~~csharp
-public int SightQueries { get; private set; }
-~~~
+##### Declaration
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_TryGetNearest"></a>
+```csharp
+public int SightQueries { get; }
+```
 
-### TryGetNearest
+##### Property Value
 
-~~~csharp
-public bool TryGetNearest (out T target)
-~~~
+| Type | Description |
+| --- | --- |
+| System.Int32 |  |
 
-Find the closest observation using this sensor's distance mode.
+<a id="methods"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_DefaultObservables"></a>
+### Methods
 
-### DefaultObservables
-
-~~~csharp
-protected virtual IEnumerable<T> DefaultObservables ()
-~~~
-
-If there are no explicitly defined observable objects, define how to query for default observables.
-
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Run"></a>
-
-### Run
-
-~~~csharp
-protected override void Run ()
-~~~
-
-Run the KaijuSolutions.Agents.Sensors.KaijuSensor.
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Cleanup_"></a>
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Cleanup"></a>
 
-### Cleanup
+#### Cleanup()
 
-~~~csharp
-protected override void Cleanup ()
-~~~
+Perform any needed resetting of the [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor").
 
-Perform any needed resetting of the KaijuSolutions.Agents.Sensors.KaijuSensor.
+##### Declaration
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_EditorVisualize"></a>
+```csharp
+protected override void Cleanup()
+```
 
-### EditorVisualize
+##### Overrides
 
-~~~csharp
-public override void EditorVisualize (Vector3 position)
-~~~
+[KaijuSensor.Cleanup()](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Cleanup "KaijuSensor.Cleanup();")
 
-Allow for visualizing in the editor. The position of the KaijuSolutions.Agents.Sensors.KaijuSensor.Agent.
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_DefaultObservables_"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_ToString"></a>
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_DefaultObservables"></a>
 
-### ToString
+#### DefaultObservables()
 
-~~~csharp
-public override string ToString ()
-~~~
+If there are no explicitly defined observable objects, define how to query for default observables.
 
-Get a description of the object.
+##### Declaration
 
-~~~csharp
-public static implicit operator KaijuVisionSensor<T> ([NotNull] GameObject o)
-~~~
+```csharp
+protected virtual IEnumerable<T> DefaultObservables()
+```
 
-Implicit conversion from a GameObject.
+##### Returns
 
-~~~csharp
-public static implicit operator KaijuVisionSensor<T> ([NotNull] Transform t)
-~~~
+| Type | Description |
+| --- | --- |
+| System.Collections.Generic.IEnumerable&lt;T&gt; | All active instances. |
 
-Implicit conversion from a transform.
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_EditorVisualize_"></a>
 
-~~~csharp
-public static implicit operator KaijuAgent ([NotNull] KaijuVisionSensor<T> s)
-~~~
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_EditorVisualize_Vector3_"></a>
 
-Implicit conversion to a KaijuSolutions.Agents.KaijuAgent.
+#### EditorVisualize(Vector3)
+
+Allow for visualizing in the editor. The position of the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent").
+
+##### Declaration
+
+```csharp
+public override void EditorVisualize(Vector3 position)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector3 | position |  |
+
+##### Overrides
+
+[KaijuSensor.EditorVisualize(Vector3)](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_EditorVisualize_Vector3_ "KaijuSensor.EditorVisualize(Vector3);")
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Farthest_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Farthest_System_Single__System_Boolean_"></a>
+
+#### Farthest(out Single, Boolean)
+
+The farthest [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instance to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent").
+
+##### Declaration
+
+```csharp
+public T Farthest(out float farthest, bool normalize = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Single | farthest | The distance to the farthest [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instance. |
+| System.Boolean | normalize | If the distance should be normalized between [-1, 1]. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| T | The farthest [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instance. Will be NULL if the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") list is empty. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Farthest3_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Farthest3_System_Single__System_Boolean_"></a>
+
+#### Farthest3(out Single, Boolean)
+
+The farthest [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instance across all axes to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent").
+
+##### Declaration
+
+```csharp
+public T Farthest3(out float farthest, bool normalize = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Single | farthest | The distance to the farthest [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instance. |
+| System.Boolean | normalize | If the distance should be normalized between [-1, 1]. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| T | The farthest [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instance. Will be NULL if the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") list is empty. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_FarthestPosition_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_FarthestPosition_System_Boolean_"></a>
+
+#### FarthestPosition(Boolean)
+
+The farthest [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instance position to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent").
+
+##### Declaration
+
+```csharp
+public Vector2 FarthestPosition(bool normalize = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Boolean | normalize | If the distance should be normalized between [-1, 1]. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| Vector2 | The farthest [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") position instance. Will be a zero vector if the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") list is empty. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_FarthestPosition3_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_FarthestPosition3_System_Boolean_"></a>
+
+#### FarthestPosition3(Boolean)
+
+The farthest [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instance position to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent").
+
+##### Declaration
+
+```csharp
+public Vector3 FarthestPosition3(bool normalize = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Boolean | normalize | If the distance should be normalized between [-1, 1]. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| Vector3 | The farthest [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") position instance. Will be a zero vector if the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") list is empty. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Nearest_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Nearest_System_Single__System_Boolean_"></a>
+
+#### Nearest(out Single, Boolean)
+
+The nearest [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instance to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent").
+
+##### Declaration
+
+```csharp
+public T Nearest(out float nearest, bool normalize = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Single | nearest | The distance to the nearest [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instance. |
+| System.Boolean | normalize | If the distance should be normalized between [-1, 1]. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| T | The nearest [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instance. Will be NULL if the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") list is empty. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Nearest3_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Nearest3_System_Single__System_Boolean_"></a>
+
+#### Nearest3(out Single, Boolean)
+
+The nearest [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instance across all axes to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent").
+
+##### Declaration
+
+```csharp
+public T Nearest3(out float nearest, bool normalize = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Single | nearest | The distance to the nearest [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instance. |
+| System.Boolean | normalize | If the distance should be normalized between [-1, 1]. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| T | The nearest [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instance. Will be NULL if the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") list is empty. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_NearestPosition_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_NearestPosition_System_Boolean_"></a>
+
+#### NearestPosition(Boolean)
+
+The nearest [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instance position to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent").
+
+##### Declaration
+
+```csharp
+public Vector2 NearestPosition(bool normalize = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Boolean | normalize | If the distance should be normalized between [-1, 1]. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| Vector2 | The nearest [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") position instance. Will be a zero vector if the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") list is empty. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_NearestPosition3_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_NearestPosition3_System_Boolean_"></a>
+
+#### NearestPosition3(Boolean)
+
+The nearest [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instance position to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent").
+
+##### Declaration
+
+```csharp
+public Vector3 NearestPosition3(bool normalize = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Boolean | normalize | If the distance should be normalized between [-1, 1]. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| Vector3 | The nearest [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") position instance. Will be a zero vector if the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") list is empty. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Run_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Run"></a>
+
+#### Run()
+
+Run the [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor").
+
+##### Declaration
+
+```csharp
+protected override void Run()
+```
+
+##### Overrides
+
+[KaijuSensor.Run()](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Run "KaijuSensor.Run();")
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAngle_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAngle__0___KaijuAngleSortMode_System_Nullable_System_Boolean__"></a>
+
+#### SortAngle(T[], KaijuAngleSortMode, Nullable&lt;Boolean&gt;)
+
+Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances by angle to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent"), keeping only the first instances which fit into a cache.
+
+##### Declaration
+
+```csharp
+public int SortAngle(T[] cache, KaijuAngleSortMode mode = null, bool? farthest = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| T[] | cache | Where to store the observed instances. If this is less than the total [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, only the first fitting instances will be returned. If this is larger than the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, any extra space will be filled with NULL values. |
+| KaijuAngleSortMode | mode | How to handle sorting. |
+| System.Nullable&lt;System.Boolean&gt; | farthest | How to handle breaking ties by distance. NULL means no tie breaking, false for nearest distance, and true for farthest distance. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Int32 | The number of [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances fit into the cache. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAngle_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAngle_KaijuAngleSortMode_System_Nullable_System_Boolean__"></a>
+
+#### SortAngle(KaijuAngleSortMode, Nullable&lt;Boolean&gt;)
+
+Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances by angle to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent").
+
+##### Declaration
+
+```csharp
+public T[] SortAngle(KaijuAngleSortMode mode = null, bool? farthest = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuAngleSortMode | mode | How to handle sorting. |
+| System.Nullable&lt;System.Boolean&gt; | farthest | How to handle breaking ties by distance. NULL means no tie breaking, false for nearest distance, and true for farthest distance. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| T[] | The sorted [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition_KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_"></a>
+
+#### SortAnglePosition(KaijuAngleSortMode, Nullable&lt;Boolean&gt;, Boolean)
+
+Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances by angle to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent").
+
+##### Declaration
+
+```csharp
+public Vector2[] SortAnglePosition(KaijuAngleSortMode mode = null, bool? farthest = false, bool normalize = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuAngleSortMode | mode | How to handle sorting. |
+| System.Nullable&lt;System.Boolean&gt; | farthest | How to handle breaking ties by distance. NULL means no tie breaking, false for nearest distance, and true for farthest distance. |
+| System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| Vector2[] | The sorted [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition_Vector2___KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_"></a>
+
+#### SortAnglePosition(Vector2[], KaijuAngleSortMode, Nullable&lt;Boolean&gt;, Boolean)
+
+Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances by angle to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent"), keeping only the first instances which fit into a cache.
+
+##### Declaration
+
+```csharp
+public int SortAnglePosition(Vector2[] cache, KaijuAngleSortMode mode = null, bool? farthest = false, bool normalize = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector2[] | cache | Where to store the observed instances. If this is less than the total [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, only the first fitting instances will be returned. If this is larger than the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, any extra space will be filled with NULL values. |
+| KaijuAngleSortMode | mode | How to handle sorting. |
+| System.Nullable&lt;System.Boolean&gt; | farthest | How to handle breaking ties by distance. NULL means no tie breaking, false for nearest distance, and true for farthest distance. |
+| System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Int32 | The number of [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances fit into the cache. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition3_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition3_KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_"></a>
+
+#### SortAnglePosition3(KaijuAngleSortMode, Nullable&lt;Boolean&gt;, Boolean)
+
+Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances by angle to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent").
+
+##### Declaration
+
+```csharp
+public Vector3[] SortAnglePosition3(KaijuAngleSortMode mode = null, bool? farthest = false, bool normalize = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuAngleSortMode | mode | How to handle sorting. |
+| System.Nullable&lt;System.Boolean&gt; | farthest | How to handle breaking ties by distance. NULL means no tie breaking, false for nearest distance, and true for farthest distance. |
+| System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| Vector3[] | The sorted [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition3_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition3_Vector3___KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_"></a>
+
+#### SortAnglePosition3(Vector3[], KaijuAngleSortMode, Nullable&lt;Boolean&gt;, Boolean)
+
+Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances by angle to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent"), keeping only the first instances which fit into a cache.
+
+##### Declaration
+
+```csharp
+public int SortAnglePosition3(Vector3[] cache, KaijuAngleSortMode mode = null, bool? farthest = false, bool normalize = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector3[] | cache | Where to store the observed instances. If this is less than the total [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, only the first fitting instances will be returned. If this is larger than the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, any extra space will be filled with NULL values. |
+| KaijuAngleSortMode | mode | How to handle sorting. |
+| System.Nullable&lt;System.Boolean&gt; | farthest | How to handle breaking ties by distance. NULL means no tie breaking, false for nearest distance, and true for farthest distance. |
+| System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Int32 | The number of [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances fit into the cache. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance__0___System_Boolean_System_Nullable_KaijuAngleSortMode__"></a>
+
+#### SortDistance(T[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;)
+
+Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances by distance to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent"), keeping only the first instances which fit into a cache.
+
+##### Declaration
+
+```csharp
+public int SortDistance(T[] cache, bool farthest = false, KaijuAngleSortMode? mode = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| T[] | cache | Where to store the observed instances. If this is less than the total [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, only the first fitting instances will be returned. If this is larger than the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, any extra space will be filled with NULL values. |
+| System.Boolean | farthest | If this should sort by farthest items first. |
+| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Int32 | The number of [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances fit into the cache. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance_System_Boolean_System_Nullable_KaijuAngleSortMode__"></a>
+
+#### SortDistance(Boolean, Nullable&lt;KaijuAngleSortMode&gt;)
+
+Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances by distance to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent").
+
+##### Declaration
+
+```csharp
+public T[] SortDistance(bool farthest = false, KaijuAngleSortMode? mode = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Boolean | farthest | If this should sort by farthest items first. |
+| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| T[] | The sorted [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3__0___System_Boolean_System_Nullable_KaijuAngleSortMode__"></a>
+
+#### SortDistance3(T[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;)
+
+Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances by distance across all axes to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent"), keeping only the first instances which fit into a cache.
+
+##### Declaration
+
+```csharp
+public int SortDistance3(T[] cache, bool farthest = false, KaijuAngleSortMode? mode = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| T[] | cache | Where to store the observed instances. If this is less than the total [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, only the first fitting instances will be returned. If this is larger than the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, any extra space will be filled with NULL values. |
+| System.Boolean | farthest | If this should sort by farthest items first. |
+| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Int32 | The number of [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances fit into the cache. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3_System_Boolean_System_Nullable_KaijuAngleSortMode__"></a>
+
+#### SortDistance3(Boolean, Nullable&lt;KaijuAngleSortMode&gt;)
+
+Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances by distance across all axes to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent").
+
+##### Declaration
+
+```csharp
+public T[] SortDistance3(bool farthest = false, KaijuAngleSortMode? mode = null)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Boolean | farthest | If this should sort by farthest items first. |
+| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| T[] | The sorted [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_"></a>
+
+#### SortDistance3Position(Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)
+
+Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances by distance across all axes to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent").
+
+##### Declaration
+
+```csharp
+public Vector2[] SortDistance3Position(bool farthest = false, KaijuAngleSortMode? mode = null, bool normalize = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Boolean | farthest | If this should sort by farthest items first. |
+| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+| System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| Vector2[] | The sorted [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_Vector2___System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_"></a>
+
+#### SortDistance3Position(Vector2[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)
+
+Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances by distance across all axes to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent"), keeping only the first instances which fit into a cache.
+
+##### Declaration
+
+```csharp
+public int SortDistance3Position(Vector2[] cache, bool farthest = false, KaijuAngleSortMode? mode = null, bool normalize = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector2[] | cache | Where to store the observed instances. If this is less than the total [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, only the first fitting instances will be returned. If this is larger than the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, any extra space will be filled with zero values. |
+| System.Boolean | farthest | If this should sort by farthest items first. |
+| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+| System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Int32 | The number of [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances fit into the cache. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_Vector3___System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_"></a>
+
+#### SortDistance3Position(Vector3[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)
+
+Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances by distance across all axes to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent"), keeping only the first instances which fit into a cache.
+
+##### Declaration
+
+```csharp
+public int SortDistance3Position(Vector3[] cache, bool farthest = false, KaijuAngleSortMode? mode = null, bool normalize = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector3[] | cache | Where to store the observed instances. If this is less than the total [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, only the first fitting instances will be returned. If this is larger than the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, any extra space will be filled with zero values. |
+| System.Boolean | farthest | If this should sort by farthest items first. |
+| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+| System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Int32 | The number of [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances fit into the cache. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position3_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position3_System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_"></a>
+
+#### SortDistance3Position3(Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)
+
+Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances by distance across all axes to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent").
+
+##### Declaration
+
+```csharp
+public Vector3[] SortDistance3Position3(bool farthest = false, KaijuAngleSortMode? mode = null, bool normalize = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Boolean | farthest | If this should sort by farthest items first. |
+| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+| System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| Vector3[] | The sorted [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_"></a>
+
+#### SortDistancePosition(Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)
+
+Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances by distance to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent").
+
+##### Declaration
+
+```csharp
+public Vector2[] SortDistancePosition(bool farthest = false, KaijuAngleSortMode? mode = null, bool normalize = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Boolean | farthest | If this should sort by farthest items first. |
+| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+| System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| Vector2[] | The sorted [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_Vector2___System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_"></a>
+
+#### SortDistancePosition(Vector2[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)
+
+Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances by distance to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent"), keeping only the first instances which fit into a cache.
+
+##### Declaration
+
+```csharp
+public int SortDistancePosition(Vector2[] cache, bool farthest = false, KaijuAngleSortMode? mode = null, bool normalize = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector2[] | cache | Where to store the observed instances. If this is less than the total [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, only the first fitting instances will be returned. If this is larger than the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, any extra space will be filled with zero values. |
+| System.Boolean | farthest | If this should sort by farthest items first. |
+| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+| System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Int32 | The number of [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances fit into the cache. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_Vector3___System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_"></a>
+
+#### SortDistancePosition(Vector3[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)
+
+Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances by distance to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent"), keeping only the first instances which fit into a cache.
+
+##### Declaration
+
+```csharp
+public int SortDistancePosition(Vector3[] cache, bool farthest = false, KaijuAngleSortMode? mode = null, bool normalize = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector3[] | cache | Where to store the observed instances. If this is less than the total [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, only the first fitting instances will be returned. If this is larger than the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, any extra space will be filled with zero values. |
+| System.Boolean | farthest | If this should sort by farthest items first. |
+| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+| System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Int32 | The number of [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances fit into the cache. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition3_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition3_System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_"></a>
+
+#### SortDistancePosition3(Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)
+
+Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances by distance to the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent").
+
+##### Declaration
+
+```csharp
+public Vector3[] SortDistancePosition3(bool farthest = false, KaijuAngleSortMode? mode = null, bool normalize = false)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Boolean | farthest | If this should sort by farthest items first. |
+| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+| System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| Vector3[] | The sorted [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_TryGetNearest_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_TryGetNearest__0__"></a>
+
+#### TryGetNearest(out T)
+
+Find the closest observation using this sensor's distance mode.
+
+##### Declaration
+
+```csharp
+public bool TryGetNearest(out T target)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| T | target |  |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Boolean |  |
+
+<a id="operators"></a>
+
+### Operators
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_op_Implicit_GameObject__KaijuSolutions_Agents_Sensors_KaijuVisionSensor__0_"></a>
+
+#### Implicit(GameObject to KaijuVisionSensor&lt;T&gt;)
+
+Implicit conversion from a [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject").
+
+##### Declaration
+
+```csharp
+public static implicit operator KaijuVisionSensor<T>(GameObject o)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| GameObject | o | The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject"). |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuVisionSensor](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md "KaijuVisionSensor<T>")&lt;T&gt; | The [KaijuVisionSensor&lt;T&gt;](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md "KaijuVisionSensor<T>") attached to the [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") if there was one. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_op_Implicit_KaijuSolutions_Agents_Sensors_KaijuVisionSensor__0___KaijuSolutions_Agents_KaijuAgent"></a>
+
+#### Implicit(KaijuVisionSensor&lt;T&gt; to KaijuAgent)
+
+Implicit conversion to a [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent").
+
+##### Declaration
+
+```csharp
+public static implicit operator KaijuAgent(KaijuVisionSensor<T> s)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuVisionSensor](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md "KaijuVisionSensor<T>")&lt;T&gt; | s | The [KaijuVisionSensor&lt;T&gt;](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md "KaijuVisionSensor<T>"). |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") attached to the [KaijuVisionSensor&lt;T&gt;](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md "KaijuVisionSensor<T>") if there was one. |
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_op_Implicit_"></a>
+
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_op_Implicit_Transform__KaijuSolutions_Agents_Sensors_KaijuVisionSensor__0_"></a>
+
+#### Implicit(Transform to KaijuVisionSensor&lt;T&gt;)
+
+Implicit conversion from a [transform](https://docs.unity3d.com/Manual/class-transform.html "transform").
+
+##### Declaration
+
+```csharp
+public static implicit operator KaijuVisionSensor<T>(Transform t)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Transform | t | The [transform](https://docs.unity3d.com/Manual/class-transform.html "transform"). |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [KaijuVisionSensor](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md "KaijuVisionSensor<T>")&lt;T&gt; | The [KaijuVisionSensor&lt;T&gt;](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md "KaijuVisionSensor<T>") attached to the [transform](https://docs.unity3d.com/Manual/class-transform.html "transform") if there was one. |

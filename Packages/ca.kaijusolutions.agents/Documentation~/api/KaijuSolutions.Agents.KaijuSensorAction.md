@@ -1,9 +1,21 @@
-# KaijuSensorAction
+<a id="KaijuSolutions_Agents_KaijuSensorAction"></a>
 
-An action for a KaijuSolutions.Agents.Sensors.KaijuSensor.
+# Delegate KaijuSensorAction
 
-~~~csharp
-public delegate void KaijuSensorAction ([NotNull] KaijuSensor sensor)
-~~~
+An action for a [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor").
 
-[Package source](../../Runtime/KaijuAgentActions.cs)
+###### **Namespace**: [KaijuSolutions.Agents](KaijuSolutions.Agents.md "KaijuSolutions.Agents")
+
+<a id="KaijuSolutions_Agents_KaijuSensorAction_syntax"></a>
+
+##### Syntax
+
+```csharp
+public delegate void KaijuSensorAction(KaijuSensor sensor);
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| KaijuSensor | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor"). |

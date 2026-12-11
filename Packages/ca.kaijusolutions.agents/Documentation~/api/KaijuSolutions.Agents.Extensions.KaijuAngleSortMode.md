@@ -1,39 +1,25 @@
-# KaijuAngleSortMode
+<a id="KaijuSolutions_Agents_Extensions_KaijuAngleSortMode"></a>
+
+# Enum KaijuAngleSortMode
 
 The mode to sort angles by.
 
-~~~csharp
+###### **Namespace**: [KaijuSolutions.Agents.Extensions](KaijuSolutions.Agents.Extensions.md "KaijuSolutions.Agents.Extensions")
+
+<a id="KaijuSolutions_Agents_Extensions_KaijuAngleSortMode_syntax"></a>
+
+##### Syntax
+
+```csharp
 public enum KaijuAngleSortMode
-~~~
+```
 
-[Package source](../../Runtime/Extensions/KaijuAgentsAngleSorter.cs)
+<a id="fields"></a>
 
-<a id="KaijuSolutions_Agents_Extensions_KaijuAngleSortMode_Magnitude"></a>
+### Fields
 
-### Magnitude
-
-~~~csharp
-Magnitude
-~~~
-
-Sort by absolute magnitude from the forward direction.
-
-<a id="KaijuSolutions_Agents_Extensions_KaijuAngleSortMode_Smallest"></a>
-
-### Smallest
-
-~~~csharp
-Smallest
-~~~
-
-Sort by smallest to largest angles, being from left to right from the forward direction.
-
-<a id="KaijuSolutions_Agents_Extensions_KaijuAngleSortMode_Largest"></a>
-
-### Largest
-
-~~~csharp
-Largest
-~~~
-
-Sort by largest to smallest angles, being from right to left from the forward direction.
+| Name | Description |
+| --- | --- |
+| <a id="KaijuSolutions_Agents_Extensions_KaijuAngleSortMode_Largest"></a>Largest | Sort by largest to smallest angles, being from right to left from the forward direction. |
+| <a id="KaijuSolutions_Agents_Extensions_KaijuAngleSortMode_Magnitude"></a>Magnitude | Sort by absolute magnitude from the forward direction. |
+| <a id="KaijuSolutions_Agents_Extensions_KaijuAngleSortMode_Smallest"></a>Smallest | Sort by smallest to largest angles, being from left to right from the forward direction. |

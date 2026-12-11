@@ -15,7 +15,7 @@ This sample provides multiple scenes to demonstrate [movements](https://agents.k
 - Comparing [seek](https://agents.kaijusolutions.ca/manual/movement.html#seek "Seek") and [pursue](https://agents.kaijusolutions.ca/manual/movement.html#pursue "Pursue").
 - Comparing [flee](https://agents.kaijusolutions.ca/manual/movement.html#flee "Flee") and [evade](https://agents.kaijusolutions.ca/manual/movement.html#evade "Evade").
 - Demonstrating [wandering](https://agents.kaijusolutions.ca/manual/movement.html#wander "Wander").
-- Demonstrating [sepration](https://agents.kaijusolutions.ca/manual/movement.html#sepration "Separation").
+- Demonstrating [sepration](https://agents.kaijusolutions.ca/manual/movement.html#separation "Separation").
 - Demonstrating [obstacle avoidance](https://agents.kaijusolutions.ca/manual/movement.html#obstacle-avoidance "Obstacle Avoidance").
 - Demonstrating [path following](https://agents.kaijusolutions.ca/manual/movement.html#path-following "Path Following").
 

@@ -1,47 +1,25 @@
-# GraphFamily
+<a id="KaijuSolutions_Agents_Graphs_GraphFamily"></a>
 
-~~~csharp
+# Enum GraphFamily
+
+###### **Namespace**: [KaijuSolutions.Agents.Graphs](KaijuSolutions.Agents.Graphs.md "KaijuSolutions.Agents.Graphs")
+
+<a id="KaijuSolutions_Agents_Graphs_GraphFamily_syntax"></a>
+
+##### Syntax
+
+```csharp
 public enum GraphFamily
-~~~
+```
 
-[Package source](../../Runtime/Graphs/KaijuGraph.cs)
+<a id="fields"></a>
 
-<a id="KaijuSolutions_Agents_Graphs_GraphFamily_StateMachine"></a>
+### Fields
 
-### StateMachine
-
-~~~csharp
-StateMachine
-~~~
-
-<a id="KaijuSolutions_Agents_Graphs_GraphFamily_BehaviorTree"></a>
-
-### BehaviorTree
-
-~~~csharp
-BehaviorTree
-~~~
-
-<a id="KaijuSolutions_Agents_Graphs_GraphFamily_Utility"></a>
-
-### Utility
-
-~~~csharp
-Utility
-~~~
-
-<a id="KaijuSolutions_Agents_Graphs_GraphFamily_Goap"></a>
-
-### Goap
-
-~~~csharp
-Goap
-~~~
-
-<a id="KaijuSolutions_Agents_Graphs_GraphFamily_Htn"></a>
-
-### Htn
-
-~~~csharp
-Htn
-~~~
+| Name | Description |
+| --- | --- |
+| <a id="KaijuSolutions_Agents_Graphs_GraphFamily_BehaviorTree"></a>BehaviorTree |  |
+| <a id="KaijuSolutions_Agents_Graphs_GraphFamily_Goap"></a>Goap |  |
+| <a id="KaijuSolutions_Agents_Graphs_GraphFamily_Htn"></a>Htn |  |
+| <a id="KaijuSolutions_Agents_Graphs_GraphFamily_StateMachine"></a>StateMachine |  |
+| <a id="KaijuSolutions_Agents_Graphs_GraphFamily_Utility"></a>Utility |  |

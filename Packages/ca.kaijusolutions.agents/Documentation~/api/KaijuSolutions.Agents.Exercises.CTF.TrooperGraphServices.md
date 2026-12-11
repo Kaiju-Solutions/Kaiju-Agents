@@ -1,15 +1,41 @@
-# TrooperGraphServices
+<a id="KaijuSolutions_Agents_Exercises_CTF_TrooperGraphServices"></a>
 
-~~~csharp
-public sealed class TrooperGraphServices : MonoBehaviour, IGraphServiceProvider
-~~~
+# Class TrooperGraphServices
 
-[Package source](../../Samples~/Exercise%203%20-%20Capture%20the%20Flag/Trooper/TrooperGraphServices.cs)
+##### Inheritance
 
-<a id="KaijuSolutions_Agents_Exercises_CTF_TrooperGraphServices_Register"></a>
+System.Object
 
-### Register
+TrooperGraphServices
 
-~~~csharp
-public void Register (GraphServices services)
-~~~
+###### **Namespace**: [KaijuSolutions.Agents.Exercises.CTF](KaijuSolutions.Agents.Exercises.CTF.md "KaijuSolutions.Agents.Exercises.CTF")
+
+<a id="KaijuSolutions_Agents_Exercises_CTF_TrooperGraphServices_syntax"></a>
+
+##### Syntax
+
+```csharp
+public sealed class TrooperGraphServices : MonoBehaviour
+```
+
+<a id="methods"></a>
+
+### Methods
+
+<a id="KaijuSolutions_Agents_Exercises_CTF_TrooperGraphServices_Register_"></a>
+
+<a id="KaijuSolutions_Agents_Exercises_CTF_TrooperGraphServices_Register_GraphServices_"></a>
+
+#### Register(GraphServices)
+
+##### Declaration
+
+```csharp
+public void Register(GraphServices services)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| GraphServices | services |  |

@@ -1,87 +1,262 @@
-# GraphValue
+<a id="KaijuSolutions_Agents_Graphs_GraphValue"></a>
 
-~~~csharp
+# Struct GraphValue
+
+###### **Namespace**: [KaijuSolutions.Agents.Graphs](KaijuSolutions.Agents.Graphs.md "KaijuSolutions.Agents.Graphs")
+
+<a id="KaijuSolutions_Agents_Graphs_GraphValue_syntax"></a>
+
+##### Syntax
+
+```csharp
+[Serializable]
 public struct GraphValue
-~~~
+```
 
-[Package source](../../Runtime/Graphs/KaijuGraph.cs)
+<a id="fields"></a>
 
-<a id="KaijuSolutions_Agents_Graphs_GraphValue_Type"></a>
-
-### Type
-
-~~~csharp
-public GraphType Type
-~~~
+### Fields
 
 <a id="KaijuSolutions_Agents_Graphs_GraphValue_Boolean"></a>
 
-### Boolean
+#### Boolean
 
-~~~csharp
+##### Declaration
+
+```csharp
 public bool Boolean
-~~~
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| System.Boolean |  |
 
 <a id="KaijuSolutions_Agents_Graphs_GraphValue_Integer"></a>
 
-### Integer
+#### Integer
 
-~~~csharp
+##### Declaration
+
+```csharp
 public int Integer
-~~~
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| System.Int32 |  |
 
 <a id="KaijuSolutions_Agents_Graphs_GraphValue_Number"></a>
 
-### Number
+#### Number
 
-~~~csharp
+##### Declaration
+
+```csharp
 public float Number
-~~~
+```
 
-<a id="KaijuSolutions_Agents_Graphs_GraphValue_Vector"></a>
+##### Field Value
 
-### Vector
-
-~~~csharp
-public Vector3 Vector
-~~~
+| Type | Description |
+| --- | --- |
+| System.Single |  |
 
 <a id="KaijuSolutions_Agents_Graphs_GraphValue_Text"></a>
 
-### Text
+#### Text
 
-~~~csharp
+##### Declaration
+
+```csharp
 public string Text
-~~~
+```
 
-<a id="KaijuSolutions_Agents_Graphs_GraphValue_From"></a>
+##### Field Value
 
-### From
+| Type | Description |
+| --- | --- |
+| System.String |  |
 
-~~~csharp
-public static GraphValue From (bool value)
-~~~
+<a id="KaijuSolutions_Agents_Graphs_GraphValue_Type"></a>
 
-~~~csharp
-public static GraphValue From (int value)
-~~~
+#### Type
 
-~~~csharp
-public static GraphValue From (float value)
-~~~
+##### Declaration
 
-~~~csharp
-public static GraphValue From (Vector3 value)
-~~~
+```csharp
+public GraphType Type
+```
 
-~~~csharp
-public static GraphValue From (string value)
-~~~
+##### Field Value
 
-<a id="KaijuSolutions_Agents_Graphs_GraphValue_Matches"></a>
+| Type | Description |
+| --- | --- |
+| [GraphType](KaijuSolutions.Agents.Graphs.GraphType.md "GraphType") |  |
 
-### Matches
+<a id="KaijuSolutions_Agents_Graphs_GraphValue_Vector"></a>
 
-~~~csharp
-public bool Matches (GraphValue other)
-~~~
+#### Vector
+
+##### Declaration
+
+```csharp
+public Vector3 Vector
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| Vector3 |  |
+
+<a id="methods"></a>
+
+### Methods
+
+<a id="KaijuSolutions_Agents_Graphs_GraphValue_From_"></a>
+
+<a id="KaijuSolutions_Agents_Graphs_GraphValue_From_System_Boolean_"></a>
+
+#### From(Boolean)
+
+##### Declaration
+
+```csharp
+public static GraphValue From(bool value)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Boolean | value |  |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [GraphValue](KaijuSolutions.Agents.Graphs.GraphValue.md "GraphValue") |  |
+
+<a id="KaijuSolutions_Agents_Graphs_GraphValue_From_"></a>
+
+<a id="KaijuSolutions_Agents_Graphs_GraphValue_From_System_Int32_"></a>
+
+#### From(Int32)
+
+##### Declaration
+
+```csharp
+public static GraphValue From(int value)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Int32 | value |  |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [GraphValue](KaijuSolutions.Agents.Graphs.GraphValue.md "GraphValue") |  |
+
+<a id="KaijuSolutions_Agents_Graphs_GraphValue_From_"></a>
+
+<a id="KaijuSolutions_Agents_Graphs_GraphValue_From_System_Single_"></a>
+
+#### From(Single)
+
+##### Declaration
+
+```csharp
+public static GraphValue From(float value)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Single | value |  |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [GraphValue](KaijuSolutions.Agents.Graphs.GraphValue.md "GraphValue") |  |
+
+<a id="KaijuSolutions_Agents_Graphs_GraphValue_From_"></a>
+
+<a id="KaijuSolutions_Agents_Graphs_GraphValue_From_System_String_"></a>
+
+#### From(String)
+
+##### Declaration
+
+```csharp
+public static GraphValue From(string value)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.String | value |  |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [GraphValue](KaijuSolutions.Agents.Graphs.GraphValue.md "GraphValue") |  |
+
+<a id="KaijuSolutions_Agents_Graphs_GraphValue_From_"></a>
+
+<a id="KaijuSolutions_Agents_Graphs_GraphValue_From_Vector3_"></a>
+
+#### From(Vector3)
+
+##### Declaration
+
+```csharp
+public static GraphValue From(Vector3 value)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector3 | value |  |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| [GraphValue](KaijuSolutions.Agents.Graphs.GraphValue.md "GraphValue") |  |
+
+<a id="KaijuSolutions_Agents_Graphs_GraphValue_Matches_"></a>
+
+<a id="KaijuSolutions_Agents_Graphs_GraphValue_Matches_KaijuSolutions_Agents_Graphs_GraphValue_"></a>
+
+#### Matches(GraphValue)
+
+##### Declaration
+
+```csharp
+public bool Matches(GraphValue other)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [GraphValue](KaijuSolutions.Agents.Graphs.GraphValue.md "GraphValue") | other |  |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Boolean |  |

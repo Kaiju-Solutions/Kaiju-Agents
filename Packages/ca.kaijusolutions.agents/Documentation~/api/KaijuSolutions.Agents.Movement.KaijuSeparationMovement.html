@@ -1,160 +1,559 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>KaijuSeparationMovement | Kaiju Agents</title>
-  <link rel="icon" href="../favicon.ico">
-  <link rel="stylesheet" href="../styles/docfx.vendor.css">
-  <link rel="stylesheet" href="../styles/docfx.css">
-  <link rel="stylesheet" href="../styles/main.css">
-  <link rel="stylesheet" href="../styles/offline.css">
-  <script defer src="../styles/offline.js"></script>
-</head>
-<body id="top">
-  <div id="wrapper">
-    <header>
-      <nav class="navbar navbar-inverse" aria-label="Documentation">
-        <div class="container offline-navbar">
-          <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
-            <img id="logo" src="../logo.svg" alt="Kaiju Agents">
-          </a>
-          <ul class="nav navbar-nav"><li><a href="../index.html">Manual</a></li>
-<li class="active"><a href="../api/index.html" aria-current="page">Scripting API</a></li></ul>
-          <button type="button" id="theme-toggle" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode">
-            <span class="glyphicon glyphicon-adjust" aria-hidden="true"></span>
-          </button>
-        </div>
-      </nav>
-      <div class="subnav navbar navbar-default">
-        <div class="container">
-          <ol class="breadcrumb"><li>Kaiju Agents</li><li>Scripting API</li></ol>
-        </div>
-      </div>
-    </header>
-    <main class="container body-content">
-      <details class="offline-contents" open>
-        <summary>Scripting API contents</summary>
-        <nav class="sidenav" aria-label="Scripting API contents">
-          <div class="sidetoc">
-            <div class="toc"><ul class="nav level1"><li><a href="index.html">Scripting reference</a></li>
-<li><a href="KaijuSolutions.Agents.html">KaijuSolutions.Agents</a></li>
-<li><a href="KaijuSolutions.Agents.Actuators.html">KaijuSolutions.Agents.Actuators</a></li>
-<li><a href="KaijuSolutions.Agents.Editor.Graphs.html">KaijuSolutions.Agents.Editor.Graphs</a></li>
-<li><a href="KaijuSolutions.Agents.Exercises.CTF.html">KaijuSolutions.Agents.Exercises.CTF</a></li>
-<li><a href="KaijuSolutions.Agents.Exercises.Cleaner.html">KaijuSolutions.Agents.Exercises.Cleaner</a></li>
-<li><a href="KaijuSolutions.Agents.Exercises.Microbes.html">KaijuSolutions.Agents.Exercises.Microbes</a></li>
-<li><a href="KaijuSolutions.Agents.Extensions.html">KaijuSolutions.Agents.Extensions</a></li>
-<li><a href="KaijuSolutions.Agents.Graphs.html">KaijuSolutions.Agents.Graphs</a></li>
-<li><a href="KaijuSolutions.Agents.Graphs.GraphGuard.html">KaijuSolutions.Agents.Graphs.GraphGuard</a></li>
-<li><a href="KaijuSolutions.Agents.KaijuAgentsMatcher.html">KaijuSolutions.Agents.KaijuAgentsMatcher</a></li>
-<li><a href="KaijuSolutions.Agents.Learning.html">KaijuSolutions.Agents.Learning</a></li>
-<li><a href="KaijuSolutions.Agents.Movement.html">KaijuSolutions.Agents.Movement</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.html">KaijuSolutions.Agents.Pipeline.Editor</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.html">KaijuSolutions.Agents.Samples</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.BoxDestroyer.html">KaijuSolutions.Agents.Samples.BoxDestroyer</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.Keyboard.html">KaijuSolutions.Agents.Samples.Keyboard</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.Movement.html">KaijuSolutions.Agents.Samples.Movement</a></li>
-<li><a href="KaijuSolutions.Agents.Sensors.html">KaijuSolutions.Agents.Sensors</a></li></ul></div>
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Class KaijuSeparationMovement | Kaiju Agents</title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="Class KaijuSeparationMovement | Kaiju Agents ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
+                <img id="logo" class="svg" src="../logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
           </div>
         </nav>
-      </details>
-      <div class="article row grid-right">
-        <div class="col-md-10">
-          <article class="content wrap" id="_content"><h1 id="kaijuseparationmovement">KaijuSeparationMovement</h1>
-<p>Separation steering behaviour.</p>
-<pre><code class="language-csharp">public class KaijuSeparationMovement : KaijuAreaMovement
-</code></pre>
-<p><a href="../../Runtime/Movement/KaijuSeparationMovement.cs">Package source</a></p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_DefaultDistance"></a></p>
-<h3 id="defaultdistance">DefaultDistance</h3>
-<pre><code class="language-csharp">public const float DefaultDistance
-</code></pre>
-<p>The default KaijuSolutions.Agents.Movement.KaijuAreaMovement.Distance for separation movements.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_DefaultCoefficient"></a></p>
-<h3 id="defaultcoefficient">DefaultCoefficient</h3>
-<pre><code class="language-csharp">public const float DefaultCoefficient
-</code></pre>
-<p>The default Coefficient for separation movements.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_Coefficient"></a></p>
-<h3 id="coefficient">Coefficient</h3>
-<pre><code class="language-csharp">public float Coefficient { get; set; }
-</code></pre>
-<p>The coefficient to use for inverse square law separation. Zero will use linear separation.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_Interacting"></a></p>
-<h3 id="interacting">Interacting</h3>
-<pre><code class="language-csharp">public IReadOnlyCollection&lt;KaijuAgent&gt; Interacting { get; }
-</code></pre>
-<p>The KaijuSolutions.Agents.KaijuAgents currently detected this movement is moving in relation to.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_Get"></a></p>
-<h3 id="get">Get</h3>
-<pre><code class="language-csharp">public static KaijuSeparationMovement Get ([NotNull] KaijuAgent agent, float distance = DefaultDistance, float coefficient = DefaultCoefficient, ICollection&lt;uint&gt; identifiers = null, float weight = DefaultWeight)
-</code></pre>
-<p>Get a separation movement.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_KaijuSeparationMovement"></a></p>
-<h3 id="kaijuseparationmovement_1">KaijuSeparationMovement</h3>
-<pre><code class="language-csharp">public KaijuSeparationMovement ([NotNull] KaijuAgent agent, float distance = DefaultDistance, float coefficient = DefaultCoefficient, ICollection&lt;uint&gt; identifiers = null, float weight = DefaultWeight)
-</code></pre>
-<p>Create a separation movement.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_Reset"></a></p>
-<h3 id="reset">Reset</h3>
-<pre><code class="language-csharp">protected override void Reset ()
-</code></pre>
-<p>Perform any needed reset operations.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_Move"></a></p>
-<h3 id="move">Move</h3>
-<pre><code class="language-csharp">public override Vector2 Move (Vector2 position, float delta)
-</code></pre>
-<p>Get the KaijuSolutions.Agents.Movement.KaijuMovement.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_EditorVisualizationColor"></a></p>
-<h3 id="editorvisualizationcolor">EditorVisualizationColor</h3>
-<pre><code class="language-csharp">protected override Color EditorVisualizationColor ()
-</code></pre>
-<p>Get the color for visualizations.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_EditorRenderVisualizations"></a></p>
-<h3 id="editorrendervisualizations">EditorRenderVisualizations</h3>
-<pre><code class="language-csharp">protected override void EditorRenderVisualizations (Vector3 position)
-</code></pre>
-<p>Render the visualization of the KaijuSolutions.Agents.Movement.KaijuMovement. The position of the KaijuSolutions.Agents.Movement.KaijuMovement.Agent.</p>
-<p><a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_ToString"></a></p>
-<h3 id="tostring">ToString</h3>
-<pre><code class="language-csharp">public override string ToString ()
-</code></pre>
-<p>Get a description of the object.</p></article>
-        </div>
-        <aside class="hidden-xs hidden-sm col-md-2">
-          <div class="sideaffix">
-            <nav class="bs-docs-sidebar affix" id="affix" aria-label="In this article">
-              <h5>In This Article</h5>
-              <input class="form-control" id="affix-filter" type="search" placeholder="Filter…" aria-label="Filter headings">
-              <ul class="nav"><li><a href="#defaultdistance">DefaultDistance</a></li>
-<li><a href="#defaultcoefficient">DefaultCoefficient</a></li>
-<li><a href="#coefficient">Coefficient</a></li>
-<li><a href="#interacting">Interacting</a></li>
-<li><a href="#get">Get</a></li>
-<li><a href="#kaijuseparationmovement_1">KaijuSeparationMovement</a></li>
-<li><a href="#reset">Reset</a></li>
-<li><a href="#move">Move</a></li>
-<li><a href="#editorvisualizationcolor">EditorVisualizationColor</a></li>
-<li><a href="#editorrendervisualizations">EditorRenderVisualizations</a></li>
-<li><a href="#tostring">ToString</a></li></ul>
-            </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
           </div>
-        </aside>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
       </div>
-    </main>
-    <footer>
-      <div class="grad-bottom"></div>
-      <div class="footer"><div class="container">
-        <a href="https://kaijusolutions.ca">Kaiju Solutions Inc.</a>
-        <a href="#top" class="pull-right">Back to top</a>
-      </div></div>
-    </footer>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle" title="Show / Hide Table of Contents">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="KaijuSolutions.Agents.Movement.KaijuSeparationMovement">
+  
+  
+  <h1 id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement" data-uid="KaijuSolutions.Agents.Movement.KaijuSeparationMovement" class="text-break">Class KaijuSeparationMovement
+  </h1>
+  <div class="markdown level0 summary"><p>Separation steering behaviour.</p>
+</div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="inheritance">
+    <h5>Inheritance</h5>
+    <div class="level0"><span class="xref">System.Object</span></div>
+    <div class="level1"><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a></div>
+    <div class="level2"><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuAreaMovement.html" title="KaijuAreaMovement">KaijuAreaMovement</a></div>
+    <div class="level3"><span class="xref">KaijuSeparationMovement</span></div>
   </div>
-</body>
+  <div class="inheritedMembers">
+    <h5>Inherited Members</h5>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuAreaMovement.html#KaijuSolutions_Agents_Movement_KaijuAreaMovement_Distance" title="KaijuAreaMovement.Distance">KaijuAreaMovement.Distance</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuAreaMovement.html#KaijuSolutions_Agents_Movement_KaijuAreaMovement_Identifiers" title="KaijuAreaMovement.Identifiers">KaijuAreaMovement.Identifiers</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuAreaMovement.html#KaijuSolutions_Agents_Movement_KaijuAreaMovement_ClearIdentifiers" title="KaijuAreaMovement.ClearIdentifiers();">KaijuAreaMovement.ClearIdentifiers()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuAreaMovement.html#KaijuSolutions_Agents_Movement_KaijuAreaMovement_SetIdentifier_System_UInt32_" title="KaijuAreaMovement.SetIdentifier(uint);">KaijuAreaMovement.SetIdentifier(UInt32)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuAreaMovement.html#KaijuSolutions_Agents_Movement_KaijuAreaMovement_SetIdentifiers_System_Collections_Generic_ICollection_System_UInt32__" title="KaijuAreaMovement.SetIdentifiers(ICollection&lt;uint&gt;);">KaijuAreaMovement.SetIdentifiers(ICollection&lt;UInt32&gt;)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuAreaMovement.html#KaijuSolutions_Agents_Movement_KaijuAreaMovement_AddIdentifier_System_UInt32_" title="KaijuAreaMovement.AddIdentifier(uint);">KaijuAreaMovement.AddIdentifier(UInt32)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuAreaMovement.html#KaijuSolutions_Agents_Movement_KaijuAreaMovement_AddIdentifiers_System_Collections_Generic_ICollection_System_UInt32__" title="KaijuAreaMovement.AddIdentifiers(ICollection&lt;uint&gt;);">KaijuAreaMovement.AddIdentifiers(ICollection&lt;UInt32&gt;)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuAreaMovement.html#KaijuSolutions_Agents_Movement_KaijuAreaMovement_RemoveIdentifier_System_UInt32_" title="KaijuAreaMovement.RemoveIdentifier(uint);">KaijuAreaMovement.RemoveIdentifier(UInt32)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuAreaMovement.html#KaijuSolutions_Agents_Movement_KaijuAreaMovement_RemoveIdentifiers_System_Collections_Generic_ICollection_System_UInt32__" title="KaijuAreaMovement.RemoveIdentifiers(ICollection&lt;uint&gt;);">KaijuAreaMovement.RemoveIdentifiers(ICollection&lt;UInt32&gt;)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuAreaMovement.html#KaijuSolutions_Agents_Movement_KaijuAreaMovement_Initialize_KaijuSolutions_Agents_KaijuAgent_System_Single_System_Collections_Generic_ICollection_System_UInt32__System_Single_" title="KaijuAreaMovement.Initialize(KaijuAgent, float, ICollection&lt;uint&gt;, float);">KaijuAreaMovement.Initialize(KaijuAgent, Single, ICollection&lt;UInt32&gt;, Single)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_DefaultWeight" title="KaijuMovement.DefaultWeight">KaijuMovement.DefaultWeight</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_OnStarted" title="KaijuMovement.OnStarted">KaijuMovement.OnStarted</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_OnStartedGlobal" title="KaijuMovement.OnStartedGlobal">KaijuMovement.OnStartedGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_OnStopped" title="KaijuMovement.OnStopped">KaijuMovement.OnStopped</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_OnStoppedGlobal" title="KaijuMovement.OnStoppedGlobal">KaijuMovement.OnStoppedGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_OnPerformed" title="KaijuMovement.OnPerformed">KaijuMovement.OnPerformed</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_OnPerformedGlobal" title="KaijuMovement.OnPerformedGlobal">KaijuMovement.OnPerformedGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Agent" title="KaijuMovement.Agent">KaijuMovement.Agent</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Weight" title="KaijuMovement.Weight">KaijuMovement.Weight</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Initialize_KaijuSolutions_Agents_KaijuAgent_System_Single_" title="KaijuMovement.Initialize(KaijuAgent, float);">KaijuMovement.Initialize(KaijuAgent, Single)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Setup" title="KaijuMovement.Setup();">KaijuMovement.Setup()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Move3_Vector3_System_Single_" title="KaijuMovement.Move3(Vector3, float);">KaijuMovement.Move3(Vector3, Single)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Started" title="KaijuMovement.Started();">KaijuMovement.Started()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Stopped" title="KaijuMovement.Stopped();">KaijuMovement.Stopped()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Performed" title="KaijuMovement.Performed();">KaijuMovement.Performed()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Done" title="KaijuMovement.Done();">KaijuMovement.Done()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Return" title="KaijuMovement.Return();">KaijuMovement.Return()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_EditorVisualize_Vector3_" title="KaijuMovement.EditorVisualize(Vector3);">KaijuMovement.EditorVisualize(Vector3)</a>
+    </div>
+  </div>
+  <h6><strong>Namespace</strong>: <a class="xref" href="KaijuSolutions.Agents.Movement.html" title="KaijuSolutions.Agents.Movement">KaijuSolutions.Agents.Movement</a></h6>
+  
+  <h5 id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_syntax">Syntax</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class KaijuSeparationMovement : KaijuAreaMovement</code></pre>
+  </div>
+  <h3 id="constructors">Constructors
+  </h3>
+  <a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement__ctor_" data-uid="KaijuSolutions.Agents.Movement.KaijuSeparationMovement.#ctor*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement__ctor_KaijuSolutions_Agents_KaijuAgent_System_Single_System_Single_System_Collections_Generic_ICollection_System_UInt32__System_Single_" data-uid="KaijuSolutions.Agents.Movement.KaijuSeparationMovement.#ctor(KaijuSolutions.Agents.KaijuAgent,System.Single,System.Single,System.Collections.Generic.ICollection{System.UInt32},System.Single)">KaijuSeparationMovement(KaijuAgent, Single, Single, ICollection&lt;UInt32&gt;, Single)</h4>
+  <div class="markdown level1 summary"><p>Create a separation movement.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public KaijuSeparationMovement(KaijuAgent agent, float distance = 10F, float coefficient = 10F, ICollection&lt;uint&gt; identifiers = null, float weight = 1F)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a></td>
+        <td><span class="parametername">agent</span></td>
+        <td><p>The <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> this is assigned to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">distance</span></td>
+        <td><p>The distance to avoid other <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>s from.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">coefficient</span></td>
+        <td><p>The coefficient to use for inverse square law separation. Zero will use linear separation.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Collections.Generic.ICollection</span>&lt;<span class="xref">System.UInt32</span>&gt;</td>
+        <td><span class="parametername">identifiers</span></td>
+        <td><p>What types of <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>s to avoid.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">weight</span></td>
+        <td><p>The weight of this <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="fields">Fields
+  </h3>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_DefaultCoefficient" data-uid="KaijuSolutions.Agents.Movement.KaijuSeparationMovement.DefaultCoefficient">DefaultCoefficient</h4>
+  <div class="markdown level1 summary"><p>The default <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuSeparationMovement.html#KaijuSolutions_Agents_Movement_KaijuSeparationMovement_Coefficient" title="KaijuSeparationMovement.Coefficient">Coefficient</a> for separation movements.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const float DefaultCoefficient = 10F</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_DefaultDistance" data-uid="KaijuSolutions.Agents.Movement.KaijuSeparationMovement.DefaultDistance">DefaultDistance</h4>
+  <div class="markdown level1 summary"><p>The default <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuAreaMovement.html#KaijuSolutions_Agents_Movement_KaijuAreaMovement_Distance" title="KaijuAreaMovement.Distance">Distance</a> for separation movements.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public const float DefaultDistance = 10F</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="properties">Properties
+  </h3>
+  <a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_Coefficient_" data-uid="KaijuSolutions.Agents.Movement.KaijuSeparationMovement.Coefficient*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_Coefficient" data-uid="KaijuSolutions.Agents.Movement.KaijuSeparationMovement.Coefficient">Coefficient</h4>
+  <div class="markdown level1 summary"><p>The coefficient to use for inverse square law separation. Zero will use linear separation.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Coefficient { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_Interacting_" data-uid="KaijuSolutions.Agents.Movement.KaijuSeparationMovement.Interacting*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_Interacting" data-uid="KaijuSolutions.Agents.Movement.KaijuSeparationMovement.Interacting">Interacting</h4>
+  <div class="markdown level1 summary"><p>The <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>s currently detected this movement is moving in relation to.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public IReadOnlyCollection&lt;KaijuAgent&gt; Interacting { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Collections.Generic.IReadOnlyCollection</span>&lt;<a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>&gt;</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="methods">Methods
+  </h3>
+  <a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_EditorRenderVisualizations_" data-uid="KaijuSolutions.Agents.Movement.KaijuSeparationMovement.EditorRenderVisualizations*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_EditorRenderVisualizations_Vector3_" data-uid="KaijuSolutions.Agents.Movement.KaijuSeparationMovement.EditorRenderVisualizations(Vector3)">EditorRenderVisualizations(Vector3)</h4>
+  <div class="markdown level1 summary"><p>Render the visualization of the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.
+<param name="position">The position of the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Agent" title="KaijuMovement.Agent">Agent</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void EditorRenderVisualizations(Vector3 position)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector3</span></td>
+        <td><span class="parametername">position</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="overrides">Overrides</h5>
+  <div><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuAreaMovement.html#KaijuSolutions_Agents_Movement_KaijuAreaMovement_EditorRenderVisualizations_Vector3_" title="KaijuAreaMovement.EditorRenderVisualizations(Vector3);">KaijuAreaMovement.EditorRenderVisualizations(Vector3)</a></div>
+  <a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_EditorVisualizationColor_" data-uid="KaijuSolutions.Agents.Movement.KaijuSeparationMovement.EditorVisualizationColor*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_EditorVisualizationColor" data-uid="KaijuSolutions.Agents.Movement.KaijuSeparationMovement.EditorVisualizationColor">EditorVisualizationColor()</h4>
+  <div class="markdown level1 summary"><p>Get the color for visualizations.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override Color EditorVisualizationColor()</code></pre>
+  </div>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Color</span></td>
+        <td><p>The color for visualizations</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="overrides">Overrides</h5>
+  <div><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_EditorVisualizationColor" title="KaijuMovement.EditorVisualizationColor();">KaijuMovement.EditorVisualizationColor()</a></div>
+  <a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_Get_" data-uid="KaijuSolutions.Agents.Movement.KaijuSeparationMovement.Get*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_Get_KaijuSolutions_Agents_KaijuAgent_System_Single_System_Single_System_Collections_Generic_ICollection_System_UInt32__System_Single_" data-uid="KaijuSolutions.Agents.Movement.KaijuSeparationMovement.Get(KaijuSolutions.Agents.KaijuAgent,System.Single,System.Single,System.Collections.Generic.ICollection{System.UInt32},System.Single)">Get(KaijuAgent, Single, Single, ICollection&lt;UInt32&gt;, Single)</h4>
+  <div class="markdown level1 summary"><p>Get a separation movement.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static KaijuSeparationMovement Get(KaijuAgent agent, float distance = 10F, float coefficient = 10F, ICollection&lt;uint&gt; identifiers = null, float weight = 1F)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a></td>
+        <td><span class="parametername">agent</span></td>
+        <td><p>The <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> this is assigned to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">distance</span></td>
+        <td><p>The distance to avoid other <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>s from.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">coefficient</span></td>
+        <td><p>The coefficient to use for inverse square law separation. Zero will use linear separation.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Collections.Generic.ICollection</span>&lt;<span class="xref">System.UInt32</span>&gt;</td>
+        <td><span class="parametername">identifiers</span></td>
+        <td><p>What types of <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>s to avoid.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">weight</span></td>
+        <td><p>The weight of this <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuSeparationMovement.html" title="KaijuSeparationMovement">KaijuSeparationMovement</a></td>
+        <td><p>Get a separation movement for the <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_Move_" data-uid="KaijuSolutions.Agents.Movement.KaijuSeparationMovement.Move*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_Move_Vector2_System_Single_" data-uid="KaijuSolutions.Agents.Movement.KaijuSeparationMovement.Move(Vector2,System.Single)">Move(Vector2, Single)</h4>
+  <div class="markdown level1 summary"><p>Get the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override Vector2 Move(Vector2 position, float delta)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector2</span></td>
+        <td><span class="parametername">position</span></td>
+        <td><p>The position of the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Agent" title="KaijuMovement.Agent">Agent</a>.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">delta</span></td>
+        <td><p>The time step.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector2</span></td>
+        <td><p>The calculated move vector.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="overrides">Overrides</h5>
+  <div><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Move_Vector2_System_Single_" title="KaijuMovement.Move(Vector2, float);">KaijuMovement.Move(Vector2, Single)</a></div>
+  <a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_Reset_" data-uid="KaijuSolutions.Agents.Movement.KaijuSeparationMovement.Reset*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_Reset" data-uid="KaijuSolutions.Agents.Movement.KaijuSeparationMovement.Reset">Reset()</h4>
+  <div class="markdown level1 summary"><p>Perform any needed reset operations.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void Reset()</code></pre>
+  </div>
+  <h5 class="overrides">Overrides</h5>
+  <div><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuAreaMovement.html#KaijuSolutions_Agents_Movement_KaijuAreaMovement_Reset" title="KaijuAreaMovement.Reset();">KaijuAreaMovement.Reset()</a></div>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <input type="text" class="form-control" id="affix-filter" placeholder="Filter..." style="margin-bottom: 10px;" onkeyup="filterAffix()">
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top" title="Back to top">Back to top</a>
+            </span>
+            <a href="../license/index.html" title="License">MIT License © 2026</a> <a href="https://kaijusolutions.ca" title="Kaiju Solutions Inc." target="_blank">Kaiju Solutions Inc.</a>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript">if (window.location.protocol === 'file:') { document.write('<script type="text/javascript" src="../styles/lunr.min.js"><\/script><script type="text/javascript" src="../styles/offline.js"><\/script>'); }</script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
 </html>

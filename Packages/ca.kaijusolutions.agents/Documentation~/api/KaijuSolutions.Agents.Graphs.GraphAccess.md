@@ -1,39 +1,24 @@
-# GraphAccess
+<a id="KaijuSolutions_Agents_Graphs_GraphAccess"></a>
 
-~~~csharp
+# Enum GraphAccess
+
+###### **Namespace**: [KaijuSolutions.Agents.Graphs](KaijuSolutions.Agents.Graphs.md "KaijuSolutions.Agents.Graphs")
+
+<a id="KaijuSolutions_Agents_Graphs_GraphAccess_syntax"></a>
+
+##### Syntax
+
+```csharp
 public enum GraphAccess
-~~~
+```
 
-[Package source](../../Runtime/Graphs/KaijuGraph.cs)
+<a id="fields"></a>
 
-<a id="KaijuSolutions_Agents_Graphs_GraphAccess_Local"></a>
+### Fields
 
-### Local
-
-~~~csharp
-Local
-~~~
-
-<a id="KaijuSolutions_Agents_Graphs_GraphAccess_Input"></a>
-
-### Input
-
-~~~csharp
-Input
-~~~
-
-<a id="KaijuSolutions_Agents_Graphs_GraphAccess_Output"></a>
-
-### Output
-
-~~~csharp
-Output
-~~~
-
-<a id="KaijuSolutions_Agents_Graphs_GraphAccess_InOut"></a>
-
-### InOut
-
-~~~csharp
-InOut
-~~~
+| Name | Description |
+| --- | --- |
+| <a id="KaijuSolutions_Agents_Graphs_GraphAccess_InOut"></a>InOut |  |
+| <a id="KaijuSolutions_Agents_Graphs_GraphAccess_Input"></a>Input |  |
+| <a id="KaijuSolutions_Agents_Graphs_GraphAccess_Local"></a>Local |  |
+| <a id="KaijuSolutions_Agents_Graphs_GraphAccess_Output"></a>Output |  |

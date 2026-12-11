@@ -1,39 +1,25 @@
-# KaijuActuatorState
+<a id="KaijuSolutions_Agents_Actuators_KaijuActuatorState"></a>
+
+# Enum KaijuActuatorState
 
 The result of running an actuator.
 
-~~~csharp
+###### **Namespace**: [KaijuSolutions.Agents.Actuators](KaijuSolutions.Agents.Actuators.md "KaijuSolutions.Agents.Actuators")
+
+<a id="KaijuSolutions_Agents_Actuators_KaijuActuatorState_syntax"></a>
+
+##### Syntax
+
+```csharp
 public enum KaijuActuatorState
-~~~
+```
 
-[Package source](../../Runtime/Actuators/KaijuActuator.cs)
+<a id="fields"></a>
 
-<a id="KaijuSolutions_Agents_Actuators_KaijuActuatorState_Executing"></a>
+### Fields
 
-### Executing
-
-~~~csharp
-Executing
-~~~
-
-If an actuator is still executing.
-
-<a id="KaijuSolutions_Agents_Actuators_KaijuActuatorState_Done"></a>
-
-### Done
-
-~~~csharp
-Done
-~~~
-
-If an actuator has finished running.
-
-<a id="KaijuSolutions_Agents_Actuators_KaijuActuatorState_Failed"></a>
-
-### Failed
-
-~~~csharp
-Failed
-~~~
-
-If an actuator has failed.
+| Name | Description |
+| --- | --- |
+| <a id="KaijuSolutions_Agents_Actuators_KaijuActuatorState_Done"></a>Done | If an actuator has finished running. |
+| <a id="KaijuSolutions_Agents_Actuators_KaijuActuatorState_Executing"></a>Executing | If an actuator is still executing. |
+| <a id="KaijuSolutions_Agents_Actuators_KaijuActuatorState_Failed"></a>Failed | If an actuator has failed. |

@@ -1,23 +1,59 @@
-# RescueInferenceAgent
+<a id="KaijuSolutions_Agents_Samples_RescueInferenceAgent"></a>
 
-~~~csharp
+# Class RescueInferenceAgent
+
+##### Inheritance
+
+System.Object
+
+RescueInferenceAgent
+
+###### **Namespace**: [KaijuSolutions.Agents.Samples](KaijuSolutions.Agents.Samples.md "KaijuSolutions.Agents.Samples")
+
+<a id="KaijuSolutions_Agents_Samples_RescueInferenceAgent_syntax"></a>
+
+##### Syntax
+
+```csharp
 public sealed class RescueInferenceAgent : Agent
-~~~
+```
 
-[Package source](../../Samples~/Visual%20Decisions/RescueDecisions.cs)
+<a id="methods"></a>
 
-<a id="KaijuSolutions_Agents_Samples_RescueInferenceAgent_CollectObservations"></a>
+### Methods
 
-### CollectObservations
+<a id="KaijuSolutions_Agents_Samples_RescueInferenceAgent_CollectObservations_"></a>
 
-~~~csharp
-public override void CollectObservations (VectorSensor sensor)
-~~~
+<a id="KaijuSolutions_Agents_Samples_RescueInferenceAgent_CollectObservations_VectorSensor_"></a>
 
-<a id="KaijuSolutions_Agents_Samples_RescueInferenceAgent_OnActionReceived"></a>
+#### CollectObservations(VectorSensor)
 
-### OnActionReceived
+##### Declaration
 
-~~~csharp
-public override void OnActionReceived (ActionBuffers actions)
-~~~
+```csharp
+public override void CollectObservations(VectorSensor sensor)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| VectorSensor | sensor |  |
+
+<a id="KaijuSolutions_Agents_Samples_RescueInferenceAgent_OnActionReceived_"></a>
+
+<a id="KaijuSolutions_Agents_Samples_RescueInferenceAgent_OnActionReceived_ActionBuffers_"></a>
+
+#### OnActionReceived(ActionBuffers)
+
+##### Declaration
+
+```csharp
+public override void OnActionReceived(ActionBuffers actions)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| ActionBuffers | actions |  |

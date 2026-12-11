@@ -1,16 +1,16 @@
 ﻿# Movement
 
-Movements control how [agents](https://agents.kaijusolutions.ca/manual/agents.md "Agents") move through the world. For setting movement behaviours on [agents](https://agents.kaijusolutions.ca/manual/agents.md "Agents"), see the [movement section of the agents documentation](https://agents.kaijusolutions.ca/manual/agents.md#movement "Agents").
+Movements control how [agents](https://agents.kaijusolutions.ca/manual/agents.html "Agents") move through the world. For setting movement behaviours on [agents](https://agents.kaijusolutions.ca/manual/agents.html "Agents"), see the [movement section of the agents documentation](https://agents.kaijusolutions.ca/manual/agents.html#movement "Agents").
 
 ![Movements](https://agents.kaijusolutions.ca/img/movement.png)
 
 ## Configuration
 
-A [`KaijuMovementConfiguration` ScriptableObject](https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.html "KaijuMovementConfiguration") can be assigned to an [agent](https://agents.kaijusolutions.ca/manual/agents.md "Agents") to control the default parameters of the various movement behaviours. To create a [`KaijuMovementConfiguration`](https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.html "KaijuMovementConfiguration"), right click in the [project window](https://docs.unity3d.com/Manual/ProjectView.html "Project Window") and go to "Create > Kaiju Solutions > Agents > Kaiju Movement Configuration" and name the file. Then, assign it to your [agent](https://agents.kaijusolutions.ca/manual/agents.md "Agents") in the [inspector](https://docs.unity3d.com/Manual/UsingTheInspector.html "Inspector Window").
+A [`KaijuMovementConfiguration` ScriptableObject](https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.html "KaijuMovementConfiguration") can be assigned to an [agent](https://agents.kaijusolutions.ca/manual/agents.html "Agents") to control the default parameters of the various movement behaviours. To create a [`KaijuMovementConfiguration`](https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Movement.KaijuMovementConfiguration.html "KaijuMovementConfiguration"), right click in the [project window](https://docs.unity3d.com/Manual/ProjectView.html "Project Window") and go to "Create > Kaiju Solutions > Agents > Kaiju Movement Configuration" and name the file. Then, assign it to your [agent](https://agents.kaijusolutions.ca/manual/agents.html "Agents") in the [inspector](https://docs.unity3d.com/Manual/UsingTheInspector.html "Inspector Window").
 
 ## Types
 
-The following movement types are provided with Kaiju Agents. Each has corresponding methods on [agent](https://agents.kaijusolutions.ca/manual/agents.md "Agents") to perform the given movement.
+The following movement types are provided with Kaiju Agents. Each has corresponding methods on [agent](https://agents.kaijusolutions.ca/manual/agents.html "Agents") to perform the given movement.
 
 ### Seek
 
@@ -34,11 +34,11 @@ This will randomly move the agent based on choosing a random point along a circl
 
 ### Separation
 
-Separation aims to maintain a radius of space from other [agents](https://agents.kaijusolutions.ca/manual/agents.md "Agents"). A position based on all other [agents](https://agents.kaijusolutions.ca/manual/agents.md "Agents") currently currently within its separation radius is calculated at which point a weighted [seek](#seek "Seek") is performed to reach it.
+Separation aims to maintain a radius of space from other [agents](https://agents.kaijusolutions.ca/manual/agents.html "Agents"). A position based on all other [agents](https://agents.kaijusolutions.ca/manual/agents.html "Agents") currently currently within its separation radius is calculated at which point a weighted [seek](#seek "Seek") is performed to reach it.
 
 ### Obstacle Avoidance
 
-Obstacle avoidance casts rays to detect obstacles. If one is detected, the normal of the closest ray is used to calculate a point away from the obstacle for the [agent](https://agents.kaijusolutions.ca/manual/agents.md "Agents") to [seek](#seek "Seek") to.
+Obstacle avoidance casts rays to detect obstacles. If one is detected, the normal of the closest ray is used to calculate a point away from the obstacle for the [agent](https://agents.kaijusolutions.ca/manual/agents.html "Agents") to [seek](#seek "Seek") to.
 
 ### Path Following
 

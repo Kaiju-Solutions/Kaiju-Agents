@@ -1,130 +1,732 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>KaijuAgentsVisionSensor | Kaiju Agents</title>
-  <link rel="icon" href="../favicon.ico">
-  <link rel="stylesheet" href="../styles/docfx.vendor.css">
-  <link rel="stylesheet" href="../styles/docfx.css">
-  <link rel="stylesheet" href="../styles/main.css">
-  <link rel="stylesheet" href="../styles/offline.css">
-  <script defer src="../styles/offline.js"></script>
-</head>
-<body id="top">
-  <div id="wrapper">
-    <header>
-      <nav class="navbar navbar-inverse" aria-label="Documentation">
-        <div class="container offline-navbar">
-          <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
-            <img id="logo" src="../logo.svg" alt="Kaiju Agents">
-          </a>
-          <ul class="nav navbar-nav"><li><a href="../index.html">Manual</a></li>
-<li class="active"><a href="../api/index.html" aria-current="page">Scripting API</a></li></ul>
-          <button type="button" id="theme-toggle" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode">
-            <span class="glyphicon glyphicon-adjust" aria-hidden="true"></span>
-          </button>
-        </div>
-      </nav>
-      <div class="subnav navbar navbar-default">
-        <div class="container">
-          <ol class="breadcrumb"><li>Kaiju Agents</li><li>Scripting API</li></ol>
-        </div>
-      </div>
-    </header>
-    <main class="container body-content">
-      <details class="offline-contents" open>
-        <summary>Scripting API contents</summary>
-        <nav class="sidenav" aria-label="Scripting API contents">
-          <div class="sidetoc">
-            <div class="toc"><ul class="nav level1"><li><a href="index.html">Scripting reference</a></li>
-<li><a href="KaijuSolutions.Agents.html">KaijuSolutions.Agents</a></li>
-<li><a href="KaijuSolutions.Agents.Actuators.html">KaijuSolutions.Agents.Actuators</a></li>
-<li><a href="KaijuSolutions.Agents.Editor.Graphs.html">KaijuSolutions.Agents.Editor.Graphs</a></li>
-<li><a href="KaijuSolutions.Agents.Exercises.CTF.html">KaijuSolutions.Agents.Exercises.CTF</a></li>
-<li><a href="KaijuSolutions.Agents.Exercises.Cleaner.html">KaijuSolutions.Agents.Exercises.Cleaner</a></li>
-<li><a href="KaijuSolutions.Agents.Exercises.Microbes.html">KaijuSolutions.Agents.Exercises.Microbes</a></li>
-<li><a href="KaijuSolutions.Agents.Extensions.html">KaijuSolutions.Agents.Extensions</a></li>
-<li><a href="KaijuSolutions.Agents.Graphs.html">KaijuSolutions.Agents.Graphs</a></li>
-<li><a href="KaijuSolutions.Agents.Graphs.GraphGuard.html">KaijuSolutions.Agents.Graphs.GraphGuard</a></li>
-<li><a href="KaijuSolutions.Agents.KaijuAgentsMatcher.html">KaijuSolutions.Agents.KaijuAgentsMatcher</a></li>
-<li><a href="KaijuSolutions.Agents.Learning.html">KaijuSolutions.Agents.Learning</a></li>
-<li><a href="KaijuSolutions.Agents.Movement.html">KaijuSolutions.Agents.Movement</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.html">KaijuSolutions.Agents.Pipeline.Editor</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.html">KaijuSolutions.Agents.Samples</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.BoxDestroyer.html">KaijuSolutions.Agents.Samples.BoxDestroyer</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.Keyboard.html">KaijuSolutions.Agents.Samples.Keyboard</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.Movement.html">KaijuSolutions.Agents.Samples.Movement</a></li>
-<li><a href="KaijuSolutions.Agents.Sensors.html">KaijuSolutions.Agents.Sensors</a></li></ul></div>
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Class KaijuAgentsVisionSensor | Kaiju Agents</title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="Class KaijuAgentsVisionSensor | Kaiju Agents ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
+                <img id="logo" class="svg" src="../logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
           </div>
         </nav>
-      </details>
-      <div class="article row grid-right">
-        <div class="col-md-10">
-          <article class="content wrap" id="_content"><h1 id="kaijuagentsvisionsensor">KaijuAgentsVisionSensor</h1>
-<p>KaijuSolutions.Agents.Sensors.KaijuVisionSensor{T} to see KaijuSolutions.Agents.KaijuAgents. By default, this is more efficient than standard KaijuSolutions.Agents.Sensors.KaijuVisionSensor{T}s as it accesses the cached KaijuSolutions.Agents.KaijuAgents from KaijuAgentsManager.Agents.</p>
-<pre><code class="language-csharp">public class KaijuAgentsVisionSensor : KaijuVisionSensor&lt;KaijuAgent&gt;
-</code></pre>
-<p><a href="../../Runtime/Sensors/KaijuAgentsVisionSensor.cs">Package source</a></p>
-<p><a id="KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor_useNearbyQuery"></a></p>
-<h3 id="usenearbyquery">useNearbyQuery</h3>
-<pre><code class="language-csharp">public bool useNearbyQuery
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor_NearbyCandidatesExamined"></a></p>
-<h3 id="nearbycandidatesexamined">NearbyCandidatesExamined</h3>
-<pre><code class="language-csharp">public int NearbyCandidatesExamined { get; private set; }
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor_DefaultObservables"></a></p>
-<h3 id="defaultobservables">DefaultObservables</h3>
-<pre><code class="language-csharp">protected override IEnumerable&lt;KaijuAgent&gt; DefaultObservables ()
-</code></pre>
-<p>If there are no explicitly defined observable objects, define how to query for default observables.</p>
-<p><a id="KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor_Cleanup"></a></p>
-<h3 id="cleanup">Cleanup</h3>
-<pre><code class="language-csharp">protected override void Cleanup ()
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor_ToString"></a></p>
-<h3 id="tostring">ToString</h3>
-<pre><code class="language-csharp">public override string ToString ()
-</code></pre>
-<p>Get a description of the object.</p>
-<pre><code class="language-csharp">public static implicit operator KaijuAgentsVisionSensor ([NotNull] GameObject o)
-</code></pre>
-<p>Implicit conversion from a GameObject.</p>
-<pre><code class="language-csharp">public static implicit operator KaijuAgentsVisionSensor ([NotNull] Transform t)
-</code></pre>
-<p>Implicit conversion from a transform.</p>
-<pre><code class="language-csharp">public static implicit operator KaijuAgent ([NotNull] KaijuAgentsVisionSensor s)
-</code></pre>
-<p>Implicit conversion to a KaijuSolutions.Agents.KaijuAgent.</p></article>
-        </div>
-        <aside class="hidden-xs hidden-sm col-md-2">
-          <div class="sideaffix">
-            <nav class="bs-docs-sidebar affix" id="affix" aria-label="In this article">
-              <h5>In This Article</h5>
-              <input class="form-control" id="affix-filter" type="search" placeholder="Filter…" aria-label="Filter headings">
-              <ul class="nav"><li><a href="#usenearbyquery">useNearbyQuery</a></li>
-<li><a href="#nearbycandidatesexamined">NearbyCandidatesExamined</a></li>
-<li><a href="#defaultobservables">DefaultObservables</a></li>
-<li><a href="#cleanup">Cleanup</a></li>
-<li><a href="#tostring">ToString</a></li></ul>
-            </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
           </div>
-        </aside>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
       </div>
-    </main>
-    <footer>
-      <div class="grad-bottom"></div>
-      <div class="footer"><div class="container">
-        <a href="https://kaijusolutions.ca">Kaiju Solutions Inc.</a>
-        <a href="#top" class="pull-right">Back to top</a>
-      </div></div>
-    </footer>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle" title="Show / Hide Table of Contents">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor">
+  
+  
+  <h1 id="KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor" data-uid="KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor" class="text-break">Class KaijuAgentsVisionSensor
+  </h1>
+  <div class="markdown level0 summary"><p><a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html" title="KaijuVisionSensor&lt;T&gt;">KaijuVisionSensor&lt;T&gt;</a> to see <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>s. By default, this is more efficient than standard <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html" title="KaijuVisionSensor&lt;T&gt;">KaijuVisionSensor&lt;T&gt;</a>s as it accesses the cached <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>s from <a class="xref" href="KaijuSolutions.Agents.KaijuAgentsManager.html#KaijuSolutions_Agents_KaijuAgentsManager_Agents" title="KaijuAgentsManager.Agents">Agents</a>.</p>
+</div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="inheritance">
+    <h5>Inheritance</h5>
+    <div class="level0"><span class="xref">System.Object</span></div>
+    <div class="level1"><a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html" title="KaijuBehaviour">KaijuBehaviour</a></div>
+    <div class="level2"><a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuSensor.html" title="KaijuSensor">KaijuSensor</a></div>
+    <div class="level3"><a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html" title="KaijuVisionSensor&lt;T&gt;">KaijuVisionSensor</a>&lt;<a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>&gt;</div>
+    <div class="level4"><span class="xref">KaijuAgentsVisionSensor</span></div>
   </div>
-</body>
+  <div class="inheritedMembers">
+    <h5>Inherited Members</h5>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Distance" title="KaijuVisionSensor&lt;T&gt;.Distance">KaijuVisionSensor&lt;KaijuAgent&gt;.Distance</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_spatialVision" title="KaijuVisionSensor&lt;T&gt;.spatialVision">KaijuVisionSensor&lt;KaijuAgent&gt;.spatialVision</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Angle" title="KaijuVisionSensor&lt;T&gt;.Angle">KaijuVisionSensor&lt;KaijuAgent&gt;.Angle</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_lineOfSight" title="KaijuVisionSensor&lt;T&gt;.lineOfSight">KaijuVisionSensor&lt;KaijuAgent&gt;.lineOfSight</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Radius" title="KaijuVisionSensor&lt;T&gt;.Radius">KaijuVisionSensor&lt;KaijuAgent&gt;.Radius</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_offset" title="KaijuVisionSensor&lt;T&gt;.offset">KaijuVisionSensor&lt;KaijuAgent&gt;.offset</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_mask" title="KaijuVisionSensor&lt;T&gt;.mask">KaijuVisionSensor&lt;KaijuAgent&gt;.mask</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_triggers" title="KaijuVisionSensor&lt;T&gt;.triggers">KaijuVisionSensor&lt;KaijuAgent&gt;.triggers</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_editorColor" title="KaijuVisionSensor&lt;T&gt;.editorColor">KaijuVisionSensor&lt;KaijuAgent&gt;.editorColor</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_editorFromAgent" title="KaijuVisionSensor&lt;T&gt;.editorFromAgent">KaijuVisionSensor&lt;KaijuAgent&gt;.editorFromAgent</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_observables" title="KaijuVisionSensor&lt;T&gt;.observables">KaijuVisionSensor&lt;KaijuAgent&gt;.observables</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_HasObserved" title="KaijuVisionSensor&lt;T&gt;.HasObserved">KaijuVisionSensor&lt;KaijuAgent&gt;.HasObserved</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_ObservedCount" title="KaijuVisionSensor&lt;T&gt;.ObservedCount">KaijuVisionSensor&lt;KaijuAgent&gt;.ObservedCount</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed" title="KaijuVisionSensor&lt;T&gt;.Observed">KaijuVisionSensor&lt;KaijuAgent&gt;.Observed</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Nearest_System_Single__System_Boolean_" title="KaijuVisionSensor&lt;T&gt;.Nearest(out float, bool);">KaijuVisionSensor&lt;KaijuAgent&gt;.Nearest(Single, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Nearest3_System_Single__System_Boolean_" title="KaijuVisionSensor&lt;T&gt;.Nearest3(out float, bool);">KaijuVisionSensor&lt;KaijuAgent&gt;.Nearest3(Single, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Farthest_System_Single__System_Boolean_" title="KaijuVisionSensor&lt;T&gt;.Farthest(out float, bool);">KaijuVisionSensor&lt;KaijuAgent&gt;.Farthest(Single, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Farthest3_System_Single__System_Boolean_" title="KaijuVisionSensor&lt;T&gt;.Farthest3(out float, bool);">KaijuVisionSensor&lt;KaijuAgent&gt;.Farthest3(Single, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_NearestPosition_System_Boolean_" title="KaijuVisionSensor&lt;T&gt;.NearestPosition(bool);">KaijuVisionSensor&lt;KaijuAgent&gt;.NearestPosition(Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_NearestPosition3_System_Boolean_" title="KaijuVisionSensor&lt;T&gt;.NearestPosition3(bool);">KaijuVisionSensor&lt;KaijuAgent&gt;.NearestPosition3(Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_FarthestPosition_System_Boolean_" title="KaijuVisionSensor&lt;T&gt;.FarthestPosition(bool);">KaijuVisionSensor&lt;KaijuAgent&gt;.FarthestPosition(Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_FarthestPosition3_System_Boolean_" title="KaijuVisionSensor&lt;T&gt;.FarthestPosition3(bool);">KaijuVisionSensor&lt;KaijuAgent&gt;.FarthestPosition3(Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance_System_Boolean_System_Nullable_KaijuAngleSortMode__" title="KaijuVisionSensor&lt;T&gt;.SortDistance(bool, Nullable&lt;KaijuAngleSortMode&gt;);">KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance(Boolean, Nullable&lt;KaijuAngleSortMode&gt;)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3_System_Boolean_System_Nullable_KaijuAngleSortMode__" title="KaijuVisionSensor&lt;T&gt;.SortDistance3(bool, Nullable&lt;KaijuAngleSortMode&gt;);">KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance3(Boolean, Nullable&lt;KaijuAngleSortMode&gt;)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAngle_KaijuAngleSortMode_System_Nullable_System_Boolean__" title="KaijuVisionSensor&lt;T&gt;.SortAngle(KaijuAngleSortMode, Nullable&lt;bool&gt;);">KaijuVisionSensor&lt;KaijuAgent&gt;.SortAngle(KaijuAngleSortMode, Nullable&lt;Boolean&gt;)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance__0___System_Boolean_System_Nullable_KaijuAngleSortMode__" title="KaijuVisionSensor&lt;T&gt;.SortDistance(T[], bool, Nullable&lt;KaijuAngleSortMode&gt;);">KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance(KaijuAgent[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3__0___System_Boolean_System_Nullable_KaijuAngleSortMode__" title="KaijuVisionSensor&lt;T&gt;.SortDistance3(T[], bool, Nullable&lt;KaijuAngleSortMode&gt;);">KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance3(KaijuAgent[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAngle__0___KaijuAngleSortMode_System_Nullable_System_Boolean__" title="KaijuVisionSensor&lt;T&gt;.SortAngle(T[], KaijuAngleSortMode, Nullable&lt;bool&gt;);">KaijuVisionSensor&lt;KaijuAgent&gt;.SortAngle(KaijuAgent[], KaijuAngleSortMode, Nullable&lt;Boolean&gt;)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_" title="KaijuVisionSensor&lt;T&gt;.SortDistancePosition(bool, Nullable&lt;KaijuAngleSortMode&gt;, bool);">KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistancePosition(Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition3_System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_" title="KaijuVisionSensor&lt;T&gt;.SortDistancePosition3(bool, Nullable&lt;KaijuAngleSortMode&gt;, bool);">KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistancePosition3(Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_" title="KaijuVisionSensor&lt;T&gt;.SortDistance3Position(bool, Nullable&lt;KaijuAngleSortMode&gt;, bool);">KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance3Position(Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position3_System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_" title="KaijuVisionSensor&lt;T&gt;.SortDistance3Position3(bool, Nullable&lt;KaijuAngleSortMode&gt;, bool);">KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance3Position3(Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition_KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_" title="KaijuVisionSensor&lt;T&gt;.SortAnglePosition(KaijuAngleSortMode, Nullable&lt;bool&gt;, bool);">KaijuVisionSensor&lt;KaijuAgent&gt;.SortAnglePosition(KaijuAngleSortMode, Nullable&lt;Boolean&gt;, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition3_KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_" title="KaijuVisionSensor&lt;T&gt;.SortAnglePosition3(KaijuAngleSortMode, Nullable&lt;bool&gt;, bool);">KaijuVisionSensor&lt;KaijuAgent&gt;.SortAnglePosition3(KaijuAngleSortMode, Nullable&lt;Boolean&gt;, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_Vector2___System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_" title="KaijuVisionSensor&lt;T&gt;.SortDistancePosition(Vector2[], bool, Nullable&lt;KaijuAngleSortMode&gt;, bool);">KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistancePosition(Vector2[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_Vector3___System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_" title="KaijuVisionSensor&lt;T&gt;.SortDistancePosition(Vector3[], bool, Nullable&lt;KaijuAngleSortMode&gt;, bool);">KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistancePosition(Vector3[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_Vector2___System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_" title="KaijuVisionSensor&lt;T&gt;.SortDistance3Position(Vector2[], bool, Nullable&lt;KaijuAngleSortMode&gt;, bool);">KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance3Position(Vector2[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_Vector3___System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_" title="KaijuVisionSensor&lt;T&gt;.SortDistance3Position(Vector3[], bool, Nullable&lt;KaijuAngleSortMode&gt;, bool);">KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance3Position(Vector3[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition_Vector2___KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_" title="KaijuVisionSensor&lt;T&gt;.SortAnglePosition(Vector2[], KaijuAngleSortMode, Nullable&lt;bool&gt;, bool);">KaijuVisionSensor&lt;KaijuAgent&gt;.SortAnglePosition(Vector2[], KaijuAngleSortMode, Nullable&lt;Boolean&gt;, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition3_Vector3___KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_" title="KaijuVisionSensor&lt;T&gt;.SortAnglePosition3(Vector3[], KaijuAngleSortMode, Nullable&lt;bool&gt;, bool);">KaijuVisionSensor&lt;KaijuAgent&gt;.SortAnglePosition3(Vector3[], KaijuAngleSortMode, Nullable&lt;Boolean&gt;, Boolean)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_CandidatesExamined" title="KaijuVisionSensor&lt;T&gt;.CandidatesExamined">KaijuVisionSensor&lt;KaijuAgent&gt;.CandidatesExamined</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SightQueries" title="KaijuVisionSensor&lt;T&gt;.SightQueries">KaijuVisionSensor&lt;KaijuAgent&gt;.SightQueries</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_TryGetNearest__0__" title="KaijuVisionSensor&lt;T&gt;.TryGetNearest(out T);">KaijuVisionSensor&lt;KaijuAgent&gt;.TryGetNearest(KaijuAgent)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Run" title="KaijuVisionSensor&lt;T&gt;.Run();">KaijuVisionSensor&lt;KaijuAgent&gt;.Run()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_EditorVisualize_Vector3_" title="KaijuVisionSensor&lt;T&gt;.EditorVisualize(Vector3);">KaijuVisionSensor&lt;KaijuAgent&gt;.EditorVisualize(Vector3)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuSensor.html#KaijuSolutions_Agents_Sensors_KaijuSensor_OnSense" title="KaijuSensor.OnSense">KaijuSensor.OnSense</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuSensor.html#KaijuSolutions_Agents_Sensors_KaijuSensor_OnSenseGlobal" title="KaijuSensor.OnSenseGlobal">KaijuSensor.OnSenseGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuSensor.html#KaijuSolutions_Agents_Sensors_KaijuSensor_OnEnabled" title="KaijuSensor.OnEnabled">KaijuSensor.OnEnabled</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuSensor.html#KaijuSolutions_Agents_Sensors_KaijuSensor_OnEnabledGlobal" title="KaijuSensor.OnEnabledGlobal">KaijuSensor.OnEnabledGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuSensor.html#KaijuSolutions_Agents_Sensors_KaijuSensor_OnDisabled" title="KaijuSensor.OnDisabled">KaijuSensor.OnDisabled</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuSensor.html#KaijuSolutions_Agents_Sensors_KaijuSensor_OnDisabledGlobal" title="KaijuSensor.OnDisabledGlobal">KaijuSensor.OnDisabledGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuSensor.html#KaijuSolutions_Agents_Sensors_KaijuSensor_automatic" title="KaijuSensor.automatic">KaijuSensor.automatic</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuSensor.html#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent" title="KaijuSensor.Agent">KaijuSensor.Agent</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuSensor.html#KaijuSolutions_Agents_Sensors_KaijuSensor_Sense" title="KaijuSensor.Sense();">KaijuSensor.Sense()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetPosition" title="KaijuBehaviour.OnPreSetPosition">KaijuBehaviour.OnPreSetPosition</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetPositionGlobal" title="KaijuBehaviour.OnPreSetPositionGlobal">KaijuBehaviour.OnPreSetPositionGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnSetPosition" title="KaijuBehaviour.OnSetPosition">KaijuBehaviour.OnSetPosition</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnSetPositionGlobal" title="KaijuBehaviour.OnSetPositionGlobal">KaijuBehaviour.OnSetPositionGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetOrientation" title="KaijuBehaviour.OnPreSetOrientation">KaijuBehaviour.OnPreSetOrientation</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetOrientationGlobal" title="KaijuBehaviour.OnPreSetOrientationGlobal">KaijuBehaviour.OnPreSetOrientationGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnSetOrientation" title="KaijuBehaviour.OnSetOrientation">KaijuBehaviour.OnSetOrientation</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnSetOrientationGlobal" title="KaijuBehaviour.OnSetOrientationGlobal">KaijuBehaviour.OnSetOrientationGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetScale" title="KaijuBehaviour.OnPreSetScale">KaijuBehaviour.OnPreSetScale</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetScaleGlobal" title="KaijuBehaviour.OnPreSetScaleGlobal">KaijuBehaviour.OnPreSetScaleGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnSetScale" title="KaijuBehaviour.OnSetScale">KaijuBehaviour.OnSetScale</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnSetScaleGlobal" title="KaijuBehaviour.OnSetScaleGlobal">KaijuBehaviour.OnSetScaleGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Position" title="KaijuBehaviour.Position">KaijuBehaviour.Position</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Position3" title="KaijuBehaviour.Position3">KaijuBehaviour.Position3</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalPosition" title="KaijuBehaviour.LocalPosition">KaijuBehaviour.LocalPosition</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalPosition3" title="KaijuBehaviour.LocalPosition3">KaijuBehaviour.LocalPosition3</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_X" title="KaijuBehaviour.X">KaijuBehaviour.X</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalX" title="KaijuBehaviour.LocalX">KaijuBehaviour.LocalX</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Y" title="KaijuBehaviour.Y">KaijuBehaviour.Y</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalY" title="KaijuBehaviour.LocalY">KaijuBehaviour.LocalY</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Z" title="KaijuBehaviour.Z">KaijuBehaviour.Z</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalZ" title="KaijuBehaviour.LocalZ">KaijuBehaviour.LocalZ</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Orientation" title="KaijuBehaviour.Orientation">KaijuBehaviour.Orientation</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientation" title="KaijuBehaviour.LocalOrientation">KaijuBehaviour.LocalOrientation</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OrientationAngles" title="KaijuBehaviour.OrientationAngles">KaijuBehaviour.OrientationAngles</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationAngles" title="KaijuBehaviour.LocalOrientationAngles">KaijuBehaviour.LocalOrientationAngles</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternion" title="KaijuBehaviour.OrientationQuaternion">KaijuBehaviour.OrientationQuaternion</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternion" title="KaijuBehaviour.LocalOrientationQuaternion">KaijuBehaviour.LocalOrientationQuaternion</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OrientationX" title="KaijuBehaviour.OrientationX">KaijuBehaviour.OrientationX</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationX" title="KaijuBehaviour.LocalOrientationX">KaijuBehaviour.LocalOrientationX</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OrientationY" title="KaijuBehaviour.OrientationY">KaijuBehaviour.OrientationY</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationY" title="KaijuBehaviour.LocalOrientationY">KaijuBehaviour.LocalOrientationY</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OrientationZ" title="KaijuBehaviour.OrientationZ">KaijuBehaviour.OrientationZ</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationZ" title="KaijuBehaviour.LocalOrientationZ">KaijuBehaviour.LocalOrientationZ</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionX" title="KaijuBehaviour.OrientationQuaternionX">KaijuBehaviour.OrientationQuaternionX</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionX" title="KaijuBehaviour.LocalOrientationQuaternionX">KaijuBehaviour.LocalOrientationQuaternionX</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionY" title="KaijuBehaviour.OrientationQuaternionY">KaijuBehaviour.OrientationQuaternionY</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionY" title="KaijuBehaviour.LocalOrientationQuaternionY">KaijuBehaviour.LocalOrientationQuaternionY</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionZ" title="KaijuBehaviour.OrientationQuaternionZ">KaijuBehaviour.OrientationQuaternionZ</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionZ" title="KaijuBehaviour.LocalOrientationQuaternionZ">KaijuBehaviour.LocalOrientationQuaternionZ</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionW" title="KaijuBehaviour.OrientationQuaternionW">KaijuBehaviour.OrientationQuaternionW</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionW" title="KaijuBehaviour.LocalOrientationQuaternionW">KaijuBehaviour.LocalOrientationQuaternionW</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalScale" title="KaijuBehaviour.LocalScale">KaijuBehaviour.LocalScale</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalScaleX" title="KaijuBehaviour.LocalScaleX">KaijuBehaviour.LocalScaleX</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalScaleY" title="KaijuBehaviour.LocalScaleY">KaijuBehaviour.LocalScaleY</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalScaleZ" title="KaijuBehaviour.LocalScaleZ">KaijuBehaviour.LocalScaleZ</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_GlobalScale" title="KaijuBehaviour.GlobalScale">KaijuBehaviour.GlobalScale</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_GlobalScaleX" title="KaijuBehaviour.GlobalScaleX">KaijuBehaviour.GlobalScaleX</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_GlobalScaleY" title="KaijuBehaviour.GlobalScaleY">KaijuBehaviour.GlobalScaleY</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_GlobalScaleZ" title="KaijuBehaviour.GlobalScaleZ">KaijuBehaviour.GlobalScaleZ</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalToWorld" title="KaijuBehaviour.LocalToWorld">KaijuBehaviour.LocalToWorld</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_WorldToLocal" title="KaijuBehaviour.WorldToLocal">KaijuBehaviour.WorldToLocal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Forward" title="KaijuBehaviour.Forward">KaijuBehaviour.Forward</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Forward3" title="KaijuBehaviour.Forward3">KaijuBehaviour.Forward3</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Backwards" title="KaijuBehaviour.Backwards">KaijuBehaviour.Backwards</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Up" title="KaijuBehaviour.Up">KaijuBehaviour.Up</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Down" title="KaijuBehaviour.Down">KaijuBehaviour.Down</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Right" title="KaijuBehaviour.Right">KaijuBehaviour.Right</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Left" title="KaijuBehaviour.Left">KaijuBehaviour.Left</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Parent" title="KaijuBehaviour.Parent">KaijuBehaviour.Parent</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Root" title="KaijuBehaviour.Root">KaijuBehaviour.Root</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_ChildCount" title="KaijuBehaviour.ChildCount">KaijuBehaviour.ChildCount</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_HasChanged" title="KaijuBehaviour.HasChanged">KaijuBehaviour.HasChanged</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_HierarchyCount" title="KaijuBehaviour.HierarchyCount">KaijuBehaviour.HierarchyCount</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_HierarchyCapacity" title="KaijuBehaviour.HierarchyCapacity">KaijuBehaviour.HierarchyCapacity</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Layer" title="KaijuBehaviour.Layer">KaijuBehaviour.Layer</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_ComponentCount" title="KaijuBehaviour.ComponentCount">KaijuBehaviour.ComponentCount</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_ActiveInHierarchy" title="KaijuBehaviour.ActiveInHierarchy">KaijuBehaviour.ActiveInHierarchy</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_ActiveSelf" title="KaijuBehaviour.ActiveSelf">KaijuBehaviour.ActiveSelf</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_IsStatic" title="KaijuBehaviour.IsStatic">KaijuBehaviour.IsStatic</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Scene" title="KaijuBehaviour.Scene">KaijuBehaviour.Scene</a>
+    </div>
+  </div>
+  <h6><strong>Namespace</strong>: <a class="xref" href="KaijuSolutions.Agents.Sensors.html" title="KaijuSolutions.Agents.Sensors">KaijuSolutions.Agents.Sensors</a></h6>
+  
+  <h5 id="KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor_syntax">Syntax</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class KaijuAgentsVisionSensor : KaijuVisionSensor&lt;KaijuAgent&gt;</code></pre>
+  </div>
+  <h3 id="fields">Fields
+  </h3>
+  <h4 id="KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor_useNearbyQuery" data-uid="KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.useNearbyQuery">useNearbyQuery</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool useNearbyQuery</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="properties">Properties
+  </h3>
+  <a id="KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor_NearbyCandidatesExamined_" data-uid="KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.NearbyCandidatesExamined*"></a>
+  <h4 id="KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor_NearbyCandidatesExamined" data-uid="KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.NearbyCandidatesExamined">NearbyCandidatesExamined</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int NearbyCandidatesExamined { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Int32</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="methods">Methods
+  </h3>
+  <a id="KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor_Cleanup_" data-uid="KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.Cleanup*"></a>
+  <h4 id="KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor_Cleanup" data-uid="KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.Cleanup">Cleanup()</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void Cleanup()</code></pre>
+  </div>
+  <h5 class="overrides">Overrides</h5>
+  <div><span class="xref">KaijuSolutions.Agents.Sensors.KaijuVisionSensor&lt;KaijuSolutions.Agents.KaijuAgent&gt;.Cleanup()</span></div>
+  <a id="KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor_DefaultObservables_" data-uid="KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.DefaultObservables*"></a>
+  <h4 id="KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor_DefaultObservables" data-uid="KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.DefaultObservables">DefaultObservables()</h4>
+  <div class="markdown level1 summary"><p>If there are no explicitly defined observable objects, define how to query for default observables.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override IEnumerable&lt;KaijuAgent&gt; DefaultObservables()</code></pre>
+  </div>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Collections.Generic.IEnumerable</span>&lt;<a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>&gt;</td>
+        <td><p>All active <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>s from <a class="xref" href="KaijuSolutions.Agents.KaijuAgentsManager.html#KaijuSolutions_Agents_KaijuAgentsManager_Agents" title="KaijuAgentsManager.Agents">Agents</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="overrides">Overrides</h5>
+  <div><span class="xref">KaijuSolutions.Agents.Sensors.KaijuVisionSensor&lt;KaijuSolutions.Agents.KaijuAgent&gt;.DefaultObservables()</span></div>
+  <h3 id="operators">Operators
+  </h3>
+  <a id="KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor_op_Implicit_" data-uid="KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.op_Implicit*"></a>
+  <h4 id="KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor_op_Implicit_GameObject__KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor" data-uid="KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.op_Implicit(GameObject)~KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor">Implicit(GameObject to KaijuAgentsVisionSensor)</h4>
+  <div class="markdown level1 summary"><p>Implicit conversion from a <a href="https://docs.unity3d.com/Manual/class-GameObject.html" target="_blank" title="GameObject">GameObject</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator KaijuAgentsVisionSensor(GameObject o)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">GameObject</span></td>
+        <td><span class="parametername">o</span></td>
+        <td><p>The <a href="https://docs.unity3d.com/Manual/class-GameObject.html" target="_blank" title="GameObject">GameObject</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.html" title="KaijuAgentsVisionSensor">KaijuAgentsVisionSensor</a></td>
+        <td><p>The <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html" title="KaijuVisionSensor&lt;T&gt;">KaijuVisionSensor&lt;T&gt;</a> attached to the <a href="https://docs.unity3d.com/Manual/class-GameObject.html" target="_blank" title="GameObject">GameObject</a> if there was one.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor_op_Implicit_" data-uid="KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.op_Implicit*"></a>
+  <h4 id="KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor_op_Implicit_KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor__KaijuSolutions_Agents_KaijuAgent" data-uid="KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.op_Implicit(KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor)~KaijuSolutions.Agents.KaijuAgent">Implicit(KaijuAgentsVisionSensor to KaijuAgent)</h4>
+  <div class="markdown level1 summary"><p>Implicit conversion to a <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator KaijuAgent(KaijuAgentsVisionSensor s)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.html" title="KaijuAgentsVisionSensor">KaijuAgentsVisionSensor</a></td>
+        <td><span class="parametername">s</span></td>
+        <td><p>The <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html" title="KaijuVisionSensor&lt;T&gt;">KaijuVisionSensor&lt;T&gt;</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a></td>
+        <td><p>The <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> attached to the <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html" title="KaijuVisionSensor&lt;T&gt;">KaijuVisionSensor&lt;T&gt;</a> if there was one.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor_op_Implicit_" data-uid="KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.op_Implicit*"></a>
+  <h4 id="KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor_op_Implicit_Transform__KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor" data-uid="KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.op_Implicit(Transform)~KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor">Implicit(Transform to KaijuAgentsVisionSensor)</h4>
+  <div class="markdown level1 summary"><p>Implicit conversion from a <a href="https://docs.unity3d.com/Manual/class-transform.html" target="_blank" title="transform">transform</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator KaijuAgentsVisionSensor(Transform t)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Transform</span></td>
+        <td><span class="parametername">t</span></td>
+        <td><p>The <a href="https://docs.unity3d.com/Manual/class-transform.html" target="_blank" title="transform">transform</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.html" title="KaijuAgentsVisionSensor">KaijuAgentsVisionSensor</a></td>
+        <td><p>The <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.html" title="KaijuVisionSensor&lt;T&gt;">KaijuVisionSensor&lt;T&gt;</a> attached to the <a href="https://docs.unity3d.com/Manual/class-transform.html" target="_blank" title="transform">transform</a> if there was one.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <input type="text" class="form-control" id="affix-filter" placeholder="Filter..." style="margin-bottom: 10px;" onkeyup="filterAffix()">
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top" title="Back to top">Back to top</a>
+            </span>
+            <a href="../license/index.html" title="License">MIT License © 2026</a> <a href="https://kaijusolutions.ca" title="Kaiju Solutions Inc." target="_blank">Kaiju Solutions Inc.</a>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript">if (window.location.protocol === 'file:') { document.write('<script type="text/javascript" src="../styles/lunr.min.js"><\/script><script type="text/javascript" src="../styles/offline.js"><\/script>'); }</script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
 </html>

@@ -1,29 +1,45 @@
-# HealthVisionSensor
+<a id="KaijuSolutions_Agents_Exercises_CTF_HealthVisionSensor"></a>
 
-Sensor for HealthPickups.
+# Class HealthVisionSensor
 
-~~~csharp
+Sensor for [HealthPickup](KaijuSolutions.Agents.Exercises.CTF.HealthPickup.md "HealthPickup")s.
+
+##### Inheritance
+
+System.Object
+
+HealthVisionSensor
+
+###### **Namespace**: [KaijuSolutions.Agents.Exercises.CTF](KaijuSolutions.Agents.Exercises.CTF.md "KaijuSolutions.Agents.Exercises.CTF")
+
+<a id="KaijuSolutions_Agents_Exercises_CTF_HealthVisionSensor_syntax"></a>
+
+##### Syntax
+
+```csharp
 public class HealthVisionSensor : KaijuVisionSensor<HealthPickup>
-~~~
+```
 
-[Package source](../../Samples~/Exercise%203%20-%20Capture%20the%20Flag/Sensors/HealthVisionSensor.cs)
+<a id="methods"></a>
+
+### Methods
+
+<a id="KaijuSolutions_Agents_Exercises_CTF_HealthVisionSensor_DefaultObservables_"></a>
 
 <a id="KaijuSolutions_Agents_Exercises_CTF_HealthVisionSensor_DefaultObservables"></a>
 
-### DefaultObservables
-
-~~~csharp
-protected override IEnumerable<HealthPickup> DefaultObservables ()
-~~~
+#### DefaultObservables()
 
 If there are no explicitly defined observable objects, define how to query for default observables.
 
-<a id="KaijuSolutions_Agents_Exercises_CTF_HealthVisionSensor_ToString"></a>
+##### Declaration
 
-### ToString
+```csharp
+protected override IEnumerable<HealthPickup> DefaultObservables()
+```
 
-~~~csharp
-public override string ToString ()
-~~~
+##### Returns
 
-Get a description of the object.
+| Type | Description |
+| --- | --- |
+| System.Collections.Generic.IEnumerable&lt;[HealthPickup](KaijuSolutions.Agents.Exercises.CTF.HealthPickup.md "HealthPickup")&gt; | All active [HealthPickup](KaijuSolutions.Agents.Exercises.CTF.HealthPickup.md "HealthPickup")s. |

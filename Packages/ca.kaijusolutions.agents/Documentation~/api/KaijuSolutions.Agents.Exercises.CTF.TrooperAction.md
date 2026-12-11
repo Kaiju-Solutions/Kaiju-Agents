@@ -1,9 +1,21 @@
-# TrooperAction
+<a id="KaijuSolutions_Agents_Exercises_CTF_TrooperAction"></a>
 
-An action for a Trooper.
+# Delegate TrooperAction
 
-~~~csharp
-public delegate void TrooperAction ([NotNull] Trooper trooper)
-~~~
+An action for a [Trooper](KaijuSolutions.Agents.Exercises.CTF.Trooper.md "Trooper").
 
-[Package source](../../Samples~/Exercise%203%20-%20Capture%20the%20Flag/Trooper/TrooperCallbacks.cs)
+###### **Namespace**: [KaijuSolutions.Agents.Exercises.CTF](KaijuSolutions.Agents.Exercises.CTF.md "KaijuSolutions.Agents.Exercises.CTF")
+
+<a id="KaijuSolutions_Agents_Exercises_CTF_TrooperAction_syntax"></a>
+
+##### Syntax
+
+```csharp
+public delegate void TrooperAction(Trooper trooper);
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [Trooper](KaijuSolutions.Agents.Exercises.CTF.Trooper.md "Trooper") | trooper | The [Trooper](KaijuSolutions.Agents.Exercises.CTF.Trooper.md "Trooper"). |

@@ -1,17 +1,43 @@
-# GraphEntityServices
+<a id="KaijuSolutions_Agents_Graphs_GraphEntityServices"></a>
+
+# Class GraphEntityServices
 
 Registers entity-only steering and sensing on the current world. The target is a world-space Vector.
 
-~~~csharp
+##### Inheritance
+
+System.Object
+
+GraphEntityServices
+
+###### **Namespace**: [KaijuSolutions.Agents.Graphs](KaijuSolutions.Agents.Graphs.md "KaijuSolutions.Agents.Graphs")
+
+<a id="KaijuSolutions_Agents_Graphs_GraphEntityServices_syntax"></a>
+
+##### Syntax
+
+```csharp
 public static class GraphEntityServices
-~~~
+```
 
-[Package source](../../Runtime/Graphs/GraphEntityServices.cs)
+<a id="methods"></a>
 
-<a id="KaijuSolutions_Agents_Graphs_GraphEntityServices_Register"></a>
+### Methods
 
-### Register
+<a id="KaijuSolutions_Agents_Graphs_GraphEntityServices_Register_"></a>
 
-~~~csharp
-public static void Register (GraphServices services)
-~~~
+<a id="KaijuSolutions_Agents_Graphs_GraphEntityServices_Register_KaijuSolutions_Agents_Graphs_GraphServices_"></a>
+
+#### Register(GraphServices)
+
+##### Declaration
+
+```csharp
+public static void Register(GraphServices services)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [GraphServices](KaijuSolutions.Agents.Graphs.GraphServices.md "GraphServices") | services |  |

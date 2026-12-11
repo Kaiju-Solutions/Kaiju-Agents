@@ -1,129 +1,276 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>KaijuLearningActuatorBase | Kaiju Agents</title>
-  <link rel="icon" href="../favicon.ico">
-  <link rel="stylesheet" href="../styles/docfx.vendor.css">
-  <link rel="stylesheet" href="../styles/docfx.css">
-  <link rel="stylesheet" href="../styles/main.css">
-  <link rel="stylesheet" href="../styles/offline.css">
-  <script defer src="../styles/offline.js"></script>
-</head>
-<body id="top">
-  <div id="wrapper">
-    <header>
-      <nav class="navbar navbar-inverse" aria-label="Documentation">
-        <div class="container offline-navbar">
-          <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
-            <img id="logo" src="../logo.svg" alt="Kaiju Agents">
-          </a>
-          <ul class="nav navbar-nav"><li><a href="../index.html">Manual</a></li>
-<li class="active"><a href="../api/index.html" aria-current="page">Scripting API</a></li></ul>
-          <button type="button" id="theme-toggle" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode">
-            <span class="glyphicon glyphicon-adjust" aria-hidden="true"></span>
-          </button>
-        </div>
-      </nav>
-      <div class="subnav navbar navbar-default">
-        <div class="container">
-          <ol class="breadcrumb"><li>Kaiju Agents</li><li>Scripting API</li></ol>
-        </div>
-      </div>
-    </header>
-    <main class="container body-content">
-      <details class="offline-contents" open>
-        <summary>Scripting API contents</summary>
-        <nav class="sidenav" aria-label="Scripting API contents">
-          <div class="sidetoc">
-            <div class="toc"><ul class="nav level1"><li><a href="index.html">Scripting reference</a></li>
-<li><a href="KaijuSolutions.Agents.html">KaijuSolutions.Agents</a></li>
-<li><a href="KaijuSolutions.Agents.Actuators.html">KaijuSolutions.Agents.Actuators</a></li>
-<li><a href="KaijuSolutions.Agents.Editor.Graphs.html">KaijuSolutions.Agents.Editor.Graphs</a></li>
-<li><a href="KaijuSolutions.Agents.Exercises.CTF.html">KaijuSolutions.Agents.Exercises.CTF</a></li>
-<li><a href="KaijuSolutions.Agents.Exercises.Cleaner.html">KaijuSolutions.Agents.Exercises.Cleaner</a></li>
-<li><a href="KaijuSolutions.Agents.Exercises.Microbes.html">KaijuSolutions.Agents.Exercises.Microbes</a></li>
-<li><a href="KaijuSolutions.Agents.Extensions.html">KaijuSolutions.Agents.Extensions</a></li>
-<li><a href="KaijuSolutions.Agents.Graphs.html">KaijuSolutions.Agents.Graphs</a></li>
-<li><a href="KaijuSolutions.Agents.Graphs.GraphGuard.html">KaijuSolutions.Agents.Graphs.GraphGuard</a></li>
-<li><a href="KaijuSolutions.Agents.KaijuAgentsMatcher.html">KaijuSolutions.Agents.KaijuAgentsMatcher</a></li>
-<li><a href="KaijuSolutions.Agents.Learning.html">KaijuSolutions.Agents.Learning</a></li>
-<li><a href="KaijuSolutions.Agents.Movement.html">KaijuSolutions.Agents.Movement</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.html">KaijuSolutions.Agents.Pipeline.Editor</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.html">KaijuSolutions.Agents.Samples</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.BoxDestroyer.html">KaijuSolutions.Agents.Samples.BoxDestroyer</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.Keyboard.html">KaijuSolutions.Agents.Samples.Keyboard</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.Movement.html">KaijuSolutions.Agents.Samples.Movement</a></li>
-<li><a href="KaijuSolutions.Agents.Sensors.html">KaijuSolutions.Agents.Sensors</a></li></ul></div>
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Class KaijuLearningActuatorBase | Kaiju Agents</title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="Class KaijuLearningActuatorBase | Kaiju Agents ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
+                <img id="logo" class="svg" src="../logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
           </div>
         </nav>
-      </details>
-      <div class="article row grid-right">
-        <div class="col-md-10">
-          <article class="content wrap" id="_content"><h1 id="kaijulearningactuatorbase">KaijuLearningActuatorBase</h1>
-<p>Base class for integrating all actuators with ML-Agents.</p>
-<pre><code class="language-csharp">public abstract class KaijuLearningActuatorBase : ActuatorComponent, IActuator
-</code></pre>
-<p><a href="../../Runtime/Learning/KaijuLearningActuatorBase.cs">Package source</a></p>
-<p><a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_OnActionReceived"></a></p>
-<h3 id="onactionreceived">OnActionReceived</h3>
-<pre><code class="language-csharp">public abstract void OnActionReceived (ActionBuffers actionBuffers)
-</code></pre>
-<p>Method called in order to allow object to execute actions based on the actionBuffers contents. The structure of the contents in the actionBuffers are defined by the action spec.</p>
-<p><a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_WriteDiscreteActionMask"></a></p>
-<h3 id="writediscreteactionmask">WriteDiscreteActionMask</h3>
-<pre><code class="language-csharp">public abstract void WriteDiscreteActionMask (IDiscreteActionMask actionMask)
-</code></pre>
-<p>Implement to modify the masks for discrete actions. When using discrete actions, the agent will not perform the masked action.</p>
-<p><a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_Heuristic"></a></p>
-<h3 id="heuristic">Heuristic</h3>
-<pre><code class="language-csharp">public abstract void Heuristic (in ActionBuffers actionBuffersOut)
-</code></pre>
-<p>Method called on objects which are expected to fill out the actionBuffersOut data structure. Object that implement this interface should be careful to be consistent in the placement of their actions in the actionBuffersOut data structure.</p>
-<p><a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_ResetData"></a></p>
-<h3 id="resetdata">ResetData</h3>
-<pre><code class="language-csharp">public virtual void ResetData ()
-</code></pre>
-<p>Resets the internal state of the actuator. This is called at the end of an Agent's episode. Most implementations can leave this empty.</p>
-<p><a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_CreateActuators"></a></p>
-<h3 id="createactuators">CreateActuators</h3>
-<pre><code class="language-csharp">public override IActuator[] CreateActuators ()
-</code></pre>
-<p><a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_Name"></a></p>
-<h3 id="name">Name</h3>
-<pre><code class="language-csharp">public string Name { get; }
-</code></pre>
-<p>Gets the name of this IActuator which will be used to sort it.</p></article>
-        </div>
-        <aside class="hidden-xs hidden-sm col-md-2">
-          <div class="sideaffix">
-            <nav class="bs-docs-sidebar affix" id="affix" aria-label="In this article">
-              <h5>In This Article</h5>
-              <input class="form-control" id="affix-filter" type="search" placeholder="Filter…" aria-label="Filter headings">
-              <ul class="nav"><li><a href="#onactionreceived">OnActionReceived</a></li>
-<li><a href="#writediscreteactionmask">WriteDiscreteActionMask</a></li>
-<li><a href="#heuristic">Heuristic</a></li>
-<li><a href="#resetdata">ResetData</a></li>
-<li><a href="#createactuators">CreateActuators</a></li>
-<li><a href="#name">Name</a></li></ul>
-            </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
           </div>
-        </aside>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
       </div>
-    </main>
-    <footer>
-      <div class="grad-bottom"></div>
-      <div class="footer"><div class="container">
-        <a href="https://kaijusolutions.ca">Kaiju Solutions Inc.</a>
-        <a href="#top" class="pull-right">Back to top</a>
-      </div></div>
-    </footer>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle" title="Show / Hide Table of Contents">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="KaijuSolutions.Agents.Learning.KaijuLearningActuatorBase">
+  
+  
+  <h1 id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase" data-uid="KaijuSolutions.Agents.Learning.KaijuLearningActuatorBase" class="text-break">Class KaijuLearningActuatorBase
+  </h1>
+  <div class="markdown level0 summary"><p>Base class for integrating all actuators with <a href="https://docs.unity3d.com/Packages/com.unity.ml-agents@latest" target="_blank" title="ML-Agents">ML-Agents</a>.</p>
+</div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="inheritance">
+    <h5>Inheritance</h5>
+    <div class="level0"><span class="xref">System.Object</span></div>
+    <div class="level1"><span class="xref">KaijuLearningActuatorBase</span></div>
+      <div class="level2"><a class="xref" href="KaijuSolutions.Agents.Learning.KaijuLearningActuator.html" title="KaijuLearningActuator">KaijuLearningActuator</a></div>
+      <div class="level2"><a class="xref" href="KaijuSolutions.Agents.Learning.KaijuLearningAgentActuator.html" title="KaijuLearningAgentActuator">KaijuLearningAgentActuator</a></div>
+      <div class="level2"><a class="xref" href="KaijuSolutions.Agents.Learning.KaijuLearningAttackActuator.html" title="KaijuLearningAttackActuator">KaijuLearningAttackActuator</a></div>
   </div>
-</body>
+  <h6><strong>Namespace</strong>: <a class="xref" href="KaijuSolutions.Agents.Learning.html" title="KaijuSolutions.Agents.Learning">KaijuSolutions.Agents.Learning</a></h6>
+  
+  <h5 id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_syntax">Syntax</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract class KaijuLearningActuatorBase : ActuatorComponent</code></pre>
+  </div>
+  <h3 id="properties">Properties
+  </h3>
+  <a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_Name_" data-uid="KaijuSolutions.Agents.Learning.KaijuLearningActuatorBase.Name*"></a>
+  <h4 id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_Name" data-uid="KaijuSolutions.Agents.Learning.KaijuLearningActuatorBase.Name">Name</h4>
+  <div class="markdown level1 summary"><p>Gets the name of this IActuator which will be used to sort it.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public string Name { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.String</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="methods">Methods
+  </h3>
+  <a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_CreateActuators_" data-uid="KaijuSolutions.Agents.Learning.KaijuLearningActuatorBase.CreateActuators*"></a>
+  <h4 id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_CreateActuators" data-uid="KaijuSolutions.Agents.Learning.KaijuLearningActuatorBase.CreateActuators">CreateActuators()</h4>
+  <div class="markdown level1 summary"></div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override IActuator[] CreateActuators()</code></pre>
+  </div>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">IActuator</span>[]</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_Heuristic_" data-uid="KaijuSolutions.Agents.Learning.KaijuLearningActuatorBase.Heuristic*"></a>
+  <h4 id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_Heuristic_ActionBuffers__" data-uid="KaijuSolutions.Agents.Learning.KaijuLearningActuatorBase.Heuristic(ActionBuffers@)">Heuristic(in ActionBuffers)</h4>
+  <div class="markdown level1 summary"><p>Method called on objects which are expected to fill out the <code data-dev-comment-type="paramref" class="paramref">actionBuffersOut</code> data structure. Object that implement this interface should be careful to be consistent in the placement of their actions in the <code data-dev-comment-type="paramref" class="paramref">actionBuffersOut</code> data structure.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract void Heuristic(in ActionBuffers actionBuffersOut)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">ActionBuffers</span></td>
+        <td><span class="parametername">actionBuffersOut</span></td>
+        <td><p>The action buffers data structure to be filled by the object implementing this interface.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_OnActionReceived_" data-uid="KaijuSolutions.Agents.Learning.KaijuLearningActuatorBase.OnActionReceived*"></a>
+  <h4 id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_OnActionReceived_ActionBuffers_" data-uid="KaijuSolutions.Agents.Learning.KaijuLearningActuatorBase.OnActionReceived(ActionBuffers)">OnActionReceived(ActionBuffers)</h4>
+  <div class="markdown level1 summary"><p>Method called in order to allow object to execute actions based on the <code data-dev-comment-type="paramref" class="paramref">actionBuffers</code> contents. The structure of the contents in the <code data-dev-comment-type="paramref" class="paramref">actionBuffers</code> are defined by the action spec.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract void OnActionReceived(ActionBuffers actionBuffers)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">ActionBuffers</span></td>
+        <td><span class="parametername">actionBuffers</span></td>
+        <td><p>The data structure containing the action buffers for this object.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_ResetData_" data-uid="KaijuSolutions.Agents.Learning.KaijuLearningActuatorBase.ResetData*"></a>
+  <h4 id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_ResetData" data-uid="KaijuSolutions.Agents.Learning.KaijuLearningActuatorBase.ResetData">ResetData()</h4>
+  <div class="markdown level1 summary"><p>Resets the internal state of the actuator. This is called at the end of an Agent&apos;s episode. Most implementations can leave this empty.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public virtual void ResetData()</code></pre>
+  </div>
+  <a id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_WriteDiscreteActionMask_" data-uid="KaijuSolutions.Agents.Learning.KaijuLearningActuatorBase.WriteDiscreteActionMask*"></a>
+  <h4 id="KaijuSolutions_Agents_Learning_KaijuLearningActuatorBase_WriteDiscreteActionMask_IDiscreteActionMask_" data-uid="KaijuSolutions.Agents.Learning.KaijuLearningActuatorBase.WriteDiscreteActionMask(IDiscreteActionMask)">WriteDiscreteActionMask(IDiscreteActionMask)</h4>
+  <div class="markdown level1 summary"><p>Implement to modify the masks for discrete actions. When using discrete actions, the agent will not perform the masked action.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract void WriteDiscreteActionMask(IDiscreteActionMask actionMask)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">IDiscreteActionMask</span></td>
+        <td><span class="parametername">actionMask</span></td>
+        <td><p>The action mask for the agent.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <input type="text" class="form-control" id="affix-filter" placeholder="Filter..." style="margin-bottom: 10px;" onkeyup="filterAffix()">
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top" title="Back to top">Back to top</a>
+            </span>
+            <a href="../license/index.html" title="License">MIT License © 2026</a> <a href="https://kaijusolutions.ca" title="Kaiju Solutions Inc." target="_blank">Kaiju Solutions Inc.</a>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript">if (window.location.protocol === 'file:') { document.write('<script type="text/javascript" src="../styles/lunr.min.js"><\/script><script type="text/javascript" src="../styles/offline.js"><\/script>'); }</script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
 </html>

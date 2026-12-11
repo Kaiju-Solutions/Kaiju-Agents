@@ -1,418 +1,1656 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Trooper | Kaiju Agents</title>
-  <link rel="icon" href="../favicon.ico">
-  <link rel="stylesheet" href="../styles/docfx.vendor.css">
-  <link rel="stylesheet" href="../styles/docfx.css">
-  <link rel="stylesheet" href="../styles/main.css">
-  <link rel="stylesheet" href="../styles/offline.css">
-  <script defer src="../styles/offline.js"></script>
-</head>
-<body id="top">
-  <div id="wrapper">
-    <header>
-      <nav class="navbar navbar-inverse" aria-label="Documentation">
-        <div class="container offline-navbar">
-          <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
-            <img id="logo" src="../logo.svg" alt="Kaiju Agents">
-          </a>
-          <ul class="nav navbar-nav"><li><a href="../index.html">Manual</a></li>
-<li class="active"><a href="../api/index.html" aria-current="page">Scripting API</a></li></ul>
-          <button type="button" id="theme-toggle" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode">
-            <span class="glyphicon glyphicon-adjust" aria-hidden="true"></span>
-          </button>
-        </div>
-      </nav>
-      <div class="subnav navbar navbar-default">
-        <div class="container">
-          <ol class="breadcrumb"><li>Kaiju Agents</li><li>Scripting API</li></ol>
-        </div>
-      </div>
-    </header>
-    <main class="container body-content">
-      <details class="offline-contents" open>
-        <summary>Scripting API contents</summary>
-        <nav class="sidenav" aria-label="Scripting API contents">
-          <div class="sidetoc">
-            <div class="toc"><ul class="nav level1"><li><a href="index.html">Scripting reference</a></li>
-<li><a href="KaijuSolutions.Agents.html">KaijuSolutions.Agents</a></li>
-<li><a href="KaijuSolutions.Agents.Actuators.html">KaijuSolutions.Agents.Actuators</a></li>
-<li><a href="KaijuSolutions.Agents.Editor.Graphs.html">KaijuSolutions.Agents.Editor.Graphs</a></li>
-<li><a href="KaijuSolutions.Agents.Exercises.CTF.html">KaijuSolutions.Agents.Exercises.CTF</a></li>
-<li><a href="KaijuSolutions.Agents.Exercises.Cleaner.html">KaijuSolutions.Agents.Exercises.Cleaner</a></li>
-<li><a href="KaijuSolutions.Agents.Exercises.Microbes.html">KaijuSolutions.Agents.Exercises.Microbes</a></li>
-<li><a href="KaijuSolutions.Agents.Extensions.html">KaijuSolutions.Agents.Extensions</a></li>
-<li><a href="KaijuSolutions.Agents.Graphs.html">KaijuSolutions.Agents.Graphs</a></li>
-<li><a href="KaijuSolutions.Agents.Graphs.GraphGuard.html">KaijuSolutions.Agents.Graphs.GraphGuard</a></li>
-<li><a href="KaijuSolutions.Agents.KaijuAgentsMatcher.html">KaijuSolutions.Agents.KaijuAgentsMatcher</a></li>
-<li><a href="KaijuSolutions.Agents.Learning.html">KaijuSolutions.Agents.Learning</a></li>
-<li><a href="KaijuSolutions.Agents.Movement.html">KaijuSolutions.Agents.Movement</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.html">KaijuSolutions.Agents.Pipeline.Editor</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh</a></li>
-<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.html">KaijuSolutions.Agents.Samples</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.BoxDestroyer.html">KaijuSolutions.Agents.Samples.BoxDestroyer</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.Keyboard.html">KaijuSolutions.Agents.Samples.Keyboard</a></li>
-<li><a href="KaijuSolutions.Agents.Samples.Movement.html">KaijuSolutions.Agents.Samples.Movement</a></li>
-<li><a href="KaijuSolutions.Agents.Sensors.html">KaijuSolutions.Agents.Sensors</a></li></ul></div>
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Class Trooper | Kaiju Agents</title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="Class Trooper | Kaiju Agents ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
+                <img id="logo" class="svg" src="../logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
           </div>
         </nav>
-      </details>
-      <div class="article row grid-right">
-        <div class="col-md-10">
-          <article class="content wrap" id="_content"><h1 id="trooper">Trooper</h1>
-<p>Troopers who aim to capture the enemy flag and defend their own. They have a Health value and have a blaster to battle the other team with. Walking into either the flag, a HealthPickup or an AmmoPickup will automatically interact with them.</p>
-<pre><code class="language-csharp">public class Trooper : KaijuController
-</code></pre>
-<p><a href="../../Samples~/Exercise%203%20-%20Capture%20the%20Flag/Trooper/Trooper.cs">Package source</a></p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnHitTrooper"></a></p>
-<h3 id="onhittrooper">OnHitTrooper</h3>
-<pre><code class="language-csharp">public event TrooperAction OnHitTrooper
-</code></pre>
-<p>Callback for hitting another trooper.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnHitByTrooper"></a></p>
-<h3 id="onhitbytrooper">OnHitByTrooper</h3>
-<pre><code class="language-csharp">public event TrooperAction OnHitByTrooper
-</code></pre>
-<p>Callback for getting hit by another trooper.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnTrooperHitGlobal"></a></p>
-<h3 id="ontrooperhitglobal">OnTrooperHitGlobal</h3>
-<pre><code class="language-csharp">public static MultiTrooperAction OnTrooperHitGlobal
-</code></pre>
-<p>Global callback for one agent hitting another.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnEliminatedTrooper"></a></p>
-<h3 id="oneliminatedtrooper">OnEliminatedTrooper</h3>
-<pre><code class="language-csharp">public event TrooperAction OnEliminatedTrooper
-</code></pre>
-<p>Callback for eliminated another trooper.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnEliminatedByTrooper"></a></p>
-<h3 id="oneliminatedbytrooper">OnEliminatedByTrooper</h3>
-<pre><code class="language-csharp">public event TrooperAction OnEliminatedByTrooper
-</code></pre>
-<p>Callback for getting eliminated by another trooper.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnTrooperEliminatedGlobal"></a></p>
-<h3 id="ontroopereliminatedglobal">OnTrooperEliminatedGlobal</h3>
-<pre><code class="language-csharp">public static event MultiTrooperAction OnTrooperEliminatedGlobal
-</code></pre>
-<p>Global callback for one trooper eliminating another.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnFlagDropped"></a></p>
-<h3 id="onflagdropped">OnFlagDropped</h3>
-<pre><code class="language-csharp">public event FlagAction OnFlagDropped
-</code></pre>
-<p>Callback for when this agent dropped the Flag.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnFlagDroppedGlobal"></a></p>
-<h3 id="onflagdroppedglobal">OnFlagDroppedGlobal</h3>
-<pre><code class="language-csharp">public event TrooperFlagAction OnFlagDroppedGlobal
-</code></pre>
-<p>Global callback for when this agent dropped the Flag.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnFlagPickedUp"></a></p>
-<h3 id="onflagpickedup">OnFlagPickedUp</h3>
-<pre><code class="language-csharp">public event FlagAction OnFlagPickedUp
-</code></pre>
-<p>Callback for when this agent picking up the Flag.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnFlagPickedUpGlobal"></a></p>
-<h3 id="onflagpickedupglobal">OnFlagPickedUpGlobal</h3>
-<pre><code class="language-csharp">public event TrooperFlagAction OnFlagPickedUpGlobal
-</code></pre>
-<p>Global callback for when this agent picking up the Flag.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnFlagReturned"></a></p>
-<h3 id="onflagreturned">OnFlagReturned</h3>
-<pre><code class="language-csharp">public event FlagAction OnFlagReturned
-</code></pre>
-<p>Callback for when this agent returned the Flag.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnFlagReturnedGlobal"></a></p>
-<h3 id="onflagreturnedglobal">OnFlagReturnedGlobal</h3>
-<pre><code class="language-csharp">public event TrooperFlagAction OnFlagReturnedGlobal
-</code></pre>
-<p>Global callback for when this agent returned the Flag.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnFlagCaptured"></a></p>
-<h3 id="onflagcaptured">OnFlagCaptured</h3>
-<pre><code class="language-csharp">public event FlagAction OnFlagCaptured
-</code></pre>
-<p>Callback for when this agent captured the Flag.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnFlagCapturedGlobal"></a></p>
-<h3 id="onflagcapturedglobal">OnFlagCapturedGlobal</h3>
-<pre><code class="language-csharp">public event TrooperFlagAction OnFlagCapturedGlobal
-</code></pre>
-<p>Global callback for when this agent captured the Flag.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnHealth"></a></p>
-<h3 id="onhealth">OnHealth</h3>
-<pre><code class="language-csharp">public event HealthAction OnHealth
-</code></pre>
-<p>Callback for picking up a HealthPickup.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnHealthGlobal"></a></p>
-<h3 id="onhealthglobal">OnHealthGlobal</h3>
-<pre><code class="language-csharp">public event TrooperHealthAction OnHealthGlobal
-</code></pre>
-<p>Global callback for picking up a HealthPickup.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnAmmo"></a></p>
-<h3 id="onammo">OnAmmo</h3>
-<pre><code class="language-csharp">public event AmmoAction OnAmmo
-</code></pre>
-<p>Callback for picking up a AmmoPickup.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnAmmoGlobal"></a></p>
-<h3 id="onammoglobal">OnAmmoGlobal</h3>
-<pre><code class="language-csharp">public event TrooperAmmoAction OnAmmoGlobal
-</code></pre>
-<p>Global callback for picking up a AmmoPickup.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_All"></a></p>
-<h3 id="all">All</h3>
-<pre><code class="language-csharp">public static IReadOnlyCollection&lt;Trooper&gt; All { get; }
-</code></pre>
-<p>All troopers currently active.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_AllOne"></a></p>
-<h3 id="allone">AllOne</h3>
-<pre><code class="language-csharp">public static IReadOnlyCollection&lt;Trooper&gt; AllOne { get; }
-</code></pre>
-<p>All troopers currently active for team one.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_AllTwo"></a></p>
-<h3 id="alltwo">AllTwo</h3>
-<pre><code class="language-csharp">public static IReadOnlyCollection&lt;Trooper&gt; AllTwo { get; }
-</code></pre>
-<p>All troopers currently active for team two.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_Health"></a></p>
-<h3 id="health">Health</h3>
-<pre><code class="language-csharp">public int Health { get; private set; }
-</code></pre>
-<p>The current health of this trooper.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_TeamOne"></a></p>
-<h3 id="teamone">TeamOne</h3>
-<pre><code class="language-csharp">public bool TeamOne { get; private set; }
-</code></pre>
-<p>What team this trooper is on.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OwnBase"></a></p>
-<h3 id="ownbase">OwnBase</h3>
-<pre><code class="language-csharp">public Vector2 OwnBase { get; }
-</code></pre>
-<p>Get the location of this trooper's own base.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OwnBase3"></a></p>
-<h3 id="ownbase3">OwnBase3</h3>
-<pre><code class="language-csharp">public Vector3 OwnBase3 { get; }
-</code></pre>
-<p>Get the location of this trooper's own base.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_EnemyBase"></a></p>
-<h3 id="enemybase">EnemyBase</h3>
-<pre><code class="language-csharp">public Vector2 EnemyBase { get; }
-</code></pre>
-<p>Get the location of the other team's base.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_EnemyBase3"></a></p>
-<h3 id="enemybase3">EnemyBase3</h3>
-<pre><code class="language-csharp">public Vector3 EnemyBase3 { get; }
-</code></pre>
-<p>Get the location of the other team's base.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_TeamFlag"></a></p>
-<h3 id="teamflag">TeamFlag</h3>
-<pre><code class="language-csharp">public Flag TeamFlag { get; }
-</code></pre>
-<p>Get our team's Flag.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_EnemyFlag"></a></p>
-<h3 id="enemyflag">EnemyFlag</h3>
-<pre><code class="language-csharp">public Flag EnemyFlag { get; }
-</code></pre>
-<p>Get the enemy team's Flag.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_TeamFlagPosition"></a></p>
-<h3 id="teamflagposition">TeamFlagPosition</h3>
-<pre><code class="language-csharp">public Vector2 TeamFlagPosition { get; }
-</code></pre>
-<p>The position of our team's Flag.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_TeamFlagPosition3"></a></p>
-<h3 id="teamflagposition3">TeamFlagPosition3</h3>
-<pre><code class="language-csharp">public Vector3 TeamFlagPosition3 { get; }
-</code></pre>
-<p>The position of our team's Flag.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_EnemyFlagPosition"></a></p>
-<h3 id="enemyflagposition">EnemyFlagPosition</h3>
-<pre><code class="language-csharp">public Vector2 EnemyFlagPosition { get; }
-</code></pre>
-<p>The position of the enemy team's Flag.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_EnemyFlagPosition3"></a></p>
-<h3 id="enemyflagposition3">EnemyFlagPosition3</h3>
-<pre><code class="language-csharp">public Vector3 EnemyFlagPosition3 { get; }
-</code></pre>
-<p>The position of the enemy team's Flag.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_HasFlag"></a></p>
-<h3 id="hasflag">HasFlag</h3>
-<pre><code class="language-csharp">public bool HasFlag { get; }
-</code></pre>
-<p>If we have the enemy's Flag.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_TeamFlagAtBase"></a></p>
-<h3 id="teamflagatbase">TeamFlagAtBase</h3>
-<pre><code class="language-csharp">public bool TeamFlagAtBase { get; }
-</code></pre>
-<p>If our Flag is at its base.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_EnemyFlagAtBase"></a></p>
-<h3 id="enemyflagatbase">EnemyFlagAtBase</h3>
-<pre><code class="language-csharp">public bool EnemyFlagAtBase { get; }
-</code></pre>
-<p>If the enemy Flag is at its base.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_TeamCarryingFlag"></a></p>
-<h3 id="teamcarryingflag">TeamCarryingFlag</h3>
-<pre><code class="language-csharp">public bool TeamCarryingFlag { get; }
-</code></pre>
-<p>If someone on our team is carrying the enemy Flag.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_EnemyCarryingFlag"></a></p>
-<h3 id="enemycarryingflag">EnemyCarryingFlag</h3>
-<pre><code class="language-csharp">public bool EnemyCarryingFlag { get; }
-</code></pre>
-<p>If someone on the enemy team is carrying our team's Flag.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_DistanceTeamFlag"></a></p>
-<h3 id="distanceteamflag">DistanceTeamFlag</h3>
-<pre><code class="language-csharp">public float DistanceTeamFlag { get; }
-</code></pre>
-<p>The distance from us to our Flag.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_DistanceEnemyFlag"></a></p>
-<h3 id="distanceenemyflag">DistanceEnemyFlag</h3>
-<pre><code class="language-csharp">public float DistanceEnemyFlag { get; }
-</code></pre>
-<p>The distance from us to the enemy Flag.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_DistanceTeamBase"></a></p>
-<h3 id="distanceteambase">DistanceTeamBase</h3>
-<pre><code class="language-csharp">public float DistanceTeamBase { get; }
-</code></pre>
-<p>The distance from us to our team's base.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_DistanceEnemyBase"></a></p>
-<h3 id="distanceenemybase">DistanceEnemyBase</h3>
-<pre><code class="language-csharp">public float DistanceEnemyBase { get; }
-</code></pre>
-<p>The distance from us to the enemy team's base.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_Ammo"></a></p>
-<h3 id="ammo">Ammo</h3>
-<pre><code class="language-csharp">public int Ammo { get; private set; }
-</code></pre>
-<p>The ammo for this Trooper's BlasterActuator.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_HasAmmo"></a></p>
-<h3 id="hasammo">HasAmmo</h3>
-<pre><code class="language-csharp">public bool HasAmmo { get; }
-</code></pre>
-<p>If the BlasterActuator has any ammo.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_CanAttack"></a></p>
-<h3 id="canattack">CanAttack</h3>
-<pre><code class="language-csharp">public bool CanAttack { get; }
-</code></pre>
-<p>If the BlasterActuator has any ammo and is not KaijuSolutions.Agents.Actuators.KaijuAttackActuator.OnCooldown.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_FlagPosition"></a></p>
-<h3 id="flagposition">FlagPosition</h3>
-<pre><code class="language-csharp">public Transform FlagPosition { get; private set; }
-</code></pre>
-<p>Where to store the flag when picking it up.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_Spawn"></a></p>
-<h3 id="spawn">Spawn</h3>
-<pre><code class="language-csharp">public static Trooper Spawn ([NotNull] KaijuAgent trooperPrefab, [NotNull] SpawnPoint spawnPoint)
-</code></pre>
-<p>Spawn a trooper.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_TakeDamage"></a></p>
-<h3 id="takedamage">TakeDamage</h3>
-<pre><code class="language-csharp">public void TakeDamage ([NotNull] Trooper attacker)
-</code></pre>
-<p>Take damage from another trooper.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_Attack"></a></p>
-<h3 id="attack">Attack</h3>
-<pre><code class="language-csharp">public void Attack ()
-</code></pre>
-<p>Fire the BlasterActuator.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_StopAttacking"></a></p>
-<h3 id="stopattacking">StopAttacking</h3>
-<pre><code class="language-csharp">public void StopAttacking ()
-</code></pre>
-<p>Cancel trying to fire the BlasterActuator.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnEnable"></a></p>
-<h3 id="onenable">OnEnable</h3>
-<pre><code class="language-csharp">protected override void OnEnable ()
-</code></pre>
-<p>This function is called when the object becomes enabled and active.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnDisable"></a></p>
-<h3 id="ondisable">OnDisable</h3>
-<pre><code class="language-csharp">protected override void OnDisable ()
-</code></pre>
-<p>This function is called when the behaviour becomes disabled.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnActuatorEnabled"></a></p>
-<h3 id="onactuatorenabled">OnActuatorEnabled</h3>
-<pre><code class="language-csharp">protected override void OnActuatorEnabled (KaijuActuator actuator)
-</code></pre>
-<p>Callback for when an KaijuSolutions.Agents.Actuators.KaijuActuator has been enabled.</p>
-<p><a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_ToString"></a></p>
-<h3 id="tostring">ToString</h3>
-<pre><code class="language-csharp">public override string ToString ()
-</code></pre>
-<p>Get a description of the object.</p></article>
-        </div>
-        <aside class="hidden-xs hidden-sm col-md-2">
-          <div class="sideaffix">
-            <nav class="bs-docs-sidebar affix" id="affix" aria-label="In this article">
-              <h5>In This Article</h5>
-              <input class="form-control" id="affix-filter" type="search" placeholder="Filter…" aria-label="Filter headings">
-              <ul class="nav"><li><a href="#onhittrooper">OnHitTrooper</a></li>
-<li><a href="#onhitbytrooper">OnHitByTrooper</a></li>
-<li><a href="#ontrooperhitglobal">OnTrooperHitGlobal</a></li>
-<li><a href="#oneliminatedtrooper">OnEliminatedTrooper</a></li>
-<li><a href="#oneliminatedbytrooper">OnEliminatedByTrooper</a></li>
-<li><a href="#ontroopereliminatedglobal">OnTrooperEliminatedGlobal</a></li>
-<li><a href="#onflagdropped">OnFlagDropped</a></li>
-<li><a href="#onflagdroppedglobal">OnFlagDroppedGlobal</a></li>
-<li><a href="#onflagpickedup">OnFlagPickedUp</a></li>
-<li><a href="#onflagpickedupglobal">OnFlagPickedUpGlobal</a></li>
-<li><a href="#onflagreturned">OnFlagReturned</a></li>
-<li><a href="#onflagreturnedglobal">OnFlagReturnedGlobal</a></li>
-<li><a href="#onflagcaptured">OnFlagCaptured</a></li>
-<li><a href="#onflagcapturedglobal">OnFlagCapturedGlobal</a></li>
-<li><a href="#onhealth">OnHealth</a></li>
-<li><a href="#onhealthglobal">OnHealthGlobal</a></li>
-<li><a href="#onammo">OnAmmo</a></li>
-<li><a href="#onammoglobal">OnAmmoGlobal</a></li>
-<li><a href="#all">All</a></li>
-<li><a href="#allone">AllOne</a></li>
-<li><a href="#alltwo">AllTwo</a></li>
-<li><a href="#health">Health</a></li>
-<li><a href="#teamone">TeamOne</a></li>
-<li><a href="#ownbase">OwnBase</a></li>
-<li><a href="#ownbase3">OwnBase3</a></li>
-<li><a href="#enemybase">EnemyBase</a></li>
-<li><a href="#enemybase3">EnemyBase3</a></li>
-<li><a href="#teamflag">TeamFlag</a></li>
-<li><a href="#enemyflag">EnemyFlag</a></li>
-<li><a href="#teamflagposition">TeamFlagPosition</a></li>
-<li><a href="#teamflagposition3">TeamFlagPosition3</a></li>
-<li><a href="#enemyflagposition">EnemyFlagPosition</a></li>
-<li><a href="#enemyflagposition3">EnemyFlagPosition3</a></li>
-<li><a href="#hasflag">HasFlag</a></li>
-<li><a href="#teamflagatbase">TeamFlagAtBase</a></li>
-<li><a href="#enemyflagatbase">EnemyFlagAtBase</a></li>
-<li><a href="#teamcarryingflag">TeamCarryingFlag</a></li>
-<li><a href="#enemycarryingflag">EnemyCarryingFlag</a></li>
-<li><a href="#distanceteamflag">DistanceTeamFlag</a></li>
-<li><a href="#distanceenemyflag">DistanceEnemyFlag</a></li>
-<li><a href="#distanceteambase">DistanceTeamBase</a></li>
-<li><a href="#distanceenemybase">DistanceEnemyBase</a></li>
-<li><a href="#ammo">Ammo</a></li>
-<li><a href="#hasammo">HasAmmo</a></li>
-<li><a href="#canattack">CanAttack</a></li>
-<li><a href="#flagposition">FlagPosition</a></li>
-<li><a href="#spawn">Spawn</a></li>
-<li><a href="#takedamage">TakeDamage</a></li>
-<li><a href="#attack">Attack</a></li>
-<li><a href="#stopattacking">StopAttacking</a></li>
-<li><a href="#onenable">OnEnable</a></li>
-<li><a href="#ondisable">OnDisable</a></li>
-<li><a href="#onactuatorenabled">OnActuatorEnabled</a></li>
-<li><a href="#tostring">ToString</a></li></ul>
-            </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
           </div>
-        </aside>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
       </div>
-    </main>
-    <footer>
-      <div class="grad-bottom"></div>
-      <div class="footer"><div class="container">
-        <a href="https://kaijusolutions.ca">Kaiju Solutions Inc.</a>
-        <a href="#top" class="pull-right">Back to top</a>
-      </div></div>
-    </footer>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle" title="Show / Hide Table of Contents">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper">
+  
+  
+  <h1 id="KaijuSolutions_Agents_Exercises_CTF_Trooper" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper" class="text-break">Class Trooper
+  </h1>
+  <div class="markdown level0 summary"><p>Troopers who aim to capture the enemy flag and defend their own.
+They have a <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Trooper.html#KaijuSolutions_Agents_Exercises_CTF_Trooper_Health" title="Trooper.Health">Health</a> value and have a blaster to battle the other team with.
+Walking into either the flag, a <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.HealthPickup.html" title="HealthPickup">HealthPickup</a> or an <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.AmmoPickup.html" title="AmmoPickup">AmmoPickup</a> will automatically interact with them.</p>
+</div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="inheritance">
+    <h5>Inheritance</h5>
+    <div class="level0"><span class="xref">System.Object</span></div>
+    <div class="level1"><a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html" title="KaijuBehaviour">KaijuBehaviour</a></div>
+    <div class="level2"><a class="xref" href="KaijuSolutions.Agents.KaijuController.html" title="KaijuController">KaijuController</a></div>
+    <div class="level3"><span class="xref">Trooper</span></div>
   </div>
-</body>
+  <div class="inheritedMembers">
+    <h5>Inherited Members</h5>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_Agent" title="KaijuController.Agent">KaijuController.Agent</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnAgentPreSetPosition" title="KaijuController.OnAgentPreSetPosition();">KaijuController.OnAgentPreSetPosition()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnAgentSetPosition" title="KaijuController.OnAgentSetPosition();">KaijuController.OnAgentSetPosition()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnAgentPreSetOrientation" title="KaijuController.OnAgentPreSetOrientation();">KaijuController.OnAgentPreSetOrientation()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnAgentSetOrientation" title="KaijuController.OnAgentSetOrientation();">KaijuController.OnAgentSetOrientation()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnAgentPreSetScale" title="KaijuController.OnAgentPreSetScale();">KaijuController.OnAgentPreSetScale()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnAgentSetScale" title="KaijuController.OnAgentSetScale();">KaijuController.OnAgentSetScale()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnMoveSpeed" title="KaijuController.OnMoveSpeed();">KaijuController.OnMoveSpeed()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnMoveAcceleration" title="KaijuController.OnMoveAcceleration();">KaijuController.OnMoveAcceleration()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnLookSpeed" title="KaijuController.OnLookSpeed();">KaijuController.OnLookSpeed()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnAutoRotate" title="KaijuController.OnAutoRotate();">KaijuController.OnAutoRotate()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnLookTarget" title="KaijuController.OnLookTarget();">KaijuController.OnLookTarget()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnMove" title="KaijuController.OnMove();">KaijuController.OnMove()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnEnabled" title="KaijuController.OnEnabled();">KaijuController.OnEnabled()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnDisabled" title="KaijuController.OnDisabled();">KaijuController.OnDisabled()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnDestroyed" title="KaijuController.OnDestroyed();">KaijuController.OnDestroyed()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnMovementStarted_KaijuSolutions_Agents_Movement_KaijuMovement_" title="KaijuController.OnMovementStarted(KaijuMovement);">KaijuController.OnMovementStarted(KaijuMovement)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnMovementStopped_KaijuSolutions_Agents_Movement_KaijuMovement_" title="KaijuController.OnMovementStopped(KaijuMovement);">KaijuController.OnMovementStopped(KaijuMovement)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnMovementPerformed_KaijuSolutions_Agents_Movement_KaijuMovement_" title="KaijuController.OnMovementPerformed(KaijuMovement);">KaijuController.OnMovementPerformed(KaijuMovement)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnAutomaticSense" title="KaijuController.OnAutomaticSense();">KaijuController.OnAutomaticSense()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnSense_KaijuSensor_" title="KaijuController.OnSense(KaijuSensor);">KaijuController.OnSense(KaijuSensor)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnSensorEnabled_KaijuSensor_" title="KaijuController.OnSensorEnabled(KaijuSensor);">KaijuController.OnSensorEnabled(KaijuSensor)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnSensorDisabled_KaijuSensor_" title="KaijuController.OnSensorDisabled(KaijuSensor);">KaijuController.OnSensorDisabled(KaijuSensor)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnActuatorDisabled_KaijuActuator_" title="KaijuController.OnActuatorDisabled(KaijuActuator);">KaijuController.OnActuatorDisabled(KaijuActuator)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnActuatorStarted_KaijuActuator_" title="KaijuController.OnActuatorStarted(KaijuActuator);">KaijuController.OnActuatorStarted(KaijuActuator)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnActuatorExecuting_KaijuActuator_" title="KaijuController.OnActuatorExecuting(KaijuActuator);">KaijuController.OnActuatorExecuting(KaijuActuator)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnActuatorDone_KaijuActuator_" title="KaijuController.OnActuatorDone(KaijuActuator);">KaijuController.OnActuatorDone(KaijuActuator)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnActuatorInterrupted_KaijuActuator_" title="KaijuController.OnActuatorInterrupted(KaijuActuator);">KaijuController.OnActuatorInterrupted(KaijuActuator)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnActuatorFailed_KaijuActuator_" title="KaijuController.OnActuatorFailed(KaijuActuator);">KaijuController.OnActuatorFailed(KaijuActuator)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetPosition" title="KaijuBehaviour.OnPreSetPosition">KaijuBehaviour.OnPreSetPosition</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetPositionGlobal" title="KaijuBehaviour.OnPreSetPositionGlobal">KaijuBehaviour.OnPreSetPositionGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnSetPosition" title="KaijuBehaviour.OnSetPosition">KaijuBehaviour.OnSetPosition</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnSetPositionGlobal" title="KaijuBehaviour.OnSetPositionGlobal">KaijuBehaviour.OnSetPositionGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetOrientation" title="KaijuBehaviour.OnPreSetOrientation">KaijuBehaviour.OnPreSetOrientation</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetOrientationGlobal" title="KaijuBehaviour.OnPreSetOrientationGlobal">KaijuBehaviour.OnPreSetOrientationGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnSetOrientation" title="KaijuBehaviour.OnSetOrientation">KaijuBehaviour.OnSetOrientation</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnSetOrientationGlobal" title="KaijuBehaviour.OnSetOrientationGlobal">KaijuBehaviour.OnSetOrientationGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetScale" title="KaijuBehaviour.OnPreSetScale">KaijuBehaviour.OnPreSetScale</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetScaleGlobal" title="KaijuBehaviour.OnPreSetScaleGlobal">KaijuBehaviour.OnPreSetScaleGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnSetScale" title="KaijuBehaviour.OnSetScale">KaijuBehaviour.OnSetScale</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OnSetScaleGlobal" title="KaijuBehaviour.OnSetScaleGlobal">KaijuBehaviour.OnSetScaleGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Position" title="KaijuBehaviour.Position">KaijuBehaviour.Position</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Position3" title="KaijuBehaviour.Position3">KaijuBehaviour.Position3</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalPosition" title="KaijuBehaviour.LocalPosition">KaijuBehaviour.LocalPosition</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalPosition3" title="KaijuBehaviour.LocalPosition3">KaijuBehaviour.LocalPosition3</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_X" title="KaijuBehaviour.X">KaijuBehaviour.X</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalX" title="KaijuBehaviour.LocalX">KaijuBehaviour.LocalX</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Y" title="KaijuBehaviour.Y">KaijuBehaviour.Y</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalY" title="KaijuBehaviour.LocalY">KaijuBehaviour.LocalY</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Z" title="KaijuBehaviour.Z">KaijuBehaviour.Z</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalZ" title="KaijuBehaviour.LocalZ">KaijuBehaviour.LocalZ</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Orientation" title="KaijuBehaviour.Orientation">KaijuBehaviour.Orientation</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientation" title="KaijuBehaviour.LocalOrientation">KaijuBehaviour.LocalOrientation</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OrientationAngles" title="KaijuBehaviour.OrientationAngles">KaijuBehaviour.OrientationAngles</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationAngles" title="KaijuBehaviour.LocalOrientationAngles">KaijuBehaviour.LocalOrientationAngles</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternion" title="KaijuBehaviour.OrientationQuaternion">KaijuBehaviour.OrientationQuaternion</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternion" title="KaijuBehaviour.LocalOrientationQuaternion">KaijuBehaviour.LocalOrientationQuaternion</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OrientationX" title="KaijuBehaviour.OrientationX">KaijuBehaviour.OrientationX</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationX" title="KaijuBehaviour.LocalOrientationX">KaijuBehaviour.LocalOrientationX</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OrientationY" title="KaijuBehaviour.OrientationY">KaijuBehaviour.OrientationY</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationY" title="KaijuBehaviour.LocalOrientationY">KaijuBehaviour.LocalOrientationY</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OrientationZ" title="KaijuBehaviour.OrientationZ">KaijuBehaviour.OrientationZ</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationZ" title="KaijuBehaviour.LocalOrientationZ">KaijuBehaviour.LocalOrientationZ</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionX" title="KaijuBehaviour.OrientationQuaternionX">KaijuBehaviour.OrientationQuaternionX</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionX" title="KaijuBehaviour.LocalOrientationQuaternionX">KaijuBehaviour.LocalOrientationQuaternionX</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionY" title="KaijuBehaviour.OrientationQuaternionY">KaijuBehaviour.OrientationQuaternionY</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionY" title="KaijuBehaviour.LocalOrientationQuaternionY">KaijuBehaviour.LocalOrientationQuaternionY</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionZ" title="KaijuBehaviour.OrientationQuaternionZ">KaijuBehaviour.OrientationQuaternionZ</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionZ" title="KaijuBehaviour.LocalOrientationQuaternionZ">KaijuBehaviour.LocalOrientationQuaternionZ</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionW" title="KaijuBehaviour.OrientationQuaternionW">KaijuBehaviour.OrientationQuaternionW</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionW" title="KaijuBehaviour.LocalOrientationQuaternionW">KaijuBehaviour.LocalOrientationQuaternionW</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalScale" title="KaijuBehaviour.LocalScale">KaijuBehaviour.LocalScale</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalScaleX" title="KaijuBehaviour.LocalScaleX">KaijuBehaviour.LocalScaleX</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalScaleY" title="KaijuBehaviour.LocalScaleY">KaijuBehaviour.LocalScaleY</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalScaleZ" title="KaijuBehaviour.LocalScaleZ">KaijuBehaviour.LocalScaleZ</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_GlobalScale" title="KaijuBehaviour.GlobalScale">KaijuBehaviour.GlobalScale</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_GlobalScaleX" title="KaijuBehaviour.GlobalScaleX">KaijuBehaviour.GlobalScaleX</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_GlobalScaleY" title="KaijuBehaviour.GlobalScaleY">KaijuBehaviour.GlobalScaleY</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_GlobalScaleZ" title="KaijuBehaviour.GlobalScaleZ">KaijuBehaviour.GlobalScaleZ</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_LocalToWorld" title="KaijuBehaviour.LocalToWorld">KaijuBehaviour.LocalToWorld</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_WorldToLocal" title="KaijuBehaviour.WorldToLocal">KaijuBehaviour.WorldToLocal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Forward" title="KaijuBehaviour.Forward">KaijuBehaviour.Forward</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Forward3" title="KaijuBehaviour.Forward3">KaijuBehaviour.Forward3</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Backwards" title="KaijuBehaviour.Backwards">KaijuBehaviour.Backwards</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Up" title="KaijuBehaviour.Up">KaijuBehaviour.Up</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Down" title="KaijuBehaviour.Down">KaijuBehaviour.Down</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Right" title="KaijuBehaviour.Right">KaijuBehaviour.Right</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Left" title="KaijuBehaviour.Left">KaijuBehaviour.Left</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Parent" title="KaijuBehaviour.Parent">KaijuBehaviour.Parent</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Root" title="KaijuBehaviour.Root">KaijuBehaviour.Root</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_ChildCount" title="KaijuBehaviour.ChildCount">KaijuBehaviour.ChildCount</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_HasChanged" title="KaijuBehaviour.HasChanged">KaijuBehaviour.HasChanged</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_HierarchyCount" title="KaijuBehaviour.HierarchyCount">KaijuBehaviour.HierarchyCount</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_HierarchyCapacity" title="KaijuBehaviour.HierarchyCapacity">KaijuBehaviour.HierarchyCapacity</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Layer" title="KaijuBehaviour.Layer">KaijuBehaviour.Layer</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_ComponentCount" title="KaijuBehaviour.ComponentCount">KaijuBehaviour.ComponentCount</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_ActiveInHierarchy" title="KaijuBehaviour.ActiveInHierarchy">KaijuBehaviour.ActiveInHierarchy</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_ActiveSelf" title="KaijuBehaviour.ActiveSelf">KaijuBehaviour.ActiveSelf</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_IsStatic" title="KaijuBehaviour.IsStatic">KaijuBehaviour.IsStatic</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html#KaijuSolutions_Agents_KaijuBehaviour_Scene" title="KaijuBehaviour.Scene">KaijuBehaviour.Scene</a>
+    </div>
+  </div>
+  <h6><strong>Namespace</strong>: <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.html" title="KaijuSolutions.Agents.Exercises.CTF">KaijuSolutions.Agents.Exercises.CTF</a></h6>
+  
+  <h5 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_syntax">Syntax</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public class Trooper : KaijuController</code></pre>
+  </div>
+  <h3 id="fields">Fields
+  </h3>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnTrooperHitGlobal" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OnTrooperHitGlobal">OnTrooperHitGlobal</h4>
+  <div class="markdown level1 summary"><p>Global callback for one agent hitting another.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static MultiTrooperAction OnTrooperHitGlobal</code></pre>
+  </div>
+  <h5 class="fieldValue">Field Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.MultiTrooperAction.html" title="MultiTrooperAction">MultiTrooperAction</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="properties">Properties
+  </h3>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_All_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.All*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_All" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.All">All</h4>
+  <div class="markdown level1 summary"><p>All troopers currently active.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static IReadOnlyCollection&lt;Trooper&gt; All { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Collections.Generic.IReadOnlyCollection</span>&lt;<a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Trooper.html" title="Trooper">Trooper</a>&gt;</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_AllOne_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.AllOne*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_AllOne" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.AllOne">AllOne</h4>
+  <div class="markdown level1 summary"><p>All troopers currently active for team one.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static IReadOnlyCollection&lt;Trooper&gt; AllOne { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Collections.Generic.IReadOnlyCollection</span>&lt;<a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Trooper.html" title="Trooper">Trooper</a>&gt;</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_AllTwo_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.AllTwo*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_AllTwo" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.AllTwo">AllTwo</h4>
+  <div class="markdown level1 summary"><p>All troopers currently active for team two.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static IReadOnlyCollection&lt;Trooper&gt; AllTwo { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Collections.Generic.IReadOnlyCollection</span>&lt;<a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Trooper.html" title="Trooper">Trooper</a>&gt;</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_Ammo_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.Ammo*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_Ammo" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.Ammo">Ammo</h4>
+  <div class="markdown level1 summary"><p>The ammo for this <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Trooper.html" title="Trooper">Trooper</a>&apos;s <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.BlasterActuator.html" title="BlasterActuator">BlasterActuator</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Ammo { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Int32</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_CanAttack_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.CanAttack*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_CanAttack" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.CanAttack">CanAttack</h4>
+  <div class="markdown level1 summary"><p>If the <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.BlasterActuator.html" title="BlasterActuator">BlasterActuator</a> has any ammo and is not <a class="xref" href="KaijuSolutions.Agents.Actuators.KaijuAttackActuator.html#KaijuSolutions_Agents_Actuators_KaijuAttackActuator_OnCooldown" title="KaijuAttackActuator.OnCooldown">OnCooldown</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool CanAttack { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_DistanceEnemyBase_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.DistanceEnemyBase*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_DistanceEnemyBase" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.DistanceEnemyBase">DistanceEnemyBase</h4>
+  <div class="markdown level1 summary"><p>The distance from us to the enemy team&apos;s base.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float DistanceEnemyBase { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_DistanceEnemyFlag_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.DistanceEnemyFlag*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_DistanceEnemyFlag" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.DistanceEnemyFlag">DistanceEnemyFlag</h4>
+  <div class="markdown level1 summary"><p>The distance from us to the enemy <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float DistanceEnemyFlag { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_DistanceTeamBase_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.DistanceTeamBase*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_DistanceTeamBase" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.DistanceTeamBase">DistanceTeamBase</h4>
+  <div class="markdown level1 summary"><p>The distance from us to our team&apos;s base.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float DistanceTeamBase { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_DistanceTeamFlag_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.DistanceTeamFlag*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_DistanceTeamFlag" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.DistanceTeamFlag">DistanceTeamFlag</h4>
+  <div class="markdown level1 summary"><p>The distance from us to our <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float DistanceTeamFlag { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_EnemyBase_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.EnemyBase*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_EnemyBase" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.EnemyBase">EnemyBase</h4>
+  <div class="markdown level1 summary"><p>Get the location of the other team&apos;s base.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Vector2 EnemyBase { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector2</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_EnemyBase3_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.EnemyBase3*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_EnemyBase3" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.EnemyBase3">EnemyBase3</h4>
+  <div class="markdown level1 summary"><p>Get the location of the other team&apos;s base.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Vector3 EnemyBase3 { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector3</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_EnemyCarryingFlag_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.EnemyCarryingFlag*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_EnemyCarryingFlag" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.EnemyCarryingFlag">EnemyCarryingFlag</h4>
+  <div class="markdown level1 summary"><p>If someone on the enemy team is carrying our team&apos;s <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool EnemyCarryingFlag { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_EnemyFlag_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.EnemyFlag*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_EnemyFlag" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.EnemyFlag">EnemyFlag</h4>
+  <div class="markdown level1 summary"><p>Get the enemy team&apos;s <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Flag EnemyFlag { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_EnemyFlagAtBase_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.EnemyFlagAtBase*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_EnemyFlagAtBase" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.EnemyFlagAtBase">EnemyFlagAtBase</h4>
+  <div class="markdown level1 summary"><p>If the enemy <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a> is at its base.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool EnemyFlagAtBase { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_EnemyFlagPosition_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.EnemyFlagPosition*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_EnemyFlagPosition" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.EnemyFlagPosition">EnemyFlagPosition</h4>
+  <div class="markdown level1 summary"><p>The position of the enemy team&apos;s <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Vector2 EnemyFlagPosition { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector2</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_EnemyFlagPosition3_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.EnemyFlagPosition3*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_EnemyFlagPosition3" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.EnemyFlagPosition3">EnemyFlagPosition3</h4>
+  <div class="markdown level1 summary"><p>The position of the enemy team&apos;s <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Vector3 EnemyFlagPosition3 { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector3</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_FlagPosition_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.FlagPosition*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_FlagPosition" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.FlagPosition">FlagPosition</h4>
+  <div class="markdown level1 summary"><p>Where to store the flag when picking it up.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Transform FlagPosition { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Transform</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_HasAmmo_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.HasAmmo*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_HasAmmo" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.HasAmmo">HasAmmo</h4>
+  <div class="markdown level1 summary"><p>If the <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.BlasterActuator.html" title="BlasterActuator">BlasterActuator</a> has any ammo.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool HasAmmo { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_HasFlag_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.HasFlag*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_HasFlag" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.HasFlag">HasFlag</h4>
+  <div class="markdown level1 summary"><p>If we have the enemy&apos;s <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool HasFlag { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_Health_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.Health*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_Health" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.Health">Health</h4>
+  <div class="markdown level1 summary"><p>The current health of this trooper.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public int Health { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Int32</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OwnBase_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OwnBase*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OwnBase" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OwnBase">OwnBase</h4>
+  <div class="markdown level1 summary"><p>Get the location of this trooper&apos;s own base.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Vector2 OwnBase { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector2</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OwnBase3_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OwnBase3*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OwnBase3" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OwnBase3">OwnBase3</h4>
+  <div class="markdown level1 summary"><p>Get the location of this trooper&apos;s own base.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Vector3 OwnBase3 { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector3</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_TeamCarryingFlag_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.TeamCarryingFlag*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_TeamCarryingFlag" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.TeamCarryingFlag">TeamCarryingFlag</h4>
+  <div class="markdown level1 summary"><p>If someone on our team is carrying the enemy <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool TeamCarryingFlag { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_TeamFlag_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.TeamFlag*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_TeamFlag" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.TeamFlag">TeamFlag</h4>
+  <div class="markdown level1 summary"><p>Get our team&apos;s <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Flag TeamFlag { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_TeamFlagAtBase_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.TeamFlagAtBase*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_TeamFlagAtBase" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.TeamFlagAtBase">TeamFlagAtBase</h4>
+  <div class="markdown level1 summary"><p>If our <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a> is at its base.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool TeamFlagAtBase { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_TeamFlagPosition_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.TeamFlagPosition*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_TeamFlagPosition" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.TeamFlagPosition">TeamFlagPosition</h4>
+  <div class="markdown level1 summary"><p>The position of our team&apos;s <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Vector2 TeamFlagPosition { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector2</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_TeamFlagPosition3_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.TeamFlagPosition3*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_TeamFlagPosition3" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.TeamFlagPosition3">TeamFlagPosition3</h4>
+  <div class="markdown level1 summary"><p>The position of our team&apos;s <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Vector3 TeamFlagPosition3 { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector3</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_TeamOne_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.TeamOne*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_TeamOne" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.TeamOne">TeamOne</h4>
+  <div class="markdown level1 summary"><p>What team this trooper is on.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public bool TeamOne { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="methods">Methods
+  </h3>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_Attack_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.Attack*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_Attack" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.Attack">Attack()</h4>
+  <div class="markdown level1 summary"><p>Fire the <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.BlasterActuator.html" title="BlasterActuator">BlasterActuator</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Attack()</code></pre>
+  </div>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnActuatorEnabled_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OnActuatorEnabled*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnActuatorEnabled_KaijuActuator_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OnActuatorEnabled(KaijuActuator)">OnActuatorEnabled(KaijuActuator)</h4>
+  <div class="markdown level1 summary"><p>Callback for when an <a class="xref" href="KaijuSolutions.Agents.Actuators.KaijuActuator.html" title="KaijuActuator">KaijuActuator</a> has been enabled.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void OnActuatorEnabled(KaijuActuator actuator)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">KaijuActuator</span></td>
+        <td><span class="parametername">actuator</span></td>
+        <td><p>The <a class="xref" href="KaijuSolutions.Agents.Actuators.KaijuActuator.html" title="KaijuActuator">KaijuActuator</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="overrides">Overrides</h5>
+  <div><a class="xref" href="KaijuSolutions.Agents.KaijuController.html#KaijuSolutions_Agents_KaijuController_OnActuatorEnabled_KaijuActuator_" title="KaijuController.OnActuatorEnabled(KaijuActuator);">KaijuController.OnActuatorEnabled(KaijuActuator)</a></div>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_Spawn_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.Spawn*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_Spawn_KaijuSolutions_Agents_KaijuAgent_KaijuSolutions_Agents_Exercises_CTF_SpawnPoint_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.Spawn(KaijuSolutions.Agents.KaijuAgent,KaijuSolutions.Agents.Exercises.CTF.SpawnPoint)">Spawn(KaijuAgent, SpawnPoint)</h4>
+  <div class="markdown level1 summary"><p>Spawn a trooper.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static Trooper Spawn(KaijuAgent trooperPrefab, SpawnPoint spawnPoint)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a></td>
+        <td><span class="parametername">trooperPrefab</span></td>
+        <td><p>The trooper prefab to spawn.</p>
+</td>
+      </tr>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.SpawnPoint.html" title="SpawnPoint">SpawnPoint</a></td>
+        <td><span class="parametername">spawnPoint</span></td>
+        <td><p>The <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.SpawnPoint.html" title="SpawnPoint">SpawnPoint</a> to spawn the trooper at.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Trooper.html" title="Trooper">Trooper</a></td>
+        <td><p>The spawned trooper.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_StopAttacking_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.StopAttacking*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_StopAttacking" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.StopAttacking">StopAttacking()</h4>
+  <div class="markdown level1 summary"><p>Cancel trying to fire the <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.BlasterActuator.html" title="BlasterActuator">BlasterActuator</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void StopAttacking()</code></pre>
+  </div>
+  <a id="KaijuSolutions_Agents_Exercises_CTF_Trooper_TakeDamage_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.TakeDamage*"></a>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_TakeDamage_KaijuSolutions_Agents_Exercises_CTF_Trooper_" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.TakeDamage(KaijuSolutions.Agents.Exercises.CTF.Trooper)">TakeDamage(Trooper)</h4>
+  <div class="markdown level1 summary"><p>Take damage from another trooper.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void TakeDamage(Trooper attacker)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Trooper.html" title="Trooper">Trooper</a></td>
+        <td><span class="parametername">attacker</span></td>
+        <td><p>The trooper that dealt the damage.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="events">Events
+  </h3>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnAmmo" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OnAmmo">OnAmmo</h4>
+  <div class="markdown level1 summary"><p>Callback for picking up a <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.AmmoPickup.html" title="AmmoPickup">AmmoPickup</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event AmmoAction OnAmmo</code></pre>
+  </div>
+  <h5 class="eventType">Event Type</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.AmmoAction.html" title="AmmoAction">AmmoAction</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnAmmoGlobal" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OnAmmoGlobal">OnAmmoGlobal</h4>
+  <div class="markdown level1 summary"><p>Global callback for picking up a <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.AmmoPickup.html" title="AmmoPickup">AmmoPickup</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event TrooperAmmoAction OnAmmoGlobal</code></pre>
+  </div>
+  <h5 class="eventType">Event Type</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.TrooperAmmoAction.html" title="TrooperAmmoAction">TrooperAmmoAction</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnEliminatedByTrooper" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OnEliminatedByTrooper">OnEliminatedByTrooper</h4>
+  <div class="markdown level1 summary"><p>Callback for getting eliminated by another trooper.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event TrooperAction OnEliminatedByTrooper</code></pre>
+  </div>
+  <h5 class="eventType">Event Type</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.TrooperAction.html" title="TrooperAction">TrooperAction</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnEliminatedTrooper" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OnEliminatedTrooper">OnEliminatedTrooper</h4>
+  <div class="markdown level1 summary"><p>Callback for eliminated another trooper.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event TrooperAction OnEliminatedTrooper</code></pre>
+  </div>
+  <h5 class="eventType">Event Type</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.TrooperAction.html" title="TrooperAction">TrooperAction</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnFlagCaptured" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OnFlagCaptured">OnFlagCaptured</h4>
+  <div class="markdown level1 summary"><p>Callback for when this agent captured the <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event FlagAction OnFlagCaptured</code></pre>
+  </div>
+  <h5 class="eventType">Event Type</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.FlagAction.html" title="FlagAction">FlagAction</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnFlagCapturedGlobal" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OnFlagCapturedGlobal">OnFlagCapturedGlobal</h4>
+  <div class="markdown level1 summary"><p>Global callback for when this agent captured the <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event TrooperFlagAction OnFlagCapturedGlobal</code></pre>
+  </div>
+  <h5 class="eventType">Event Type</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.TrooperFlagAction.html" title="TrooperFlagAction">TrooperFlagAction</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnFlagDropped" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OnFlagDropped">OnFlagDropped</h4>
+  <div class="markdown level1 summary"><p>Callback for when this agent dropped the <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event FlagAction OnFlagDropped</code></pre>
+  </div>
+  <h5 class="eventType">Event Type</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.FlagAction.html" title="FlagAction">FlagAction</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnFlagDroppedGlobal" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OnFlagDroppedGlobal">OnFlagDroppedGlobal</h4>
+  <div class="markdown level1 summary"><p>Global callback for when this agent dropped the <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event TrooperFlagAction OnFlagDroppedGlobal</code></pre>
+  </div>
+  <h5 class="eventType">Event Type</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.TrooperFlagAction.html" title="TrooperFlagAction">TrooperFlagAction</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnFlagPickedUp" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OnFlagPickedUp">OnFlagPickedUp</h4>
+  <div class="markdown level1 summary"><p>Callback for when this agent picking up the <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event FlagAction OnFlagPickedUp</code></pre>
+  </div>
+  <h5 class="eventType">Event Type</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.FlagAction.html" title="FlagAction">FlagAction</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnFlagPickedUpGlobal" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OnFlagPickedUpGlobal">OnFlagPickedUpGlobal</h4>
+  <div class="markdown level1 summary"><p>Global callback for when this agent picking up the <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event TrooperFlagAction OnFlagPickedUpGlobal</code></pre>
+  </div>
+  <h5 class="eventType">Event Type</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.TrooperFlagAction.html" title="TrooperFlagAction">TrooperFlagAction</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnFlagReturned" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OnFlagReturned">OnFlagReturned</h4>
+  <div class="markdown level1 summary"><p>Callback for when this agent returned the <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event FlagAction OnFlagReturned</code></pre>
+  </div>
+  <h5 class="eventType">Event Type</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.FlagAction.html" title="FlagAction">FlagAction</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnFlagReturnedGlobal" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OnFlagReturnedGlobal">OnFlagReturnedGlobal</h4>
+  <div class="markdown level1 summary"><p>Global callback for when this agent returned the <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.Flag.html" title="Flag">Flag</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event TrooperFlagAction OnFlagReturnedGlobal</code></pre>
+  </div>
+  <h5 class="eventType">Event Type</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.TrooperFlagAction.html" title="TrooperFlagAction">TrooperFlagAction</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnHealth" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OnHealth">OnHealth</h4>
+  <div class="markdown level1 summary"><p>Callback for picking up a <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.HealthPickup.html" title="HealthPickup">HealthPickup</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event HealthAction OnHealth</code></pre>
+  </div>
+  <h5 class="eventType">Event Type</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.HealthAction.html" title="HealthAction">HealthAction</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnHealthGlobal" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OnHealthGlobal">OnHealthGlobal</h4>
+  <div class="markdown level1 summary"><p>Global callback for picking up a <a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.HealthPickup.html" title="HealthPickup">HealthPickup</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event TrooperHealthAction OnHealthGlobal</code></pre>
+  </div>
+  <h5 class="eventType">Event Type</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.TrooperHealthAction.html" title="TrooperHealthAction">TrooperHealthAction</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnHitByTrooper" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OnHitByTrooper">OnHitByTrooper</h4>
+  <div class="markdown level1 summary"><p>Callback for getting hit by another trooper.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event TrooperAction OnHitByTrooper</code></pre>
+  </div>
+  <h5 class="eventType">Event Type</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.TrooperAction.html" title="TrooperAction">TrooperAction</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnHitTrooper" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OnHitTrooper">OnHitTrooper</h4>
+  <div class="markdown level1 summary"><p>Callback for hitting another trooper.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public event TrooperAction OnHitTrooper</code></pre>
+  </div>
+  <h5 class="eventType">Event Type</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.TrooperAction.html" title="TrooperAction">TrooperAction</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h4 id="KaijuSolutions_Agents_Exercises_CTF_Trooper_OnTrooperEliminatedGlobal" data-uid="KaijuSolutions.Agents.Exercises.CTF.Trooper.OnTrooperEliminatedGlobal">OnTrooperEliminatedGlobal</h4>
+  <div class="markdown level1 summary"><p>Global callback for one trooper eliminating another.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static event MultiTrooperAction OnTrooperEliminatedGlobal</code></pre>
+  </div>
+  <h5 class="eventType">Event Type</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Exercises.CTF.MultiTrooperAction.html" title="MultiTrooperAction">MultiTrooperAction</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <input type="text" class="form-control" id="affix-filter" placeholder="Filter..." style="margin-bottom: 10px;" onkeyup="filterAffix()">
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top" title="Back to top">Back to top</a>
+            </span>
+            <a href="../license/index.html" title="License">MIT License © 2026</a> <a href="https://kaijusolutions.ca" title="Kaiju Solutions Inc." target="_blank">Kaiju Solutions Inc.</a>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript">if (window.location.protocol === 'file:') { document.write('<script type="text/javascript" src="../styles/lunr.min.js"><\/script><script type="text/javascript" src="../styles/offline.js"><\/script>'); }</script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
 </html>

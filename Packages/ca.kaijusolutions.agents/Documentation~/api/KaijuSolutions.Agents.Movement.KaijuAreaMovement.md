@@ -1,149 +1,367 @@
-# KaijuAreaMovement
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement"></a>
 
-KaijuSolutions.Agents.Movement.KaijuMovement which looks for handling other KaijuSolutions.Agents.KaijuAgents in a given area.
+# Class KaijuAreaMovement
 
-~~~csharp
+[KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement") which looks for handling other [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s in a given area.
+
+##### Inheritance
+
+System.Object
+
+[KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement")
+
+KaijuAreaMovement
+
+[KaijuSeparationMovement](KaijuSolutions.Agents.Movement.KaijuSeparationMovement.md "KaijuSeparationMovement")
+
+##### Inherited Members
+
+[KaijuMovement.DefaultWeight](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_DefaultWeight "KaijuMovement.DefaultWeight")
+
+[KaijuMovement.OnStarted](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_OnStarted "KaijuMovement.OnStarted")
+
+[KaijuMovement.OnStartedGlobal](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_OnStartedGlobal "KaijuMovement.OnStartedGlobal")
+
+[KaijuMovement.OnStopped](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_OnStopped "KaijuMovement.OnStopped")
+
+[KaijuMovement.OnStoppedGlobal](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_OnStoppedGlobal "KaijuMovement.OnStoppedGlobal")
+
+[KaijuMovement.OnPerformed](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_OnPerformed "KaijuMovement.OnPerformed")
+
+[KaijuMovement.OnPerformedGlobal](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_OnPerformedGlobal "KaijuMovement.OnPerformedGlobal")
+
+[KaijuMovement.Agent](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Agent "KaijuMovement.Agent")
+
+[KaijuMovement.Weight](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Weight "KaijuMovement.Weight")
+
+[KaijuMovement.Initialize(KaijuAgent, Single)](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Initialize_KaijuSolutions_Agents_KaijuAgent_System_Single_ "KaijuMovement.Initialize(KaijuAgent, float);")
+
+[KaijuMovement.Setup()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Setup "KaijuMovement.Setup();")
+
+[KaijuMovement.Move(Vector2, Single)](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Move_Vector2_System_Single_ "KaijuMovement.Move(Vector2, float);")
+
+[KaijuMovement.Move3(Vector3, Single)](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Move3_Vector3_System_Single_ "KaijuMovement.Move3(Vector3, float);")
+
+[KaijuMovement.Started()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Started "KaijuMovement.Started();")
+
+[KaijuMovement.Stopped()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Stopped "KaijuMovement.Stopped();")
+
+[KaijuMovement.Performed()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Performed "KaijuMovement.Performed();")
+
+[KaijuMovement.Done()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Done "KaijuMovement.Done();")
+
+[KaijuMovement.Return()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Return "KaijuMovement.Return();")
+
+[KaijuMovement.EditorVisualize(Vector3)](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_EditorVisualize_Vector3_ "KaijuMovement.EditorVisualize(Vector3);")
+
+[KaijuMovement.EditorVisualizationColor()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_EditorVisualizationColor "KaijuMovement.EditorVisualizationColor();")
+
+###### **Namespace**: [KaijuSolutions.Agents.Movement](KaijuSolutions.Agents.Movement.md "KaijuSolutions.Agents.Movement")
+
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_syntax"></a>
+
+##### Syntax
+
+```csharp
 public abstract class KaijuAreaMovement : KaijuMovement
-~~~
+```
 
-[Package source](../../Runtime/Movement/KaijuAreaMovement.cs)
+<a id="constructors"></a>
 
-<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_Distance"></a>
+### Constructors
 
-### Distance
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement__ctor_"></a>
 
-~~~csharp
-public float Distance { get; set; }
-~~~
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement__ctor_KaijuSolutions_Agents_KaijuAgent_System_Single_System_Collections_Generic_ICollection_System_UInt32__System_Single_"></a>
 
-The distance to interact with other KaijuSolutions.Agents.KaijuAgents from.
-
-<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_Identifiers"></a>
-
-### Identifiers
-
-~~~csharp
-public readonly HashSet<uint> Identifiers
-~~~
-
-What types of KaijuSolutions.Agents.KaijuAgents to avoid.
-
-<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_ClearIdentifiers"></a>
-
-### ClearIdentifiers
-
-~~~csharp
-public void ClearIdentifiers ()
-~~~
-
-Clear all identifiers of KaijuSolutions.Agents.KaijuAgents to interact with.
-
-<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_SetIdentifier"></a>
-
-### SetIdentifier
-
-~~~csharp
-public void SetIdentifier (uint identifier)
-~~~
-
-Set the identifier of KaijuSolutions.Agents.KaijuAgents to interact with.
-
-<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_SetIdentifiers"></a>
-
-### SetIdentifiers
-
-~~~csharp
-public void SetIdentifiers ([NotNull] ICollection<uint> identifiers)
-~~~
-
-Set the identifier of KaijuSolutions.Agents.KaijuAgents to interact with.
-
-<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_AddIdentifier"></a>
-
-### AddIdentifier
-
-~~~csharp
-public bool AddIdentifier (uint identifier)
-~~~
-
-Add an identifier for KaijuSolutions.Agents.KaijuAgents to interact with.
-
-<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_AddIdentifiers"></a>
-
-### AddIdentifiers
-
-~~~csharp
-public bool AddIdentifiers ([NotNull] ICollection<uint> identifiers)
-~~~
-
-Add identifiers for KaijuSolutions.Agents.KaijuAgents to interact with.
-
-<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_RemoveIdentifier"></a>
-
-### RemoveIdentifier
-
-~~~csharp
-public bool RemoveIdentifier (uint identifier)
-~~~
-
-Remove an identifier for KaijuSolutions.Agents.KaijuAgents to interact with.
-
-<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_RemoveIdentifiers"></a>
-
-### RemoveIdentifiers
-
-~~~csharp
-public bool RemoveIdentifiers ([NotNull] ICollection<uint> identifiers)
-~~~
-
-Remove identifiers for KaijuSolutions.Agents.KaijuAgents to interact with.
-
-<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_KaijuAreaMovement"></a>
-
-### KaijuAreaMovement
-
-~~~csharp
-public KaijuAreaMovement (KaijuAgent agent, float distance = 10, ICollection<uint> identifiers = null, float weight = DefaultWeight)
-~~~
+#### KaijuAreaMovement(KaijuAgent, Single, ICollection&lt;UInt32&gt;, Single)
 
 Get an area movement.
 
-<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_Initialize"></a>
+##### Declaration
 
-### Initialize
+```csharp
+public KaijuAreaMovement(KaijuAgent agent, float distance = 10F, ICollection<uint> identifiers = null, float weight = 1F)
+```
 
-~~~csharp
-protected void Initialize (KaijuAgent agent, float distance = 10, ICollection<uint> identifiers = null, float weight = DefaultWeight)
-~~~
+##### Parameters
 
-Initialize the KaijuSolutions.Agents.Movement.KaijuMovement.
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
+| System.Single | distance | The distance to avoid other [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s from. |
+| System.Collections.Generic.ICollection&lt;System.UInt32&gt; | identifiers | What types of [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s to avoid. |
+| System.Single | weight | The weight of this [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |
+
+<a id="fields"></a>
+
+### Fields
+
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_Identifiers"></a>
+
+#### Identifiers
+
+What types of [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s to avoid.
+
+##### Declaration
+
+```csharp
+public readonly HashSet<uint> Identifiers
+```
+
+##### Field Value
+
+| Type | Description |
+| --- | --- |
+| HashSet&lt;System.UInt32&gt; |  |
+
+<a id="properties"></a>
+
+### Properties
+
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_Distance_"></a>
+
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_Distance"></a>
+
+#### Distance
+
+The distance to interact with other [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s from.
+
+##### Declaration
+
+```csharp
+public float Distance { get; set; }
+```
+
+##### Property Value
+
+| Type | Description |
+| --- | --- |
+| System.Single |  |
+
+<a id="methods"></a>
+
+### Methods
+
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_AddIdentifier_"></a>
+
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_AddIdentifier_System_UInt32_"></a>
+
+#### AddIdentifier(UInt32)
+
+Add an identifier for [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s to interact with.
+
+##### Declaration
+
+```csharp
+public bool AddIdentifier(uint identifier)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.UInt32 | identifier | The identifier to add. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Boolean | If the identifier was added. |
+
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_AddIdentifiers_"></a>
+
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_AddIdentifiers_System_Collections_Generic_ICollection_System_UInt32__"></a>
+
+#### AddIdentifiers(ICollection&lt;UInt32&gt;)
+
+Add identifiers for [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s to interact with.
+
+##### Declaration
+
+```csharp
+public bool AddIdentifiers(ICollection<uint> identifiers)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Collections.Generic.ICollection&lt;System.UInt32&gt; | identifiers | The identifiers to add. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Boolean | If any of the identifiers were added. |
+
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_ClearIdentifiers_"></a>
+
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_ClearIdentifiers"></a>
+
+#### ClearIdentifiers()
+
+Clear all identifiers of [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s to interact with.
+
+##### Declaration
+
+```csharp
+public void ClearIdentifiers()
+```
+
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_EditorRenderVisualizations_"></a>
+
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_EditorRenderVisualizations_Vector3_"></a>
+
+#### EditorRenderVisualizations(Vector3)
+
+Render the visualization of the [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). The position of the [Agent](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Agent "KaijuMovement.Agent").
+
+##### Declaration
+
+```csharp
+protected override void EditorRenderVisualizations(Vector3 position)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| Vector3 | position |  |
+
+##### Overrides
+
+[KaijuMovement.EditorRenderVisualizations(Vector3)](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_EditorRenderVisualizations_Vector3_ "KaijuMovement.EditorRenderVisualizations(Vector3);")
+
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_Initialize_"></a>
+
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_Initialize_KaijuSolutions_Agents_KaijuAgent_System_Single_System_Collections_Generic_ICollection_System_UInt32__System_Single_"></a>
+
+#### Initialize(KaijuAgent, Single, ICollection&lt;UInt32&gt;, Single)
+
+Initialize the [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement").
+
+##### Declaration
+
+```csharp
+protected void Initialize(KaijuAgent agent, float distance = 10F, ICollection<uint> identifiers = null, float weight = 1F)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
+| System.Single | distance | The distance to avoid other [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s from. |
+| System.Collections.Generic.ICollection&lt;System.UInt32&gt; | identifiers | What types of [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s to avoid. |
+| System.Single | weight | The weight of this [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |
+
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_RemoveIdentifier_"></a>
+
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_RemoveIdentifier_System_UInt32_"></a>
+
+#### RemoveIdentifier(UInt32)
+
+Remove an identifier for [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s to interact with.
+
+##### Declaration
+
+```csharp
+public bool RemoveIdentifier(uint identifier)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.UInt32 | identifier | The identifier to remove. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Boolean | If the identifier was removed. |
+
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_RemoveIdentifiers_"></a>
+
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_RemoveIdentifiers_System_Collections_Generic_ICollection_System_UInt32__"></a>
+
+#### RemoveIdentifiers(ICollection&lt;UInt32&gt;)
+
+Remove identifiers for [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s to interact with.
+
+##### Declaration
+
+```csharp
+public bool RemoveIdentifiers(ICollection<uint> identifiers)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Collections.Generic.ICollection&lt;System.UInt32&gt; | identifiers | The identifiers to remove. |
+
+##### Returns
+
+| Type | Description |
+| --- | --- |
+| System.Boolean | If any of the identifiers were removed. |
+
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_Reset_"></a>
 
 <a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_Reset"></a>
 
-### Reset
-
-~~~csharp
-protected override void Reset ()
-~~~
+#### Reset()
 
 Perform any needed reset operations.
 
-<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_EditorRenderVisualizations"></a>
+##### Declaration
 
-### EditorRenderVisualizations
+```csharp
+protected override void Reset()
+```
 
-~~~csharp
-protected override void EditorRenderVisualizations (Vector3 position)
-~~~
+##### Overrides
 
-Render the visualization of the KaijuSolutions.Agents.Movement.KaijuMovement. The position of the KaijuSolutions.Agents.Movement.KaijuMovement.Agent.
+[KaijuMovement.Reset()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Reset "KaijuMovement.Reset();")
 
-<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_ToString"></a>
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_SetIdentifier_"></a>
 
-### ToString
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_SetIdentifier_System_UInt32_"></a>
 
-~~~csharp
-public override string ToString ()
-~~~
+#### SetIdentifier(UInt32)
 
-Get a description of the object.
+Set the identifier of [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s to interact with.
+
+##### Declaration
+
+```csharp
+public void SetIdentifier(uint identifier)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.UInt32 | identifier | The identifier to set. |
+
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_SetIdentifiers_"></a>
+
+<a id="KaijuSolutions_Agents_Movement_KaijuAreaMovement_SetIdentifiers_System_Collections_Generic_ICollection_System_UInt32__"></a>
+
+#### SetIdentifiers(ICollection&lt;UInt32&gt;)
+
+Set the identifier of [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s to interact with.
+
+##### Declaration
+
+```csharp
+public void SetIdentifiers(ICollection<uint> identifiers)
+```
+
+##### Parameters
+
+| Type | Name | Description |
+| --- | --- | --- |
+| System.Collections.Generic.ICollection&lt;System.UInt32&gt; | identifiers | The identifiers to set. |
