@@ -132,7 +132,7 @@ $(function () {
     }
     try {
       if (window.location.protocol === 'file:') {
-        localSearch(window.kaijuOfflineSearchData || {});
+        localSearch(true);
       } else {
         var worker = new Worker(relHref + 'styles/search-worker.js');
         if (!worker && !window.worker) {
@@ -172,10 +172,11 @@ $(function () {
     }
 
     // Search factory
-    function localSearch(embeddedSearchData) {
+    function localSearch(offline) {
       lunr.tokenizer.separator = /[\s\-\.\(\)]+/;
       var lunrIndex;
-      var searchData = embeddedSearchData || {};
+      var searchData = {};
+      var loadingOfflineIndex = false;
 
       function buildSearchIndex() {
         lunrIndex = lunr(function () {
@@ -190,9 +191,7 @@ $(function () {
         });
       }
 
-      if (embeddedSearchData) {
-        buildSearchIndex();
-      } else {
+      if (!offline) {
         var searchDataRequest = new XMLHttpRequest();
         var indexPath = relHref + "index.json";
         if (indexPath) {
@@ -203,12 +202,43 @@ $(function () {
             }
             searchData = JSON.parse(this.responseText);
             buildSearchIndex();
+            runQuery();
           }
           searchDataRequest.send();
         }
       }
 
-      $("body").bind("queryReady", function () {
+      function loadOfflineIndex() {
+        if (loadingOfflineIndex) {
+          return;
+        }
+        loadingOfflineIndex = true;
+        var results = $('#search-results>.sr-items');
+        results.html('<p role="status">Loading search index…</p>');
+        var script = document.createElement('script');
+        function showError() {
+          results.html('<p role="status">Unable to load the offline search index.</p>');
+        }
+        script.src = relHref + 'styles/offline-search.js';
+        script.onload = function () {
+          var search = window.kaijuOfflineSearch;
+          if (!search) {
+            showError();
+            return;
+          }
+          searchData = search.documents;
+          lunrIndex = lunr.Index.load(search.index);
+          delete window.kaijuOfflineSearch;
+          runQuery();
+        };
+        script.onerror = showError;
+        document.head.appendChild(script);
+      }
+
+      function runQuery() {
+        if (!lunrIndex || !query || query.length < 3) {
+          return;
+        }
         var hits = lunrIndex.search(query);
         var results = [];
         hits.forEach(function (hit) {
@@ -216,6 +246,14 @@ $(function () {
           results.push({ 'href': item.href, 'title': item.title, 'keywords': item.keywords });
         });
         handleSearchResults(results);
+      }
+
+      $("body").bind("queryReady", function () {
+        if (offline && !lunrIndex) {
+          loadOfflineIndex();
+          return;
+        }
+        runQuery();
       });
     }
 

@@ -986,7 +986,7 @@ function Enable-FileProtocolDocumentation
     $offlineWorkerBlock = @'
     try {
       if (window.location.protocol === 'file:') {
-        localSearch(window.kaijuOfflineSearchData || {});
+        localSearch(true);
       } else {
         var worker = new Worker(relHref + 'styles/search-worker.js');
         if (!worker && !window.worker) {
@@ -1030,12 +1030,23 @@ function Enable-FileProtocolDocumentation
         }
         searchDataRequest.send();
       }
+
+      $("body").bind("queryReady", function () {
+        var hits = lunrIndex.search(query);
+        var results = [];
+        hits.forEach(function (hit) {
+          var item = searchData[hit.ref];
+          results.push({ 'href': item.href, 'title': item.title, 'keywords': item.keywords });
+        });
+        handleSearchResults(results);
+      });
 '@.Replace("`r`n", "`n")
     $offlineLocalSearchBlock = @'
-    function localSearch(embeddedSearchData) {
+    function localSearch(offline) {
       lunr.tokenizer.separator = /[\s\-\.\(\)]+/;
       var lunrIndex;
-      var searchData = embeddedSearchData || {};
+      var searchData = {};
+      var loadingOfflineIndex = false;
 
       function buildSearchIndex() {
         lunrIndex = lunr(function () {
@@ -1050,9 +1061,7 @@ function Enable-FileProtocolDocumentation
         });
       }
 
-      if (embeddedSearchData) {
-        buildSearchIndex();
-      } else {
+      if (!offline) {
         var searchDataRequest = new XMLHttpRequest();
         var indexPath = relHref + "index.json";
         if (indexPath) {
@@ -1063,10 +1072,59 @@ function Enable-FileProtocolDocumentation
             }
             searchData = JSON.parse(this.responseText);
             buildSearchIndex();
+            runQuery();
           }
           searchDataRequest.send();
         }
       }
+
+      function loadOfflineIndex() {
+        if (loadingOfflineIndex) {
+          return;
+        }
+        loadingOfflineIndex = true;
+        var results = $('#search-results>.sr-items');
+        results.html('<p role="status">Loading search index…</p>');
+        var script = document.createElement('script');
+        function showError() {
+          results.html('<p role="status">Unable to load the offline search index.</p>');
+        }
+        script.src = relHref + 'styles/offline-search.js';
+        script.onload = function () {
+          var search = window.kaijuOfflineSearch;
+          if (!search) {
+            showError();
+            return;
+          }
+          searchData = search.documents;
+          lunrIndex = lunr.Index.load(search.index);
+          delete window.kaijuOfflineSearch;
+          runQuery();
+        };
+        script.onerror = showError;
+        document.head.appendChild(script);
+      }
+
+      function runQuery() {
+        if (!lunrIndex || !query || query.length < 3) {
+          return;
+        }
+        var hits = lunrIndex.search(query);
+        var results = [];
+        hits.forEach(function (hit) {
+          var item = searchData[hit.ref];
+          results.push({ 'href': item.href, 'title': item.title, 'keywords': item.keywords });
+        });
+        handleSearchResults(results);
+      }
+
+      $("body").bind("queryReady", function () {
+        if (offline && !lunrIndex) {
+          loadOfflineIndex();
+          return;
+        }
+        runQuery();
+      });
 '@.Replace("`r`n", "`n")
     if (-not $docFxScript.Contains($localSearchBlock))
     {
@@ -1105,7 +1163,10 @@ function Enable-FileProtocolDocumentation
     }
 
     $navigationJson = ConvertTo-Json -InputObject $navigation -Compress -Depth 5
-    $searchJson = [System.IO.File]::ReadAllText($searchIndexPath)
+    Invoke-CheckedNativeCommand `
+        -Description "Building the offline search index" `
+        -FilePath "node" `
+        -ArgumentList @((Join-Path $repositoryRoot "Tools/build_offline_search.cjs"), $SiteRoot)
     $offlineScriptTemplate = @'
 (function () {
   if (window.location.protocol !== 'file:') {
@@ -1113,7 +1174,6 @@ function Enable-FileProtocolDocumentation
   }
 
   var navigation = __NAVIGATION_JSON__;
-  window.kaijuOfflineSearchData = __SEARCH_JSON__;
   var relativeRoot = document.querySelector("meta[property='docfx:rel']");
   var relativeRootPath = relativeRoot ? relativeRoot.getAttribute('content') : '';
   var tocReference = document.querySelector("meta[property='docfx:tocrel']");
@@ -1174,7 +1234,7 @@ function Enable-FileProtocolDocumentation
   }
 })();
 '@
-    $offlineScript = $offlineScriptTemplate.Replace("__NAVIGATION_JSON__", $navigationJson).Replace("__SEARCH_JSON__", $searchJson)
+    $offlineScript = $offlineScriptTemplate.Replace("__NAVIGATION_JSON__", $navigationJson)
     $offlineScriptPath = Join-Path $SiteRoot "styles/offline.js"
     [System.IO.File]::WriteAllText($offlineScriptPath, $offlineScript, $utf8WithoutBom)
 

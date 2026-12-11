@@ -24,7 +24,10 @@ OFFLINE = Path(__file__).resolve().parents[1] / "Packages/ca.kaijusolutions.agen
 
 def check(root=OFFLINE):
     root = root.resolve()
-    expected = ["index.html", "index.json", "toc.html", "manual/toc.html", "api/toc.html", "styles/offline.js"]
+    expected = [
+        "index.html", "index.json", "toc.html", "manual/toc.html", "api/toc.html",
+        "styles/offline.js", "styles/offline-search.js",
+    ]
     if root == OFFLINE:
         expected.extend(("index.md", "toc.yaml"))
     for name in expected:

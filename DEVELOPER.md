@@ -1,6 +1,6 @@
 # Developing and testing Kaiju Agents
 
-Install Python 3.11+ for the project helpers, and PowerShell 7 and DocFX 2.59.4 to build documentation. On Windows Build-Documentation provisions DocFX in the local cache. On other systems pass a compatible DocFX executable with -DocFxPath.
+Install Python 3.11+ for the project helpers, and PowerShell 7, Node.js, and DocFX 2.59.4 to build documentation. On Windows Build-Documentation provisions DocFX in the local cache. On other systems pass a compatible DocFX executable with -DocFxPath.
 
 | Helper | Purpose |
 | --- | --- |
