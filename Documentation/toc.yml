@@ -3,10 +3,10 @@
 - name: Scripting API
   href: api/
 - name: Changelog
-  href: changelog/index.html
+  href: changelog/index.md
 - name: License
-  href: license/index.html
+  href: license/index.md
 - name: Contact
-  href: contact/index.html
+  href: contact/index.md
 - name: GitHub
   href: https://github.com/Kaiju-Solutions/Kaiju-Agents

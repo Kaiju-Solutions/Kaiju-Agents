@@ -1,0 +1,326 @@
+/* Base Dark Mode overrides mapping to your provided docfx.css and docfx.vendor.css */
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.dark-mode h1, 
+body.dark-mode h2, 
+body.dark-mode h3, 
+body.dark-mode h4, 
+body.dark-mode h5, 
+body.dark-mode h6 {
+    color: #ffffff;
+}
+
+/* Links */
+body.dark-mode a,
+body.dark-mode button {
+    color: #58a6ff; /* A softer, accessible blue for dark mode */
+}
+body.dark-mode a:hover, 
+body.dark-mode a:focus,
+body.dark-mode button:hover,
+body.dark-mode button:focus {
+    color: #79c0ff;
+}
+body.dark-mode a.disable {
+    color: #fff;
+}
+
+/* Navbar */
+body.dark-mode .navbar-default {
+    background-color: #1e1e1e;
+    border-color: #333;
+}
+body.dark-mode .navbar-default .navbar-brand {
+    color: #e0e0e0;
+}
+body.dark-mode .navbar-default .navbar-nav > li > a {
+    color: #ccc;
+}
+body.dark-mode .navbar-default .navbar-nav > li > a:hover,
+body.dark-mode .navbar-default .navbar-nav > li > a:focus,
+body.dark-mode .navbar-default .navbar-nav > .active > a {
+    color: #ffffff;
+    background-color: #2d2d2d;
+}
+
+/* Sidebars (TOC & Filter) */
+body.dark-mode .sidenav, 
+body.dark-mode .fixed_header, 
+body.dark-mode .toc, 
+body.dark-mode body .toc,
+body.dark-mode .sidetoc,
+body.dark-mode .sidefilter {
+    background-color: #1e1e1e;
+    border-color: #333;
+}
+body.dark-mode .toc .nav > li > a {
+    color: #bbb;
+}
+body.dark-mode .toc .nav > li.active > a {
+    color: #58a6ff;
+}
+body.dark-mode .toc .nav > li > a:hover {
+    color: #ffffff;
+}
+body.dark-mode .toc-filter {
+    background-color: #2d2d2d;
+    color: #e0e0e0;
+}
+body.dark-mode .toc-filter > input {
+    background-color: #2d2d2d;
+    color: #e0e0e0;
+}
+
+/* Code and Syntax Highlighting */
+body.dark-mode code,
+body.dark-mode pre {
+    background-color: #252525;
+    color: #cccccc;
+    border-color: #444;
+}
+body.dark-mode a code {
+    color: #58a6ff;
+    background-color: #252525;
+}
+body.dark-mode pre > code .line-highlight {
+    background-color: #3e3e23; /* Dark yellow highlight */
+}
+
+/* Tables */
+body.dark-mode .table > tbody > tr > td, 
+body.dark-mode .table > tbody > tr > th, 
+body.dark-mode .table > thead > tr > th {
+    border-top-color: #444;
+    border-bottom-color: #444;
+}
+body.dark-mode .table-bordered,
+body.dark-mode .table-bordered > tbody > tr > td,
+body.dark-mode .table-bordered > thead > tr > th {
+    border-color: #444;
+}
+body.dark-mode .table-striped > tbody > tr:nth-of-type(odd) {
+    background-color: #1a1a1a;
+}
+body.dark-mode .table-hover > tbody > tr:hover {
+    background-color: #2a2a2a;
+}
+
+/* Search Bar */
+body.dark-mode .docs-search > .search-query {
+    background-color: #2d2d2d;
+    color: #ffffff;
+    border: 1px solid #444;
+}
+body.dark-mode .search-results-container {
+    background: rgba(25, 25, 25, 0.95);
+}
+
+/* Tabbed Content */
+body.dark-mode .tabGroup a[role="tab"] {
+    color: #aaaaaa;
+    border-bottom-color: #444;
+}
+body.dark-mode .tabGroup a[role="tab"]:hover {
+    color: #58a6ff;
+    border-bottom-color: #58a6ff;
+}
+body.dark-mode .tabGroup a[role="tab"][aria-selected="true"] {
+    color: #ffffff;
+    border-bottom-color: #58a6ff;
+}
+body.dark-mode .tabGroup section[role="tabpanel"] {
+    border-color: #444;
+    background-color: #1e1e1e;
+}
+
+/* Footer & Dividers */
+body.dark-mode .footer {
+    background-color: #1e1e1e;
+    border-color: #333;
+}
+body.dark-mode hr,
+body.dark-mode .inheritance h5, 
+body.dark-mode .inheritedMembers h5 {
+    border-color: #444;
+}
+
+/* Pagination & Breadcrumbs */
+body.dark-mode .breadcrumb {
+    background-color: #1e1e1e;
+}
+body.dark-mode .pagination > li > a, 
+body.dark-mode .pagination > li > span {
+    background-color: #1e1e1e;
+    border-color: #444;
+    color: #58a6ff;
+}
+body.dark-mode .pagination > .active > a {
+    background-color: #58a6ff;
+    border-color: #58a6ff;
+    color: #121212;
+}
+
+/* Trydiv & Panels */
+body.dark-mode .tryspan {
+    background-color: #252525;
+    border-color: #444;
+    color: #aaa;
+}
+body.dark-mode .tryspan:hover {
+    background-color: #58a6ff;
+    color: #121212;
+}
+body.dark-mode .panel-default {
+    background-color: #1e1e1e;
+    border-color: #444;
+}
+body.dark-mode .panel-default > .panel-heading {
+    background-color: #2d2d2d;
+    border-color: #444;
+    color: #e0e0e0;
+}
+
+/* Alerts & Callouts */
+body.dark-mode .alert,
+body.dark-mode .NOTE,
+body.dark-mode .TIP,
+body.dark-mode .WARNING,
+body.dark-mode .IMPORTANT,
+body.dark-mode .CAUTION,
+body.dark-mode .note,
+body.dark-mode .tip,
+body.dark-mode .warning,
+body.dark-mode .important,
+body.dark-mode .caution {
+    color: #e0e0e0;
+}
+
+body.dark-mode .NOTE,
+body.dark-mode .note,
+body.dark-mode .alert-info {
+    background-color: rgba(56, 139, 253, 0.15);
+    border-color: rgba(56, 139, 253, 0.4);
+}
+body.dark-mode .NOTE h5,
+body.dark-mode .NOTE h6,
+body.dark-mode .note h5,
+body.dark-mode .note h6,
+body.dark-mode .alert-info h5,
+body.dark-mode .alert-info h6,
+body.dark-mode .alert-info .alert-heading {
+    color: #58a6ff;
+}
+body.dark-mode .NOTE a,
+body.dark-mode .note a,
+body.dark-mode .alert-info a {
+    color: #79c0ff;
+}
+
+body.dark-mode .TIP,
+body.dark-mode .tip,
+body.dark-mode .alert-success {
+    background-color: rgba(46, 160, 67, 0.15);
+    border-color: rgba(46, 160, 67, 0.4);
+}
+body.dark-mode .TIP h5,
+body.dark-mode .TIP h6,
+body.dark-mode .tip h5,
+body.dark-mode .tip h6,
+body.dark-mode .alert-success h5,
+body.dark-mode .alert-success h6,
+body.dark-mode .alert-success .alert-heading {
+    color: #3fb950;
+}
+body.dark-mode .TIP a,
+body.dark-mode .tip a,
+body.dark-mode .alert-success a {
+    color: #56d364;
+}
+
+body.dark-mode .WARNING,
+body.dark-mode .warning,
+body.dark-mode .alert-warning {
+    background-color: rgba(187, 128, 9, 0.15);
+    border-color: rgba(187, 128, 9, 0.4);
+}
+body.dark-mode .WARNING h5,
+body.dark-mode .WARNING h6,
+body.dark-mode .warning h5,
+body.dark-mode .warning h6,
+body.dark-mode .alert-warning h5,
+body.dark-mode .alert-warning h6,
+body.dark-mode .alert-warning .alert-heading {
+    color: #e3b341;
+}
+body.dark-mode .WARNING a,
+body.dark-mode .warning a,
+body.dark-mode .alert-warning a {
+    color: #f0883e;
+}
+
+body.dark-mode .IMPORTANT,
+body.dark-mode .important {
+    background-color: rgba(163, 113, 247, 0.15);
+    border-color: rgba(163, 113, 247, 0.4);
+}
+body.dark-mode .IMPORTANT h5,
+body.dark-mode .IMPORTANT h6,
+body.dark-mode .important h5,
+body.dark-mode .important h6 {
+    color: #bc8cff;
+}
+body.dark-mode .IMPORTANT a,
+body.dark-mode .important a {
+    color: #bc8cff;
+}
+
+body.dark-mode .CAUTION,
+body.dark-mode .caution,
+body.dark-mode .alert-danger {
+    background-color: rgba(248, 81, 73, 0.15);
+    border-color: rgba(248, 81, 73, 0.4);
+}
+body.dark-mode .CAUTION h5,
+body.dark-mode .CAUTION h6,
+body.dark-mode .caution h5,
+body.dark-mode .caution h6,
+body.dark-mode .alert-danger h5,
+body.dark-mode .alert-danger h6,
+body.dark-mode .alert-danger .alert-heading {
+    color: #f85149;
+}
+body.dark-mode .CAUTION a,
+body.dark-mode .caution a,
+body.dark-mode .alert-danger a {
+    color: #ff7b72;
+}
+
+body.dark-mode .NOTE code,
+body.dark-mode .TIP code,
+body.dark-mode .WARNING code,
+body.dark-mode .IMPORTANT code,
+body.dark-mode .CAUTION code,
+body.dark-mode .alert code {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #e0e0e0;
+}
+
+
+/* Theme Toggle Header Button Styling */
+#theme-toggle {
+    cursor: pointer;
+    font-size: 16px; 
+    display: flex;
+    align-items: center;
+    height: 100%;
+    color: #e0e0e0;
+}
+
+#theme-toggle:hover,
+#theme-toggle:focus {
+    color: #ffffff;
+    text-decoration: none;
+}

@@ -1,9 +1,72 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KaijuAgent | Kaiju Agents</title><style>
-body{font:1rem/1.6 system-ui,sans-serif;max-width:54rem;margin:2rem auto;padding:0 1rem;color:#222}
-img{max-width:100%;height:auto}pre{padding:1em;background:#f2f4f5;overflow:auto}a{color:#174a90}
-</style></head><body><nav><a href="../index.html">Kaiju Agents manual</a></nav><main><h1 id="kaijuagent">KaijuAgent</h1>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KaijuAgent | Kaiju Agents</title>
+  <link rel="icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../styles/docfx.vendor.css">
+  <link rel="stylesheet" href="../styles/docfx.css">
+  <link rel="stylesheet" href="../styles/main.css">
+  <link rel="stylesheet" href="../styles/offline.css">
+  <script defer src="../styles/offline.js"></script>
+</head>
+<body id="top">
+  <div id="wrapper">
+    <header>
+      <nav class="navbar navbar-inverse" aria-label="Documentation">
+        <div class="container offline-navbar">
+          <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
+            <img id="logo" src="../logo.svg" alt="Kaiju Agents">
+          </a>
+          <ul class="nav navbar-nav"><li><a href="../index.html">Manual</a></li>
+<li class="active"><a href="../api/index.html" aria-current="page">Scripting API</a></li></ul>
+          <button type="button" id="theme-toggle" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode">
+            <span class="glyphicon glyphicon-adjust" aria-hidden="true"></span>
+          </button>
+        </div>
+      </nav>
+      <div class="subnav navbar navbar-default">
+        <div class="container">
+          <ol class="breadcrumb"><li>Kaiju Agents</li><li>Scripting API</li></ol>
+        </div>
+      </div>
+    </header>
+    <main class="container body-content">
+      <details class="offline-contents" open>
+        <summary>Scripting API contents</summary>
+        <nav class="sidenav" aria-label="Scripting API contents">
+          <div class="sidetoc">
+            <div class="toc"><ul class="nav level1"><li><a href="index.html">Scripting reference</a></li>
+<li><a href="KaijuSolutions.Agents.html">KaijuSolutions.Agents</a></li>
+<li><a href="KaijuSolutions.Agents.Actuators.html">KaijuSolutions.Agents.Actuators</a></li>
+<li><a href="KaijuSolutions.Agents.Editor.Graphs.html">KaijuSolutions.Agents.Editor.Graphs</a></li>
+<li><a href="KaijuSolutions.Agents.Exercises.CTF.html">KaijuSolutions.Agents.Exercises.CTF</a></li>
+<li><a href="KaijuSolutions.Agents.Exercises.Cleaner.html">KaijuSolutions.Agents.Exercises.Cleaner</a></li>
+<li><a href="KaijuSolutions.Agents.Exercises.Microbes.html">KaijuSolutions.Agents.Exercises.Microbes</a></li>
+<li><a href="KaijuSolutions.Agents.Extensions.html">KaijuSolutions.Agents.Extensions</a></li>
+<li><a href="KaijuSolutions.Agents.Graphs.html">KaijuSolutions.Agents.Graphs</a></li>
+<li><a href="KaijuSolutions.Agents.Graphs.GraphGuard.html">KaijuSolutions.Agents.Graphs.GraphGuard</a></li>
+<li><a href="KaijuSolutions.Agents.KaijuAgentsMatcher.html">KaijuSolutions.Agents.KaijuAgentsMatcher</a></li>
+<li><a href="KaijuSolutions.Agents.Learning.html">KaijuSolutions.Agents.Learning</a></li>
+<li><a href="KaijuSolutions.Agents.Movement.html">KaijuSolutions.Agents.Movement</a></li>
+<li><a href="KaijuSolutions.Agents.Pipeline.Editor.html">KaijuSolutions.Agents.Pipeline.Editor</a></li>
+<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab</a></li>
+<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent</a></li>
+<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor</a></li>
+<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh</a></li>
+<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall</a></li>
+<li><a href="KaijuSolutions.Agents.Samples.html">KaijuSolutions.Agents.Samples</a></li>
+<li><a href="KaijuSolutions.Agents.Samples.BoxDestroyer.html">KaijuSolutions.Agents.Samples.BoxDestroyer</a></li>
+<li><a href="KaijuSolutions.Agents.Samples.Keyboard.html">KaijuSolutions.Agents.Samples.Keyboard</a></li>
+<li><a href="KaijuSolutions.Agents.Samples.Movement.html">KaijuSolutions.Agents.Samples.Movement</a></li>
+<li><a href="KaijuSolutions.Agents.Sensors.html">KaijuSolutions.Agents.Sensors</a></li></ul></div>
+          </div>
+        </nav>
+      </details>
+      <div class="article row grid-right">
+        <div class="col-md-10">
+          <article class="content wrap" id="_content"><h1 id="kaijuagent">KaijuAgent</h1>
 <p>Base agent class.</p>
 <pre><code class="language-csharp">public abstract class KaijuAgent : KaijuBehaviour
 </code></pre>
@@ -728,4 +791,143 @@ img{max-width:100%;height:auto}pre{padding:1em;background:#f2f4f5;overflow:auto}
 <p>Implicit conversion to an unsigned long integer based on the number of Movements.</p>
 <pre><code class="language-csharp">public static implicit operator ulong? ([NotNull] KaijuAgent a)
 </code></pre>
-<p>Implicit conversion to a nullable unsigned long integer based on the number of Movements.</p></main></body></html>
+<p>Implicit conversion to a nullable unsigned long integer based on the number of Movements.</p></article>
+        </div>
+        <aside class="hidden-xs hidden-sm col-md-2">
+          <div class="sideaffix">
+            <nav class="bs-docs-sidebar affix" id="affix" aria-label="In this article">
+              <h5>In This Article</h5>
+              <input class="form-control" id="affix-filter" type="search" placeholder="Filter…" aria-label="Filter headings">
+              <ul class="nav"><li><a href="#onmovespeed">OnMoveSpeed</a></li>
+<li><a href="#onmovespeedglobal">OnMoveSpeedGlobal</a></li>
+<li><a href="#onmoveacceleration">OnMoveAcceleration</a></li>
+<li><a href="#onmoveaccelerationglobal">OnMoveAccelerationGlobal</a></li>
+<li><a href="#onlookspeed">OnLookSpeed</a></li>
+<li><a href="#onlookspeedglobal">OnLookSpeedGlobal</a></li>
+<li><a href="#onautorotate">OnAutoRotate</a></li>
+<li><a href="#onautorotateglobal">OnAutoRotateGlobal</a></li>
+<li><a href="#onlooktarget">OnLookTarget</a></li>
+<li><a href="#onlooktargetglobal">OnLookTargetGlobal</a></li>
+<li><a href="#onmove">OnMove</a></li>
+<li><a href="#onmoveglobal">OnMoveGlobal</a></li>
+<li><a href="#onenabled">OnEnabled</a></li>
+<li><a href="#onenabledglobal">OnEnabledGlobal</a></li>
+<li><a href="#ondisabled">OnDisabled</a></li>
+<li><a href="#ondisabledglobal">OnDisabledGlobal</a></li>
+<li><a href="#ondestroyed">OnDestroyed</a></li>
+<li><a href="#ondestroyedglobal">OnDestroyedGlobal</a></li>
+<li><a href="#onmovementstarted">OnMovementStarted</a></li>
+<li><a href="#onmovementstopped">OnMovementStopped</a></li>
+<li><a href="#onmovementperformed">OnMovementPerformed</a></li>
+<li><a href="#onautomaticsense">OnAutomaticSense</a></li>
+<li><a href="#onautomaticsenseglobal">OnAutomaticSenseGlobal</a></li>
+<li><a href="#onsense">OnSense</a></li>
+<li><a href="#onsensorenabled">OnSensorEnabled</a></li>
+<li><a href="#onsensordisabled">OnSensorDisabled</a></li>
+<li><a href="#onactuatorenabled">OnActuatorEnabled</a></li>
+<li><a href="#onactuatordisabled">OnActuatorDisabled</a></li>
+<li><a href="#onactuatorstarted">OnActuatorStarted</a></li>
+<li><a href="#onactuatorexecuting">OnActuatorExecuting</a></li>
+<li><a href="#onactuatordone">OnActuatorDone</a></li>
+<li><a href="#onactuatorinterrupted">OnActuatorInterrupted</a></li>
+<li><a href="#onactuatorfailed">OnActuatorFailed</a></li>
+<li><a href="#physicsagent">PhysicsAgent</a></li>
+<li><a href="#movespeed">MoveSpeed</a></li>
+<li><a href="#moveacceleration">MoveAcceleration</a></li>
+<li><a href="#lookspeed">LookSpeed</a></li>
+<li><a href="#autorotate">AutoRotate</a></li>
+<li><a href="#sensors">Sensors</a></li>
+<li><a href="#sensorscount">SensorsCount</a></li>
+<li><a href="#registersensor">RegisterSensor</a></li>
+<li><a href="#unregistersensor">UnregisterSensor</a></li>
+<li><a href="#actuators">Actuators</a></li>
+<li><a href="#actuatorscount">ActuatorsCount</a></li>
+<li><a href="#registeractuator">RegisterActuator</a></li>
+<li><a href="#unregisteractuator">UnregisterActuator</a></li>
+<li><a href="#identifiers">Identifiers</a></li>
+<li><a href="#configuration">configuration</a></li>
+<li><a href="#globalcontrol">globalControl</a></li>
+<li><a href="#control">Control</a></li>
+<li><a href="#control3">Control3</a></li>
+<li><a href="#velocity">Velocity</a></li>
+<li><a href="#velocity3">Velocity3</a></li>
+<li><a href="#relativevelocity">RelativeVelocity</a></li>
+<li><a href="#relativevelocity3">RelativeVelocity3</a></li>
+<li><a href="#moveforward">MoveForward</a></li>
+<li><a href="#moveforward3">MoveForward3</a></li>
+<li><a href="#movements">Movements</a></li>
+<li><a href="#movementscount">MovementsCount</a></li>
+<li><a href="#moving">Moving</a></li>
+<li><a href="#spin">Spin</a></li>
+<li><a href="#lookangle">LookAngle</a></li>
+<li><a href="#lookvector">LookVector</a></li>
+<li><a href="#lookvector3">LookVector3</a></li>
+<li><a href="#looktransform">LookTransform</a></li>
+<li><a href="#lookgameobject">LookGameObject</a></li>
+<li><a href="#lookcomponent">LookComponent</a></li>
+<li><a href="#targetagent">TargetAgent</a></li>
+<li><a href="#targetcomponent">TargetComponent</a></li>
+<li><a href="#looking">Looking</a></li>
+<li><a href="#lookdistance">LookDistance</a></li>
+<li><a href="#movementweights">MovementWeights</a></li>
+<li><a href="#getradius">GetRadius</a></li>
+<li><a href="#setup">Setup</a></li>
+<li><a href="#calculatevelocity">CalculateVelocity</a></li>
+<li><a href="#simulationentity">SimulationEntity</a></li>
+<li><a href="#freeflight">FreeFlight</a></li>
+<li><a href="#onenable">OnEnable</a></li>
+<li><a href="#ondisable">OnDisable</a></li>
+<li><a href="#spawn">Spawn</a></li>
+<li><a href="#despawn">Despawn</a></li>
+<li><a href="#clearidentifiers">ClearIdentifiers</a></li>
+<li><a href="#hasidentifier">HasIdentifier</a></li>
+<li><a href="#hasanyidentifier">HasAnyIdentifier</a></li>
+<li><a href="#addidentifier">AddIdentifier</a></li>
+<li><a href="#addidentifiers">AddIdentifiers</a></li>
+<li><a href="#removeidentifier">RemoveIdentifier</a></li>
+<li><a href="#removeidentifiers">RemoveIdentifiers</a></li>
+<li><a href="#setidentifier">SetIdentifier</a></li>
+<li><a href="#setidentifiers">SetIdentifiers</a></li>
+<li><a href="#stop">Stop</a></li>
+<li><a href="#stoplooking">StopLooking</a></li>
+<li><a href="#seek">Seek</a></li>
+<li><a href="#pursue">Pursue</a></li>
+<li><a href="#flee">Flee</a></li>
+<li><a href="#evade">Evade</a></li>
+<li><a href="#wander">Wander</a></li>
+<li><a href="#separation">Separation</a></li>
+<li><a href="#obstacleavoidance">ObstacleAvoidance</a></li>
+<li><a href="#pathfollow">PathFollow</a></li>
+<li><a href="#onvalidate">OnValidate</a></li>
+<li><a href="#editorvisualize">EditorVisualize</a></li>
+<li><a href="#move">Move</a></li>
+<li><a href="#getsensor">GetSensor</a></li>
+<li><a href="#getsensors">GetSensors</a></li>
+<li><a href="#getactuator">GetActuator</a></li>
+<li><a href="#getactuators">GetActuators</a></li>
+<li><a href="#sense">Sense</a></li>
+<li><a href="#senseautomatic">SenseAutomatic</a></li>
+<li><a href="#sensorrun">SensorRun</a></li>
+<li><a href="#act">Act</a></li>
+<li><a href="#actuatorstarted">ActuatorStarted</a></li>
+<li><a href="#actuatorexecuting">ActuatorExecuting</a></li>
+<li><a href="#actuatordone">ActuatorDone</a></li>
+<li><a href="#actuatorinterrupted">ActuatorInterrupted</a></li>
+<li><a href="#actuatorfailed">ActuatorFailed</a></li>
+<li><a href="#look">Look</a></li>
+<li><a href="#tostring">ToString</a></li></ul>
+            </nav>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <div class="grad-bottom"></div>
+      <div class="footer"><div class="container">
+        <a href="https://kaijusolutions.ca">Kaiju Solutions Inc.</a>
+        <a href="#top" class="pull-right">Back to top</a>
+      </div></div>
+    </footer>
+  </div>
+</body>
+</html>

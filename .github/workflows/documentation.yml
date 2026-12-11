@@ -108,7 +108,18 @@ jobs:
         shell: pwsh
 
       - name: Install DocFX
-        run: choco install -y docfx
+        shell: pwsh
+        run: |
+          $archive = Join-Path $env:RUNNER_TEMP 'docfx-2.59.4.zip'
+          $install = Join-Path $env:RUNNER_TEMP 'docfx-2.59.4'
+          Invoke-WebRequest -Uri 'https://github.com/dotnet/docfx/releases/download/v2.59.4/docfx.zip' -OutFile $archive
+          if ((Get-FileHash -LiteralPath $archive -Algorithm SHA256).Hash -ne '6de3058630cd89eeee8157d26a81d508a3ce5c0b64b0473c6360bf10a985a52b') {
+            throw 'DocFX archive checksum mismatch.'
+          }
+          Expand-Archive -LiteralPath $archive -DestinationPath $install -Force
+          $docfx = Get-ChildItem -LiteralPath $install -Filter 'docfx.exe' -File -Recurse | Select-Object -First 1
+          if (-not $docfx) { throw 'DocFX executable missing from archive.' }
+          $docfx.DirectoryName | Out-File -FilePath $env:GITHUB_PATH -Encoding utf8 -Append
 
         # Ensure a clean build for safety.
       - name: Clean DocFX Intermediate Files

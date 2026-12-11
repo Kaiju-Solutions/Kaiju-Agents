@@ -3,6 +3,7 @@ import argparse
 import html
 from pathlib import Path
 import re
+from string import Template
 
 from api_reference import generate
 import markdown
@@ -10,6 +11,25 @@ import markdown
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "Documentation"
 TARGET = ROOT / "Packages/ca.kaijusolutions.agents/Documentation~"
+OFFLINE = SOURCE / "offline"
+
+
+def navigation(entries, current):
+    items = []
+    for href, label in entries:
+        active = ' class="active"' if href == current else ""
+        selected = ' aria-current="page"' if href == current else ""
+        items.append(f'<li{active}><a href="{html.escape(href)}"{selected}>{html.escape(label)}</a></li>')
+    return "\n".join(items)
+
+
+def article_navigation(headings):
+    return "\n".join(
+        f'<li><a href="#{html.escape(heading["id"])}">{html.escape(heading["name"])}</a>'
+        + (f'<ul class="nav">{article_navigation(heading["children"])}</ul>' if heading["children"] else "")
+        + "</li>"
+        for heading in headings
+    )
 
 
 def build(check=False):
@@ -36,20 +56,46 @@ def build(check=False):
     pages["index.md"] = "# Kaiju Agents\n\nOffline manual for Unity 6.7 and Unity 7.\n\n" + "\n".join(
         f"- [{title}]({name})" for title, name in sorted(titles, key=lambda item: item[1] != "getting-started.md")) + "\n"
     pages["index.md"] += "- [Scripting reference](api/index.md)\n"
+    template = Template((OFFLINE / "page.html").read_text(encoding="utf-8"))
+    manual_sidebar = [(str(Path(name).with_suffix(".html")), title)
+                      for title, name in sorted(titles, key=lambda item: item[1] != "getting-started.md")]
+    api_sidebar = [("index.html", "Scripting reference")] + [
+        (href + ".html", label)
+        for label, href in re.findall(r"^- \[([^\]]+)\]\(([^)]+)\.md\)$", pages["api/index.md"], re.M)
+    ]
     for name, body in pages.items():
         outputs[name] = body.encode("utf-8")
-        article = markdown.markdown(body, extensions=["fenced_code", "tables", "toc", "sane_lists"])
+        renderer = markdown.Markdown(extensions=["fenced_code", "tables", "toc", "sane_lists"])
+        article = renderer.convert(body)
         article = re.sub(r'href="([\w./-]+)\.md([#"])', r'href="\1.html\2', article)
+        article = article.replace("<table>", '<table class="table table-bordered table-striped">')
         title = html.escape(body.splitlines()[0].lstrip("# "))
-        home = "../index.html" if name.startswith("api/") else "index.html"
-        page = f"""<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} | Kaiju Agents</title><style>
-body{{font:1rem/1.6 system-ui,sans-serif;max-width:54rem;margin:2rem auto;padding:0 1rem;color:#222}}
-img{{max-width:100%;height:auto}}pre{{padding:1em;background:#f2f4f5;overflow:auto}}a{{color:#174a90}}
-</style></head><body><nav><a href="{home}">Kaiju Agents manual</a></nav><main>{article}</main></body></html>
-"""
-        outputs[Path(name).with_suffix(".html").as_posix()] = page.encode("utf-8")
+        is_api = name.startswith("api/")
+        prefix = "../" if is_api else ""
+        output_name = Path(name).with_suffix(".html")
+        headings = renderer.toc_tokens
+        if headings and headings[0]["level"] == 1:
+            headings = headings[0]["children"]
+        heading_links = article_navigation(headings)
+        section = "Scripting API" if is_api else "Manual"
+        page = template.substitute(
+            title=title, root=prefix, article=article,
+            top_navigation=navigation(
+                [(prefix + "index.html", "Manual"), (prefix + "api/index.html", "Scripting API")],
+                prefix + ("api/index.html" if is_api else "index.html"),
+            ),
+            section=section,
+            sidebar=navigation(api_sidebar if is_api else manual_sidebar, output_name.name),
+            headings=heading_links,
+            affix_hidden="" if heading_links else " hidden",
+        )
+        outputs[output_name.as_posix()] = page.encode("utf-8")
+    for folder in ("styles", "fonts"):
+        for asset in (OFFLINE / folder).iterdir():
+            outputs[f"{folder}/{asset.name}"] = asset.read_bytes()
+    outputs["styles/main.css"] = (SOURCE / "custom/styles/main.css").read_bytes()
+    for asset in (SOURCE / "resources").iterdir():
+        outputs[asset.name] = asset.read_bytes()
     for image in (SOURCE / "img").glob("*"):
         outputs[f"img/{image.name}"] = image.read_bytes()
     # The directory is generated exclusively by this builder.
@@ -62,8 +108,9 @@ img{{max-width:100%;height:auto}}pre{{padding:1em;background:#f2f4f5;overflow:au
         path = TARGET / name
         if check:
             existing = path.read_bytes() if path.is_file() else None
-            if existing and path.suffix in (".md", ".html"):
+            if existing and path.suffix in (".md", ".html", ".js", ".css", ".svg", ".txt"):
                 existing = existing.replace(b"\r\n", b"\n")
+                data = data.replace(b"\r\n", b"\n")
             if existing != data:
                 raise SystemExit(f"Offline documentation differs: {path}")
         else:

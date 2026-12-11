@@ -1,9 +1,72 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KaijuAgentsDistance3Sorter | Kaiju Agents</title><style>
-body{font:1rem/1.6 system-ui,sans-serif;max-width:54rem;margin:2rem auto;padding:0 1rem;color:#222}
-img{max-width:100%;height:auto}pre{padding:1em;background:#f2f4f5;overflow:auto}a{color:#174a90}
-</style></head><body><nav><a href="../index.html">Kaiju Agents manual</a></nav><main><h1 id="kaijuagentsdistance3sorter">KaijuAgentsDistance3Sorter</h1>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KaijuAgentsDistance3Sorter | Kaiju Agents</title>
+  <link rel="icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../styles/docfx.vendor.css">
+  <link rel="stylesheet" href="../styles/docfx.css">
+  <link rel="stylesheet" href="../styles/main.css">
+  <link rel="stylesheet" href="../styles/offline.css">
+  <script defer src="../styles/offline.js"></script>
+</head>
+<body id="top">
+  <div id="wrapper">
+    <header>
+      <nav class="navbar navbar-inverse" aria-label="Documentation">
+        <div class="container offline-navbar">
+          <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
+            <img id="logo" src="../logo.svg" alt="Kaiju Agents">
+          </a>
+          <ul class="nav navbar-nav"><li><a href="../index.html">Manual</a></li>
+<li class="active"><a href="../api/index.html" aria-current="page">Scripting API</a></li></ul>
+          <button type="button" id="theme-toggle" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode">
+            <span class="glyphicon glyphicon-adjust" aria-hidden="true"></span>
+          </button>
+        </div>
+      </nav>
+      <div class="subnav navbar navbar-default">
+        <div class="container">
+          <ol class="breadcrumb"><li>Kaiju Agents</li><li>Scripting API</li></ol>
+        </div>
+      </div>
+    </header>
+    <main class="container body-content">
+      <details class="offline-contents" open>
+        <summary>Scripting API contents</summary>
+        <nav class="sidenav" aria-label="Scripting API contents">
+          <div class="sidetoc">
+            <div class="toc"><ul class="nav level1"><li><a href="index.html">Scripting reference</a></li>
+<li><a href="KaijuSolutions.Agents.html">KaijuSolutions.Agents</a></li>
+<li><a href="KaijuSolutions.Agents.Actuators.html">KaijuSolutions.Agents.Actuators</a></li>
+<li><a href="KaijuSolutions.Agents.Editor.Graphs.html">KaijuSolutions.Agents.Editor.Graphs</a></li>
+<li><a href="KaijuSolutions.Agents.Exercises.CTF.html">KaijuSolutions.Agents.Exercises.CTF</a></li>
+<li><a href="KaijuSolutions.Agents.Exercises.Cleaner.html">KaijuSolutions.Agents.Exercises.Cleaner</a></li>
+<li><a href="KaijuSolutions.Agents.Exercises.Microbes.html">KaijuSolutions.Agents.Exercises.Microbes</a></li>
+<li><a href="KaijuSolutions.Agents.Extensions.html">KaijuSolutions.Agents.Extensions</a></li>
+<li><a href="KaijuSolutions.Agents.Graphs.html">KaijuSolutions.Agents.Graphs</a></li>
+<li><a href="KaijuSolutions.Agents.Graphs.GraphGuard.html">KaijuSolutions.Agents.Graphs.GraphGuard</a></li>
+<li><a href="KaijuSolutions.Agents.KaijuAgentsMatcher.html">KaijuSolutions.Agents.KaijuAgentsMatcher</a></li>
+<li><a href="KaijuSolutions.Agents.Learning.html">KaijuSolutions.Agents.Learning</a></li>
+<li><a href="KaijuSolutions.Agents.Movement.html">KaijuSolutions.Agents.Movement</a></li>
+<li><a href="KaijuSolutions.Agents.Pipeline.Editor.html">KaijuSolutions.Agents.Pipeline.Editor</a></li>
+<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab</a></li>
+<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent</a></li>
+<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor</a></li>
+<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh</a></li>
+<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall</a></li>
+<li><a href="KaijuSolutions.Agents.Samples.html">KaijuSolutions.Agents.Samples</a></li>
+<li><a href="KaijuSolutions.Agents.Samples.BoxDestroyer.html">KaijuSolutions.Agents.Samples.BoxDestroyer</a></li>
+<li><a href="KaijuSolutions.Agents.Samples.Keyboard.html">KaijuSolutions.Agents.Samples.Keyboard</a></li>
+<li><a href="KaijuSolutions.Agents.Samples.Movement.html">KaijuSolutions.Agents.Samples.Movement</a></li>
+<li><a href="KaijuSolutions.Agents.Sensors.html">KaijuSolutions.Agents.Sensors</a></li></ul></div>
+          </div>
+        </nav>
+      </details>
+      <div class="article row grid-right">
+        <div class="col-md-10">
+          <article class="content wrap" id="_content"><h1 id="kaijuagentsdistance3sorter">KaijuAgentsDistance3Sorter</h1>
 <p>Comparer class to sort by distance along all three axes. Used in the extension methods found in KaijuAgentsSortDistance3.</p>
 <pre><code class="language-csharp">public sealed class KaijuAgentsDistance3Sorter : IComparer&lt;Vector2&gt;, IComparer&lt;Vector3&gt;, IComparer&lt;Transform&gt;, IComparer&lt;Component&gt;, IComparer&lt;GameObject&gt;
 </code></pre>
@@ -503,4 +566,42 @@ img{max-width:100%;height:auto}pre{padding:1em;background:#f2f4f5;overflow:auto}
 <p>Implicit conversion to a Vector3 from the position.</p>
 <pre><code class="language-csharp">public static implicit operator Vector3? ([NotNull] KaijuAgentsDistance3Sorter s)
 </code></pre>
-<p>Implicit conversion to a nullable Vector3 from the position.</p></main></body></html>
+<p>Implicit conversion to a nullable Vector3 from the position.</p></article>
+        </div>
+        <aside class="hidden-xs hidden-sm col-md-2">
+          <div class="sideaffix">
+            <nav class="bs-docs-sidebar affix" id="affix" aria-label="In this article">
+              <h5>In This Article</h5>
+              <input class="form-control" id="affix-filter" type="search" placeholder="Filter…" aria-label="Filter headings">
+              <ul class="nav"><li><a href="#position2">Position2</a></li>
+<li><a href="#positiontransform">PositionTransform</a></li>
+<li><a href="#positioncomponent">PositionComponent</a></li>
+<li><a href="#positiongameobject">PositionGameObject</a></li>
+<li><a href="#forward3">Forward3</a></li>
+<li><a href="#forwardtransform">ForwardTransform</a></li>
+<li><a href="#forwardcomponent">ForwardComponent</a></li>
+<li><a href="#forwardgameobject">ForwardGameObject</a></li>
+<li><a href="#position">Position</a></li>
+<li><a href="#farthest">Farthest</a></li>
+<li><a href="#mode">Mode</a></li>
+<li><a href="#forward">Forward</a></li>
+<li><a href="#kaijuagentsdistance3sorter_1">KaijuAgentsDistance3Sorter</a></li>
+<li><a href="#set">Set</a></li>
+<li><a href="#comparedistance3">CompareDistance3</a></li>
+<li><a href="#compare">Compare</a></li>
+<li><a href="#tostring">ToString</a></li></ul>
+            </nav>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <div class="grad-bottom"></div>
+      <div class="footer"><div class="container">
+        <a href="https://kaijusolutions.ca">Kaiju Solutions Inc.</a>
+        <a href="#top" class="pull-right">Back to top</a>
+      </div></div>
+    </footer>
+  </div>
+</body>
+</html>

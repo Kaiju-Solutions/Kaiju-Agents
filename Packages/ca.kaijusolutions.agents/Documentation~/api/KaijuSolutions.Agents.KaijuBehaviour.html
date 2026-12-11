@@ -1,9 +1,72 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KaijuBehaviour | Kaiju Agents</title><style>
-body{font:1rem/1.6 system-ui,sans-serif;max-width:54rem;margin:2rem auto;padding:0 1rem;color:#222}
-img{max-width:100%;height:auto}pre{padding:1em;background:#f2f4f5;overflow:auto}a{color:#174a90}
-</style></head><body><nav><a href="../index.html">Kaiju Agents manual</a></nav><main><h1 id="kaijubehaviour">KaijuBehaviour</h1>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KaijuBehaviour | Kaiju Agents</title>
+  <link rel="icon" href="../favicon.ico">
+  <link rel="stylesheet" href="../styles/docfx.vendor.css">
+  <link rel="stylesheet" href="../styles/docfx.css">
+  <link rel="stylesheet" href="../styles/main.css">
+  <link rel="stylesheet" href="../styles/offline.css">
+  <script defer src="../styles/offline.js"></script>
+</head>
+<body id="top">
+  <div id="wrapper">
+    <header>
+      <nav class="navbar navbar-inverse" aria-label="Documentation">
+        <div class="container offline-navbar">
+          <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
+            <img id="logo" src="../logo.svg" alt="Kaiju Agents">
+          </a>
+          <ul class="nav navbar-nav"><li><a href="../index.html">Manual</a></li>
+<li class="active"><a href="../api/index.html" aria-current="page">Scripting API</a></li></ul>
+          <button type="button" id="theme-toggle" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode">
+            <span class="glyphicon glyphicon-adjust" aria-hidden="true"></span>
+          </button>
+        </div>
+      </nav>
+      <div class="subnav navbar navbar-default">
+        <div class="container">
+          <ol class="breadcrumb"><li>Kaiju Agents</li><li>Scripting API</li></ol>
+        </div>
+      </div>
+    </header>
+    <main class="container body-content">
+      <details class="offline-contents" open>
+        <summary>Scripting API contents</summary>
+        <nav class="sidenav" aria-label="Scripting API contents">
+          <div class="sidetoc">
+            <div class="toc"><ul class="nav level1"><li><a href="index.html">Scripting reference</a></li>
+<li><a href="KaijuSolutions.Agents.html">KaijuSolutions.Agents</a></li>
+<li><a href="KaijuSolutions.Agents.Actuators.html">KaijuSolutions.Agents.Actuators</a></li>
+<li><a href="KaijuSolutions.Agents.Editor.Graphs.html">KaijuSolutions.Agents.Editor.Graphs</a></li>
+<li><a href="KaijuSolutions.Agents.Exercises.CTF.html">KaijuSolutions.Agents.Exercises.CTF</a></li>
+<li><a href="KaijuSolutions.Agents.Exercises.Cleaner.html">KaijuSolutions.Agents.Exercises.Cleaner</a></li>
+<li><a href="KaijuSolutions.Agents.Exercises.Microbes.html">KaijuSolutions.Agents.Exercises.Microbes</a></li>
+<li><a href="KaijuSolutions.Agents.Extensions.html">KaijuSolutions.Agents.Extensions</a></li>
+<li><a href="KaijuSolutions.Agents.Graphs.html">KaijuSolutions.Agents.Graphs</a></li>
+<li><a href="KaijuSolutions.Agents.Graphs.GraphGuard.html">KaijuSolutions.Agents.Graphs.GraphGuard</a></li>
+<li><a href="KaijuSolutions.Agents.KaijuAgentsMatcher.html">KaijuSolutions.Agents.KaijuAgentsMatcher</a></li>
+<li><a href="KaijuSolutions.Agents.Learning.html">KaijuSolutions.Agents.Learning</a></li>
+<li><a href="KaijuSolutions.Agents.Movement.html">KaijuSolutions.Agents.Movement</a></li>
+<li><a href="KaijuSolutions.Agents.Pipeline.Editor.html">KaijuSolutions.Agents.Pipeline.Editor</a></li>
+<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab</a></li>
+<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent</a></li>
+<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor</a></li>
+<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh</a></li>
+<li><a href="KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall.html">KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall</a></li>
+<li><a href="KaijuSolutions.Agents.Samples.html">KaijuSolutions.Agents.Samples</a></li>
+<li><a href="KaijuSolutions.Agents.Samples.BoxDestroyer.html">KaijuSolutions.Agents.Samples.BoxDestroyer</a></li>
+<li><a href="KaijuSolutions.Agents.Samples.Keyboard.html">KaijuSolutions.Agents.Samples.Keyboard</a></li>
+<li><a href="KaijuSolutions.Agents.Samples.Movement.html">KaijuSolutions.Agents.Samples.Movement</a></li>
+<li><a href="KaijuSolutions.Agents.Sensors.html">KaijuSolutions.Agents.Sensors</a></li></ul></div>
+          </div>
+        </nav>
+      </details>
+      <div class="article row grid-right">
+        <div class="col-md-10">
+          <article class="content wrap" id="_content"><h1 id="kaijubehaviour">KaijuBehaviour</h1>
 <p>Base extended MonoBehaviour providing convenient helpers methods, mainly in relation to position and orientation.</p>
 <pre><code class="language-csharp">public abstract class KaijuBehaviour : MonoBehaviour
 </code></pre>
@@ -418,4 +481,97 @@ img{max-width:100%;height:auto}pre{padding:1em;background:#f2f4f5;overflow:auto}
 <p>Implicit conversion to a nullable Boolean if the behaviour is active.</p>
 <pre><code class="language-csharp">public static implicit operator string ([NotNull] KaijuBehaviour b)
 </code></pre>
-<p>Implicit conversion to a string.</p></main></body></html>
+<p>Implicit conversion to a string.</p></article>
+        </div>
+        <aside class="hidden-xs hidden-sm col-md-2">
+          <div class="sideaffix">
+            <nav class="bs-docs-sidebar affix" id="affix" aria-label="In this article">
+              <h5>In This Article</h5>
+              <input class="form-control" id="affix-filter" type="search" placeholder="Filter…" aria-label="Filter headings">
+              <ul class="nav"><li><a href="#onpresetposition">OnPreSetPosition</a></li>
+<li><a href="#onpresetpositionglobal">OnPreSetPositionGlobal</a></li>
+<li><a href="#onsetposition">OnSetPosition</a></li>
+<li><a href="#onsetpositionglobal">OnSetPositionGlobal</a></li>
+<li><a href="#onpresetorientation">OnPreSetOrientation</a></li>
+<li><a href="#onpresetorientationglobal">OnPreSetOrientationGlobal</a></li>
+<li><a href="#onsetorientation">OnSetOrientation</a></li>
+<li><a href="#onsetorientationglobal">OnSetOrientationGlobal</a></li>
+<li><a href="#onpresetscale">OnPreSetScale</a></li>
+<li><a href="#onpresetscaleglobal">OnPreSetScaleGlobal</a></li>
+<li><a href="#onsetscale">OnSetScale</a></li>
+<li><a href="#onsetscaleglobal">OnSetScaleGlobal</a></li>
+<li><a href="#position">Position</a></li>
+<li><a href="#position3">Position3</a></li>
+<li><a href="#localposition">LocalPosition</a></li>
+<li><a href="#localposition3">LocalPosition3</a></li>
+<li><a href="#x">X</a></li>
+<li><a href="#localx">LocalX</a></li>
+<li><a href="#y">Y</a></li>
+<li><a href="#localy">LocalY</a></li>
+<li><a href="#z">Z</a></li>
+<li><a href="#localz">LocalZ</a></li>
+<li><a href="#orientation">Orientation</a></li>
+<li><a href="#localorientation">LocalOrientation</a></li>
+<li><a href="#orientationangles">OrientationAngles</a></li>
+<li><a href="#localorientationangles">LocalOrientationAngles</a></li>
+<li><a href="#orientationquaternion">OrientationQuaternion</a></li>
+<li><a href="#localorientationquaternion">LocalOrientationQuaternion</a></li>
+<li><a href="#orientationx">OrientationX</a></li>
+<li><a href="#localorientationx">LocalOrientationX</a></li>
+<li><a href="#orientationy">OrientationY</a></li>
+<li><a href="#localorientationy">LocalOrientationY</a></li>
+<li><a href="#orientationz">OrientationZ</a></li>
+<li><a href="#localorientationz">LocalOrientationZ</a></li>
+<li><a href="#orientationquaternionx">OrientationQuaternionX</a></li>
+<li><a href="#localorientationquaternionx">LocalOrientationQuaternionX</a></li>
+<li><a href="#orientationquaterniony">OrientationQuaternionY</a></li>
+<li><a href="#localorientationquaterniony">LocalOrientationQuaternionY</a></li>
+<li><a href="#orientationquaternionz">OrientationQuaternionZ</a></li>
+<li><a href="#localorientationquaternionz">LocalOrientationQuaternionZ</a></li>
+<li><a href="#orientationquaternionw">OrientationQuaternionW</a></li>
+<li><a href="#localorientationquaternionw">LocalOrientationQuaternionW</a></li>
+<li><a href="#localscale">LocalScale</a></li>
+<li><a href="#localscalex">LocalScaleX</a></li>
+<li><a href="#localscaley">LocalScaleY</a></li>
+<li><a href="#localscalez">LocalScaleZ</a></li>
+<li><a href="#globalscale">GlobalScale</a></li>
+<li><a href="#globalscalex">GlobalScaleX</a></li>
+<li><a href="#globalscaley">GlobalScaleY</a></li>
+<li><a href="#globalscalez">GlobalScaleZ</a></li>
+<li><a href="#localtoworld">LocalToWorld</a></li>
+<li><a href="#worldtolocal">WorldToLocal</a></li>
+<li><a href="#forward">Forward</a></li>
+<li><a href="#forward3">Forward3</a></li>
+<li><a href="#backwards">Backwards</a></li>
+<li><a href="#up">Up</a></li>
+<li><a href="#down">Down</a></li>
+<li><a href="#right">Right</a></li>
+<li><a href="#left">Left</a></li>
+<li><a href="#parent">Parent</a></li>
+<li><a href="#root">Root</a></li>
+<li><a href="#childcount">ChildCount</a></li>
+<li><a href="#haschanged">HasChanged</a></li>
+<li><a href="#hierarchycount">HierarchyCount</a></li>
+<li><a href="#hierarchycapacity">HierarchyCapacity</a></li>
+<li><a href="#layer">Layer</a></li>
+<li><a href="#componentcount">ComponentCount</a></li>
+<li><a href="#activeinhierarchy">ActiveInHierarchy</a></li>
+<li><a href="#activeself">ActiveSelf</a></li>
+<li><a href="#isstatic">IsStatic</a></li>
+<li><a href="#scene">Scene</a></li>
+<li><a href="#tostring">ToString</a></li></ul>
+            </nav>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <div class="grad-bottom"></div>
+      <div class="footer"><div class="container">
+        <a href="https://kaijusolutions.ca">Kaiju Solutions Inc.</a>
+        <a href="#top" class="pull-right">Back to top</a>
+      </div></div>
+    </footer>
+  </div>
+</body>
+</html>

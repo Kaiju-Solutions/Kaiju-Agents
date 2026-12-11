@@ -1,9 +1,66 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Visual decision graphs | Kaiju Agents</title><style>
-body{font:1rem/1.6 system-ui,sans-serif;max-width:54rem;margin:2rem auto;padding:0 1rem;color:#222}
-img{max-width:100%;height:auto}pre{padding:1em;background:#f2f4f5;overflow:auto}a{color:#174a90}
-</style></head><body><nav><a href="index.html">Kaiju Agents manual</a></nav><main><h1 id="visual-decision-graphs">Visual decision graphs</h1>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visual decision graphs | Kaiju Agents</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="styles/docfx.vendor.css">
+  <link rel="stylesheet" href="styles/docfx.css">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/offline.css">
+  <script defer src="styles/offline.js"></script>
+</head>
+<body id="top">
+  <div id="wrapper">
+    <header>
+      <nav class="navbar navbar-inverse" aria-label="Documentation">
+        <div class="container offline-navbar">
+          <a class="navbar-brand" href="index.html" title="Kaiju Agents">
+            <img id="logo" src="logo.svg" alt="Kaiju Agents">
+          </a>
+          <ul class="nav navbar-nav"><li class="active"><a href="index.html" aria-current="page">Manual</a></li>
+<li><a href="api/index.html">Scripting API</a></li></ul>
+          <button type="button" id="theme-toggle" aria-label="Dark mode" aria-pressed="false" title="Toggle dark mode">
+            <span class="glyphicon glyphicon-adjust" aria-hidden="true"></span>
+          </button>
+        </div>
+      </nav>
+      <div class="subnav navbar navbar-default">
+        <div class="container">
+          <ol class="breadcrumb"><li>Kaiju Agents</li><li>Manual</li></ol>
+        </div>
+      </div>
+    </header>
+    <main class="container body-content">
+      <details class="offline-contents" open>
+        <summary>Manual contents</summary>
+        <nav class="sidenav" aria-label="Manual contents">
+          <div class="sidetoc">
+            <div class="toc"><ul class="nav level1"><li><a href="getting-started.html">Getting Started</a></li>
+<li><a href="actuators.html">Actuators</a></li>
+<li><a href="agents.html">Agents</a></li>
+<li class="active"><a href="behavior-graph.html" aria-current="page">Visual decision graphs</a></li>
+<li><a href="capture-the-flag.html">Capture the Flag</a></li>
+<li><a href="cleaner.html">Cleaner</a></li>
+<li><a href="components.html">Components</a></li>
+<li><a href="controllers.html">Controllers</a></li>
+<li><a href="developer-ui.html">Developer UI</a></li>
+<li><a href="extensions.html">Extensions</a></li>
+<li><a href="manager.html">Agent simulation and the manager API</a></li>
+<li><a href="microbes.html">Microbes</a></li>
+<li><a href="ml-agents.html">ML-Agents</a></li>
+<li><a href="movement.html">Movement</a></li>
+<li><a href="pipeline.html">Unity CLI and Pipeline</a></li>
+<li><a href="samples-and-exercises.html">Samples and Exercises</a></li>
+<li><a href="sensors.html">Sensors</a></li>
+<li><a href="utility-ai.html">Utility AI</a></li></ul></div>
+          </div>
+        </nav>
+      </details>
+      <div class="article row grid-right">
+        <div class="col-md-10">
+          <article class="content wrap" id="_content"><h1 id="visual-decision-graphs">Visual decision graphs</h1>
 <p>Import <strong>Visual Decisions</strong> from the package Samples tab and open <strong>Rescue Decisions</strong>. Select the rescue agent during Play Mode to inspect its active nodes and recent decisions. Open the Rescue state machine in the sample's Resources/KaijuDecisions folder and follow its Behavior references. Mission calls an HTN, whose primitive task calls a GOAP action. That action calls a Utility graph. The winning behavior tree runs a policy and invokes the C# pickup action.</p>
 <h2 id="create-a-behavior">Create a behavior</h2>
 <p>Use <strong>Assets &gt; Create &gt; Kaiju Agents</strong> for an empty decision graph or state machine. For a working template choose <strong>Assets &gt; Create &gt; Kaiju Agents &gt; Templates</strong> or use the Pipeline command <code>kaiju-agents create-graph</code> with a new asset path and a family. Choose StateMachine, BehaviorTree, Utility, Goap or Htn. Use the .kaijufsm extension for a state machine and .kaijugraph for the other families. A decision graph has one Entry node. Connect its Root port to a task, set the child count in the inspector, and connect the numbered child ports in execution order.</p>
@@ -32,4 +89,30 @@ run.Signal(&quot;alarm&quot;);
 <h2 id="run-an-ml-policy">Run an ML policy</h2>
 <p>Add Kaiju Graph Policy to an ML-Agents Agent and give the Policy node its service name. Seconds sets successful completion after a simulated duration. Condition can end it on arrival, a signal, or a C# predicate. Timeout returns TimedOut. The provider can complete on an episode boundary and has an explicit option to end an episode on release. An existing DecisionRequester retains its schedule. Without one, the policy requests one decision per graph tick. Custom Agent.OnActionReceived implementations should check AcceptActions before applying controls. Kaiju learning actuators check automatically.</p>
 <h2 id="automation">Automation</h2>
-<p>Use <code>unity command kaiju-agents validate-graph --path Assets/Patrol.kaijufsm</code> to inspect an imported graph, or compile-graph to force reimport. run-graph accepts JSON options containing path, ticks, delta and optional typed inputs and signals keyed by tick. Its isolated scenario supports built-in tasks and emits trace records with graph paths and stable node IDs. For a live agent in Play Mode, run trace-agent with operation=start, the hierarchy path and a tick count, then operation=read. Each tick includes the active graph stack and service name. Redirect the JSON CLI response to save a trace. The Visual Decisions sample exercises real inference when ML-Agents is installed.</p></main></body></html>
+<p>Use <code>unity command kaiju-agents validate-graph --path Assets/Patrol.kaijufsm</code> to inspect an imported graph, or compile-graph to force reimport. run-graph accepts JSON options containing path, ticks, delta and optional typed inputs and signals keyed by tick. Its isolated scenario supports built-in tasks and emits trace records with graph paths and stable node IDs. For a live agent in Play Mode, run trace-agent with operation=start, the hierarchy path and a tick count, then operation=read. Each tick includes the active graph stack and service name. Redirect the JSON CLI response to save a trace. The Visual Decisions sample exercises real inference when ML-Agents is installed.</p></article>
+        </div>
+        <aside class="hidden-xs hidden-sm col-md-2">
+          <div class="sideaffix">
+            <nav class="bs-docs-sidebar affix" id="affix" aria-label="In this article">
+              <h5>In This Article</h5>
+              <input class="form-control" id="affix-filter" type="search" placeholder="Filter…" aria-label="Filter headings">
+              <ul class="nav"><li><a href="#create-a-behavior">Create a behavior</a></li>
+<li><a href="#choose-a-pattern">Choose a pattern</a></li>
+<li><a href="#call-graphs-and-c">Call graphs and C</a></li>
+<li><a href="#run-an-ml-policy">Run an ML policy</a></li>
+<li><a href="#automation">Automation</a></li></ul>
+            </nav>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer>
+      <div class="grad-bottom"></div>
+      <div class="footer"><div class="container">
+        <a href="https://kaijusolutions.ca">Kaiju Solutions Inc.</a>
+        <a href="#top" class="pull-right">Back to top</a>
+      </div></div>
+    </footer>
+  </div>
+</body>
+</html>

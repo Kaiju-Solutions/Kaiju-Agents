@@ -1,1 +1,1 @@
-Open [the offline manual](Documentation~/index.md) or [the HTML edition](Documentation~/index.html).
+Open the [offline HTML documentation](Documentation~/index.html) or browse the [Markdown manual](Documentation~/index.md).
