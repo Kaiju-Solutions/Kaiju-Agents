@@ -1196,7 +1196,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://agents.kaijusolutions.ca/manual/behavior-graph.html</loc>
+    <loc>https://agents.kaijusolutions.ca/manual/agent-simulation-and-the-manager-api.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1236,11 +1236,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://agents.kaijusolutions.ca/manual/manager.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://agents.kaijusolutions.ca/manual/microbes.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -1256,11 +1251,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://agents.kaijusolutions.ca/manual/pipeline.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://agents.kaijusolutions.ca/manual/samples-and-exercises.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
@@ -1271,7 +1261,12 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://agents.kaijusolutions.ca/manual/utility-ai.html</loc>
+    <loc>https://agents.kaijusolutions.ca/manual/unity-cli-and-pipeline.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://agents.kaijusolutions.ca/manual/visual-decision-graphs.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>

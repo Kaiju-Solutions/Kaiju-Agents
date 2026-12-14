@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Visual Decision Graphs | Kaiju Agents</title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="Visual Decision Graphs | Kaiju Agents ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
+                <img id="logo" class="svg" src="../logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle" title="Show / Hide Table of Contents">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="">
+<h1 id="visual-decision-graphs">Visual Decision Graphs</h1>
+
+<p>Import <strong>Visual Decisions</strong> from the package Samples tab and open <strong>Rescue Decisions</strong>. Select the rescue agent during Play Mode to inspect its active nodes and recent decisions. Open the Rescue state machine in the sample&#39;s Resources/KaijuDecisions folder and follow its Behavior references. Mission calls an HTN, whose primitive task calls a GOAP action. That action calls a Utility graph. The winning behavior tree runs a policy and invokes the C# pickup action.</p>
+<h2 id="create-a-behavior">Create a Behavior</h2>
+<p>Use <strong>Assets &gt; Create &gt; Kaiju Agents</strong> for an empty decision graph or state machine. For a working template choose <strong>Assets &gt; Create &gt; Kaiju Agents &gt; Templates</strong> or use the Pipeline command <a href="../api/KaijuSolutions.Agents.Editor.Graphs.GraphCommands.html#KaijuSolutions_Agents_Editor_Graphs_GraphCommands_Create_System_String_" title="GraphCommands.Create(string);"><code>kaiju-agents create-graph</code></a> with a new asset path and a family. Choose <a href="../api/KaijuSolutions.Agents.Graphs.GraphFamily.html#KaijuSolutions_Agents_Graphs_GraphFamily_StateMachine" title="GraphFamily.StateMachine"><code>StateMachine</code></a>, <a href="../api/KaijuSolutions.Agents.Graphs.GraphFamily.html#KaijuSolutions_Agents_Graphs_GraphFamily_BehaviorTree" title="GraphFamily.BehaviorTree"><code>BehaviorTree</code></a>, <a href="../api/KaijuSolutions.Agents.Graphs.GraphFamily.html#KaijuSolutions_Agents_Graphs_GraphFamily_Utility" title="GraphFamily.Utility"><code>Utility</code></a>, <a href="../api/KaijuSolutions.Agents.Graphs.GraphFamily.html#KaijuSolutions_Agents_Graphs_GraphFamily_Goap" title="GraphFamily.Goap"><code>Goap</code></a> or <a href="../api/KaijuSolutions.Agents.Graphs.GraphFamily.html#KaijuSolutions_Agents_Graphs_GraphFamily_Htn" title="GraphFamily.Htn"><code>Htn</code></a>. Use the .kaijufsm extension for a state machine and .kaijugraph for the other families. A decision graph has one Entry node. Connect its Root port to a task, set the child count in the inspector, and connect the numbered child ports in execution order.</p>
+<p>Add a <a href="../api/KaijuSolutions.Agents.Graphs.KaijuGraphRunner.html" title="KaijuGraphRunner"><code>KaijuGraphRunner</code></a> to a GameObject that already has a Kaiju agent and assign the graph. The runner starts after entity registration. <a href="../api/KaijuSolutions.Agents.Graphs.KaijuGraphSystem.html" title="KaijuGraphSystem"><code>KaijuGraphSystem</code></a> advances active executions. A single agent can run one root execution at a time. Calling <a href="../api/KaijuSolutions.Agents.Graphs.KaijuGraphSystem.html#KaijuSolutions_Agents_Graphs_KaijuGraphSystem_Start_Entity_KaijuSolutions_Agents_Graphs_KaijuGraph_KaijuSolutions_Agents_Graphs_GraphServices_System_Collections_Generic_IReadOnlyDictionary_System_String_KaijuSolutions_Agents_Graphs_GraphValue__" title="KaijuGraphSystem.Start(Entity, KaijuGraph, GraphServices, IReadOnlyDictionary&lt;string, GraphValue&gt;);"><code>Start</code></a> again interrupts its previous execution. A registered GameObject runner can also start a chosen graph immediately through <a href="../api/KaijuSolutions.Agents.Graphs.KaijuGraphRunner.html#KaijuSolutions_Agents_Graphs_KaijuGraphRunner_TryStart_KaijuSolutions_Agents_Graphs_KaijuGraph_KaijuSolutions_Agents_Graphs_GraphExecution__System_Collections_Generic_IReadOnlyDictionary_System_String_KaijuSolutions_Agents_Graphs_GraphValue__" title="KaijuGraphRunner.TryStart(KaijuGraph, out GraphExecution, IReadOnlyDictionary&lt;string, GraphValue&gt;);"><code>TryStart</code></a>.</p>
+<h2 id="choose-a-pattern">Choose a Pattern</h2>
+<ul>
+<li><strong>State machines.</strong> Mark one state Initial, assign a behavior to run inside it, and drag transitions between states. Nested machines can be local subgraphs or reusable graph assets. Parent transitions are checked before ticking a child. Higher destination Priority wins, with authoring order breaking ties. State <a href="../api/KaijuSolutions.Agents.Graphs.GraphStep.html#KaijuSolutions_Agents_Graphs_GraphStep_Completion" title="GraphStep.Completion"><code>Completion</code></a> can explicitly succeed, fail or stay active. An interruption exits the child before invoking the state&#39;s exit callback. The new state enters on the following fixed step. Use a Child result rule to respond to completion. A state with a behavior and no outgoing transition returns its child&#39;s result.</li>
+<li><strong>Behavior trees.</strong> <a href="../api/KaijuSolutions.Agents.Graphs.GraphOp.html#KaijuSolutions_Agents_Graphs_GraphOp_Sequence" title="GraphOp.Sequence"><code>Sequence</code></a> advances on success and <a href="../api/KaijuSolutions.Agents.Graphs.GraphOp.html#KaijuSolutions_Agents_Graphs_GraphOp_Selector" title="GraphOp.Selector"><code>Selector</code></a> advances on failure. <a href="../api/KaijuSolutions.Agents.Graphs.GraphOp.html#KaijuSolutions_Agents_Graphs_GraphOp_Invert" title="GraphOp.Invert"><code>Invert</code></a> swaps those outcomes. <a href="../api/KaijuSolutions.Agents.Graphs.GraphOp.html#KaijuSolutions_Agents_Graphs_GraphOp_Repeat" title="GraphOp.Repeat"><code>Repeat</code></a> runs its child for the configured number of iterations (zero continues until interrupted). <a href="../api/KaijuSolutions.Agents.Graphs.GraphOp.html#KaijuSolutions_Agents_Graphs_GraphOp_Retry" title="GraphOp.Retry"><code>Retry</code></a> runs a failed child again up to the configured retry count. <a href="../api/KaijuSolutions.Agents.Graphs.GraphOp.html#KaijuSolutions_Agents_Graphs_GraphOp_Timeout" title="GraphOp.Timeout"><code>Timeout</code></a> interrupts a running child and returns <a href="../api/KaijuSolutions.Agents.Graphs.GraphResult.html#KaijuSolutions_Agents_Graphs_GraphResult_TimedOut" title="GraphResult.TimedOut"><code>TimedOut</code></a>. Running children retain their execution between ticks. Enable <a href="../api/KaijuSolutions.Agents.Graphs.GraphStep.html#KaijuSolutions_Agents_Graphs_GraphStep_Reactive" title="GraphStep.Reactive"><code>Reactive</code></a> to recheck earlier guards, including guarded branches while a later child runs. Use <a href="../api/KaijuSolutions.Agents.Graphs.GraphOp.html#KaijuSolutions_Agents_Graphs_GraphOp_Wait" title="GraphOp.Wait"><code>Wait</code></a>, <a href="../api/KaijuSolutions.Agents.Graphs.GraphOp.html#KaijuSolutions_Agents_Graphs_GraphOp_Action" title="GraphOp.Action"><code>Action</code></a>, <a href="../api/KaijuSolutions.Agents.Graphs.GraphOp.html#KaijuSolutions_Agents_Graphs_GraphOp_Condition" title="GraphOp.Condition"><code>Condition</code></a>, <a href="../api/KaijuSolutions.Agents.Graphs.GraphOp.html#KaijuSolutions_Agents_Graphs_GraphOp_Call" title="GraphOp.Call"><code>Call</code></a> and <a href="../api/KaijuSolutions.Agents.Graphs.GraphOp.html#KaijuSolutions_Agents_Graphs_GraphOp_Policy" title="GraphOp.Policy"><code>Policy</code></a> as leaves.</li>
+<li><strong>Utility AI.</strong> Connect candidate tasks to a Utility root. <a href="../api/KaijuSolutions.Agents.Graphs.GraphStep.html#KaijuSolutions_Agents_Graphs_GraphStep_BaseScore" title="GraphStep.BaseScore"><code>BaseScore</code></a> supplies the starting score. The separate <a href="../api/KaijuSolutions.Agents.Graphs.GraphStep.html#KaijuSolutions_Agents_Graphs_GraphStep_Cost" title="GraphStep.Cost"><code>Cost</code></a> field describes a GOAP action. Connect a Consideration node to <a href="../api/KaijuSolutions.Agents.Graphs.GraphStep.html#KaijuSolutions_Agents_Graphs_GraphStep_Score" title="GraphStep.Score"><code>Score</code></a> to author comparisons, response curves and nested arithmetic combinations. Each consideration adds its weight times a response curve evaluated at a Number variable. <a href="../api/KaijuSolutions.Agents.Graphs.GraphStep.html#KaijuSolutions_Agents_Graphs_GraphStep_Eligibility" title="GraphStep.Eligibility"><code>Eligibility</code></a> can filter a candidate, and <a href="../api/KaijuSolutions.Agents.Graphs.GraphStep.html#KaijuSolutions_Agents_Graphs_GraphStep_Scorer" title="GraphStep.Scorer"><code>Scorer</code></a> can name a registered C# function. <a href="../api/KaijuSolutions.Agents.Graphs.GraphStep.html#KaijuSolutions_Agents_Graphs_GraphStep_Duration" title="GraphStep.Duration"><code>Duration</code></a> controls reevaluation cadence and <a href="../api/KaijuSolutions.Agents.Graphs.GraphStep.html#KaijuSolutions_Agents_Graphs_GraphStep_SwitchMargin" title="GraphStep.SwitchMargin"><code>SwitchMargin</code></a> controls when a challenger takes over. Child order breaks initial ties.</li>
+<li><strong>GOAP.</strong> Set desired facts on the root&#39;s <a href="../api/KaijuSolutions.Agents.Graphs.GraphStep.html#KaijuSolutions_Agents_Graphs_GraphStep_Effects" title="GraphStep.Effects"><code>Effects</code></a> field. Connect actions with preconditions, predicted effects and nonnegative costs. Search uses uniform cost order, a shared action table and a per-execution frontier. Actions begin only after a plan is selected. Before each step, the runner checks the live preconditions. A successful step commits its declared effects. <a href="../api/KaijuSolutions.Agents.Graphs.GraphStep.html#KaijuSolutions_Agents_Graphs_GraphStep_Retries" title="GraphStep.Retries"><code>Retries</code></a> bounds replanning after invalidation or failure.</li>
+<li><strong>HTN.</strong> Connect compound tasks to ordered <a href="../api/KaijuSolutions.Agents.Graphs.GraphOp.html#KaijuSolutions_Agents_Graphs_GraphOp_Method" title="GraphOp.Method"><code>Method</code></a> nodes. Methods decompose into primitives and nested compounds. The planner tries methods in order, simulates their effects, and backtracks when a later task is inapplicable. A primitive can execute an action, policy or another graph.</li>
+</ul>
+<p>Declare planner facts on the blackboard. Use comma-separated names in <a href="../api/KaijuSolutions.Agents.Graphs.GraphStep.html#KaijuSolutions_Agents_Graphs_GraphStep_Preconditions" title="GraphStep.Preconditions"><code>Preconditions</code></a> and <a href="../api/KaijuSolutions.Agents.Graphs.GraphStep.html#KaijuSolutions_Agents_Graphs_GraphStep_Effects" title="GraphStep.Effects"><code>Effects</code></a>. A Boolean can be written as <code>ready</code> or <code>!ready</code>. Use <code>floor=2</code>, <code>mode=flying</code> or <code>destination=0 3 4</code> for typed values. Each planner domain supports 64 distinct fact tests. The inspector reports selected HTN methods and planned actions, and distinguishes an exhausted search from a search limit. Both planners retain Burst search frontiers between ticks. Each search gets up to 32 expansions per turn. <a href="../api/KaijuSolutions.Agents.Graphs.KaijuGraphSystem.html#KaijuSolutions_Agents_Graphs_KaijuGraphSystem_PlannerExpansionsPerTick" title="KaijuGraphSystem.PlannerExpansionsPerTick"><code>KaijuGraphSystem.PlannerExpansionsPerTick</code></a> sets the shared world budget (1024 by default). Waiting searches resume in queue order. The search reports when it exhausts its frontier or reaches its safety limit.</p>
+<h2 id="call-graphs-and-c">Call Graphs and C#</h2>
+<p>A <a href="../api/KaijuSolutions.Agents.Graphs.GraphOp.html#KaijuSolutions_Agents_Graphs_GraphOp_Call" title="GraphOp.Call"><code>Call</code></a> node or a state&#39;s <a href="../api/KaijuSolutions.Agents.Graphs.GraphStep.html#KaijuSolutions_Agents_Graphs_GraphStep_Graph" title="GraphStep.Graph"><code>Graph</code></a> field accepts any graph family. Declare input and output variables on the child&#39;s blackboard. In <a href="../api/KaijuSolutions.Agents.Graphs.GraphStep.html#KaijuSolutions_Agents_Graphs_GraphStep_Bindings" title="GraphStep.Bindings"><code>Bindings</code></a>, enter comma-separated parent=child pairs. The importer validates names, types and call cycles. Each invocation has its own local variables. Inputs are copied on entry and successful results copy outputs back. Cancellation propagates from parent to child.</p>
+<pre><code class="lang-csharp">var services = new GraphServices();
+services.Actions.Add(&quot;pickup&quot;, () =&gt; new PickupAction());
+services.Predicates.Add(&quot;ready&quot;, context =&gt; inventory.IsReady);
+services.Events.Add(&quot;release&quot;, context =&gt; inventory.Release());
+var system = world.GetOrCreateSystemManaged&lt;KaijuGraphSystem&gt;();
+var run = system.Start(entity, graph, services);
+run.Signal(&quot;alarm&quot;);
+</code></pre><p>Register factories and callbacks through <a href="../api/KaijuSolutions.Agents.Graphs.GraphServices.html#KaijuSolutions_Agents_Graphs_GraphServices_Actions" title="GraphServices.Actions"><code>GraphServices.Actions</code></a>, <a href="../api/KaijuSolutions.Agents.Graphs.GraphServices.html#KaijuSolutions_Agents_Graphs_GraphServices_Predicates" title="GraphServices.Predicates"><code>GraphServices.Predicates</code></a>, and <a href="../api/KaijuSolutions.Agents.Graphs.GraphServices.html#KaijuSolutions_Agents_Graphs_GraphServices_Events" title="GraphServices.Events"><code>GraphServices.Events</code></a>. <a href="../api/KaijuSolutions.Agents.Graphs.KaijuGraphSystem.html#KaijuSolutions_Agents_Graphs_KaijuGraphSystem_Start_Entity_KaijuSolutions_Agents_Graphs_KaijuGraph_KaijuSolutions_Agents_Graphs_GraphServices_System_Collections_Generic_IReadOnlyDictionary_System_String_KaijuSolutions_Agents_Graphs_GraphValue__" title="KaijuGraphSystem.Start(Entity, KaijuGraph, GraphServices, IReadOnlyDictionary&lt;string, GraphValue&gt;);"><code>Start</code></a> returns a <a href="../api/KaijuSolutions.Agents.Graphs.GraphExecution.html" title="GraphExecution"><code>GraphExecution</code></a>. Use <a href="../api/KaijuSolutions.Agents.Graphs.GraphExecution.html#KaijuSolutions_Agents_Graphs_GraphExecution_Signal_System_String_" title="GraphExecution.Signal(string);"><code>GraphExecution.Signal</code></a> to queue a signal. Pass an optional dictionary of <a href="../api/KaijuSolutions.Agents.Graphs.GraphValue.html" title="GraphValue"><code>GraphValue</code></a> inputs to <a href="../api/KaijuSolutions.Agents.Graphs.KaijuGraphSystem.html#KaijuSolutions_Agents_Graphs_KaijuGraphSystem_Start_Entity_KaijuSolutions_Agents_Graphs_KaijuGraph_KaijuSolutions_Agents_Graphs_GraphServices_System_Collections_Generic_IReadOnlyDictionary_System_String_KaijuSolutions_Agents_Graphs_GraphValue__" title="KaijuGraphSystem.Start(Entity, KaijuGraph, GraphServices, IReadOnlyDictionary&lt;string, GraphValue&gt;);"><code>Start</code></a>. An <a href="../api/KaijuSolutions.Agents.Graphs.IGraphAction.html" title="IGraphAction"><code>IGraphAction</code></a> instance has <a href="../api/KaijuSolutions.Agents.Graphs.IGraphAction.html#KaijuSolutions_Agents_Graphs_IGraphAction_Begin_KaijuSolutions_Agents_Graphs_GraphContext_" title="IGraphAction.Begin(GraphContext);"><code>Begin</code></a>, <a href="../api/KaijuSolutions.Agents.Graphs.IGraphAction.html#KaijuSolutions_Agents_Graphs_IGraphAction_Tick_KaijuSolutions_Agents_Graphs_GraphContext_System_Single_" title="IGraphAction.Tick(GraphContext, float);"><code>Tick</code></a> and <a href="../api/KaijuSolutions.Agents.Graphs.IGraphAction.html#KaijuSolutions_Agents_Graphs_IGraphAction_Cancel_KaijuSolutions_Agents_Graphs_GraphContext_" title="IGraphAction.Cancel(GraphContext);"><code>Cancel</code></a> methods. <a href="../api/KaijuSolutions.Agents.Graphs.IGraphAction.html#KaijuSolutions_Agents_Graphs_IGraphAction_Begin_KaijuSolutions_Agents_Graphs_GraphContext_" title="IGraphAction.Begin(GraphContext);"><code>Begin</code></a> and <a href="../api/KaijuSolutions.Agents.Graphs.IGraphAction.html#KaijuSolutions_Agents_Graphs_IGraphAction_Tick_KaijuSolutions_Agents_Graphs_GraphContext_System_Single_" title="IGraphAction.Tick(GraphContext, float);"><code>Tick</code></a> return a <a href="../api/KaijuSolutions.Agents.Graphs.GraphResult.html" title="GraphResult"><code>GraphResult</code></a>. Release owned resources before returning a terminal result, and implement <a href="../api/KaijuSolutions.Agents.Graphs.IGraphAction.html#KaijuSolutions_Agents_Graphs_IGraphAction_Cancel_KaijuSolutions_Agents_Graphs_GraphContext_" title="IGraphAction.Cancel(GraphContext);"><code>Cancel</code></a> for interruption. Keep the <a href="../api/KaijuSolutions.Agents.Graphs.GraphContext.html" title="GraphContext"><code>GraphContext</code></a> passed to <a href="../api/KaijuSolutions.Agents.Graphs.IGraphAction.html#KaijuSolutions_Agents_Graphs_IGraphAction_Begin_KaijuSolutions_Agents_Graphs_GraphContext_" title="IGraphAction.Begin(GraphContext);"><code>Begin</code></a> for deferred callbacks. Its <a href="../api/KaijuSolutions.Agents.Graphs.GraphContext.html#KaijuSolutions_Agents_Graphs_GraphContext_IsActive" title="GraphContext.IsActive"><code>IsActive</code></a> and <a href="../api/KaijuSolutions.Agents.Graphs.GraphContext.html#KaijuSolutions_Agents_Graphs_GraphContext_TrySet_System_String_KaijuSolutions_Agents_Graphs_GraphValue_" title="GraphContext.TrySet(string, GraphValue);"><code>TrySet</code></a> methods reject stale writes after interruption, even if a sibling now runs on the same entity. <a href="../api/KaijuSolutions.Agents.Graphs.GraphServices.html#KaijuSolutions_Agents_Graphs_GraphServices_RegisterAction_System_String_System_Action_KaijuSolutions_Agents_Graphs_GraphContext__" title="GraphServices.RegisterAction(string, Action&lt;GraphContext&gt;);"><code>RegisterAction</code></a> wraps a synchronous C# method. For GameObjects, implement <a href="../api/KaijuSolutions.Agents.Graphs.IGraphServiceProvider.html" title="IGraphServiceProvider"><code>IGraphServiceProvider</code></a> on a component attached to the runner. Register actions, predicates, utility scorers, and state entry or exit events there.</p>
+<p>For <a href="../api/KaijuSolutions.Agents.Graphs.GraphOp.html#KaijuSolutions_Agents_Graphs_GraphOp_Condition" title="GraphOp.Condition"><code>Condition</code></a> use a Boolean name, !name, @signal or ?predicate. Signals are visible for one fixed step. The GameObject runner registers seek and follow-route actions and arrived and detected predicates. Movement reads a Vector named target and a Number named radius in the current graph. Entity-only graphs also get seek, arrived and detected. Use <a href="../api/KaijuSolutions.Agents.Graphs.GraphEntityServices.html#KaijuSolutions_Agents_Graphs_GraphEntityServices_Register_KaijuSolutions_Agents_Graphs_GraphServices_" title="GraphEntityServices.Register(GraphServices);"><code>GraphEntityServices.Register</code></a> when providing your own services. Seek supports flight. Follow-route uses a navigation agent for stacked surfaces and connections.</p>
+<h2 id="run-an-ml-policy">Run an ML Policy</h2>
+<p>Add <a href="../api/KaijuSolutions.Agents.Learning.KaijuGraphPolicy.html" title="KaijuGraphPolicy"><code>KaijuGraphPolicy</code></a> to an ML-Agents Agent and give the <a href="../api/KaijuSolutions.Agents.Graphs.GraphOp.html#KaijuSolutions_Agents_Graphs_GraphOp_Policy" title="GraphOp.Policy"><code>Policy</code></a> node its service name. <a href="../api/KaijuSolutions.Agents.Graphs.GraphStep.html#KaijuSolutions_Agents_Graphs_GraphStep_Duration" title="GraphStep.Duration"><code>Duration</code></a> sets successful completion after a simulated duration. <a href="../api/KaijuSolutions.Agents.Graphs.GraphOp.html#KaijuSolutions_Agents_Graphs_GraphOp_Condition" title="GraphOp.Condition"><code>Condition</code></a> can end it on arrival, a signal, or a C# predicate. <a href="../api/KaijuSolutions.Agents.Graphs.GraphStep.html#KaijuSolutions_Agents_Graphs_GraphStep_Timeout" title="GraphStep.Timeout"><code>Timeout</code></a> returns <a href="../api/KaijuSolutions.Agents.Graphs.GraphResult.html#KaijuSolutions_Agents_Graphs_GraphResult_TimedOut" title="GraphResult.TimedOut"><code>TimedOut</code></a>. The provider can complete on an episode boundary and has an explicit option to end an episode on release. An existing <a href="https://docs.unity3d.com/Packages/com.unity.ml-agents@4.2/api/Unity.MLAgents.DecisionRequester.html" target="_blank" title="DecisionRequester"><code>DecisionRequester</code></a> retains its schedule. Without one, the policy requests one decision per graph tick. Custom <a href="https://docs.unity3d.com/Packages/com.unity.ml-agents@4.2/api/Unity.MLAgents.Agent.html#Unity_MLAgents_Agent_OnActionReceived_Unity_MLAgents_Actuators_ActionBuffers_" target="_blank" title="Agent.OnActionReceived"><code>Agent.OnActionReceived</code></a> implementations should check <a href="../api/KaijuSolutions.Agents.Learning.KaijuGraphPolicy.html#KaijuSolutions_Agents_Learning_KaijuGraphPolicy_AcceptActions" title="KaijuGraphPolicy.AcceptActions"><code>AcceptActions</code></a> before applying controls. Kaiju learning actuators check automatically.</p>
+<h2 id="automation">Automation</h2>
+<p>Use <a href="../api/KaijuSolutions.Agents.Editor.Graphs.GraphCommands.html#KaijuSolutions_Agents_Editor_Graphs_GraphCommands_Validate_System_String_" title="GraphCommands.Validate(string);"><code>unity command kaiju-agents validate-graph --path Assets/Patrol.kaijufsm</code></a> to inspect an imported graph, or <a href="../api/KaijuSolutions.Agents.Editor.Graphs.GraphCommands.html#KaijuSolutions_Agents_Editor_Graphs_GraphCommands_Compile_System_String_" title="GraphCommands.Compile(string);"><code>compile-graph</code></a> to force reimport. <a href="../api/KaijuSolutions.Agents.Editor.Graphs.GraphCommands.html#KaijuSolutions_Agents_Editor_Graphs_GraphCommands_Run_System_String_" title="GraphCommands.Run(string);"><code>run-graph</code></a> accepts JSON options containing path, ticks, delta and optional typed inputs and signals keyed by tick. Its isolated scenario supports built-in tasks and emits trace records with graph paths and stable node IDs. For a live agent in Play Mode, run <a href="../api/KaijuSolutions.Agents.Editor.Graphs.GraphTraceCommand.html#KaijuSolutions_Agents_Editor_Graphs_GraphTraceCommand_Trace_System_String_" title="GraphTraceCommand.Trace(string);"><code>trace-agent</code></a> with operation=start, the hierarchy path and a tick count, then operation=read. Each tick includes the active graph stack and service name. Redirect the JSON CLI response to save a trace. The Visual Decisions sample exercises real inference when ML-Agents is installed.</p>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <input type="text" class="form-control" id="affix-filter" placeholder="Filter..." style="margin-bottom: 10px;" onkeyup="filterAffix()">
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top" title="Back to top">Back to top</a>
+            </span>
+            <a href="../license/index.html" title="License">MIT License © 2026</a> <a href="https://kaijusolutions.ca" title="Kaiju Solutions Inc." target="_blank">Kaiju Solutions Inc.</a>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript">if (window.location.protocol === 'file:') { document.write('<script type="text/javascript" src="../styles/lunr.min.js"><\/script><script type="text/javascript" src="../styles/offline.js"><\/script>'); }</script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

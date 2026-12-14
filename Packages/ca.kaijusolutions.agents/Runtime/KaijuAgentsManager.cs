@@ -17,7 +17,7 @@ namespace KaijuSolutions.Agents
 #if UNITY_EDITOR
     [SelectionBase]
     [Icon("Packages/ca.kaijusolutions.agents/Editor/Icon.png")]
-    [HelpURL("https://agents.kaijusolutions.ca/manual/manager.html")]
+    [HelpURL("https://agents.kaijusolutions.ca/manual/agent-simulation-and-the-manager-api.html")]
     [AddComponentMenu("Kaiju Solutions/Agents/Kaiju Agents Manager", int.MaxValue)]
 #endif
     public class KaijuAgentsManager : KaijuBehaviour

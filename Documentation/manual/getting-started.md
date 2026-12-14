@@ -2,11 +2,11 @@
 
 To get started with Kaiju Agents, follow the [installation instructions](https://agents.kaijusolutions.ca/#installation "Installation Instructions") or use the [template project](https://agents.kaijusolutions.ca/#template-project "Template Project").
 
-## Install the package
+## Install the Package
 
 Use Unity 6.7 beta or Unity 7 alpha. In Window > Package Management > Package Manager choose Install package from git URL and enter `https://github.com/Kaiju-Solutions/Kaiju-Agents.git#release`. Git must be installed. The package brings in Entities, Burst, navigation and Unity Pipeline. Unity Graph Toolkit supplies visual decision authoring. ML-Agents is optional.
 
-Open the [simulation guide](manager.md) for a minimal entity-only agent or add a Kaiju Transform Agent from the GameObject menu. Use the [CLI guide](pipeline.md) for scene creation and project-local skill installation.
+Open the [simulation guide](agent-simulation-and-the-manager-api.md) for a minimal entity-only agent or add a [`KaijuTransformAgent`](https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.KaijuTransformAgent.html) from the GameObject menu. Use the [CLI guide](unity-cli-and-pipeline.md) for scene creation and project-local skill installation.
 
 ## Recommendations
 
@@ -18,7 +18,7 @@ If this is your first time using Kaiju Agents, it is recommended you explore the
 
 ## Next Steps
 
-To add your first agent into a scene, right click in the [hierarchy window](https://docs.unity3d.com/Manual/Hierarchy.html "Hierarchy Window") and go to `Kaiju Solutions > Agents` and click any of the options, with the `Kaiju Transform Agent` being the most basic. You can also access this creation process from the top menu by going to either `GameObject` or `Tools` and following the same steps. To learn how the agent works and how you can control it, head to the [components documentation](https://agents.kaijusolutions.ca/manual/components.html "Components").
+To add your first agent into a scene, right click in the [hierarchy window](https://docs.unity3d.com/Manual/Hierarchy.html "Hierarchy Window") and go to `Kaiju Solutions > Agents` and click any of the options, with **Kaiju Transform Agent** creating the basic [`KaijuTransformAgent`](https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.KaijuTransformAgent.html). You can also access this creation process from the top menu by going to either `GameObject` or `Tools` and following the same steps. To learn how the agent works and how you can control it, head to the [components documentation](https://agents.kaijusolutions.ca/manual/components.html "Components").
 
 ## Exercises
 

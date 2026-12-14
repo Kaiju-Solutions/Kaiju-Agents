@@ -12,20 +12,18 @@ items:
       href: actuators.md
     - name: Controllers
       href: controllers.md
-    - name: Manager
-      href: manager.md
+    - name: Agent Simulation and the Manager API
+      href: agent-simulation-and-the-manager-api.md
     - name: Developer UI
       href: developer-ui.md
 - name: Movement
   href: movement.md
-- name: Visual decision graphs
-  href: behavior-graph.md
+- name: Visual Decision Graphs
+  href: visual-decision-graphs.md
 - name: ML-Agents
   href: ml-agents.md
-- name: Utility AI
-  href: utility-ai.md
-- name: Unity CLI
-  href: pipeline.md
+- name: Unity CLI and Pipeline
+  href: unity-cli-and-pipeline.md
 - name: Extensions
   href: extensions.md
 - name: Samples and Exercises
