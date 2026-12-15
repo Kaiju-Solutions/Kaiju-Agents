@@ -2,6 +2,7 @@ using System;
 using System.Linq;
 using Newtonsoft.Json.Linq;
 using Unity.Pipeline.Commands;
+using UnityEditor;
 using UnityEngine;
 
 public static class ConsumerSmoke
@@ -10,6 +11,16 @@ public static class ConsumerSmoke
     {
         var commands = CommandRegistry.DiscoverCommands().Where(command => command.Group == "kaiju-agents")
             .ToDictionary(command => command.Name);
+        const string prefabPath = "Assets/ConsumerAgent.prefab";
+        commands["create-agent-prefab"].Method.Invoke(null, new object[] { new JObject { ["path"] = prefabPath }.ToString() });
+        var prefab = AssetDatabase.LoadAssetAtPath<GameObject>(prefabPath);
+        if (!prefab)
+            throw new InvalidOperationException("Agent authoring did not create a prefab without URP.");
+        var renderers = prefab.GetComponentsInChildren<MeshRenderer>();
+        if (renderers.Length != 2 || renderers.Any(renderer => !renderer.sharedMaterial || !renderer.sharedMaterial.shader) ||
+            !renderers.Any(renderer => renderer.sharedMaterial.color == Color.red) ||
+            !renderers.Any(renderer => renderer.sharedMaterial.color == Color.black))
+            throw new InvalidOperationException("Agent authoring did not assign default materials without URP.");
         var route = commands["check-route"].Method.Invoke(null, new object[] { "{\"start\":{\"x\":10000},\"goal\":{\"x\":10001}}" });
         var data = JObject.FromObject(route);
         const string graph = "Assets/ConsumerSmoke.kaijugraph";

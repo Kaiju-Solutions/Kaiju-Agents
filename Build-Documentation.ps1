@@ -314,7 +314,18 @@ function Copy-DocumentationInputs
     [System.IO.File]::WriteAllText((Join-Path $stagedDocumentation "index.md"), $index)
     $stagedLicenseDirectory = Join-Path $stagedDocumentation "license"
     New-Item -ItemType Directory -Path $stagedLicenseDirectory -Force | Out-Null
-    Copy-Item -LiteralPath (Join-Path $repositoryRoot "LICENSE.md") -Destination (Join-Path $stagedLicenseDirectory "index.md") -Force
+    $packageLicense = [System.IO.File]::ReadAllText((Join-Path $packageRoot "License.md")).Replace("`r`n", "`n").TrimEnd()
+    $packageNotices = [System.IO.File]::ReadAllText((Join-Path $packageRoot "Third-Party Notices.md")).Replace("`r`n", "`n").TrimEnd()
+    $repositoryLicensePath = Join-Path $repositoryRoot "LICENSE.md"
+    $sourceLicense = [System.IO.File]::ReadAllText($repositoryLicensePath).Replace("`r`n", "`n").TrimEnd()
+    $licenseHeader = "# $packageLicense`n`n# Legal`n`n"
+    $noticesFooter = "`n`n$packageNotices"
+    if (-not $sourceLicense.StartsWith($licenseHeader, [System.StringComparison]::Ordinal) -or
+        -not $sourceLicense.EndsWith($noticesFooter, [System.StringComparison]::Ordinal))
+    {
+        throw "The repository license page must contain the package license, the Legal section, and the package Third-Party Notices in that order."
+    }
+    Copy-Item -LiteralPath $repositoryLicensePath -Destination (Join-Path $stagedLicenseDirectory "index.md") -Force
 }
 
 function Set-DocumentationDefines
@@ -1084,7 +1095,7 @@ function Enable-FileProtocolDocumentation
         }
         loadingOfflineIndex = true;
         var results = $('#search-results>.sr-items');
-        results.html('<p role="status">Loading search index…</p>');
+        results.html('<p role="status">Loading search indexâ€¦</p>');
         var script = document.createElement('script');
         function showError() {
           results.html('<p role="status">Unable to load the offline search index.</p>');

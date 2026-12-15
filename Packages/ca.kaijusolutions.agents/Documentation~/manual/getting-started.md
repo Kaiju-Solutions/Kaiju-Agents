@@ -8,6 +8,8 @@ Use Unity 6.7 beta or Unity 7 alpha. In Window > Package Management > Package Ma
 
 Open the [simulation guide](agent-simulation-and-the-manager-api.md) for a minimal entity-only agent or add a [`KaijuTransformAgent`](../api/KaijuSolutions.Agents.KaijuTransformAgent.md) from the GameObject menu. Use the [CLI guide](unity-cli-and-pipeline.md) for scene creation and project-local skill installation.
 
+The [Universal Render Pipeline (URP)](https://docs.unity.com/en-us/engine/6000.7/manual/packages-list/packages-all/pack-core/com-unity-render-pipelines-universal) is optional for Kaiju Agents. Set it up in projects where you import the [sample scenes and materials](samples-and-exercises.md#samples).
+
 ## Recommendations
 
 To make your workflow more convenient, it is recommended to set the [game view](https://docs.unity3d.com/Manual/GameView.html "Game View") to `Play Unfocused`. This setting can be found towards the center-right of the [game view](https://docs.unity3d.com/Manual/GameView.html "Game View"). This is recommended as agent visualizations are only shown in the [scene view](https://docs.unity3d.com/Manual/UsingTheSceneView.html "Scene View"), and either of the other two modes in the [game view](https://docs.unity3d.com/Manual/GameView.html "Game View") can result in having your [scene view](https://docs.unity3d.com/Manual/UsingTheSceneView.html "Scene View") minimized depending on your editor layout.

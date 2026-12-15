@@ -42,7 +42,10 @@ def smoke(version, url, hub, environment=None):
                        creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0), env=environment, check=True, timeout=1800)
         if "KAIJU_CONSUMER_VERIFIED" not in log.read_text(encoding="utf-8", errors="replace"):
             raise ValueError(f"Consumer verification did not complete: {log}")
-        locked = json.loads((project / "Packages/packages-lock.json").read_text())["dependencies"][PACKAGE]
+        dependencies = json.loads((project / "Packages/packages-lock.json").read_text())["dependencies"]
+        if "com.unity.render-pipelines.universal" in dependencies:
+            raise ValueError("Clean consumer unexpectedly resolved URP")
+        locked = dependencies[PACKAGE]
         if locked["source"] != "git" or locked["version"] != url or locked.get("hash") != expected_commit:
             raise ValueError(f"Unexpected resolved package: {locked}")
         cached = list((project / "Library/PackageCache").glob(PACKAGE + "@*/package.json"))

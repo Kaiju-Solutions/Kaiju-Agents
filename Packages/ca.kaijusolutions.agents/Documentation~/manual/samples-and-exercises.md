@@ -4,9 +4,11 @@
 
 ## Samples
 
+The sample and exercise scenes and materials use the [Universal Render Pipeline (URP)](https://docs.unity.com/en-us/engine/6000.7/manual/packages-list/packages-all/pack-core/com-unity-render-pipelines-universal). Install URP in the importing project and assign a URP asset in its Graphics settings. The Kaiju Agents development project already has URP configured.
+
 ### Materials
 
-The `Materials` sample contains the shared URP Lit materials used across the samples and exercises. Activate a Universal Render Pipeline Asset in the importing project's Graphics settings. The Kaiju Agents development project already provides its own URP asset.
+The `Materials` sample contains the shared URP Lit materials used across the samples and exercises.
 
 ### Movement
 

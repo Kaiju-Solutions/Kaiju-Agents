@@ -27,9 +27,10 @@ def check(root=OFFLINE):
     expected = [
         "index.html", "index.json", "toc.html", "manual/toc.html", "api/toc.html",
         "styles/offline.js", "styles/offline-search.js",
+        "license/index.html",
     ]
     if root == OFFLINE:
-        expected.extend(("index.md", "toc.yaml"))
+        expected.extend(("index.md", "toc.yaml", "license/index.md"))
     for name in expected:
         if not (root / name).is_file():
             raise SystemExit(f"Documentation output is missing: {root / name}")

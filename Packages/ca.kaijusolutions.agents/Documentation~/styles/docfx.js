@@ -214,7 +214,7 @@ $(function () {
         }
         loadingOfflineIndex = true;
         var results = $('#search-results>.sr-items');
-        results.html('<p role="status">Loading search index…</p>');
+        results.html('<p role="status">Loading search indexâ€¦</p>');
         var script = document.createElement('script');
         function showError() {
           results.html('<p role="status">Unable to load the offline search index.</p>');

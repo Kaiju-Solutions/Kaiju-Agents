@@ -49,7 +49,7 @@ namespace KaijuSolutions.Agents
         public static Material GetMaterial(Color color)
         {
             var pipeline = UnityEngine.Rendering.GraphicsSettings.currentRenderPipeline;
-            var shader = pipeline ? pipeline.defaultShader : Shader.Find("Universal Render Pipeline/Lit");
+            var shader = pipeline ? pipeline.defaultShader : Shader.Find("Standard");
             // A headless player can strip the active pipeline's shaders.
             if (!shader) shader = Resources.GetBuiltinResource<Material>("Default-Material.mat").shader;
             var key = (shader, color);
@@ -58,7 +58,7 @@ namespace KaijuSolutions.Agents
                 return material;
             }
 #if UNITY_EDITOR
-            // Search authored project materials without picking up URP's internal templates.
+            // Search authored project materials without picking up render pipeline templates.
             foreach (string guid in AssetDatabase.FindAssets("t:Material", new[] { "Assets" }))
             {
                 // Try to load the material.
