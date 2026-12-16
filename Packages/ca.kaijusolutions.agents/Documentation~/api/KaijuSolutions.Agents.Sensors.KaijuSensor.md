@@ -234,26 +234,6 @@ Perform any needed resetting of the sensor.
 protected virtual void Cleanup()
 ```
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuSensor_EditorVisualize_"></a>
-
-<a id="KaijuSolutions_Agents_Sensors_KaijuSensor_EditorVisualize_Vector3_"></a>
-
-#### EditorVisualize(Vector3)
-
-Allow for visualizing in the editor. The position of the [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent").
-
-##### Declaration
-
-```csharp
-public virtual void EditorVisualize(Vector3 position)
-```
-
-##### Parameters
-
-| Type | Name | Description |
-| --- | --- | --- |
-| Vector3 | position |  |
-
 <a id="KaijuSolutions_Agents_Sensors_KaijuSensor_Run_"></a>
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuSensor_Run"></a>

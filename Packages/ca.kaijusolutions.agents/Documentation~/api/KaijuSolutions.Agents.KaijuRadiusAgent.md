@@ -100,17 +100,17 @@ KaijuRadiusAgent
 
 [KaijuAgent.SensorsCount](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_SensorsCount "KaijuAgent.SensorsCount")
 
-[KaijuAgent.RegisterSensor(KaijuSensor)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_RegisterSensor_KaijuSensor_ "KaijuAgent.RegisterSensor(KaijuSensor);")
+[KaijuAgent.RegisterSensor(KaijuSensor)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_RegisterSensor_KaijuSolutions_Agents_Sensors_KaijuSensor_ "KaijuAgent.RegisterSensor(KaijuSensor);")
 
-[KaijuAgent.UnregisterSensor(KaijuSensor)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_UnregisterSensor_KaijuSensor_ "KaijuAgent.UnregisterSensor(KaijuSensor);")
+[KaijuAgent.UnregisterSensor(KaijuSensor)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_UnregisterSensor_KaijuSolutions_Agents_Sensors_KaijuSensor_ "KaijuAgent.UnregisterSensor(KaijuSensor);")
 
 [KaijuAgent.Actuators](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Actuators "KaijuAgent.Actuators")
 
 [KaijuAgent.ActuatorsCount](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_ActuatorsCount "KaijuAgent.ActuatorsCount")
 
-[KaijuAgent.RegisterActuator(KaijuActuator)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_RegisterActuator_KaijuActuator_ "KaijuAgent.RegisterActuator(KaijuActuator);")
+[KaijuAgent.RegisterActuator(KaijuActuator)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_RegisterActuator_KaijuSolutions_Agents_Actuators_KaijuActuator_ "KaijuAgent.RegisterActuator(KaijuActuator);")
 
-[KaijuAgent.UnregisterActuator(KaijuActuator)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_UnregisterActuator_KaijuActuator_ "KaijuAgent.UnregisterActuator(KaijuActuator);")
+[KaijuAgent.UnregisterActuator(KaijuActuator)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_UnregisterActuator_KaijuSolutions_Agents_Actuators_KaijuActuator_ "KaijuAgent.UnregisterActuator(KaijuActuator);")
 
 [KaijuAgent.Identifiers](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Identifiers "KaijuAgent.Identifiers")
 
@@ -264,8 +264,6 @@ KaijuRadiusAgent
 
 [KaijuAgent.PathFollow(GameObject, NavMeshQueryFilter, Nullable&lt;Single&gt;, Nullable&lt;Single&gt;, Int32, QueryTriggerInteraction, Nullable&lt;Single&gt;, Nullable&lt;Boolean&gt;)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_PathFollow_GameObject_NavMeshQueryFilter_System_Nullable_System_Single__System_Nullable_System_Single__System_Int32_QueryTriggerInteraction_System_Nullable_System_Single__System_Nullable_System_Boolean__ "KaijuAgent.PathFollow(GameObject, NavMeshQueryFilter, Nullable<float>, Nullable<float>, int, QueryTriggerInteraction, Nullable<float>, Nullable<bool>);")
 
-[KaijuAgent.EditorVisualize(Boolean)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_EditorVisualize_System_Boolean_ "KaijuAgent.EditorVisualize(bool);")
-
 [KaijuAgent.Move(Single)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Move_System_Single_ "KaijuAgent.Move(float);")
 
 [KaijuAgent.GetSensor&lt;T&gt;(ISet&lt;T&gt;, Boolean)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_GetSensor__1_System_Collections_Generic_ISet___0__System_Boolean_ "KaijuAgent.GetSensor<T>(ISet<T>, bool);")
@@ -284,19 +282,19 @@ KaijuRadiusAgent
 
 [KaijuAgent.SenseAutomatic()](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_SenseAutomatic "KaijuAgent.SenseAutomatic();")
 
-[KaijuAgent.SensorRun(KaijuSensor)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_SensorRun_KaijuSensor_ "KaijuAgent.SensorRun(KaijuSensor);")
+[KaijuAgent.SensorRun(KaijuSensor)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_SensorRun_KaijuSolutions_Agents_Sensors_KaijuSensor_ "KaijuAgent.SensorRun(KaijuSensor);")
 
 [KaijuAgent.Act()](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Act "KaijuAgent.Act();")
 
-[KaijuAgent.ActuatorStarted(KaijuActuator)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_ActuatorStarted_KaijuActuator_ "KaijuAgent.ActuatorStarted(KaijuActuator);")
+[KaijuAgent.ActuatorStarted(KaijuActuator)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_ActuatorStarted_KaijuSolutions_Agents_Actuators_KaijuActuator_ "KaijuAgent.ActuatorStarted(KaijuActuator);")
 
-[KaijuAgent.ActuatorExecuting(KaijuActuator)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_ActuatorExecuting_KaijuActuator_ "KaijuAgent.ActuatorExecuting(KaijuActuator);")
+[KaijuAgent.ActuatorExecuting(KaijuActuator)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_ActuatorExecuting_KaijuSolutions_Agents_Actuators_KaijuActuator_ "KaijuAgent.ActuatorExecuting(KaijuActuator);")
 
-[KaijuAgent.ActuatorDone(KaijuActuator)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_ActuatorDone_KaijuActuator_ "KaijuAgent.ActuatorDone(KaijuActuator);")
+[KaijuAgent.ActuatorDone(KaijuActuator)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_ActuatorDone_KaijuSolutions_Agents_Actuators_KaijuActuator_ "KaijuAgent.ActuatorDone(KaijuActuator);")
 
-[KaijuAgent.ActuatorInterrupted(KaijuActuator)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_ActuatorInterrupted_KaijuActuator_ "KaijuAgent.ActuatorInterrupted(KaijuActuator);")
+[KaijuAgent.ActuatorInterrupted(KaijuActuator)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_ActuatorInterrupted_KaijuSolutions_Agents_Actuators_KaijuActuator_ "KaijuAgent.ActuatorInterrupted(KaijuActuator);")
 
-[KaijuAgent.ActuatorFailed(KaijuActuator)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_ActuatorFailed_KaijuActuator_ "KaijuAgent.ActuatorFailed(KaijuActuator);")
+[KaijuAgent.ActuatorFailed(KaijuActuator)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_ActuatorFailed_KaijuSolutions_Agents_Actuators_KaijuActuator_ "KaijuAgent.ActuatorFailed(KaijuActuator);")
 
 [KaijuAgent.Look(Single)](KaijuSolutions.Agents.KaijuAgent.md#KaijuSolutions_Agents_KaijuAgent_Look_System_Single_ "KaijuAgent.Look(float);")
 

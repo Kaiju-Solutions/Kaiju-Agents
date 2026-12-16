@@ -8,7 +8,229 @@ The blaster for use by [Trooper](KaijuSolutions.Agents.Exercises.CTF.Trooper.md 
 
 System.Object
 
+[KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour")
+
+[KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator")
+
+[KaijuAttackActuator](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md "KaijuAttackActuator")
+
 BlasterActuator
+
+##### Inherited Members
+
+[KaijuAttackActuator.Charge](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md#KaijuSolutions_Agents_Actuators_KaijuAttackActuator_Charge "KaijuAttackActuator.Charge")
+
+[KaijuAttackActuator.OnCooldown](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md#KaijuSolutions_Agents_Actuators_KaijuAttackActuator_OnCooldown "KaijuAttackActuator.OnCooldown")
+
+[KaijuAttackActuator.Cooldown](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md#KaijuSolutions_Agents_Actuators_KaijuAttackActuator_Cooldown "KaijuAttackActuator.Cooldown")
+
+[KaijuAttackActuator.Range](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md#KaijuSolutions_Agents_Actuators_KaijuAttackActuator_Range "KaijuAttackActuator.Range")
+
+[KaijuAttackActuator.mask](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md#KaijuSolutions_Agents_Actuators_KaijuAttackActuator_mask "KaijuAttackActuator.mask")
+
+[KaijuAttackActuator.triggers](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md#KaijuSolutions_Agents_Actuators_KaijuAttackActuator_triggers "KaijuAttackActuator.triggers")
+
+[KaijuAttackActuator.checkParents](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md#KaijuSolutions_Agents_Actuators_KaijuAttackActuator_checkParents "KaijuAttackActuator.checkParents")
+
+[KaijuAttackActuator.lineRenderer](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md#KaijuSolutions_Agents_Actuators_KaijuAttackActuator_lineRenderer "KaijuAttackActuator.lineRenderer")
+
+[KaijuAttackActuator.Visible](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md#KaijuSolutions_Agents_Actuators_KaijuAttackActuator_Visible "KaijuAttackActuator.Visible")
+
+[KaijuAttackActuator.LastTarget](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md#KaijuSolutions_Agents_Actuators_KaijuAttackActuator_LastTarget "KaijuAttackActuator.LastTarget")
+
+[KaijuAttackActuator.LastPoint](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md#KaijuSolutions_Agents_Actuators_KaijuAttackActuator_LastPoint "KaijuAttackActuator.LastPoint")
+
+[KaijuAttackActuator.Run()](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md#KaijuSolutions_Agents_Actuators_KaijuAttackActuator_Run "KaijuAttackActuator.Run();")
+
+[KaijuAttackActuator.Tick(Single)](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md#KaijuSolutions_Agents_Actuators_KaijuAttackActuator_Tick_System_Single_ "KaijuAttackActuator.Tick(float);")
+
+[KaijuAttackActuator.Cleanup()](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md#KaijuSolutions_Agents_Actuators_KaijuAttackActuator_Cleanup "KaijuAttackActuator.Cleanup();")
+
+[KaijuActuator.OnStarted](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_OnStarted "KaijuActuator.OnStarted")
+
+[KaijuActuator.OnStartedGlobal](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_OnStartedGlobal "KaijuActuator.OnStartedGlobal")
+
+[KaijuActuator.OnExecuting](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_OnExecuting "KaijuActuator.OnExecuting")
+
+[KaijuActuator.OnExecutingGlobal](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_OnExecutingGlobal "KaijuActuator.OnExecutingGlobal")
+
+[KaijuActuator.OnDone](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_OnDone "KaijuActuator.OnDone")
+
+[KaijuActuator.OnDoneGlobal](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_OnDoneGlobal "KaijuActuator.OnDoneGlobal")
+
+[KaijuActuator.OnInterrupted](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_OnInterrupted "KaijuActuator.OnInterrupted")
+
+[KaijuActuator.OnInterruptedGlobal](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_OnInterruptedGlobal "KaijuActuator.OnInterruptedGlobal")
+
+[KaijuActuator.OnFailed](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_OnFailed "KaijuActuator.OnFailed")
+
+[KaijuActuator.OnFailedGlobal](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_OnFailedGlobal "KaijuActuator.OnFailedGlobal")
+
+[KaijuActuator.OnEnabled](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_OnEnabled "KaijuActuator.OnEnabled")
+
+[KaijuActuator.OnEnabledGlobal](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_OnEnabledGlobal "KaijuActuator.OnEnabledGlobal")
+
+[KaijuActuator.OnDisabled](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_OnDisabled "KaijuActuator.OnDisabled")
+
+[KaijuActuator.OnDisabledGlobal](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_OnDisabledGlobal "KaijuActuator.OnDisabledGlobal")
+
+[KaijuActuator.Agent](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_Agent "KaijuActuator.Agent")
+
+[KaijuActuator.SimulationEntity](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_SimulationEntity "KaijuActuator.SimulationEntity")
+
+[KaijuActuator.IsRunning](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_IsRunning "KaijuActuator.IsRunning")
+
+[KaijuActuator.State](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_State "KaijuActuator.State")
+
+[KaijuActuator.Begin()](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_Begin "KaijuActuator.Begin();")
+
+[KaijuActuator.End()](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_End "KaijuActuator.End();")
+
+[KaijuActuator.Handle()](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_Handle "KaijuActuator.Handle();")
+
+[KaijuActuator.StepDeltaTime](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_StepDeltaTime "KaijuActuator.StepDeltaTime")
+
+[KaijuBehaviour.OnPreSetPosition](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetPosition "KaijuBehaviour.OnPreSetPosition")
+
+[KaijuBehaviour.OnPreSetPositionGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetPositionGlobal "KaijuBehaviour.OnPreSetPositionGlobal")
+
+[KaijuBehaviour.OnSetPosition](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetPosition "KaijuBehaviour.OnSetPosition")
+
+[KaijuBehaviour.OnSetPositionGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetPositionGlobal "KaijuBehaviour.OnSetPositionGlobal")
+
+[KaijuBehaviour.OnPreSetOrientation](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetOrientation "KaijuBehaviour.OnPreSetOrientation")
+
+[KaijuBehaviour.OnPreSetOrientationGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetOrientationGlobal "KaijuBehaviour.OnPreSetOrientationGlobal")
+
+[KaijuBehaviour.OnSetOrientation](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetOrientation "KaijuBehaviour.OnSetOrientation")
+
+[KaijuBehaviour.OnSetOrientationGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetOrientationGlobal "KaijuBehaviour.OnSetOrientationGlobal")
+
+[KaijuBehaviour.OnPreSetScale](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetScale "KaijuBehaviour.OnPreSetScale")
+
+[KaijuBehaviour.OnPreSetScaleGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetScaleGlobal "KaijuBehaviour.OnPreSetScaleGlobal")
+
+[KaijuBehaviour.OnSetScale](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetScale "KaijuBehaviour.OnSetScale")
+
+[KaijuBehaviour.OnSetScaleGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnSetScaleGlobal "KaijuBehaviour.OnSetScaleGlobal")
+
+[KaijuBehaviour.Position](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Position "KaijuBehaviour.Position")
+
+[KaijuBehaviour.Position3](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Position3 "KaijuBehaviour.Position3")
+
+[KaijuBehaviour.LocalPosition](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalPosition "KaijuBehaviour.LocalPosition")
+
+[KaijuBehaviour.LocalPosition3](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalPosition3 "KaijuBehaviour.LocalPosition3")
+
+[KaijuBehaviour.X](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_X "KaijuBehaviour.X")
+
+[KaijuBehaviour.LocalX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalX "KaijuBehaviour.LocalX")
+
+[KaijuBehaviour.Y](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Y "KaijuBehaviour.Y")
+
+[KaijuBehaviour.LocalY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalY "KaijuBehaviour.LocalY")
+
+[KaijuBehaviour.Z](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Z "KaijuBehaviour.Z")
+
+[KaijuBehaviour.LocalZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalZ "KaijuBehaviour.LocalZ")
+
+[KaijuBehaviour.Orientation](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Orientation "KaijuBehaviour.Orientation")
+
+[KaijuBehaviour.LocalOrientation](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientation "KaijuBehaviour.LocalOrientation")
+
+[KaijuBehaviour.OrientationAngles](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationAngles "KaijuBehaviour.OrientationAngles")
+
+[KaijuBehaviour.LocalOrientationAngles](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationAngles "KaijuBehaviour.LocalOrientationAngles")
+
+[KaijuBehaviour.OrientationQuaternion](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternion "KaijuBehaviour.OrientationQuaternion")
+
+[KaijuBehaviour.LocalOrientationQuaternion](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternion "KaijuBehaviour.LocalOrientationQuaternion")
+
+[KaijuBehaviour.OrientationX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationX "KaijuBehaviour.OrientationX")
+
+[KaijuBehaviour.LocalOrientationX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationX "KaijuBehaviour.LocalOrientationX")
+
+[KaijuBehaviour.OrientationY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationY "KaijuBehaviour.OrientationY")
+
+[KaijuBehaviour.LocalOrientationY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationY "KaijuBehaviour.LocalOrientationY")
+
+[KaijuBehaviour.OrientationZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationZ "KaijuBehaviour.OrientationZ")
+
+[KaijuBehaviour.LocalOrientationZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationZ "KaijuBehaviour.LocalOrientationZ")
+
+[KaijuBehaviour.OrientationQuaternionX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionX "KaijuBehaviour.OrientationQuaternionX")
+
+[KaijuBehaviour.LocalOrientationQuaternionX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionX "KaijuBehaviour.LocalOrientationQuaternionX")
+
+[KaijuBehaviour.OrientationQuaternionY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionY "KaijuBehaviour.OrientationQuaternionY")
+
+[KaijuBehaviour.LocalOrientationQuaternionY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionY "KaijuBehaviour.LocalOrientationQuaternionY")
+
+[KaijuBehaviour.OrientationQuaternionZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionZ "KaijuBehaviour.OrientationQuaternionZ")
+
+[KaijuBehaviour.LocalOrientationQuaternionZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionZ "KaijuBehaviour.LocalOrientationQuaternionZ")
+
+[KaijuBehaviour.OrientationQuaternionW](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OrientationQuaternionW "KaijuBehaviour.OrientationQuaternionW")
+
+[KaijuBehaviour.LocalOrientationQuaternionW](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalOrientationQuaternionW "KaijuBehaviour.LocalOrientationQuaternionW")
+
+[KaijuBehaviour.LocalScale](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalScale "KaijuBehaviour.LocalScale")
+
+[KaijuBehaviour.LocalScaleX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalScaleX "KaijuBehaviour.LocalScaleX")
+
+[KaijuBehaviour.LocalScaleY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalScaleY "KaijuBehaviour.LocalScaleY")
+
+[KaijuBehaviour.LocalScaleZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalScaleZ "KaijuBehaviour.LocalScaleZ")
+
+[KaijuBehaviour.GlobalScale](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_GlobalScale "KaijuBehaviour.GlobalScale")
+
+[KaijuBehaviour.GlobalScaleX](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_GlobalScaleX "KaijuBehaviour.GlobalScaleX")
+
+[KaijuBehaviour.GlobalScaleY](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_GlobalScaleY "KaijuBehaviour.GlobalScaleY")
+
+[KaijuBehaviour.GlobalScaleZ](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_GlobalScaleZ "KaijuBehaviour.GlobalScaleZ")
+
+[KaijuBehaviour.LocalToWorld](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_LocalToWorld "KaijuBehaviour.LocalToWorld")
+
+[KaijuBehaviour.WorldToLocal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_WorldToLocal "KaijuBehaviour.WorldToLocal")
+
+[KaijuBehaviour.Forward](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Forward "KaijuBehaviour.Forward")
+
+[KaijuBehaviour.Forward3](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Forward3 "KaijuBehaviour.Forward3")
+
+[KaijuBehaviour.Backwards](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Backwards "KaijuBehaviour.Backwards")
+
+[KaijuBehaviour.Up](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Up "KaijuBehaviour.Up")
+
+[KaijuBehaviour.Down](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Down "KaijuBehaviour.Down")
+
+[KaijuBehaviour.Right](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Right "KaijuBehaviour.Right")
+
+[KaijuBehaviour.Left](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Left "KaijuBehaviour.Left")
+
+[KaijuBehaviour.Parent](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Parent "KaijuBehaviour.Parent")
+
+[KaijuBehaviour.Root](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Root "KaijuBehaviour.Root")
+
+[KaijuBehaviour.ChildCount](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_ChildCount "KaijuBehaviour.ChildCount")
+
+[KaijuBehaviour.HasChanged](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_HasChanged "KaijuBehaviour.HasChanged")
+
+[KaijuBehaviour.HierarchyCount](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_HierarchyCount "KaijuBehaviour.HierarchyCount")
+
+[KaijuBehaviour.HierarchyCapacity](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_HierarchyCapacity "KaijuBehaviour.HierarchyCapacity")
+
+[KaijuBehaviour.Layer](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Layer "KaijuBehaviour.Layer")
+
+[KaijuBehaviour.ComponentCount](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_ComponentCount "KaijuBehaviour.ComponentCount")
+
+[KaijuBehaviour.ActiveInHierarchy](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_ActiveInHierarchy "KaijuBehaviour.ActiveInHierarchy")
+
+[KaijuBehaviour.ActiveSelf](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_ActiveSelf "KaijuBehaviour.ActiveSelf")
+
+[KaijuBehaviour.IsStatic](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_IsStatic "KaijuBehaviour.IsStatic")
+
+[KaijuBehaviour.Scene](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Scene "KaijuBehaviour.Scene")
 
 ###### **Namespace**: [KaijuSolutions.Agents.Exercises.CTF](KaijuSolutions.Agents.Exercises.CTF.md "KaijuSolutions.Agents.Exercises.CTF")
 
@@ -75,6 +297,10 @@ protected override bool HandleHit(RaycastHit hit, Transform t)
 | --- | --- |
 | System.Boolean | If the attack was a success or not. |
 
+##### Overrides
+
+[KaijuAttackActuator.HandleHit(RaycastHit, Transform)](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md#KaijuSolutions_Agents_Actuators_KaijuAttackActuator_HandleHit_RaycastHit_Transform_ "KaijuAttackActuator.HandleHit(RaycastHit, Transform);")
+
 <a id="KaijuSolutions_Agents_Exercises_CTF_BlasterActuator_PostActions_"></a>
 
 <a id="KaijuSolutions_Agents_Exercises_CTF_BlasterActuator_PostActions_System_Boolean_"></a>
@@ -95,6 +321,10 @@ protected override void PostActions(bool success)
 | --- | --- | --- |
 | System.Boolean | success | If it succeeded or not. |
 
+##### Overrides
+
+[KaijuAttackActuator.PostActions(Boolean)](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md#KaijuSolutions_Agents_Actuators_KaijuAttackActuator_PostActions_System_Boolean_ "KaijuAttackActuator.PostActions(bool);")
+
 <a id="KaijuSolutions_Agents_Exercises_CTF_BlasterActuator_PreConditions_"></a>
 
 <a id="KaijuSolutions_Agents_Exercises_CTF_BlasterActuator_PreConditions"></a>
@@ -114,3 +344,7 @@ protected override bool PreConditions()
 | Type | Description |
 | --- | --- |
 | System.Boolean | If the conditions to run this were passed. |
+
+##### Overrides
+
+[KaijuAttackActuator.PreConditions()](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md#KaijuSolutions_Agents_Actuators_KaijuAttackActuator_PreConditions "KaijuAttackActuator.PreConditions();")

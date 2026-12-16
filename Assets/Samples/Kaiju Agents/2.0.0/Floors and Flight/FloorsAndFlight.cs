@@ -3,12 +3,14 @@ using UnityEngine;
 using UnityEngine.AI;
 using UnityEngine.SceneManagement;
 
-namespace KaijuSolutions.Agents.Samples
+namespace KaijuSolutions.Agents.Samples.FloorsAndFlight
 {
-    /// <summary>Builds the selected demonstration when its scene starts.</summary>
+    /// <summary>Builds a linked two-floor patrol or a flying drone patrol from the scene settings.</summary>
     public sealed class FloorsAndFlight : MonoBehaviour
     {
+        /// <summary>Use free flight when enabled and linked floor navigation otherwise.</summary>
         public bool drone;
+        /// <summary>World-space destinations visited in order, repeating after the last point.</summary>
         [Tooltip("World-space patrol destinations, visited in array order.")]
         public Vector3[] waypoints;
         [SerializeField] private Material surfaceMaterial;

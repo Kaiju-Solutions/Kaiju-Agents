@@ -54,10 +54,6 @@ KaijuFleeMovement
 
 [KaijuTargetMovement.Move(Vector2, Single)](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_Move_Vector2_System_Single_ "KaijuTargetMovement.Move(Vector2, float);")
 
-[KaijuTargetMovement.EditorRenderVisualizations(Vector3)](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_EditorRenderVisualizations_Vector3_ "KaijuTargetMovement.EditorRenderVisualizations(Vector3);")
-
-[KaijuTargetMovement.RenderDistance(Vector3)](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_RenderDistance_Vector3_ "KaijuTargetMovement.RenderDistance(Vector3);")
-
 [KaijuMovement.DefaultWeight](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_DefaultWeight "KaijuMovement.DefaultWeight")
 
 [KaijuMovement.OnStarted](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_OnStarted "KaijuMovement.OnStarted")
@@ -87,8 +83,6 @@ KaijuFleeMovement
 [KaijuMovement.Performed()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Performed "KaijuMovement.Performed();")
 
 [KaijuMovement.Return()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Return "KaijuMovement.Return();")
-
-[KaijuMovement.EditorVisualize(Vector3)](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_EditorVisualize_Vector3_ "KaijuMovement.EditorVisualize(Vector3);")
 
 ###### **Namespace**: [KaijuSolutions.Agents.Movement](KaijuSolutions.Agents.Movement.md "KaijuSolutions.Agents.Movement")
 
@@ -232,30 +226,6 @@ protected override Vector2 Calculate(Vector2 position, float speed, Vector2 targ
 ##### Overrides
 
 [KaijuTargetMovement.Calculate(Vector2, Single, Vector2, Single)](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_Calculate_Vector2_System_Single_Vector2_System_Single_ "KaijuTargetMovement.Calculate(Vector2, float, Vector2, float);")
-
-<a id="KaijuSolutions_Agents_Movement_KaijuFleeMovement_EditorVisualizationColor_"></a>
-
-<a id="KaijuSolutions_Agents_Movement_KaijuFleeMovement_EditorVisualizationColor"></a>
-
-#### EditorVisualizationColor()
-
-Get the color for visualizations.
-
-##### Declaration
-
-```csharp
-protected override Color EditorVisualizationColor()
-```
-
-##### Returns
-
-| Type | Description |
-| --- | --- |
-| Color | The color for visualizations |
-
-##### Overrides
-
-[KaijuMovement.EditorVisualizationColor()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_EditorVisualizationColor "KaijuMovement.EditorVisualizationColor();")
 
 <a id="KaijuSolutions_Agents_Movement_KaijuFleeMovement_Get_"></a>
 

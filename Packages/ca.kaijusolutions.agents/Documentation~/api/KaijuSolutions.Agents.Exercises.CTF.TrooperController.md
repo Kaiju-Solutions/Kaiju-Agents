@@ -56,23 +56,23 @@ TrooperController
 
 [KaijuController.OnAutomaticSense()](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_OnAutomaticSense "KaijuController.OnAutomaticSense();")
 
-[KaijuController.OnSensorEnabled(KaijuSensor)](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_OnSensorEnabled_KaijuSensor_ "KaijuController.OnSensorEnabled(KaijuSensor);")
+[KaijuController.OnSensorEnabled(KaijuSensor)](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_OnSensorEnabled_KaijuSolutions_Agents_Sensors_KaijuSensor_ "KaijuController.OnSensorEnabled(KaijuSensor);")
 
-[KaijuController.OnSensorDisabled(KaijuSensor)](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_OnSensorDisabled_KaijuSensor_ "KaijuController.OnSensorDisabled(KaijuSensor);")
+[KaijuController.OnSensorDisabled(KaijuSensor)](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_OnSensorDisabled_KaijuSolutions_Agents_Sensors_KaijuSensor_ "KaijuController.OnSensorDisabled(KaijuSensor);")
 
-[KaijuController.OnActuatorEnabled(KaijuActuator)](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_OnActuatorEnabled_KaijuActuator_ "KaijuController.OnActuatorEnabled(KaijuActuator);")
+[KaijuController.OnActuatorEnabled(KaijuActuator)](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_OnActuatorEnabled_KaijuSolutions_Agents_Actuators_KaijuActuator_ "KaijuController.OnActuatorEnabled(KaijuActuator);")
 
-[KaijuController.OnActuatorDisabled(KaijuActuator)](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_OnActuatorDisabled_KaijuActuator_ "KaijuController.OnActuatorDisabled(KaijuActuator);")
+[KaijuController.OnActuatorDisabled(KaijuActuator)](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_OnActuatorDisabled_KaijuSolutions_Agents_Actuators_KaijuActuator_ "KaijuController.OnActuatorDisabled(KaijuActuator);")
 
-[KaijuController.OnActuatorStarted(KaijuActuator)](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_OnActuatorStarted_KaijuActuator_ "KaijuController.OnActuatorStarted(KaijuActuator);")
+[KaijuController.OnActuatorStarted(KaijuActuator)](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_OnActuatorStarted_KaijuSolutions_Agents_Actuators_KaijuActuator_ "KaijuController.OnActuatorStarted(KaijuActuator);")
 
-[KaijuController.OnActuatorExecuting(KaijuActuator)](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_OnActuatorExecuting_KaijuActuator_ "KaijuController.OnActuatorExecuting(KaijuActuator);")
+[KaijuController.OnActuatorExecuting(KaijuActuator)](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_OnActuatorExecuting_KaijuSolutions_Agents_Actuators_KaijuActuator_ "KaijuController.OnActuatorExecuting(KaijuActuator);")
 
-[KaijuController.OnActuatorDone(KaijuActuator)](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_OnActuatorDone_KaijuActuator_ "KaijuController.OnActuatorDone(KaijuActuator);")
+[KaijuController.OnActuatorDone(KaijuActuator)](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_OnActuatorDone_KaijuSolutions_Agents_Actuators_KaijuActuator_ "KaijuController.OnActuatorDone(KaijuActuator);")
 
-[KaijuController.OnActuatorInterrupted(KaijuActuator)](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_OnActuatorInterrupted_KaijuActuator_ "KaijuController.OnActuatorInterrupted(KaijuActuator);")
+[KaijuController.OnActuatorInterrupted(KaijuActuator)](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_OnActuatorInterrupted_KaijuSolutions_Agents_Actuators_KaijuActuator_ "KaijuController.OnActuatorInterrupted(KaijuActuator);")
 
-[KaijuController.OnActuatorFailed(KaijuActuator)](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_OnActuatorFailed_KaijuActuator_ "KaijuController.OnActuatorFailed(KaijuActuator);")
+[KaijuController.OnActuatorFailed(KaijuActuator)](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_OnActuatorFailed_KaijuSolutions_Agents_Actuators_KaijuActuator_ "KaijuController.OnActuatorFailed(KaijuActuator);")
 
 [KaijuBehaviour.OnPreSetPosition](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetPosition "KaijuBehaviour.OnPreSetPosition")
 
@@ -232,7 +232,7 @@ public class TrooperController : KaijuController
 
 <a id="KaijuSolutions_Agents_Exercises_CTF_TrooperController_OnSense_"></a>
 
-<a id="KaijuSolutions_Agents_Exercises_CTF_TrooperController_OnSense_KaijuSensor_"></a>
+<a id="KaijuSolutions_Agents_Exercises_CTF_TrooperController_OnSense_KaijuSolutions_Agents_Sensors_KaijuSensor_"></a>
 
 #### OnSense(KaijuSensor)
 
@@ -248,8 +248,8 @@ protected override void OnSense(KaijuSensor sensor)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuSensor | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor"). |
+| [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor"). |
 
 ##### Overrides
 
-[KaijuController.OnSense(KaijuSensor)](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_OnSense_KaijuSensor_ "KaijuController.OnSense(KaijuSensor);")
+[KaijuController.OnSense(KaijuSensor)](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_OnSense_KaijuSolutions_Agents_Sensors_KaijuSensor_ "KaijuController.OnSense(KaijuSensor);")

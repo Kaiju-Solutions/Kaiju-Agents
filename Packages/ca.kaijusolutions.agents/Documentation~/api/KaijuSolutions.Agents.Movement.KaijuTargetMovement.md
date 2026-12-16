@@ -50,10 +50,6 @@ KaijuTargetMovement
 
 [KaijuMovement.Return()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Return "KaijuMovement.Return();")
 
-[KaijuMovement.EditorVisualize(Vector3)](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_EditorVisualize_Vector3_ "KaijuMovement.EditorVisualize(Vector3);")
-
-[KaijuMovement.EditorVisualizationColor()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_EditorVisualizationColor "KaijuMovement.EditorVisualizationColor();")
-
 ###### **Namespace**: [KaijuSolutions.Agents.Movement](KaijuSolutions.Agents.Movement.md "KaijuSolutions.Agents.Movement")
 
 <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_syntax"></a>
@@ -401,30 +397,6 @@ public override bool Done()
 
 [KaijuMovement.Done()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Done "KaijuMovement.Done();")
 
-<a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_EditorRenderVisualizations_"></a>
-
-<a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_EditorRenderVisualizations_Vector3_"></a>
-
-#### EditorRenderVisualizations(Vector3)
-
-Render the visualization of the [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). The position of the [Agent](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Agent "KaijuMovement.Agent").
-
-##### Declaration
-
-```csharp
-protected override void EditorRenderVisualizations(Vector3 position)
-```
-
-##### Parameters
-
-| Type | Name | Description |
-| --- | --- | --- |
-| Vector3 | position |  |
-
-##### Overrides
-
-[KaijuMovement.EditorRenderVisualizations(Vector3)](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_EditorRenderVisualizations_Vector3_ "KaijuMovement.EditorRenderVisualizations(Vector3);")
-
 <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Initialize_"></a>
 
 <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Initialize_KaijuSolutions_Agents_KaijuAgent_Component_System_Single_System_Single_"></a>
@@ -547,26 +519,6 @@ public override Vector2 Move(Vector2 position, float delta)
 ##### Overrides
 
 [KaijuMovement.Move(Vector2, Single)](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Move_Vector2_System_Single_ "KaijuMovement.Move(Vector2, float);")
-
-<a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_RenderDistance_"></a>
-
-<a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_RenderDistance_Vector3_"></a>
-
-#### RenderDistance(Vector3)
-
-Render the distance visualization.
-
-##### Declaration
-
-```csharp
-protected void RenderDistance(Vector3 target)
-```
-
-##### Parameters
-
-| Type | Name | Description |
-| --- | --- | --- |
-| Vector3 | target | The target position. |
 
 <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Reset_"></a>
 

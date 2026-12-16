@@ -10,8 +10,9 @@ using Unity.MLAgents.Policies;
 using Unity.MLAgents.Sensors;
 #endif
 
-namespace KaijuSolutions.Agents.Samples
+namespace KaijuSolutions.Agents.Samples.VisualDecisions
 {
+    /// <summary>Creates the rescue scene and supplies the graph with its pickup action and fallback policy.</summary>
     public sealed class RescueDecisions : MonoBehaviour, IGraphServiceProvider
     {
         [SerializeField] private Material rescueMaterial;
@@ -54,6 +55,7 @@ namespace KaijuSolutions.Agents.Samples
             gameObject.SetActive(true);
         }
 
+        /// <summary>Register the pickup action and, when ML-Agents is absent, a scripted approach.</summary>
         public void Register(GraphServices services)
         {
             services.Actions.Add("rescue.pick-up", () => new Pickup(survivor, transform));
@@ -94,9 +96,12 @@ namespace KaijuSolutions.Agents.Samples
     }
 
 #if COM_UNITY_ML_AGENTS
+    /// <summary>Steers the rescue drone using the bundled identity policy.</summary>
     public sealed class RescueInferenceAgent : Agent
     {
+        /// <summary>Report the remaining horizontal distance to the survivor, clamped to the unit interval.</summary>
         public override void CollectObservations(VectorSensor sensor) => sensor.AddObservation(Mathf.Clamp01(1 - transform.position.x));
+        /// <summary>Advance the drone while the graph owns the policy.</summary>
         public override void OnActionReceived(ActionBuffers actions)
         {
             if (GetComponent<KaijuGraphPolicy>().AcceptActions)

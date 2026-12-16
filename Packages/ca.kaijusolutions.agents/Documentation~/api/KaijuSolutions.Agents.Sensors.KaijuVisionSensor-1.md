@@ -14,6 +14,18 @@ System.Object
 
 KaijuVisionSensor&lt;T&gt;
 
+[AmmoVisionSensor](KaijuSolutions.Agents.Exercises.CTF.AmmoVisionSensor.md "AmmoVisionSensor")
+
+[FlagVisionSensor](KaijuSolutions.Agents.Exercises.CTF.FlagVisionSensor.md "FlagVisionSensor")
+
+[HealthVisionSensor](KaijuSolutions.Agents.Exercises.CTF.HealthVisionSensor.md "HealthVisionSensor")
+
+[TrooperVisionSensor](KaijuSolutions.Agents.Exercises.CTF.TrooperVisionSensor.md "TrooperVisionSensor")
+
+[EnergyVisionSensor](KaijuSolutions.Agents.Exercises.Microbes.EnergyVisionSensor.md "EnergyVisionSensor")
+
+[MicrobeVisionSensor](KaijuSolutions.Agents.Exercises.Microbes.MicrobeVisionSensor.md "MicrobeVisionSensor")
+
 [KaijuAgentsVisionSensor](KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.md "KaijuAgentsVisionSensor")
 
 [KaijuEverythingVisionSensor](KaijuSolutions.Agents.Sensors.KaijuEverythingVisionSensor.md "KaijuEverythingVisionSensor")
@@ -199,42 +211,6 @@ public abstract class KaijuVisionSensor<T> : KaijuSensor where T : Component
 <a id="fields"></a>
 
 ### Fields
-
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_editorColor"></a>
-
-#### editorColor
-
-The visualizations color in the editor.
-
-##### Declaration
-
-```csharp
-public Color editorColor
-```
-
-##### Field Value
-
-| Type | Description |
-| --- | --- |
-| Color |  |
-
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_editorFromAgent"></a>
-
-#### editorFromAgent
-
-If the visualizations in the editor for the line-of-sight checks should come from the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent")'s position or from the [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")'s position. The range and view arc are always drawn from the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent")'s Y height and the [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")'s X and Z positions.
-
-##### Declaration
-
-```csharp
-public bool editorFromAgent
-```
-
-##### Field Value
-
-| Type | Description |
-| --- | --- |
-| System.Boolean |  |
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_lineOfSight"></a>
 
@@ -545,30 +521,6 @@ protected virtual IEnumerable<T> DefaultObservables()
 | --- | --- |
 | System.Collections.Generic.IEnumerable&lt;T&gt; | All active instances. |
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_EditorVisualize_"></a>
-
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_EditorVisualize_Vector3_"></a>
-
-#### EditorVisualize(Vector3)
-
-Allow for visualizing in the editor. The position of the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent").
-
-##### Declaration
-
-```csharp
-public override void EditorVisualize(Vector3 position)
-```
-
-##### Parameters
-
-| Type | Name | Description |
-| --- | --- | --- |
-| Vector3 | position |  |
-
-##### Overrides
-
-[KaijuSensor.EditorVisualize(Vector3)](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_EditorVisualize_Vector3_ "KaijuSensor.EditorVisualize(Vector3);")
-
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Farthest_"></a>
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Farthest_System_Single__System_Boolean_"></a>
@@ -801,7 +753,7 @@ protected override void Run()
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAngle_"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAngle__0___KaijuAngleSortMode_System_Nullable_System_Boolean__"></a>
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAngle__0___KaijuSolutions_Agents_Extensions_KaijuAngleSortMode_System_Nullable_System_Boolean__"></a>
 
 #### SortAngle(T[], KaijuAngleSortMode, Nullable&lt;Boolean&gt;)
 
@@ -810,7 +762,7 @@ Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSoluti
 ##### Declaration
 
 ```csharp
-public int SortAngle(T[] cache, KaijuAngleSortMode mode = null, bool? farthest = false)
+public int SortAngle(T[] cache, KaijuAngleSortMode mode = KaijuAngleSortMode.Magnitude, bool? farthest = false)
 ```
 
 ##### Parameters
@@ -818,7 +770,7 @@ public int SortAngle(T[] cache, KaijuAngleSortMode mode = null, bool? farthest =
 | Type | Name | Description |
 | --- | --- | --- |
 | T[] | cache | Where to store the observed instances. If this is less than the total [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, only the first fitting instances will be returned. If this is larger than the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, any extra space will be filled with NULL values. |
-| KaijuAngleSortMode | mode | How to handle sorting. |
+| [KaijuAngleSortMode](KaijuSolutions.Agents.Extensions.KaijuAngleSortMode.md "KaijuAngleSortMode") | mode | How to handle sorting. |
 | System.Nullable&lt;System.Boolean&gt; | farthest | How to handle breaking ties by distance. NULL means no tie breaking, false for nearest distance, and true for farthest distance. |
 
 ##### Returns
@@ -829,7 +781,7 @@ public int SortAngle(T[] cache, KaijuAngleSortMode mode = null, bool? farthest =
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAngle_"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAngle_KaijuAngleSortMode_System_Nullable_System_Boolean__"></a>
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAngle_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode_System_Nullable_System_Boolean__"></a>
 
 #### SortAngle(KaijuAngleSortMode, Nullable&lt;Boolean&gt;)
 
@@ -838,14 +790,14 @@ Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSoluti
 ##### Declaration
 
 ```csharp
-public T[] SortAngle(KaijuAngleSortMode mode = null, bool? farthest = false)
+public T[] SortAngle(KaijuAngleSortMode mode = KaijuAngleSortMode.Magnitude, bool? farthest = false)
 ```
 
 ##### Parameters
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuAngleSortMode | mode | How to handle sorting. |
+| [KaijuAngleSortMode](KaijuSolutions.Agents.Extensions.KaijuAngleSortMode.md "KaijuAngleSortMode") | mode | How to handle sorting. |
 | System.Nullable&lt;System.Boolean&gt; | farthest | How to handle breaking ties by distance. NULL means no tie breaking, false for nearest distance, and true for farthest distance. |
 
 ##### Returns
@@ -856,7 +808,7 @@ public T[] SortAngle(KaijuAngleSortMode mode = null, bool? farthest = false)
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition_"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition_KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_"></a>
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_"></a>
 
 #### SortAnglePosition(KaijuAngleSortMode, Nullable&lt;Boolean&gt;, Boolean)
 
@@ -865,14 +817,14 @@ Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSoluti
 ##### Declaration
 
 ```csharp
-public Vector2[] SortAnglePosition(KaijuAngleSortMode mode = null, bool? farthest = false, bool normalize = false)
+public Vector2[] SortAnglePosition(KaijuAngleSortMode mode = KaijuAngleSortMode.Magnitude, bool? farthest = false, bool normalize = false)
 ```
 
 ##### Parameters
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuAngleSortMode | mode | How to handle sorting. |
+| [KaijuAngleSortMode](KaijuSolutions.Agents.Extensions.KaijuAngleSortMode.md "KaijuAngleSortMode") | mode | How to handle sorting. |
 | System.Nullable&lt;System.Boolean&gt; | farthest | How to handle breaking ties by distance. NULL means no tie breaking, false for nearest distance, and true for farthest distance. |
 | System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
 
@@ -884,7 +836,7 @@ public Vector2[] SortAnglePosition(KaijuAngleSortMode mode = null, bool? farthes
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition_"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition_Vector2___KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_"></a>
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition_Vector2___KaijuSolutions_Agents_Extensions_KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_"></a>
 
 #### SortAnglePosition(Vector2[], KaijuAngleSortMode, Nullable&lt;Boolean&gt;, Boolean)
 
@@ -893,7 +845,7 @@ Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSoluti
 ##### Declaration
 
 ```csharp
-public int SortAnglePosition(Vector2[] cache, KaijuAngleSortMode mode = null, bool? farthest = false, bool normalize = false)
+public int SortAnglePosition(Vector2[] cache, KaijuAngleSortMode mode = KaijuAngleSortMode.Magnitude, bool? farthest = false, bool normalize = false)
 ```
 
 ##### Parameters
@@ -901,7 +853,7 @@ public int SortAnglePosition(Vector2[] cache, KaijuAngleSortMode mode = null, bo
 | Type | Name | Description |
 | --- | --- | --- |
 | Vector2[] | cache | Where to store the observed instances. If this is less than the total [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, only the first fitting instances will be returned. If this is larger than the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, any extra space will be filled with NULL values. |
-| KaijuAngleSortMode | mode | How to handle sorting. |
+| [KaijuAngleSortMode](KaijuSolutions.Agents.Extensions.KaijuAngleSortMode.md "KaijuAngleSortMode") | mode | How to handle sorting. |
 | System.Nullable&lt;System.Boolean&gt; | farthest | How to handle breaking ties by distance. NULL means no tie breaking, false for nearest distance, and true for farthest distance. |
 | System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
 
@@ -913,7 +865,7 @@ public int SortAnglePosition(Vector2[] cache, KaijuAngleSortMode mode = null, bo
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition3_"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition3_KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_"></a>
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition3_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_"></a>
 
 #### SortAnglePosition3(KaijuAngleSortMode, Nullable&lt;Boolean&gt;, Boolean)
 
@@ -922,14 +874,14 @@ Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSoluti
 ##### Declaration
 
 ```csharp
-public Vector3[] SortAnglePosition3(KaijuAngleSortMode mode = null, bool? farthest = false, bool normalize = false)
+public Vector3[] SortAnglePosition3(KaijuAngleSortMode mode = KaijuAngleSortMode.Magnitude, bool? farthest = false, bool normalize = false)
 ```
 
 ##### Parameters
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuAngleSortMode | mode | How to handle sorting. |
+| [KaijuAngleSortMode](KaijuSolutions.Agents.Extensions.KaijuAngleSortMode.md "KaijuAngleSortMode") | mode | How to handle sorting. |
 | System.Nullable&lt;System.Boolean&gt; | farthest | How to handle breaking ties by distance. NULL means no tie breaking, false for nearest distance, and true for farthest distance. |
 | System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
 
@@ -941,7 +893,7 @@ public Vector3[] SortAnglePosition3(KaijuAngleSortMode mode = null, bool? farthe
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition3_"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition3_Vector3___KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_"></a>
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition3_Vector3___KaijuSolutions_Agents_Extensions_KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_"></a>
 
 #### SortAnglePosition3(Vector3[], KaijuAngleSortMode, Nullable&lt;Boolean&gt;, Boolean)
 
@@ -950,7 +902,7 @@ Sort [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSoluti
 ##### Declaration
 
 ```csharp
-public int SortAnglePosition3(Vector3[] cache, KaijuAngleSortMode mode = null, bool? farthest = false, bool normalize = false)
+public int SortAnglePosition3(Vector3[] cache, KaijuAngleSortMode mode = KaijuAngleSortMode.Magnitude, bool? farthest = false, bool normalize = false)
 ```
 
 ##### Parameters
@@ -958,7 +910,7 @@ public int SortAnglePosition3(Vector3[] cache, KaijuAngleSortMode mode = null, b
 | Type | Name | Description |
 | --- | --- | --- |
 | Vector3[] | cache | Where to store the observed instances. If this is less than the total [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, only the first fitting instances will be returned. If this is larger than the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, any extra space will be filled with NULL values. |
-| KaijuAngleSortMode | mode | How to handle sorting. |
+| [KaijuAngleSortMode](KaijuSolutions.Agents.Extensions.KaijuAngleSortMode.md "KaijuAngleSortMode") | mode | How to handle sorting. |
 | System.Nullable&lt;System.Boolean&gt; | farthest | How to handle breaking ties by distance. NULL means no tie breaking, false for nearest distance, and true for farthest distance. |
 | System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
 
@@ -970,7 +922,7 @@ public int SortAnglePosition3(Vector3[] cache, KaijuAngleSortMode mode = null, b
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance_"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance__0___System_Boolean_System_Nullable_KaijuAngleSortMode__"></a>
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance__0___System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__"></a>
 
 #### SortDistance(T[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;)
 
@@ -988,7 +940,7 @@ public int SortDistance(T[] cache, bool farthest = false, KaijuAngleSortMode? mo
 | --- | --- | --- |
 | T[] | cache | Where to store the observed instances. If this is less than the total [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, only the first fitting instances will be returned. If this is larger than the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, any extra space will be filled with NULL values. |
 | System.Boolean | farthest | If this should sort by farthest items first. |
-| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+| System.Nullable&lt;[KaijuAngleSortMode](KaijuSolutions.Agents.Extensions.KaijuAngleSortMode.md "KaijuAngleSortMode")&gt; | mode | How to break ties based on angle. |
 
 ##### Returns
 
@@ -998,7 +950,7 @@ public int SortDistance(T[] cache, bool farthest = false, KaijuAngleSortMode? mo
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance_"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance_System_Boolean_System_Nullable_KaijuAngleSortMode__"></a>
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance_System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__"></a>
 
 #### SortDistance(Boolean, Nullable&lt;KaijuAngleSortMode&gt;)
 
@@ -1015,7 +967,7 @@ public T[] SortDistance(bool farthest = false, KaijuAngleSortMode? mode = null)
 | Type | Name | Description |
 | --- | --- | --- |
 | System.Boolean | farthest | If this should sort by farthest items first. |
-| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+| System.Nullable&lt;[KaijuAngleSortMode](KaijuSolutions.Agents.Extensions.KaijuAngleSortMode.md "KaijuAngleSortMode")&gt; | mode | How to break ties based on angle. |
 
 ##### Returns
 
@@ -1025,7 +977,7 @@ public T[] SortDistance(bool farthest = false, KaijuAngleSortMode? mode = null)
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3_"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3__0___System_Boolean_System_Nullable_KaijuAngleSortMode__"></a>
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3__0___System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__"></a>
 
 #### SortDistance3(T[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;)
 
@@ -1043,7 +995,7 @@ public int SortDistance3(T[] cache, bool farthest = false, KaijuAngleSortMode? m
 | --- | --- | --- |
 | T[] | cache | Where to store the observed instances. If this is less than the total [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, only the first fitting instances will be returned. If this is larger than the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, any extra space will be filled with NULL values. |
 | System.Boolean | farthest | If this should sort by farthest items first. |
-| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+| System.Nullable&lt;[KaijuAngleSortMode](KaijuSolutions.Agents.Extensions.KaijuAngleSortMode.md "KaijuAngleSortMode")&gt; | mode | How to break ties based on angle. |
 
 ##### Returns
 
@@ -1053,7 +1005,7 @@ public int SortDistance3(T[] cache, bool farthest = false, KaijuAngleSortMode? m
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3_"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3_System_Boolean_System_Nullable_KaijuAngleSortMode__"></a>
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3_System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__"></a>
 
 #### SortDistance3(Boolean, Nullable&lt;KaijuAngleSortMode&gt;)
 
@@ -1070,7 +1022,7 @@ public T[] SortDistance3(bool farthest = false, KaijuAngleSortMode? mode = null)
 | Type | Name | Description |
 | --- | --- | --- |
 | System.Boolean | farthest | If this should sort by farthest items first. |
-| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+| System.Nullable&lt;[KaijuAngleSortMode](KaijuSolutions.Agents.Extensions.KaijuAngleSortMode.md "KaijuAngleSortMode")&gt; | mode | How to break ties based on angle. |
 
 ##### Returns
 
@@ -1080,7 +1032,7 @@ public T[] SortDistance3(bool farthest = false, KaijuAngleSortMode? mode = null)
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_"></a>
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__System_Boolean_"></a>
 
 #### SortDistance3Position(Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)
 
@@ -1097,7 +1049,7 @@ public Vector2[] SortDistance3Position(bool farthest = false, KaijuAngleSortMode
 | Type | Name | Description |
 | --- | --- | --- |
 | System.Boolean | farthest | If this should sort by farthest items first. |
-| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+| System.Nullable&lt;[KaijuAngleSortMode](KaijuSolutions.Agents.Extensions.KaijuAngleSortMode.md "KaijuAngleSortMode")&gt; | mode | How to break ties based on angle. |
 | System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
 
 ##### Returns
@@ -1108,7 +1060,7 @@ public Vector2[] SortDistance3Position(bool farthest = false, KaijuAngleSortMode
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_Vector2___System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_"></a>
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_Vector2___System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__System_Boolean_"></a>
 
 #### SortDistance3Position(Vector2[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)
 
@@ -1126,7 +1078,7 @@ public int SortDistance3Position(Vector2[] cache, bool farthest = false, KaijuAn
 | --- | --- | --- |
 | Vector2[] | cache | Where to store the observed instances. If this is less than the total [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, only the first fitting instances will be returned. If this is larger than the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, any extra space will be filled with zero values. |
 | System.Boolean | farthest | If this should sort by farthest items first. |
-| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+| System.Nullable&lt;[KaijuAngleSortMode](KaijuSolutions.Agents.Extensions.KaijuAngleSortMode.md "KaijuAngleSortMode")&gt; | mode | How to break ties based on angle. |
 | System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
 
 ##### Returns
@@ -1137,7 +1089,7 @@ public int SortDistance3Position(Vector2[] cache, bool farthest = false, KaijuAn
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_Vector3___System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_"></a>
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_Vector3___System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__System_Boolean_"></a>
 
 #### SortDistance3Position(Vector3[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)
 
@@ -1155,7 +1107,7 @@ public int SortDistance3Position(Vector3[] cache, bool farthest = false, KaijuAn
 | --- | --- | --- |
 | Vector3[] | cache | Where to store the observed instances. If this is less than the total [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, only the first fitting instances will be returned. If this is larger than the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, any extra space will be filled with zero values. |
 | System.Boolean | farthest | If this should sort by farthest items first. |
-| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+| System.Nullable&lt;[KaijuAngleSortMode](KaijuSolutions.Agents.Extensions.KaijuAngleSortMode.md "KaijuAngleSortMode")&gt; | mode | How to break ties based on angle. |
 | System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
 
 ##### Returns
@@ -1166,7 +1118,7 @@ public int SortDistance3Position(Vector3[] cache, bool farthest = false, KaijuAn
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position3_"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position3_System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_"></a>
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position3_System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__System_Boolean_"></a>
 
 #### SortDistance3Position3(Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)
 
@@ -1183,7 +1135,7 @@ public Vector3[] SortDistance3Position3(bool farthest = false, KaijuAngleSortMod
 | Type | Name | Description |
 | --- | --- | --- |
 | System.Boolean | farthest | If this should sort by farthest items first. |
-| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+| System.Nullable&lt;[KaijuAngleSortMode](KaijuSolutions.Agents.Extensions.KaijuAngleSortMode.md "KaijuAngleSortMode")&gt; | mode | How to break ties based on angle. |
 | System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
 
 ##### Returns
@@ -1194,7 +1146,7 @@ public Vector3[] SortDistance3Position3(bool farthest = false, KaijuAngleSortMod
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_"></a>
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__System_Boolean_"></a>
 
 #### SortDistancePosition(Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)
 
@@ -1211,7 +1163,7 @@ public Vector2[] SortDistancePosition(bool farthest = false, KaijuAngleSortMode?
 | Type | Name | Description |
 | --- | --- | --- |
 | System.Boolean | farthest | If this should sort by farthest items first. |
-| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+| System.Nullable&lt;[KaijuAngleSortMode](KaijuSolutions.Agents.Extensions.KaijuAngleSortMode.md "KaijuAngleSortMode")&gt; | mode | How to break ties based on angle. |
 | System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
 
 ##### Returns
@@ -1222,7 +1174,7 @@ public Vector2[] SortDistancePosition(bool farthest = false, KaijuAngleSortMode?
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_Vector2___System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_"></a>
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_Vector2___System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__System_Boolean_"></a>
 
 #### SortDistancePosition(Vector2[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)
 
@@ -1240,7 +1192,7 @@ public int SortDistancePosition(Vector2[] cache, bool farthest = false, KaijuAng
 | --- | --- | --- |
 | Vector2[] | cache | Where to store the observed instances. If this is less than the total [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, only the first fitting instances will be returned. If this is larger than the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, any extra space will be filled with zero values. |
 | System.Boolean | farthest | If this should sort by farthest items first. |
-| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+| System.Nullable&lt;[KaijuAngleSortMode](KaijuSolutions.Agents.Extensions.KaijuAngleSortMode.md "KaijuAngleSortMode")&gt; | mode | How to break ties based on angle. |
 | System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
 
 ##### Returns
@@ -1251,7 +1203,7 @@ public int SortDistancePosition(Vector2[] cache, bool farthest = false, KaijuAng
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_Vector3___System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_"></a>
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_Vector3___System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__System_Boolean_"></a>
 
 #### SortDistancePosition(Vector3[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)
 
@@ -1269,7 +1221,7 @@ public int SortDistancePosition(Vector3[] cache, bool farthest = false, KaijuAng
 | --- | --- | --- |
 | Vector3[] | cache | Where to store the observed instances. If this is less than the total [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, only the first fitting instances will be returned. If this is larger than the [Observed](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor<T>.Observed") instances, any extra space will be filled with zero values. |
 | System.Boolean | farthest | If this should sort by farthest items first. |
-| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+| System.Nullable&lt;[KaijuAngleSortMode](KaijuSolutions.Agents.Extensions.KaijuAngleSortMode.md "KaijuAngleSortMode")&gt; | mode | How to break ties based on angle. |
 | System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
 
 ##### Returns
@@ -1280,7 +1232,7 @@ public int SortDistancePosition(Vector3[] cache, bool farthest = false, KaijuAng
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition3_"></a>
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition3_System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_"></a>
+<a id="KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition3_System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__System_Boolean_"></a>
 
 #### SortDistancePosition3(Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)
 
@@ -1297,7 +1249,7 @@ public Vector3[] SortDistancePosition3(bool farthest = false, KaijuAngleSortMode
 | Type | Name | Description |
 | --- | --- | --- |
 | System.Boolean | farthest | If this should sort by farthest items first. |
-| System.Nullable&lt;KaijuAngleSortMode&gt; | mode | How to break ties based on angle. |
+| System.Nullable&lt;[KaijuAngleSortMode](KaijuSolutions.Agents.Extensions.KaijuAngleSortMode.md "KaijuAngleSortMode")&gt; | mode | How to break ties based on angle. |
 | System.Boolean | normalize | If positions should be normalized between [-1, 1]. |
 
 ##### Returns

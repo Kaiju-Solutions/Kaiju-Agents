@@ -14,11 +14,7 @@ Base agent class.
 
 #### [KaijuAgents](KaijuSolutions.Agents.KaijuAgents.md "KaijuAgents")
 
-Methods to help with [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") creation.
-
-#### [KaijuAgentsManager](KaijuSolutions.Agents.KaijuAgentsManager.md "KaijuAgentsManager")
-
-Manager [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s.
+Spawn, pool, and query agents registered with the default simulation world.
 
 #### [KaijuAgentsMatcher](KaijuSolutions.Agents.KaijuAgentsMatcher.md "KaijuAgentsMatcher")
 

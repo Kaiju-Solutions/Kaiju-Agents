@@ -68,13 +68,13 @@ namespace KaijuSolutions.Agents.Movement
                     return _editorSeekColor.Value;
                 }
                 
-                _editorSeekColor = KaijuAgentsManager.EditorLoadColor(EditorSeekKey, Color.green);
+                _editorSeekColor = KaijuAgents.EditorLoadColor(EditorSeekKey, Color.green);
                 return _editorSeekColor.Value;
             }
             set
             {
                 _editorSeekColor = value;
-                KaijuAgentsManager.EditorSaveColor(EditorSeekKey, _editorSeekColor.Value);
+                KaijuAgents.EditorSaveColor(EditorSeekKey, _editorSeekColor.Value);
             }
         }
         
@@ -95,13 +95,13 @@ namespace KaijuSolutions.Agents.Movement
                     return _editorPursueColor.Value;
                 }
                 
-                _editorPursueColor = KaijuAgentsManager.EditorLoadColor(EditorPursueKey, Color.cyan);
+                _editorPursueColor = KaijuAgents.EditorLoadColor(EditorPursueKey, Color.cyan);
                 return _editorPursueColor.Value;
             }
             set
             {
                 _editorPursueColor = value;
-                KaijuAgentsManager.EditorSaveColor(EditorPursueKey, _editorPursueColor.Value);
+                KaijuAgents.EditorSaveColor(EditorPursueKey, _editorPursueColor.Value);
             }
         }
         
@@ -122,13 +122,13 @@ namespace KaijuSolutions.Agents.Movement
                     return _editorFleeColor.Value;
                 }
                 
-                _editorFleeColor = KaijuAgentsManager.EditorLoadColor(EditorFleeKey, Color.red);
+                _editorFleeColor = KaijuAgents.EditorLoadColor(EditorFleeKey, Color.red);
                 return _editorFleeColor.Value;
             }
             set
             {
                 _editorFleeColor = value;
-                KaijuAgentsManager.EditorSaveColor(EditorFleeKey, _editorFleeColor.Value);
+                KaijuAgents.EditorSaveColor(EditorFleeKey, _editorFleeColor.Value);
             }
         }
         
@@ -149,13 +149,13 @@ namespace KaijuSolutions.Agents.Movement
                     return _editorEvadeColor.Value;
                 }
                 
-                _editorEvadeColor = KaijuAgentsManager.EditorLoadColor(EditorEvadeKey, Color.orange);
+                _editorEvadeColor = KaijuAgents.EditorLoadColor(EditorEvadeKey, Color.orange);
                 return _editorEvadeColor.Value;
             }
             set
             {
                 _editorEvadeColor = value;
-                KaijuAgentsManager.EditorSaveColor(EditorEvadeKey, _editorEvadeColor.Value);
+                KaijuAgents.EditorSaveColor(EditorEvadeKey, _editorEvadeColor.Value);
             }
         }
         
@@ -176,13 +176,13 @@ namespace KaijuSolutions.Agents.Movement
                     return _editorWanderColor.Value;
                 }
                 
-                _editorWanderColor = KaijuAgentsManager.EditorLoadColor(EditorWanderKey, Color.yellow);
+                _editorWanderColor = KaijuAgents.EditorLoadColor(EditorWanderKey, Color.yellow);
                 return _editorWanderColor.Value;
             }
             set
             {
                 _editorWanderColor = value;
-                KaijuAgentsManager.EditorSaveColor(EditorWanderKey, _editorWanderColor.Value);
+                KaijuAgents.EditorSaveColor(EditorWanderKey, _editorWanderColor.Value);
             }
         }
         
@@ -203,13 +203,13 @@ namespace KaijuSolutions.Agents.Movement
                     return _editorSeparationColor.Value;
                 }
                 
-                _editorSeparationColor = KaijuAgentsManager.EditorLoadColor(EditorSeparationKey, Color.violet);
+                _editorSeparationColor = KaijuAgents.EditorLoadColor(EditorSeparationKey, Color.violet);
                 return _editorSeparationColor.Value;
             }
             set
             {
                 _editorSeparationColor = value;
-                KaijuAgentsManager.EditorSaveColor(EditorSeparationKey, _editorSeparationColor.Value);
+                KaijuAgents.EditorSaveColor(EditorSeparationKey, _editorSeparationColor.Value);
             }
         }
         
@@ -230,13 +230,13 @@ namespace KaijuSolutions.Agents.Movement
                     return _editorObstacleAvoidanceColor.Value;
                 }
                 
-                _editorObstacleAvoidanceColor = KaijuAgentsManager.EditorLoadColor(EditorObstacleAvoidanceKey, Color.deepPink);
+                _editorObstacleAvoidanceColor = KaijuAgents.EditorLoadColor(EditorObstacleAvoidanceKey, Color.deepPink);
                 return _editorObstacleAvoidanceColor.Value;
             }
             set
             {
                 _editorObstacleAvoidanceColor = value;
-                KaijuAgentsManager.EditorSaveColor(EditorObstacleAvoidanceKey, _editorObstacleAvoidanceColor.Value);
+                KaijuAgents.EditorSaveColor(EditorObstacleAvoidanceKey, _editorObstacleAvoidanceColor.Value);
             }
         }
         
@@ -257,13 +257,13 @@ namespace KaijuSolutions.Agents.Movement
                     return _editorPathFollowColor.Value;
                 }
                 
-                _editorPathFollowColor = KaijuAgentsManager.EditorLoadColor(EditorPathFollowKey, Color.brown);
+                _editorPathFollowColor = KaijuAgents.EditorLoadColor(EditorPathFollowKey, Color.brown);
                 return _editorPathFollowColor.Value;
             }
             set
             {
                 _editorPathFollowColor = value;
-                KaijuAgentsManager.EditorSaveColor(EditorPathFollowKey, _editorPathFollowColor.Value);
+                KaijuAgents.EditorSaveColor(EditorPathFollowKey, _editorPathFollowColor.Value);
             }
         }
         
@@ -307,7 +307,7 @@ namespace KaijuSolutions.Agents.Movement
         /// </summary>
         public static void EditorResetSeekColor()
         {
-            KaijuAgentsManager.EditorResetColor(EditorSeekKey);
+            KaijuAgents.EditorResetColor(EditorSeekKey);
         }
         
         /// <summary>
@@ -315,7 +315,7 @@ namespace KaijuSolutions.Agents.Movement
         /// </summary>
         public static void EditorResetPursueColor()
         {
-            KaijuAgentsManager.EditorResetColor(EditorPursueKey);
+            KaijuAgents.EditorResetColor(EditorPursueKey);
         }
         
         /// <summary>
@@ -323,7 +323,7 @@ namespace KaijuSolutions.Agents.Movement
         /// </summary>
         public static void EditorResetFleeColor()
         {
-            KaijuAgentsManager.EditorResetColor(EditorFleeKey);
+            KaijuAgents.EditorResetColor(EditorFleeKey);
         }
         
         /// <summary>
@@ -331,7 +331,7 @@ namespace KaijuSolutions.Agents.Movement
         /// </summary>
         public static void EditorResetEvadeColor()
         {
-            KaijuAgentsManager.EditorResetColor(EditorEvadeKey);
+            KaijuAgents.EditorResetColor(EditorEvadeKey);
         }
         
         /// <summary>
@@ -339,7 +339,7 @@ namespace KaijuSolutions.Agents.Movement
         /// </summary>
         public static void EditorResetWanderColor()
         {
-            KaijuAgentsManager.EditorResetColor(EditorWanderKey);
+            KaijuAgents.EditorResetColor(EditorWanderKey);
         }
         
         /// <summary>
@@ -347,7 +347,7 @@ namespace KaijuSolutions.Agents.Movement
         /// </summary>
         public static void EditorResetSeparationColor()
         {
-            KaijuAgentsManager.EditorResetColor(EditorSeparationKey);
+            KaijuAgents.EditorResetColor(EditorSeparationKey);
         }
         
         /// <summary>
@@ -355,7 +355,7 @@ namespace KaijuSolutions.Agents.Movement
         /// </summary>
         public static void EditorResetObstacleAvoidanceColor()
         {
-            KaijuAgentsManager.EditorResetColor(EditorObstacleAvoidanceKey);
+            KaijuAgents.EditorResetColor(EditorObstacleAvoidanceKey);
         }
         
         /// <summary>
@@ -363,7 +363,7 @@ namespace KaijuSolutions.Agents.Movement
         /// </summary>
         public static void EditorResetPathFollowColor()
         {
-            KaijuAgentsManager.EditorResetColor(EditorPathFollowKey);
+            KaijuAgents.EditorResetColor(EditorPathFollowKey);
         }
         
         /// <summary>

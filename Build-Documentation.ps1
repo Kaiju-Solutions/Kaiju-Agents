@@ -298,7 +298,7 @@ function Copy-DocumentationInputs
         }
     }
 
-    $sourceFiles = Get-ChildItem -LiteralPath @((Join-Path $packageRoot "Runtime"), (Join-Path $packageRoot "Editor"), (Join-Path $packageRoot "Samples~")) -Filter "*.cs" -File -Recurse
+    $sourceFiles = Get-ChildItem -LiteralPath @((Join-Path $packageRoot "Runtime"), (Join-Path $packageRoot "Samples~")) -Filter "*.cs" -File -Recurse
     foreach ($sourceFile in $sourceFiles)
     {
         $relativePath = [System.IO.Path]::GetRelativePath($repositoryRoot, $sourceFile.FullName)

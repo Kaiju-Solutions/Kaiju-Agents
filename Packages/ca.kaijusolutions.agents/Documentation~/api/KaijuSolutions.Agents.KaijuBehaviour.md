@@ -24,8 +24,6 @@ KaijuBehaviour
 
 [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")
 
-[KaijuAgentsManager](KaijuSolutions.Agents.KaijuAgentsManager.md "KaijuAgentsManager")
-
 [KaijuController](KaijuSolutions.Agents.KaijuController.md "KaijuController")
 
 [KaijuGlobalController](KaijuSolutions.Agents.KaijuGlobalController.md "KaijuGlobalController")

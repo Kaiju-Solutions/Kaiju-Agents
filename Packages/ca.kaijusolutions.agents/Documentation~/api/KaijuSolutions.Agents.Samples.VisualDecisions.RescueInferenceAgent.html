@@ -5,9 +5,9 @@
   <head>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <title>Class KaijuSkillInstaller | Kaiju Agents</title>
+    <title>Class RescueInferenceAgent | Kaiju Agents</title>
     <meta name="viewport" content="width=device-width">
-    <meta name="title" content="Class KaijuSkillInstaller | Kaiju Agents ">
+    <meta name="title" content="Class RescueInferenceAgent | Kaiju Agents ">
     <meta name="generator" content="docfx 2.59.4.0">
     
     <link rel="shortcut icon" href="../favicon.ico">
@@ -76,33 +76,35 @@
         </div>
         <div class="article row grid-right">
           <div class="col-md-10">
-            <article class="content wrap" id="_content" data-uid="KaijuSolutions.Agents.Pipeline.Editor.KaijuSkillInstaller">
+            <article class="content wrap" id="_content" data-uid="KaijuSolutions.Agents.Samples.VisualDecisions.RescueInferenceAgent">
   
   
-  <h1 id="KaijuSolutions_Agents_Pipeline_Editor_KaijuSkillInstaller" data-uid="KaijuSolutions.Agents.Pipeline.Editor.KaijuSkillInstaller" class="text-break">Class KaijuSkillInstaller
+  <h1 id="KaijuSolutions_Agents_Samples_VisualDecisions_RescueInferenceAgent" data-uid="KaijuSolutions.Agents.Samples.VisualDecisions.RescueInferenceAgent" class="text-break">Class RescueInferenceAgent
   </h1>
-  <div class="markdown level0 summary"></div>
+  <div class="markdown level0 summary"><p>Steers the rescue drone using the bundled identity policy.</p>
+</div>
   <div class="markdown level0 conceptual"></div>
   <div class="inheritance">
     <h5>Inheritance</h5>
     <div class="level0"><span class="xref">System.Object</span></div>
-    <div class="level1"><span class="xref">KaijuSkillInstaller</span></div>
+    <div class="level1"><span class="xref">RescueInferenceAgent</span></div>
   </div>
-  <h6><strong>Namespace</strong>: <a class="xref" href="KaijuSolutions.Agents.Pipeline.Editor.html" title="KaijuSolutions.Agents.Pipeline.Editor">KaijuSolutions.Agents.Pipeline.Editor</a></h6>
+  <h6><strong>Namespace</strong>: <a class="xref" href="KaijuSolutions.Agents.Samples.VisualDecisions.html" title="KaijuSolutions.Agents.Samples.VisualDecisions">KaijuSolutions.Agents.Samples.VisualDecisions</a></h6>
   
-  <h5 id="KaijuSolutions_Agents_Pipeline_Editor_KaijuSkillInstaller_syntax">Syntax</h5>
+  <h5 id="KaijuSolutions_Agents_Samples_VisualDecisions_RescueInferenceAgent_syntax">Syntax</h5>
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static class KaijuSkillInstaller</code></pre>
+    <pre><code class="lang-csharp hljs">public sealed class RescueInferenceAgent : Agent</code></pre>
   </div>
   <h3 id="methods">Methods
   </h3>
-  <a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuSkillInstaller_Install_" data-uid="KaijuSolutions.Agents.Pipeline.Editor.KaijuSkillInstaller.Install*"></a>
-  <h4 id="KaijuSolutions_Agents_Pipeline_Editor_KaijuSkillInstaller_Install_System_String_" data-uid="KaijuSolutions.Agents.Pipeline.Editor.KaijuSkillInstaller.Install(System.String)">Install(String)</h4>
-  <div class="markdown level1 summary"></div>
+  <a id="KaijuSolutions_Agents_Samples_VisualDecisions_RescueInferenceAgent_CollectObservations_" data-uid="KaijuSolutions.Agents.Samples.VisualDecisions.RescueInferenceAgent.CollectObservations*"></a>
+  <h4 id="KaijuSolutions_Agents_Samples_VisualDecisions_RescueInferenceAgent_CollectObservations_VectorSensor_" data-uid="KaijuSolutions.Agents.Samples.VisualDecisions.RescueInferenceAgent.CollectObservations(VectorSensor)">CollectObservations(VectorSensor)</h4>
+  <div class="markdown level1 summary"><p>Report the remaining horizontal distance to the survivor, clamped to the unit interval.</p>
+</div>
   <div class="markdown level1 conceptual"></div>
   <h5 class="decalaration">Declaration</h5>
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static string Install(string provider)</code></pre>
+    <pre><code class="lang-csharp hljs">public override void CollectObservations(VectorSensor sensor)</code></pre>
   </div>
   <h5 class="parameters">Parameters</h5>
   <table class="table table-bordered table-striped table-condensed">
@@ -115,34 +117,20 @@
     </thead>
     <tbody>
       <tr>
-        <td><span class="xref">System.String</span></td>
-        <td><span class="parametername">provider</span></td>
+        <td><span class="xref">VectorSensor</span></td>
+        <td><span class="parametername">sensor</span></td>
         <td></td>
       </tr>
     </tbody>
   </table>
-  <h5 class="returns">Returns</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.String</span></td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
-  <a id="KaijuSolutions_Agents_Pipeline_Editor_KaijuSkillInstaller_InstallSkills_" data-uid="KaijuSolutions.Agents.Pipeline.Editor.KaijuSkillInstaller.InstallSkills*"></a>
-  <h4 id="KaijuSolutions_Agents_Pipeline_Editor_KaijuSkillInstaller_InstallSkills_System_String_System_Boolean_System_Boolean_" data-uid="KaijuSolutions.Agents.Pipeline.Editor.KaijuSkillInstaller.InstallSkills(System.String,System.Boolean,System.Boolean)">InstallSkills(String, Boolean, Boolean)</h4>
-  <div class="markdown level1 summary"></div>
+  <a id="KaijuSolutions_Agents_Samples_VisualDecisions_RescueInferenceAgent_OnActionReceived_" data-uid="KaijuSolutions.Agents.Samples.VisualDecisions.RescueInferenceAgent.OnActionReceived*"></a>
+  <h4 id="KaijuSolutions_Agents_Samples_VisualDecisions_RescueInferenceAgent_OnActionReceived_ActionBuffers_" data-uid="KaijuSolutions.Agents.Samples.VisualDecisions.RescueInferenceAgent.OnActionReceived(ActionBuffers)">OnActionReceived(ActionBuffers)</h4>
+  <div class="markdown level1 summary"><p>Advance the drone while the graph owns the policy.</p>
+</div>
   <div class="markdown level1 conceptual"></div>
   <h5 class="decalaration">Declaration</h5>
   <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public static object InstallSkills(string provider, bool check = false, bool force = false)</code></pre>
+    <pre><code class="lang-csharp hljs">public override void OnActionReceived(ActionBuffers actions)</code></pre>
   </div>
   <h5 class="parameters">Parameters</h5>
   <table class="table table-bordered table-striped table-condensed">
@@ -155,33 +143,8 @@
     </thead>
     <tbody>
       <tr>
-        <td><span class="xref">System.String</span></td>
-        <td><span class="parametername">provider</span></td>
-        <td></td>
-      </tr>
-      <tr>
-        <td><span class="xref">System.Boolean</span></td>
-        <td><span class="parametername">check</span></td>
-        <td></td>
-      </tr>
-      <tr>
-        <td><span class="xref">System.Boolean</span></td>
-        <td><span class="parametername">force</span></td>
-        <td></td>
-      </tr>
-    </tbody>
-  </table>
-  <h5 class="returns">Returns</h5>
-  <table class="table table-bordered table-striped table-condensed">
-    <thead>
-      <tr>
-        <th>Type</th>
-        <th>Description</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><span class="xref">System.Object</span></td>
+        <td><span class="xref">ActionBuffers</span></td>
+        <td><span class="parametername">actions</span></td>
         <td></td>
       </tr>
     </tbody>

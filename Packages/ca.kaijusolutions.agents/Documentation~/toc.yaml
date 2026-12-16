@@ -15,8 +15,8 @@
         href: manual/actuators.md
       - name: Controllers
         href: manual/controllers.md
-      - name: Agent Simulation and the Manager API
-        href: manual/agent-simulation-and-the-manager-api.md
+      - name: Agent Simulation and the KaijuAgents API
+        href: manual/agent-simulation-and-the-kaijuagents-api.md
       - name: Developer UI
         href: manual/developer-ui.md
   - name: Movement
@@ -59,8 +59,6 @@
       href: api/KaijuSolutions.Agents.KaijuAgents.md
     - name: KaijuAgentSensorAction
       href: api/KaijuSolutions.Agents.KaijuAgentSensorAction.md
-    - name: KaijuAgentsManager
-      href: api/KaijuSolutions.Agents.KaijuAgentsManager.md
     - name: KaijuAgentsMatcher
       href: api/KaijuSolutions.Agents.KaijuAgentsMatcher.md
     - name: KaijuAgentsMatcher.KaijuAgentsMatcherMode
@@ -178,6 +176,71 @@
       href: api/KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md
     - name: KaijuEverythingAttackActuator
       href: api/KaijuSolutions.Agents.Actuators.KaijuEverythingAttackActuator.md
+  - name: Graphs
+    href: api/KaijuSolutions.Agents.Graphs.md
+    items:
+    - name: GraphAccess
+      href: api/KaijuSolutions.Agents.Graphs.GraphAccess.md
+    - name: GraphBinding
+      href: api/KaijuSolutions.Agents.Graphs.GraphBinding.md
+    - name: GraphConsideration
+      href: api/KaijuSolutions.Agents.Graphs.GraphConsideration.md
+    - name: GraphContext
+      href: api/KaijuSolutions.Agents.Graphs.GraphContext.md
+    - name: GraphEntityServices
+      href: api/KaijuSolutions.Agents.Graphs.GraphEntityServices.md
+    - name: GraphExecution
+      href: api/KaijuSolutions.Agents.Graphs.GraphExecution.md
+    - name: GraphFact
+      href: api/KaijuSolutions.Agents.Graphs.GraphFact.md
+    - name: GraphFamily
+      href: api/KaijuSolutions.Agents.Graphs.GraphFamily.md
+    - name: GraphGuard
+      href: api/KaijuSolutions.Agents.Graphs.GraphGuard.md
+    - name: GraphGuard.Relation
+      href: api/KaijuSolutions.Agents.Graphs.GraphGuard.Relation.md
+    - name: GraphGuard.Test
+      href: api/KaijuSolutions.Agents.Graphs.GraphGuard.Test.md
+    - name: GraphLocation
+      href: api/KaijuSolutions.Agents.Graphs.GraphLocation.md
+    - name: GraphMovementServices
+      href: api/KaijuSolutions.Agents.Graphs.GraphMovementServices.md
+    - name: GraphOp
+      href: api/KaijuSolutions.Agents.Graphs.GraphOp.md
+    - name: GraphResult
+      href: api/KaijuSolutions.Agents.Graphs.GraphResult.md
+    - name: GraphScore
+      href: api/KaijuSolutions.Agents.Graphs.GraphScore.md
+    - name: GraphServices
+      href: api/KaijuSolutions.Agents.Graphs.GraphServices.md
+    - name: GraphStep
+      href: api/KaijuSolutions.Agents.Graphs.GraphStep.md
+    - name: GraphTransition
+      href: api/KaijuSolutions.Agents.Graphs.GraphTransition.md
+    - name: GraphType
+      href: api/KaijuSolutions.Agents.Graphs.GraphType.md
+    - name: GraphValidation
+      href: api/KaijuSolutions.Agents.Graphs.GraphValidation.md
+    - name: GraphValue
+      href: api/KaijuSolutions.Agents.Graphs.GraphValue.md
+    - name: GraphVariable
+      href: api/KaijuSolutions.Agents.Graphs.GraphVariable.md
+    - name: IGraphAction
+      href: api/KaijuSolutions.Agents.Graphs.IGraphAction.md
+    - name: IGraphServiceProvider
+      href: api/KaijuSolutions.Agents.Graphs.IGraphServiceProvider.md
+    - name: IReadOnlyGraphContext
+      href: api/KaijuSolutions.Agents.Graphs.IReadOnlyGraphContext.md
+    - name: KaijuGraph
+      href: api/KaijuSolutions.Agents.Graphs.KaijuGraph.md
+    - name: KaijuGraphRunner
+      href: api/KaijuSolutions.Agents.Graphs.KaijuGraphRunner.md
+    - name: KaijuGraphSystem
+      href: api/KaijuSolutions.Agents.Graphs.KaijuGraphSystem.md
+    - name: ScoreOperation
+      href: api/KaijuSolutions.Agents.Graphs.ScoreOperation.md
+    - name: StateCompletion
+      href: api/KaijuSolutions.Agents.Graphs.StateCompletion.md
   - name: Learning
     href: api/KaijuSolutions.Agents.Learning.md
     items:
@@ -207,35 +270,6 @@
       href: api/KaijuSolutions.Agents.Learning.KaijuLearningVelocitySensor.md
     - name: KaijuLearningVisionSensor
       href: api/KaijuSolutions.Agents.Learning.KaijuLearningVisionSensor.md
-  - name: Pipeline
-    href: api/KaijuSolutions.Agents.Pipeline.Editor.md
-    items:
-    - name: KaijuCliBakeNavigation
-      href: api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliBakeNavigation.md
-    - name: KaijuCliCreateAgentPrefab
-      href: api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab.md
-    - name: KaijuCliCreateAgentPrefab.Parameters
-      href: api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab.Parameters.md
-    - name: KaijuCliHelpers
-      href: api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliHelpers.md
-    - name: KaijuCliPlaceAgent
-      href: api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent.md
-    - name: KaijuCliPlaceAgent.Parameters
-      href: api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent.Parameters.md
-    - name: KaijuCliPlaceFloor
-      href: api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor.md
-    - name: KaijuCliPlaceFloor.Parameters
-      href: api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor.Parameters.md
-    - name: KaijuCliPlaceNavMesh
-      href: api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh.md
-    - name: KaijuCliPlaceNavMesh.Parameters
-      href: api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh.Parameters.md
-    - name: KaijuCliPlaceWall
-      href: api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall.md
-    - name: KaijuCliPlaceWall.Parameters
-      href: api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall.Parameters.md
-    - name: KaijuSkillInstaller
-      href: api/KaijuSolutions.Agents.Pipeline.Editor.KaijuSkillInstaller.md
   - name: Extensions
     href: api/KaijuSolutions.Agents.Extensions.md
     items:
@@ -323,6 +357,53 @@
       href: api/KaijuSolutions.Agents.Extensions.KaijuAngleSortMode.md
     - name: KaijuSurfacePathStatus
       href: api/KaijuSolutions.Agents.Extensions.KaijuSurfacePathStatus.md
+  - name: Movement Samples
+    href: api/KaijuSolutions.Agents.Samples.Movement.md
+    items:
+    - name: KaijuApproachingMovementTester
+      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuApproachingMovementTester.md
+    - name: KaijuEvadeMovementTester
+      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuEvadeMovementTester.md
+    - name: KaijuFleeMovementTester
+      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuFleeMovementTester.md
+    - name: KaijuLeavingMovementTester
+      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuLeavingMovementTester.md
+    - name: KaijuMovementTester
+      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuMovementTester.md
+    - name: KaijuObstacleAvoidanceMovementTester
+      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuObstacleAvoidanceMovementTester.md
+    - name: KaijuPathFollowMovementTester
+      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuPathFollowMovementTester.md
+    - name: KaijuPursueMovementTester
+      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuPursueMovementTester.md
+    - name: KaijuSeekMovementTester
+      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuSeekMovementTester.md
+    - name: KaijuSeparationMovementTester
+      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuSeparationMovementTester.md
+    - name: KaijuWanderMovementTester
+      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuWanderMovementTester.md
+  - name: Keyboard
+    href: api/KaijuSolutions.Agents.Samples.Keyboard.md
+    items:
+    - name: KeyboardController
+      href: api/KaijuSolutions.Agents.Samples.Keyboard.KeyboardController.md
+  - name: Box Destroyer
+    href: api/KaijuSolutions.Agents.Samples.BoxDestroyer.md
+    items:
+    - name: BoxDestroyerController
+      href: api/KaijuSolutions.Agents.Samples.BoxDestroyer.BoxDestroyerController.md
+  - name: Floors and Flight
+    href: api/KaijuSolutions.Agents.Samples.FloorsAndFlight.md
+    items:
+    - name: FloorsAndFlight
+      href: api/KaijuSolutions.Agents.Samples.FloorsAndFlight.FloorsAndFlight.md
+  - name: Visual Decisions
+    href: api/KaijuSolutions.Agents.Samples.VisualDecisions.md
+    items:
+    - name: RescueDecisions
+      href: api/KaijuSolutions.Agents.Samples.VisualDecisions.RescueDecisions.md
+    - name: RescueInferenceAgent
+      href: api/KaijuSolutions.Agents.Samples.VisualDecisions.RescueInferenceAgent.md
   - name: Cleaner
     href: api/KaijuSolutions.Agents.Exercises.Cleaner.md
     items:
@@ -402,126 +483,6 @@
       href: api/KaijuSolutions.Agents.Exercises.CTF.TrooperTeamVisionSensor.md
     - name: TrooperVisionSensor
       href: api/KaijuSolutions.Agents.Exercises.CTF.TrooperVisionSensor.md
-  - name: Box Destroyer
-    href: api/KaijuSolutions.Agents.Samples.BoxDestroyer.md
-    items:
-    - name: BoxDestroyerController
-      href: api/KaijuSolutions.Agents.Samples.BoxDestroyer.BoxDestroyerController.md
-  - name: Keyboard
-    href: api/KaijuSolutions.Agents.Samples.Keyboard.md
-    items:
-    - name: KeyboardController
-      href: api/KaijuSolutions.Agents.Samples.Keyboard.KeyboardController.md
-  - name: Movement Samples
-    href: api/KaijuSolutions.Agents.Samples.Movement.md
-    items:
-    - name: KaijuApproachingMovementTester
-      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuApproachingMovementTester.md
-    - name: KaijuEvadeMovementTester
-      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuEvadeMovementTester.md
-    - name: KaijuFleeMovementTester
-      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuFleeMovementTester.md
-    - name: KaijuLeavingMovementTester
-      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuLeavingMovementTester.md
-    - name: KaijuMovementTester
-      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuMovementTester.md
-    - name: KaijuObstacleAvoidanceMovementTester
-      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuObstacleAvoidanceMovementTester.md
-    - name: KaijuPathFollowMovementTester
-      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuPathFollowMovementTester.md
-    - name: KaijuPursueMovementTester
-      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuPursueMovementTester.md
-    - name: KaijuSeekMovementTester
-      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuSeekMovementTester.md
-    - name: KaijuSeparationMovementTester
-      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuSeparationMovementTester.md
-    - name: KaijuWanderMovementTester
-      href: api/KaijuSolutions.Agents.Samples.Movement.KaijuWanderMovementTester.md
-  - name: KaijuSolutions.Agents.Graphs
-    href: api/KaijuSolutions.Agents.Graphs.md
-    items:
-    - name: GraphAccess
-      href: api/KaijuSolutions.Agents.Graphs.GraphAccess.md
-    - name: GraphBinding
-      href: api/KaijuSolutions.Agents.Graphs.GraphBinding.md
-    - name: GraphConsideration
-      href: api/KaijuSolutions.Agents.Graphs.GraphConsideration.md
-    - name: GraphContext
-      href: api/KaijuSolutions.Agents.Graphs.GraphContext.md
-    - name: GraphEntityServices
-      href: api/KaijuSolutions.Agents.Graphs.GraphEntityServices.md
-    - name: GraphExecution
-      href: api/KaijuSolutions.Agents.Graphs.GraphExecution.md
-    - name: GraphFact
-      href: api/KaijuSolutions.Agents.Graphs.GraphFact.md
-    - name: GraphFamily
-      href: api/KaijuSolutions.Agents.Graphs.GraphFamily.md
-    - name: GraphGuard
-      href: api/KaijuSolutions.Agents.Graphs.GraphGuard.md
-    - name: GraphGuard.Relation
-      href: api/KaijuSolutions.Agents.Graphs.GraphGuard.Relation.md
-    - name: GraphGuard.Test
-      href: api/KaijuSolutions.Agents.Graphs.GraphGuard.Test.md
-    - name: GraphLocation
-      href: api/KaijuSolutions.Agents.Graphs.GraphLocation.md
-    - name: GraphMovementServices
-      href: api/KaijuSolutions.Agents.Graphs.GraphMovementServices.md
-    - name: GraphOp
-      href: api/KaijuSolutions.Agents.Graphs.GraphOp.md
-    - name: GraphResult
-      href: api/KaijuSolutions.Agents.Graphs.GraphResult.md
-    - name: GraphScore
-      href: api/KaijuSolutions.Agents.Graphs.GraphScore.md
-    - name: GraphServices
-      href: api/KaijuSolutions.Agents.Graphs.GraphServices.md
-    - name: GraphStep
-      href: api/KaijuSolutions.Agents.Graphs.GraphStep.md
-    - name: GraphTransition
-      href: api/KaijuSolutions.Agents.Graphs.GraphTransition.md
-    - name: GraphType
-      href: api/KaijuSolutions.Agents.Graphs.GraphType.md
-    - name: GraphValidation
-      href: api/KaijuSolutions.Agents.Graphs.GraphValidation.md
-    - name: GraphValue
-      href: api/KaijuSolutions.Agents.Graphs.GraphValue.md
-    - name: GraphVariable
-      href: api/KaijuSolutions.Agents.Graphs.GraphVariable.md
-    - name: IGraphAction
-      href: api/KaijuSolutions.Agents.Graphs.IGraphAction.md
-    - name: IGraphServiceProvider
-      href: api/KaijuSolutions.Agents.Graphs.IGraphServiceProvider.md
-    - name: IReadOnlyGraphContext
-      href: api/KaijuSolutions.Agents.Graphs.IReadOnlyGraphContext.md
-    - name: KaijuGraph
-      href: api/KaijuSolutions.Agents.Graphs.KaijuGraph.md
-    - name: KaijuGraphRunner
-      href: api/KaijuSolutions.Agents.Graphs.KaijuGraphRunner.md
-    - name: KaijuGraphSystem
-      href: api/KaijuSolutions.Agents.Graphs.KaijuGraphSystem.md
-    - name: ScoreOperation
-      href: api/KaijuSolutions.Agents.Graphs.ScoreOperation.md
-    - name: StateCompletion
-      href: api/KaijuSolutions.Agents.Graphs.StateCompletion.md
-  - name: KaijuSolutions.Agents.Editor.Graphs
-    href: api/KaijuSolutions.Agents.Editor.Graphs.md
-    items:
-    - name: GraphCommands
-      href: api/KaijuSolutions.Agents.Editor.Graphs.GraphCommands.md
-    - name: GraphRescueSample
-      href: api/KaijuSolutions.Agents.Editor.Graphs.GraphRescueSample.md
-    - name: GraphTraceCommand
-      href: api/KaijuSolutions.Agents.Editor.Graphs.GraphTraceCommand.md
-    - name: KaijuGraphTemplates
-      href: api/KaijuSolutions.Agents.Editor.Graphs.KaijuGraphTemplates.md
-  - name: KaijuSolutions.Agents.Samples
-    href: api/KaijuSolutions.Agents.Samples.md
-    items:
-    - name: FloorsAndFlight
-      href: api/KaijuSolutions.Agents.Samples.FloorsAndFlight.md
-    - name: RescueDecisions
-      href: api/KaijuSolutions.Agents.Samples.RescueDecisions.md
-    - name: RescueInferenceAgent
-      href: api/KaijuSolutions.Agents.Samples.RescueInferenceAgent.md
 - name: Changelog
   href: changelog/index.md
 - name: License

@@ -94,8 +94,6 @@ KaijuEverythingAttackActuator
 
 [KaijuActuator.StepDeltaTime](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_StepDeltaTime "KaijuActuator.StepDeltaTime")
 
-[KaijuActuator.EditorVisualize(Vector3)](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_EditorVisualize_Vector3_ "KaijuActuator.EditorVisualize(Vector3);")
-
 [KaijuBehaviour.OnPreSetPosition](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetPosition "KaijuBehaviour.OnPreSetPosition")
 
 [KaijuBehaviour.OnPreSetPositionGlobal](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetPositionGlobal "KaijuBehaviour.OnPreSetPositionGlobal")

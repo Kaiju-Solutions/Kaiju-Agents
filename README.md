@@ -31,7 +31,7 @@ Kaiju Agents provides an easy-to-learn yet powerful framework for developing and
 
 ## Simulation and project tools
 
-The Entities world registers agents automatically. Start with a [`KaijuTransformAgent`](https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.KaijuTransformAgent.html) for GameObject steering or with [`KaijuSteering`](https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.KaijuSteering.html) and [`LocalTransform`](https://docs.unity3d.com/Packages/com.unity.entities@6.7/api/Unity.Transforms.LocalTransform.html) for entity-only motion. The [simulation guide](Documentation/manual/agent-simulation-and-the-manager-api.md) covers update order and pooling.
+The Entities world registers agents automatically. Start with a [`KaijuTransformAgent`](https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.KaijuTransformAgent.html) for GameObject steering or with [`KaijuSteering`](https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.KaijuSteering.html) and [`LocalTransform`](https://docs.unity3d.com/Packages/com.unity.entities@6.7/api/Unity.Transforms.LocalTransform.html) for entity-only motion. The [simulation guide](Documentation/manual/agent-simulation-and-the-kaijuagents-api.md) covers update order and pooling.
 
 The package ships the [offline manual](Packages/ca.kaijusolutions.agents/Documentation~/index.md) in Markdown and HTML. Open it from **Tools > Kaiju Solutions > Agents > Offline Documentation**. Use **Tools > Kaiju Solutions > Agents > Install Agent Skills** to import guidance for Codex, Claude, Gemini or Qwen. See the [Unity CLI commands](Documentation/manual/unity-cli-and-pipeline.md) for scene authoring and the [developer guide](DEVELOPER.md) for local tests and package preparation.
 

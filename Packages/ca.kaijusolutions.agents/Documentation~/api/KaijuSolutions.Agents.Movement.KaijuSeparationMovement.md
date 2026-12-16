@@ -70,8 +70,6 @@ KaijuSeparationMovement
 
 [KaijuMovement.Return()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Return "KaijuMovement.Return();")
 
-[KaijuMovement.EditorVisualize(Vector3)](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_EditorVisualize_Vector3_ "KaijuMovement.EditorVisualize(Vector3);")
-
 ###### **Namespace**: [KaijuSolutions.Agents.Movement](KaijuSolutions.Agents.Movement.md "KaijuSolutions.Agents.Movement")
 
 <a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_syntax"></a>
@@ -197,54 +195,6 @@ public IReadOnlyCollection<KaijuAgent> Interacting { get; }
 <a id="methods"></a>
 
 ### Methods
-
-<a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_EditorRenderVisualizations_"></a>
-
-<a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_EditorRenderVisualizations_Vector3_"></a>
-
-#### EditorRenderVisualizations(Vector3)
-
-Render the visualization of the [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). The position of the [Agent](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Agent "KaijuMovement.Agent").
-
-##### Declaration
-
-```csharp
-protected override void EditorRenderVisualizations(Vector3 position)
-```
-
-##### Parameters
-
-| Type | Name | Description |
-| --- | --- | --- |
-| Vector3 | position |  |
-
-##### Overrides
-
-[KaijuAreaMovement.EditorRenderVisualizations(Vector3)](KaijuSolutions.Agents.Movement.KaijuAreaMovement.md#KaijuSolutions_Agents_Movement_KaijuAreaMovement_EditorRenderVisualizations_Vector3_ "KaijuAreaMovement.EditorRenderVisualizations(Vector3);")
-
-<a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_EditorVisualizationColor_"></a>
-
-<a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_EditorVisualizationColor"></a>
-
-#### EditorVisualizationColor()
-
-Get the color for visualizations.
-
-##### Declaration
-
-```csharp
-protected override Color EditorVisualizationColor()
-```
-
-##### Returns
-
-| Type | Description |
-| --- | --- |
-| Color | The color for visualizations |
-
-##### Overrides
-
-[KaijuMovement.EditorVisualizationColor()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_EditorVisualizationColor "KaijuMovement.EditorVisualizationColor();")
 
 <a id="KaijuSolutions_Agents_Movement_KaijuSeparationMovement_Get_"></a>
 

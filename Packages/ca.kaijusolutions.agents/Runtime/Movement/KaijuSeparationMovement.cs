@@ -116,7 +116,7 @@ namespace KaijuSolutions.Agents.Movement
             _interacting.Clear();
             
             // Compare with all other <see cref="KaijuSolutions.Agents.KaijuAgent"/>s.
-            foreach (KaijuAgent agent in KaijuAgentsManager.Agents)
+            foreach (KaijuAgent agent in KaijuAgents.Agents)
             {
                 // Ignore ourselves.
                 if (agent == Agent)

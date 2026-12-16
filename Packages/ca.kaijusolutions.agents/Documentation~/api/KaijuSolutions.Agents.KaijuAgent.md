@@ -234,7 +234,7 @@ public IReadOnlyCollection<KaijuActuator> Actuators { get; }
 
 | Type | Description |
 | --- | --- |
-| System.Collections.Generic.IReadOnlyCollection&lt;KaijuActuator&gt; |  |
+| System.Collections.Generic.IReadOnlyCollection&lt;[KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator")&gt; |  |
 
 <a id="KaijuSolutions_Agents_KaijuAgent_ActuatorsCount_"></a>
 
@@ -772,7 +772,7 @@ public IReadOnlyCollection<KaijuSensor> Sensors { get; }
 
 | Type | Description |
 | --- | --- |
-| System.Collections.Generic.IReadOnlyCollection&lt;KaijuSensor&gt; |  |
+| System.Collections.Generic.IReadOnlyCollection&lt;[KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor")&gt; |  |
 
 <a id="KaijuSolutions_Agents_KaijuAgent_SensorsCount_"></a>
 
@@ -934,7 +934,7 @@ public void Act()
 
 <a id="KaijuSolutions_Agents_KaijuAgent_ActuatorDone_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorDone_KaijuActuator_"></a>
+<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorDone_KaijuSolutions_Agents_Actuators_KaijuActuator_"></a>
 
 #### ActuatorDone(KaijuActuator)
 
@@ -950,11 +950,11 @@ public void ActuatorDone(KaijuActuator actuator)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
+| [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
 
 <a id="KaijuSolutions_Agents_KaijuAgent_ActuatorExecuting_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorExecuting_KaijuActuator_"></a>
+<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorExecuting_KaijuSolutions_Agents_Actuators_KaijuActuator_"></a>
 
 #### ActuatorExecuting(KaijuActuator)
 
@@ -970,11 +970,11 @@ public void ActuatorExecuting(KaijuActuator actuator)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
+| [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
 
 <a id="KaijuSolutions_Agents_KaijuAgent_ActuatorFailed_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorFailed_KaijuActuator_"></a>
+<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorFailed_KaijuSolutions_Agents_Actuators_KaijuActuator_"></a>
 
 #### ActuatorFailed(KaijuActuator)
 
@@ -990,11 +990,11 @@ public void ActuatorFailed(KaijuActuator actuator)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
+| [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
 
 <a id="KaijuSolutions_Agents_KaijuAgent_ActuatorInterrupted_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorInterrupted_KaijuActuator_"></a>
+<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorInterrupted_KaijuSolutions_Agents_Actuators_KaijuActuator_"></a>
 
 #### ActuatorInterrupted(KaijuActuator)
 
@@ -1010,11 +1010,11 @@ public void ActuatorInterrupted(KaijuActuator actuator)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
+| [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
 
 <a id="KaijuSolutions_Agents_KaijuAgent_ActuatorStarted_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorStarted_KaijuActuator_"></a>
+<a id="KaijuSolutions_Agents_KaijuAgent_ActuatorStarted_KaijuSolutions_Agents_Actuators_KaijuActuator_"></a>
 
 #### ActuatorStarted(KaijuActuator)
 
@@ -1030,7 +1030,7 @@ public void ActuatorStarted(KaijuActuator actuator)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
+| [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
 
 <a id="KaijuSolutions_Agents_KaijuAgent_AddIdentifier_"></a>
 
@@ -1131,26 +1131,6 @@ Despawn this agent.
 ```csharp
 public void Despawn()
 ```
-
-<a id="KaijuSolutions_Agents_KaijuAgent_EditorVisualize_"></a>
-
-<a id="KaijuSolutions_Agents_KaijuAgent_EditorVisualize_System_Boolean_"></a>
-
-#### EditorVisualize(Boolean)
-
-Visualize this agent in the editor. There is no point in manually calling this.
-
-##### Declaration
-
-```csharp
-public void EditorVisualize(bool text)
-```
-
-##### Parameters
-
-| Type | Name | Description |
-| --- | --- | --- |
-| System.Boolean | text | If the text for this agent should be visualized. |
 
 <a id="KaijuSolutions_Agents_KaijuAgent_Evade_"></a>
 
@@ -2105,7 +2085,7 @@ public KaijuPursueMovement Pursue(Vector3 target, float? distance = null, float?
 
 <a id="KaijuSolutions_Agents_KaijuAgent_RegisterActuator_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_RegisterActuator_KaijuActuator_"></a>
+<a id="KaijuSolutions_Agents_KaijuAgent_RegisterActuator_KaijuSolutions_Agents_Actuators_KaijuActuator_"></a>
 
 #### RegisterActuator(KaijuActuator)
 
@@ -2121,11 +2101,11 @@ public void RegisterActuator(KaijuActuator actuator)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator")s to register. |
+| [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator")s to register. |
 
 <a id="KaijuSolutions_Agents_KaijuAgent_RegisterSensor_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_RegisterSensor_KaijuSensor_"></a>
+<a id="KaijuSolutions_Agents_KaijuAgent_RegisterSensor_KaijuSolutions_Agents_Sensors_KaijuSensor_"></a>
 
 #### RegisterSensor(KaijuSensor)
 
@@ -2141,7 +2121,7 @@ public void RegisterSensor(KaijuSensor sensor)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuSensor | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") to register. |
+| [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") to register. |
 
 <a id="KaijuSolutions_Agents_KaijuAgent_RemoveIdentifier_"></a>
 
@@ -2361,7 +2341,7 @@ public void SenseAutomatic()
 
 <a id="KaijuSolutions_Agents_KaijuAgent_SensorRun_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_SensorRun_KaijuSensor_"></a>
+<a id="KaijuSolutions_Agents_KaijuAgent_SensorRun_KaijuSolutions_Agents_Sensors_KaijuSensor_"></a>
 
 #### SensorRun(KaijuSensor)
 
@@ -2377,7 +2357,7 @@ public void SensorRun(KaijuSensor sensor)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuSensor | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") which has been run. |
+| [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") which has been run. |
 
 <a id="KaijuSolutions_Agents_KaijuAgent_Separation_"></a>
 
@@ -2690,7 +2670,7 @@ public void StopLooking()
 
 <a id="KaijuSolutions_Agents_KaijuAgent_UnregisterActuator_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_UnregisterActuator_KaijuActuator_"></a>
+<a id="KaijuSolutions_Agents_KaijuAgent_UnregisterActuator_KaijuSolutions_Agents_Actuators_KaijuActuator_"></a>
 
 #### UnregisterActuator(KaijuActuator)
 
@@ -2706,11 +2686,11 @@ public void UnregisterActuator(KaijuActuator actuator)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuActuator | actuator | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") to unregister. |
+| [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") | actuator | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") to unregister. |
 
 <a id="KaijuSolutions_Agents_KaijuAgent_UnregisterSensor_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuAgent_UnregisterSensor_KaijuSensor_"></a>
+<a id="KaijuSolutions_Agents_KaijuAgent_UnregisterSensor_KaijuSolutions_Agents_Sensors_KaijuSensor_"></a>
 
 #### UnregisterSensor(KaijuSensor)
 
@@ -2726,7 +2706,7 @@ public void UnregisterSensor(KaijuSensor sensor)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuSensor | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") to unregister. |
+| [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") to unregister. |
 
 <a id="KaijuSolutions_Agents_KaijuAgent_Wander_"></a>
 

@@ -23,7 +23,7 @@ There is a lot of flexibility as to how you can add intelligent behaviour to age
 
 ## Identifiers
 
-For easy comparing of agent types, you can set identifiers for agents, allowing for easy querying with the [manager](https://agents.kaijusolutions.ca/manual/agent-simulation-and-the-manager-api.html) as well as with the included [agents vision sensor](https://agents.kaijusolutions.ca/manual/sensors.html#agents-vision-sensor "Agents Vision Sensor").
+For easy comparing of agent types, you can set identifiers for agents, allowing for easy querying with the [`KaijuAgents`](https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.KaijuAgents.html) as well as with the included [agents vision sensor](https://agents.kaijusolutions.ca/manual/sensors.html#agents-vision-sensor "Agents Vision Sensor").
 
 ## Spawning and Despawning
 

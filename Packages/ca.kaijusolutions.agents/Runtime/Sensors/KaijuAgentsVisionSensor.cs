@@ -5,7 +5,7 @@ using UnityEngine;
 namespace KaijuSolutions.Agents.Sensors
 {
     /// <summary>
-    /// <see cref="KaijuSolutions.Agents.Sensors.KaijuVisionSensor{T}"/> to see <see cref="KaijuSolutions.Agents.KaijuAgent"/>s. By default, this is more efficient than standard <see cref="KaijuSolutions.Agents.Sensors.KaijuVisionSensor{T}"/>s as it accesses the cached <see cref="KaijuSolutions.Agents.KaijuAgent"/>s from <see cref="KaijuAgentsManager.Agents"/>.
+    /// <see cref="KaijuSolutions.Agents.Sensors.KaijuVisionSensor{T}"/> to see <see cref="KaijuSolutions.Agents.KaijuAgent"/>s. By default, this is more efficient than standard <see cref="KaijuSolutions.Agents.Sensors.KaijuVisionSensor{T}"/>s as it accesses the cached <see cref="KaijuSolutions.Agents.KaijuAgent"/>s from <see cref="KaijuAgents.Agents"/>.
     /// </summary>
     [DefaultExecutionOrder(int.MinValue)]
 #if UNITY_EDITOR
@@ -23,12 +23,12 @@ namespace KaijuSolutions.Agents.Sensors
         /// <summary>
         /// If there are no explicitly defined observable objects, define how to query for default observables.
         /// </summary>
-        /// <returns>All active <see cref="KaijuSolutions.Agents.KaijuAgent"/>s from <see cref="KaijuAgentsManager.Agents"/>.</returns>
+        /// <returns>All active <see cref="KaijuSolutions.Agents.KaijuAgent"/>s from <see cref="KaijuAgents.Agents"/>.</returns>
         protected override IEnumerable<KaijuAgent> DefaultObservables()
         {
             NearbyCandidatesExamined = 0;
-            if (!useNearbyQuery) return KaijuAgentsManager.Agents;
-            NearbyCandidatesExamined = KaijuAgentsManager.FindNearby(transform.position, Distance, nearby, spatialVision);
+            if (!useNearbyQuery) return KaijuAgents.Agents;
+            NearbyCandidatesExamined = KaijuAgents.FindNearby(transform.position, Distance, nearby, spatialVision);
             return nearby;
         }
         

@@ -16,6 +16,8 @@ KaijuAttackActuator
 
 [KaijuEverythingAttackActuator](KaijuSolutions.Agents.Actuators.KaijuEverythingAttackActuator.md "KaijuEverythingAttackActuator")
 
+[BlasterActuator](KaijuSolutions.Agents.Exercises.CTF.BlasterActuator.md "BlasterActuator")
+
 ##### Inherited Members
 
 [KaijuActuator.OnStarted](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_OnStarted "KaijuActuator.OnStarted")
@@ -61,8 +63,6 @@ KaijuAttackActuator
 [KaijuActuator.Handle()](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_Handle "KaijuActuator.Handle();")
 
 [KaijuActuator.StepDeltaTime](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_StepDeltaTime "KaijuActuator.StepDeltaTime")
-
-[KaijuActuator.EditorVisualize(Vector3)](KaijuSolutions.Agents.Actuators.KaijuActuator.md#KaijuSolutions_Agents_Actuators_KaijuActuator_EditorVisualize_Vector3_ "KaijuActuator.EditorVisualize(Vector3);")
 
 [KaijuBehaviour.OnPreSetPosition](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_OnPreSetPosition "KaijuBehaviour.OnPreSetPosition")
 

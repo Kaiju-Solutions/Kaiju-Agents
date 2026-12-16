@@ -208,7 +208,7 @@ public KaijuAgent Agent { get; }
 
 <a id="KaijuSolutions_Agents_KaijuController_OnActuatorDisabled_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuController_OnActuatorDisabled_KaijuActuator_"></a>
+<a id="KaijuSolutions_Agents_KaijuController_OnActuatorDisabled_KaijuSolutions_Agents_Actuators_KaijuActuator_"></a>
 
 #### OnActuatorDisabled(KaijuActuator)
 
@@ -224,11 +224,11 @@ protected virtual void OnActuatorDisabled(KaijuActuator actuator)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
+| [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
 
 <a id="KaijuSolutions_Agents_KaijuController_OnActuatorDone_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuController_OnActuatorDone_KaijuActuator_"></a>
+<a id="KaijuSolutions_Agents_KaijuController_OnActuatorDone_KaijuSolutions_Agents_Actuators_KaijuActuator_"></a>
 
 #### OnActuatorDone(KaijuActuator)
 
@@ -244,11 +244,11 @@ protected virtual void OnActuatorDone(KaijuActuator actuator)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
+| [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
 
 <a id="KaijuSolutions_Agents_KaijuController_OnActuatorEnabled_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuController_OnActuatorEnabled_KaijuActuator_"></a>
+<a id="KaijuSolutions_Agents_KaijuController_OnActuatorEnabled_KaijuSolutions_Agents_Actuators_KaijuActuator_"></a>
 
 #### OnActuatorEnabled(KaijuActuator)
 
@@ -264,11 +264,11 @@ protected virtual void OnActuatorEnabled(KaijuActuator actuator)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
+| [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
 
 <a id="KaijuSolutions_Agents_KaijuController_OnActuatorExecuting_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuController_OnActuatorExecuting_KaijuActuator_"></a>
+<a id="KaijuSolutions_Agents_KaijuController_OnActuatorExecuting_KaijuSolutions_Agents_Actuators_KaijuActuator_"></a>
 
 #### OnActuatorExecuting(KaijuActuator)
 
@@ -284,11 +284,11 @@ protected virtual void OnActuatorExecuting(KaijuActuator actuator)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
+| [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
 
 <a id="KaijuSolutions_Agents_KaijuController_OnActuatorFailed_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuController_OnActuatorFailed_KaijuActuator_"></a>
+<a id="KaijuSolutions_Agents_KaijuController_OnActuatorFailed_KaijuSolutions_Agents_Actuators_KaijuActuator_"></a>
 
 #### OnActuatorFailed(KaijuActuator)
 
@@ -304,11 +304,11 @@ protected virtual void OnActuatorFailed(KaijuActuator actuator)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
+| [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
 
 <a id="KaijuSolutions_Agents_KaijuController_OnActuatorInterrupted_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuController_OnActuatorInterrupted_KaijuActuator_"></a>
+<a id="KaijuSolutions_Agents_KaijuController_OnActuatorInterrupted_KaijuSolutions_Agents_Actuators_KaijuActuator_"></a>
 
 #### OnActuatorInterrupted(KaijuActuator)
 
@@ -324,11 +324,11 @@ protected virtual void OnActuatorInterrupted(KaijuActuator actuator)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
+| [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
 
 <a id="KaijuSolutions_Agents_KaijuController_OnActuatorStarted_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuController_OnActuatorStarted_KaijuActuator_"></a>
+<a id="KaijuSolutions_Agents_KaijuController_OnActuatorStarted_KaijuSolutions_Agents_Actuators_KaijuActuator_"></a>
 
 #### OnActuatorStarted(KaijuActuator)
 
@@ -344,7 +344,7 @@ protected virtual void OnActuatorStarted(KaijuActuator actuator)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
+| [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
 
 <a id="KaijuSolutions_Agents_KaijuController_OnAgentPreSetOrientation_"></a>
 
@@ -632,7 +632,7 @@ protected virtual void OnMoveSpeed()
 
 <a id="KaijuSolutions_Agents_KaijuController_OnSense_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuController_OnSense_KaijuSensor_"></a>
+<a id="KaijuSolutions_Agents_KaijuController_OnSense_KaijuSolutions_Agents_Sensors_KaijuSensor_"></a>
 
 #### OnSense(KaijuSensor)
 
@@ -648,11 +648,11 @@ protected virtual void OnSense(KaijuSensor sensor)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuSensor | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor"). |
+| [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor"). |
 
 <a id="KaijuSolutions_Agents_KaijuController_OnSensorDisabled_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuController_OnSensorDisabled_KaijuSensor_"></a>
+<a id="KaijuSolutions_Agents_KaijuController_OnSensorDisabled_KaijuSolutions_Agents_Sensors_KaijuSensor_"></a>
 
 #### OnSensorDisabled(KaijuSensor)
 
@@ -668,11 +668,11 @@ protected virtual void OnSensorDisabled(KaijuSensor sensor)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuSensor | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor"). |
+| [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor"). |
 
 <a id="KaijuSolutions_Agents_KaijuController_OnSensorEnabled_"></a>
 
-<a id="KaijuSolutions_Agents_KaijuController_OnSensorEnabled_KaijuSensor_"></a>
+<a id="KaijuSolutions_Agents_KaijuController_OnSensorEnabled_KaijuSolutions_Agents_Sensors_KaijuSensor_"></a>
 
 #### OnSensorEnabled(KaijuSensor)
 
@@ -688,7 +688,7 @@ protected virtual void OnSensorEnabled(KaijuSensor sensor)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuSensor | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor"). |
+| [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor"). |
 
 <a id="operators"></a>
 

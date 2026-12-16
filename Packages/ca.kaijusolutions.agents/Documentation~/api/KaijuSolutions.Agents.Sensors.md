@@ -10,7 +10,7 @@ Sensors for use with Kaiju Agents.
 
 #### [KaijuAgentsVisionSensor](KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.md "KaijuAgentsVisionSensor")
 
-[KaijuVisionSensor&lt;T&gt;](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md "KaijuVisionSensor<T>") to see [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s. By default, this is more efficient than standard [KaijuVisionSensor&lt;T&gt;](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md "KaijuVisionSensor<T>")s as it accesses the cached [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s from [Agents](KaijuSolutions.Agents.KaijuAgentsManager.md#KaijuSolutions_Agents_KaijuAgentsManager_Agents "KaijuAgentsManager.Agents").
+[KaijuVisionSensor&lt;T&gt;](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md "KaijuVisionSensor<T>") to see [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s. By default, this is more efficient than standard [KaijuVisionSensor&lt;T&gt;](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md "KaijuVisionSensor<T>")s as it accesses the cached [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s from [Agents](KaijuSolutions.Agents.KaijuAgents.md#KaijuSolutions_Agents_KaijuAgents_Agents "KaijuAgents.Agents").
 
 #### [KaijuCastSensor](KaijuSolutions.Agents.Sensors.KaijuCastSensor.md "KaijuCastSensor")
 

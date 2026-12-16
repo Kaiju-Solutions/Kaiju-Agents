@@ -2,6 +2,8 @@
 
 # Namespace KaijuSolutions.Agents.Graphs
 
+Build and run state machines, behavior trees, utility selectors, GOAP plans, and hierarchical task networks. Graphs share typed data and can call other graphs, C# actions, and learned policies.
+
 <a id="classes"></a>
 
 ### Classes

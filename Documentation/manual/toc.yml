@@ -12,8 +12,8 @@ items:
       href: actuators.md
     - name: Controllers
       href: controllers.md
-    - name: Agent Simulation and the Manager API
-      href: agent-simulation-and-the-manager-api.md
+    - name: Agent Simulation and the KaijuAgents API
+      href: agent-simulation-and-the-kaijuagents-api.md
     - name: Developer UI
       href: developer-ui.md
 - name: Movement

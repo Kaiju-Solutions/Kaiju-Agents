@@ -2,7 +2,7 @@
 
 # Class KaijuAgentsVisionSensor
 
-[KaijuVisionSensor&lt;T&gt;](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md "KaijuVisionSensor<T>") to see [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s. By default, this is more efficient than standard [KaijuVisionSensor&lt;T&gt;](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md "KaijuVisionSensor<T>")s as it accesses the cached [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s from [Agents](KaijuSolutions.Agents.KaijuAgentsManager.md#KaijuSolutions_Agents_KaijuAgentsManager_Agents "KaijuAgentsManager.Agents").
+[KaijuVisionSensor&lt;T&gt;](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md "KaijuVisionSensor<T>") to see [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s. By default, this is more efficient than standard [KaijuVisionSensor&lt;T&gt;](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md "KaijuVisionSensor<T>")s as it accesses the cached [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s from [Agents](KaijuSolutions.Agents.KaijuAgents.md#KaijuSolutions_Agents_KaijuAgents_Agents "KaijuAgents.Agents").
 
 ##### Inheritance
 
@@ -40,10 +40,6 @@ KaijuAgentsVisionSensor
 
 [KaijuVisionSensor&lt;KaijuAgent&gt;.triggers](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_triggers "KaijuVisionSensor<T>.triggers")
 
-[KaijuVisionSensor&lt;KaijuAgent&gt;.editorColor](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_editorColor "KaijuVisionSensor<T>.editorColor")
-
-[KaijuVisionSensor&lt;KaijuAgent&gt;.editorFromAgent](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_editorFromAgent "KaijuVisionSensor<T>.editorFromAgent")
-
 [KaijuVisionSensor&lt;KaijuAgent&gt;.observables](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_observables "KaijuVisionSensor<T>.observables")
 
 [KaijuVisionSensor&lt;KaijuAgent&gt;.HasObserved](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_HasObserved "KaijuVisionSensor<T>.HasObserved")
@@ -68,41 +64,41 @@ KaijuAgentsVisionSensor
 
 [KaijuVisionSensor&lt;KaijuAgent&gt;.FarthestPosition3(Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_FarthestPosition3_System_Boolean_ "KaijuVisionSensor<T>.FarthestPosition3(bool);")
 
-[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance(Boolean, Nullable&lt;KaijuAngleSortMode&gt;)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance_System_Boolean_System_Nullable_KaijuAngleSortMode__ "KaijuVisionSensor<T>.SortDistance(bool, Nullable<KaijuAngleSortMode>);")
+[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance(Boolean, Nullable&lt;KaijuAngleSortMode&gt;)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance_System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__ "KaijuVisionSensor<T>.SortDistance(bool, Nullable<KaijuAngleSortMode>);")
 
-[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance3(Boolean, Nullable&lt;KaijuAngleSortMode&gt;)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3_System_Boolean_System_Nullable_KaijuAngleSortMode__ "KaijuVisionSensor<T>.SortDistance3(bool, Nullable<KaijuAngleSortMode>);")
+[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance3(Boolean, Nullable&lt;KaijuAngleSortMode&gt;)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3_System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__ "KaijuVisionSensor<T>.SortDistance3(bool, Nullable<KaijuAngleSortMode>);")
 
-[KaijuVisionSensor&lt;KaijuAgent&gt;.SortAngle(KaijuAngleSortMode, Nullable&lt;Boolean&gt;)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAngle_KaijuAngleSortMode_System_Nullable_System_Boolean__ "KaijuVisionSensor<T>.SortAngle(KaijuAngleSortMode, Nullable<bool>);")
+[KaijuVisionSensor&lt;KaijuAgent&gt;.SortAngle(KaijuAngleSortMode, Nullable&lt;Boolean&gt;)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAngle_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode_System_Nullable_System_Boolean__ "KaijuVisionSensor<T>.SortAngle(KaijuAngleSortMode, Nullable<bool>);")
 
-[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance(KaijuAgent[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance__0___System_Boolean_System_Nullable_KaijuAngleSortMode__ "KaijuVisionSensor<T>.SortDistance(T[], bool, Nullable<KaijuAngleSortMode>);")
+[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance(KaijuAgent[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance__0___System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__ "KaijuVisionSensor<T>.SortDistance(T[], bool, Nullable<KaijuAngleSortMode>);")
 
-[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance3(KaijuAgent[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3__0___System_Boolean_System_Nullable_KaijuAngleSortMode__ "KaijuVisionSensor<T>.SortDistance3(T[], bool, Nullable<KaijuAngleSortMode>);")
+[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance3(KaijuAgent[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3__0___System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__ "KaijuVisionSensor<T>.SortDistance3(T[], bool, Nullable<KaijuAngleSortMode>);")
 
-[KaijuVisionSensor&lt;KaijuAgent&gt;.SortAngle(KaijuAgent[], KaijuAngleSortMode, Nullable&lt;Boolean&gt;)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAngle__0___KaijuAngleSortMode_System_Nullable_System_Boolean__ "KaijuVisionSensor<T>.SortAngle(T[], KaijuAngleSortMode, Nullable<bool>);")
+[KaijuVisionSensor&lt;KaijuAgent&gt;.SortAngle(KaijuAgent[], KaijuAngleSortMode, Nullable&lt;Boolean&gt;)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAngle__0___KaijuSolutions_Agents_Extensions_KaijuAngleSortMode_System_Nullable_System_Boolean__ "KaijuVisionSensor<T>.SortAngle(T[], KaijuAngleSortMode, Nullable<bool>);")
 
-[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistancePosition(Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_ "KaijuVisionSensor<T>.SortDistancePosition(bool, Nullable<KaijuAngleSortMode>, bool);")
+[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistancePosition(Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__System_Boolean_ "KaijuVisionSensor<T>.SortDistancePosition(bool, Nullable<KaijuAngleSortMode>, bool);")
 
-[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistancePosition3(Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition3_System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_ "KaijuVisionSensor<T>.SortDistancePosition3(bool, Nullable<KaijuAngleSortMode>, bool);")
+[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistancePosition3(Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition3_System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__System_Boolean_ "KaijuVisionSensor<T>.SortDistancePosition3(bool, Nullable<KaijuAngleSortMode>, bool);")
 
-[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance3Position(Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_ "KaijuVisionSensor<T>.SortDistance3Position(bool, Nullable<KaijuAngleSortMode>, bool);")
+[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance3Position(Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__System_Boolean_ "KaijuVisionSensor<T>.SortDistance3Position(bool, Nullable<KaijuAngleSortMode>, bool);")
 
-[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance3Position3(Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position3_System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_ "KaijuVisionSensor<T>.SortDistance3Position3(bool, Nullable<KaijuAngleSortMode>, bool);")
+[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance3Position3(Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position3_System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__System_Boolean_ "KaijuVisionSensor<T>.SortDistance3Position3(bool, Nullable<KaijuAngleSortMode>, bool);")
 
-[KaijuVisionSensor&lt;KaijuAgent&gt;.SortAnglePosition(KaijuAngleSortMode, Nullable&lt;Boolean&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition_KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_ "KaijuVisionSensor<T>.SortAnglePosition(KaijuAngleSortMode, Nullable<bool>, bool);")
+[KaijuVisionSensor&lt;KaijuAgent&gt;.SortAnglePosition(KaijuAngleSortMode, Nullable&lt;Boolean&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_ "KaijuVisionSensor<T>.SortAnglePosition(KaijuAngleSortMode, Nullable<bool>, bool);")
 
-[KaijuVisionSensor&lt;KaijuAgent&gt;.SortAnglePosition3(KaijuAngleSortMode, Nullable&lt;Boolean&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition3_KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_ "KaijuVisionSensor<T>.SortAnglePosition3(KaijuAngleSortMode, Nullable<bool>, bool);")
+[KaijuVisionSensor&lt;KaijuAgent&gt;.SortAnglePosition3(KaijuAngleSortMode, Nullable&lt;Boolean&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition3_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_ "KaijuVisionSensor<T>.SortAnglePosition3(KaijuAngleSortMode, Nullable<bool>, bool);")
 
-[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistancePosition(Vector2[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_Vector2___System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_ "KaijuVisionSensor<T>.SortDistancePosition(Vector2[], bool, Nullable<KaijuAngleSortMode>, bool);")
+[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistancePosition(Vector2[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_Vector2___System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__System_Boolean_ "KaijuVisionSensor<T>.SortDistancePosition(Vector2[], bool, Nullable<KaijuAngleSortMode>, bool);")
 
-[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistancePosition(Vector3[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_Vector3___System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_ "KaijuVisionSensor<T>.SortDistancePosition(Vector3[], bool, Nullable<KaijuAngleSortMode>, bool);")
+[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistancePosition(Vector3[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistancePosition_Vector3___System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__System_Boolean_ "KaijuVisionSensor<T>.SortDistancePosition(Vector3[], bool, Nullable<KaijuAngleSortMode>, bool);")
 
-[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance3Position(Vector2[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_Vector2___System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_ "KaijuVisionSensor<T>.SortDistance3Position(Vector2[], bool, Nullable<KaijuAngleSortMode>, bool);")
+[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance3Position(Vector2[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_Vector2___System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__System_Boolean_ "KaijuVisionSensor<T>.SortDistance3Position(Vector2[], bool, Nullable<KaijuAngleSortMode>, bool);")
 
-[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance3Position(Vector3[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_Vector3___System_Boolean_System_Nullable_KaijuAngleSortMode__System_Boolean_ "KaijuVisionSensor<T>.SortDistance3Position(Vector3[], bool, Nullable<KaijuAngleSortMode>, bool);")
+[KaijuVisionSensor&lt;KaijuAgent&gt;.SortDistance3Position(Vector3[], Boolean, Nullable&lt;KaijuAngleSortMode&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortDistance3Position_Vector3___System_Boolean_System_Nullable_KaijuSolutions_Agents_Extensions_KaijuAngleSortMode__System_Boolean_ "KaijuVisionSensor<T>.SortDistance3Position(Vector3[], bool, Nullable<KaijuAngleSortMode>, bool);")
 
-[KaijuVisionSensor&lt;KaijuAgent&gt;.SortAnglePosition(Vector2[], KaijuAngleSortMode, Nullable&lt;Boolean&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition_Vector2___KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_ "KaijuVisionSensor<T>.SortAnglePosition(Vector2[], KaijuAngleSortMode, Nullable<bool>, bool);")
+[KaijuVisionSensor&lt;KaijuAgent&gt;.SortAnglePosition(Vector2[], KaijuAngleSortMode, Nullable&lt;Boolean&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition_Vector2___KaijuSolutions_Agents_Extensions_KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_ "KaijuVisionSensor<T>.SortAnglePosition(Vector2[], KaijuAngleSortMode, Nullable<bool>, bool);")
 
-[KaijuVisionSensor&lt;KaijuAgent&gt;.SortAnglePosition3(Vector3[], KaijuAngleSortMode, Nullable&lt;Boolean&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition3_Vector3___KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_ "KaijuVisionSensor<T>.SortAnglePosition3(Vector3[], KaijuAngleSortMode, Nullable<bool>, bool);")
+[KaijuVisionSensor&lt;KaijuAgent&gt;.SortAnglePosition3(Vector3[], KaijuAngleSortMode, Nullable&lt;Boolean&gt;, Boolean)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_SortAnglePosition3_Vector3___KaijuSolutions_Agents_Extensions_KaijuAngleSortMode_System_Nullable_System_Boolean__System_Boolean_ "KaijuVisionSensor<T>.SortAnglePosition3(Vector3[], KaijuAngleSortMode, Nullable<bool>, bool);")
 
 [KaijuVisionSensor&lt;KaijuAgent&gt;.CandidatesExamined](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_CandidatesExamined "KaijuVisionSensor<T>.CandidatesExamined")
 
@@ -111,8 +107,6 @@ KaijuAgentsVisionSensor
 [KaijuVisionSensor&lt;KaijuAgent&gt;.TryGetNearest(KaijuAgent)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_TryGetNearest__0__ "KaijuVisionSensor<T>.TryGetNearest(out T);")
 
 [KaijuVisionSensor&lt;KaijuAgent&gt;.Run()](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Run "KaijuVisionSensor<T>.Run();")
-
-[KaijuVisionSensor&lt;KaijuAgent&gt;.EditorVisualize(Vector3)](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_EditorVisualize_Vector3_ "KaijuVisionSensor<T>.EditorVisualize(Vector3);")
 
 [KaijuSensor.OnSense](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_OnSense "KaijuSensor.OnSense")
 
@@ -364,7 +358,7 @@ protected override IEnumerable<KaijuAgent> DefaultObservables()
 
 | Type | Description |
 | --- | --- |
-| System.Collections.Generic.IEnumerable&lt;[KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")&gt; | All active [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s from [Agents](KaijuSolutions.Agents.KaijuAgentsManager.md#KaijuSolutions_Agents_KaijuAgentsManager_Agents "KaijuAgentsManager.Agents"). |
+| System.Collections.Generic.IEnumerable&lt;[KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")&gt; | All active [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s from [Agents](KaijuSolutions.Agents.KaijuAgents.md#KaijuSolutions_Agents_KaijuAgents_Agents "KaijuAgents.Agents"). |
 
 ##### Overrides
 

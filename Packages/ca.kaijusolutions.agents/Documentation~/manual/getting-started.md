@@ -6,7 +6,7 @@ To get started with Kaiju Agents, follow the [installation instructions](../inde
 
 Use Unity 6.7 beta or Unity 7 alpha. In Window > Package Management > Package Manager choose Install package from git URL and enter `https://github.com/Kaiju-Solutions/Kaiju-Agents.git#release`. Git must be installed. The package brings in Entities, Burst, navigation and Unity Pipeline. Unity Graph Toolkit supplies visual decision authoring. ML-Agents is optional.
 
-Open the [simulation guide](agent-simulation-and-the-manager-api.md) for a minimal entity-only agent or add a [`KaijuTransformAgent`](../api/KaijuSolutions.Agents.KaijuTransformAgent.md) from the GameObject menu. Use the [CLI guide](unity-cli-and-pipeline.md) for scene creation and project-local skill installation.
+Open the [simulation guide](agent-simulation-and-the-kaijuagents-api.md) for a minimal entity-only agent or add a [`KaijuTransformAgent`](../api/KaijuSolutions.Agents.KaijuTransformAgent.md) from the GameObject menu. Use the [CLI guide](unity-cli-and-pipeline.md) for scene creation and project-local skill installation.
 
 The [Universal Render Pipeline (URP)](https://docs.unity.com/en-us/engine/6000.7/manual/packages-list/packages-all/pack-core/com-unity-render-pipelines-universal) is optional for Kaiju Agents. Set it up in projects where you import the [sample scenes and materials](samples-and-exercises.md#samples).
 

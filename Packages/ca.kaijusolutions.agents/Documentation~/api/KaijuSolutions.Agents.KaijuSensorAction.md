@@ -18,4 +18,4 @@ public delegate void KaijuSensorAction(KaijuSensor sensor);
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuSensor | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor"). |
+| [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") | sensor | The [KaijuSensor](KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor"). |

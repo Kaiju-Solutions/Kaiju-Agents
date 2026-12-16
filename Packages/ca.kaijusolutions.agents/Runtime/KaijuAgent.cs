@@ -1051,7 +1051,7 @@ namespace KaijuSolutions.Agents
         protected virtual void OnEnable()
         {
             Setup();
-            KaijuAgentsManager.Register(this);
+            KaijuAgents.Register(this);
             OnEnabled?.Invoke();
             OnEnabledGlobal?.Invoke(this);
         }
@@ -1066,7 +1066,7 @@ namespace KaijuSolutions.Agents
             ClearIdentifiers();
             Velocity = Vector2.zero;
             _verticalVelocity = 0;
-            KaijuAgentsManager.Unregister(this);
+            KaijuAgents.Unregister(this);
             OnDisabled?.Invoke();
             OnDisabledGlobal?.Invoke(this);
         }
@@ -1077,7 +1077,7 @@ namespace KaijuSolutions.Agents
         private void OnDestroy()
         {
             // Unregister without caching.
-            KaijuAgentsManager.Unregister(this, false);
+            KaijuAgents.Unregister(this, false);
             OnDestroyed?.Invoke();
             OnDestroyedGlobal?.Invoke(this);
         }
@@ -1107,7 +1107,7 @@ namespace KaijuSolutions.Agents
         {
             foreach (uint identifier in identifiers)
             {
-                KaijuAgentsManager.RemoveIdentifier(this, identifier);
+                KaijuAgents.RemoveIdentifier(this, identifier);
             }
             
             identifiers.Clear();
@@ -1162,7 +1162,7 @@ namespace KaijuSolutions.Agents
             }
             
             identifiers.Add(identifier);
-            KaijuAgentsManager.AddIdentifier(this, identifier);
+            KaijuAgents.AddIdentifier(this, identifier);
             return true;
         }
         
@@ -1198,7 +1198,7 @@ namespace KaijuSolutions.Agents
             }
             
             identifiers.Remove(identifier);
-            KaijuAgentsManager.RemoveIdentifier(this, identifier);
+            KaijuAgents.RemoveIdentifier(this, identifier);
             return true;
         }
         
@@ -2249,7 +2249,7 @@ namespace KaijuSolutions.Agents
             // Validate all identifiers when playing.
             if (Application.isPlaying)
             {
-                KaijuAgentsManager.EditorValidateIdentifiers(this);
+                KaijuAgents.EditorValidateIdentifiers(this);
                 Setup();
                 return;
             }
@@ -2298,7 +2298,7 @@ namespace KaijuSolutions.Agents
             Vector3? v = LookVector3;
             if (moving || v.HasValue)
             {
-                Handles.color = KaijuAgentsManager.EditorAgentColor;
+                Handles.color = KaijuAgents.EditorAgentColor;
             }
             
             // Draw the movement vector.
@@ -2309,7 +2309,7 @@ namespace KaijuSolutions.Agents
             
             if (text)
             {
-                KaijuAgentsManager.EditorLabel(p, name, KaijuAgentsManager.EditorAgentColor);
+                KaijuAgents.EditorLabel(p, name, KaijuAgents.EditorAgentColor);
             }
             
             // Show where the agent is looking.

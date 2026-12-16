@@ -3,19 +3,292 @@ using System.Collections.Generic;
 using System.Diagnostics.CodeAnalysis;
 using System.Linq;
 using System.Reflection;
+using Unity.Entities;
 using UnityEngine;
 using UnityEngine.AI;
 using Object = UnityEngine.Object;
 #if UNITY_EDITOR
 using UnityEditor;
+using KaijuSolutions.Agents.Movement;
 #endif
 namespace KaijuSolutions.Agents
 {
     /// <summary>
-    /// Methods to help with <see cref="KaijuSolutions.Agents.KaijuAgent"/> creation.
+    /// Spawn, pool, and query agents registered with the default simulation world.
     /// </summary>
     public static class KaijuAgents
     {
+        // Early registrations can precede world initialization, especially with a custom bootstrap.
+        private static KaijuAgentRegistry _pendingRegistry;
+
+        internal static KaijuAgentRegistry Registry
+        {
+            get
+            {
+                var world = World.DefaultGameObjectInjectionWorld;
+                var system = world?.IsCreated == true ? world.GetExistingSystemManaged<KaijuFrameSimulationSystem>() : null;
+                if (system == null) return _pendingRegistry ??= new KaijuAgentRegistry();
+                if (system.Registry == null)
+                {
+                    system.Registry = _pendingRegistry ?? new KaijuAgentRegistry();
+                    _pendingRegistry = null;
+                }
+                return system.Registry;
+            }
+        }
+
+        public static IReadOnlyCollection<KaijuAgent> Agents => Registry.Agents;
+        public static int AgentsCount => Registry.AgentsCount;
+#if UNITY_EDITOR
+        /// <summary>
+        /// Add a label of text in the scene view in the editor.
+        /// </summary>
+        /// <param name="position">The position to set it at.</param>
+        /// <param name="text">The label itself</param>
+        /// <param name="color">The color for the text.</param>
+        public static void EditorLabel(Vector3 position, [NotNull] string text, Color color)
+        {
+            EditorAgentsLabelStyle.normal.textColor = color;
+            _editorAgentsLabelStyle.active.textColor = color;
+            _editorAgentsLabelStyle.hover.textColor = color;
+            Handles.Label(position + new Vector3(0, EditorLabelOffset, 0), text, _editorAgentsLabelStyle);
+        }
+
+        /// <summary>
+        /// The label style to use for handles in the editor.
+        /// </summary>
+        private static GUIStyle EditorAgentsLabelStyle
+        {
+            get
+            {
+                _editorAgentsLabelStyle ??= new(GUI.skin.label)
+                {
+                    normal =
+                    {
+                        textColor = Color.white
+                    },
+                    active =
+                    {
+                        textColor = Color.white
+                    },
+                    hover =
+                    {
+                        textColor = Color.white
+                    },
+                    fontSize = 12,
+                    fontStyle = FontStyle.Normal,
+                    alignment = TextAnchor.MiddleCenter
+                };
+
+                return _editorAgentsLabelStyle;
+            }
+        }
+
+        /// <summary>
+        /// The label style to use for handles in the editor.
+        /// </summary>
+        private static GUIStyle _editorAgentsLabelStyle;
+
+        /// <summary>
+        /// The key for how much to offset labels in the editor.
+        /// </summary>
+        private const string EditorOffsetKey = "KAIJU_AGENTS_LABEL_OFFSET";
+
+        /// <summary>
+        /// The offset for label placement in the editor.
+        /// </summary>
+        public static float EditorLabelOffset
+        {
+            get => _editorLabelOffset ?? EditorPrefs.GetFloat(EditorOffsetKey, 2.5f);
+            set
+            {
+                _editorLabelOffset = value;
+                EditorPrefs.SetFloat(EditorOffsetKey, _editorLabelOffset.Value);
+            }
+        }
+
+        /// <summary>
+        /// The offset for label placement in the editor.
+        /// </summary>
+        private static float? _editorLabelOffset;
+
+        /// <summary>
+        /// Reset the offset for label placement in the editor.
+        /// </summary>
+        public static void EditorResetLabelOffset()
+        {
+            EditorPrefs.DeleteKey(EditorOffsetKey);
+        }
+
+        /// <summary>
+        /// The key for what color <see cref="KaijuSolutions.Agents.KaijuAgent"/> visualizations should be in the editor.
+        /// </summary>
+        private const string EditorAgentKey = "KAIJU_AGENTS_COLOR_AGENT";
+
+        /// <summary>
+        /// What color <see cref="KaijuSolutions.Agents.KaijuAgent"/> visualizations should be in the editor.
+        /// </summary>
+        public static Color EditorAgentColor
+        {
+            get
+            {
+                if (_editorAgentColor.HasValue)
+                {
+                    return _editorAgentColor.Value;
+                }
+
+                _editorAgentColor = EditorLoadColor(EditorAgentKey, Color.white);
+                return _editorAgentColor.Value;
+            }
+            set
+            {
+                _editorAgentColor = value;
+                EditorSaveColor(EditorAgentKey, _editorAgentColor.Value);
+            }
+        }
+
+        /// <summary>
+        /// What color <see cref="KaijuSolutions.Agents.KaijuAgent"/> visualizations should be in the editor.
+        /// </summary>
+        private static Color? _editorAgentColor;
+
+        /// <summary>
+        /// Reset the <see cref="KaijuSolutions.Agents.KaijuAgent"/> color in the editor.
+        /// </summary>
+        public static void EditorResetAgentColor()
+        {
+            EditorResetColor(EditorAgentKey);
+        }
+
+        /// <summary>
+        /// Load a color from preferences in the editor.
+        /// </summary>
+        /// <param name="key">The color key to retrieve.</param>
+        /// <param name="fallback">The fallback color if this is a default value.</param>
+        /// <returns>The color loaded from preferences.</returns>
+        public static Color EditorLoadColor([NotNull] string key, Color fallback)
+        {
+            float r = EditorPrefs.GetFloat($"{key}_R", fallback.r);
+            float g = EditorPrefs.GetFloat($"{key}_G", fallback.g);
+            float b = EditorPrefs.GetFloat($"{key}_B", fallback.b);
+            float a = EditorPrefs.GetFloat($"{key}_A", fallback.a);
+            return new(r, g, b, a);
+        }
+
+        /// <summary>
+        /// Save a color to preferences in the editor.
+        /// </summary>
+        /// <param name="key">The color key to save.</param>
+        /// <param name="color">The color to set.</param>
+        public static void EditorSaveColor([NotNull] string key, Color color)
+        {
+            EditorPrefs.SetFloat($"{key}_R", color.r);
+            EditorPrefs.SetFloat($"{key}_G", color.g);
+            EditorPrefs.SetFloat($"{key}_B", color.b);
+            EditorPrefs.SetFloat($"{key}_A", color.a);
+        }
+
+        /// <summary>
+        /// Reset a color to preferences in the editor.
+        /// </summary>
+        /// <param name="key">The color key to reset.</param>
+        public static void EditorResetColor([NotNull] string key)
+        {
+            EditorPrefs.DeleteKey($"{key}_R");
+            EditorPrefs.DeleteKey($"{key}_G");
+            EditorPrefs.DeleteKey($"{key}_B");
+            EditorPrefs.DeleteKey($"{key}_A");
+        }
+#endif
+        /// <summary>
+        /// Register an <see cref="KaijuSolutions.Agents.KaijuAgent"/> for movement.
+        /// </summary>
+        /// <param name="agent">The <see cref="KaijuSolutions.Agents.KaijuAgent"/> to register.</param>
+        public static void Register(KaijuAgent agent) => Registry.Register(agent);
+
+        /// <summary>
+        /// Unregister an <see cref="KaijuSolutions.Agents.KaijuAgent"/> for movement.
+        /// </summary>
+        /// <param name="agent">The <see cref="KaijuSolutions.Agents.KaijuAgent"/> to unregister.</param>
+        /// <param name="cache">If this <see cref="KaijuSolutions.Agents.KaijuAgent"/> should be cached.</param>
+        public static void Unregister(KaijuAgent agent, bool cache = true) => Registry.Unregister(agent, cache);
+
+        /// <summary>
+        /// Handle all pending agents.
+        /// </summary>
+        internal static void BeginSensing() => Registry.BeginSensing();
+        internal static void EndSensing() => Registry.EndSensing();
+
+        /// <summary>Fill a caller-owned list with registered agents within the XZ or XYZ radius.</summary>
+        public static int FindNearby(Vector3 origin, float radius, List<KaijuAgent> results, bool spherical = false) =>
+            Registry.FindNearby(origin, radius, results, spherical);
+
+        internal static void HandlePending(EntityManager entities) => Registry.HandlePending(entities);
+
+        /// <summary>
+        /// Get a cached <see cref="KaijuSolutions.Agents.KaijuAgent"/> to spawn.
+        /// </summary>
+        /// <param name="components">All components which must be found on the <see cref="KaijuSolutions.Agents.KaijuAgent"/>. This will check in children as well.</param>
+        /// <typeparam name="T">The type of <see cref="KaijuSolutions.Agents.KaijuAgent"/>.</typeparam>
+        /// <returns>A cached <see cref="KaijuSolutions.Agents.KaijuAgent"/> if one is found, otherwise NULL.</returns>
+        public static T GetCached<T>(ICollection<string> components = null) where T : KaijuAgent => Registry.GetCached<T>(components);
+
+        internal static KaijuAgent GetCachedPrefab(KaijuAgent prefab, bool flight) => Registry.GetCached<KaijuAgent>(flight: flight, prefab: prefab);
+
+        internal static T GetCached<T>(ICollection<string> components, bool flight) where T : KaijuAgent => Registry.GetCached<T>(components, flight);
+
+        /// <summary>
+        /// Add an identifier to an <see cref="KaijuSolutions.Agents.KaijuAgent"/>. There is no use for manually calling this.
+        /// </summary>
+        /// <param name="agent">The <see cref="KaijuSolutions.Agents.KaijuAgent"/>.</param>
+        /// <param name="identifier">The identifier.</param>
+        public static void AddIdentifier(KaijuAgent agent, uint identifier) => Registry.AddIdentifier(agent, identifier);
+
+        /// <summary>
+        /// Remove an identifier from an <see cref="KaijuSolutions.Agents.KaijuAgent"/>. There is no use for manually calling this.
+        /// </summary>
+        /// <param name="agent">The <see cref="KaijuSolutions.Agents.KaijuAgent"/>.</param>
+        /// <param name="identifier">The identifier.</param>
+        public static void RemoveIdentifier(KaijuAgent agent, uint identifier) => Registry.RemoveIdentifier(agent, identifier);
+
+        /// <summary>
+        /// Get all <see cref="KaijuSolutions.Agents.KaijuAgent"/>s with a given identifier.
+        /// </summary>
+        /// <param name="identifier">The identifier.</param>
+        /// <returns>All <see cref="KaijuSolutions.Agents.KaijuAgent"/>s with a given identifier.</returns>
+        public static IReadOnlyCollection<KaijuAgent> IdentifiedAgents(uint identifier) => Registry.IdentifiedAgents(identifier);
+
+        /// <summary>
+        /// Get all <see cref="KaijuSolutions.Agents.KaijuAgent"/>s which have any of the given identifiers. The <see cref="KaijuSolutions.Agents.KaijuAgent"/>s are added to the identified parameter.
+        /// </summary>
+        /// <param name="identified">Updated to contain all <see cref="KaijuSolutions.Agents.KaijuAgent"/>s which were identified.</param>
+        /// <param name="identifiers">The identifiers.</param>
+        public static void IdentifiedAgents([NotNull] ICollection<KaijuAgent> identified, [NotNull] IEnumerable<uint> identifiers) => Registry.IdentifiedAgents(identified, identifiers);
+
+        /// <summary>
+        /// Get all <see cref="KaijuSolutions.Agents.KaijuAgent"/>s which have any of the given identifiers.
+        /// </summary>
+        /// <param name="identifiers">The identifiers.</param>
+        /// <returns>All <see cref="KaijuSolutions.Agents.KaijuAgent"/>s which have any of the given identifier.</returns>
+        public static HashSet<KaijuAgent> IdentifiedAgents([NotNull] IEnumerable<uint> identifiers) => Registry.IdentifiedAgents(identifiers);
+#if UNITY_EDITOR
+        /// <summary>
+        /// Validate the identifiers of an <see cref="KaijuSolutions.Agents.KaijuAgent"/> in the editor. There is no use for manually calling this.
+        /// </summary>
+        /// <param name="agent">The <see cref="KaijuSolutions.Agents.KaijuAgent"/>.</param>
+        public static void EditorValidateIdentifiers(KaijuAgent agent) => Registry.EditorValidateIdentifiers(agent);
+
+        [DrawGizmo(GizmoType.Selected | GizmoType.NonSelected)]
+        private static void DrawAgent(KaijuAgent agent, GizmoType gizmo)
+        {
+            if (Application.isPlaying && agent.isActiveAndEnabled &&
+                (KaijuMovementManager.EditorVisualizationsAll || (gizmo & GizmoType.Selected) != 0))
+            {
+                agent.EditorVisualize(AgentsCount > 1 && KaijuMovementManager.EditorVisualizationsLabels);
+            }
+        }
+#endif
+
         /// <summary>
         /// All materials cached.
         /// </summary>
@@ -146,6 +419,9 @@ namespace KaijuSolutions.Agents
         private static void Domain()
         {
             Materials.Clear();
+            _pendingRegistry = null;
+            _ = EditorAgentColor;
+            _editorAgentsLabelStyle = null;
         }
 #endif
         /// <summary>
@@ -254,12 +530,12 @@ namespace KaijuSolutions.Agents
             {
                 bool flight = prefab ? prefab.TryGetComponent<KaijuFreeFlight>(out var module) && module.enabled :
                     components != null && (components.Contains(nameof(KaijuFreeFlight)) || components.Contains(typeof(KaijuFreeFlight).FullName));
-                agent = prefab ? KaijuAgentsManager.GetCachedPrefab(prefab, flight) : type switch
+                agent = prefab ? GetCachedPrefab(prefab, flight) : type switch
                 {
-                    KaijuAgentType.Rigidbody => KaijuAgentsManager.GetCached<KaijuRigidbodyAgent>(components, flight),
-                    KaijuAgentType.Character => KaijuAgentsManager.GetCached<KaijuCharacterAgent>(components, flight),
-                    KaijuAgentType.Navigation => KaijuAgentsManager.GetCached<KaijuNavigationAgent>(components, flight),
-                    _ => KaijuAgentsManager.GetCached<KaijuTransformAgent>(components, flight)
+                    KaijuAgentType.Rigidbody => GetCached<KaijuRigidbodyAgent>(components, flight),
+                    KaijuAgentType.Character => GetCached<KaijuCharacterAgent>(components, flight),
+                    KaijuAgentType.Navigation => GetCached<KaijuNavigationAgent>(components, flight),
+                    _ => GetCached<KaijuTransformAgent>(components, flight)
                 };
                 
                 // If there is a cached agent, work with it.

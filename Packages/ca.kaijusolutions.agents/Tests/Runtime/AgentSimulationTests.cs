@@ -24,15 +24,18 @@ namespace KaijuSolutions.Agents.Tests
                 var entities = World.DefaultGameObjectInjectionWorld.EntityManager;
                 Assert.That(entities.Exists(agent.SimulationEntity));
                 Assert.That(go.transform.position.x, Is.GreaterThan(0));
-                Assert.That(Object.FindAnyObjectByType<KaijuAgentsManager>(), Is.Null);
+                Assert.That(KaijuAgents.Agents, Has.Some.SameAs(agent));
+                Assert.That(KaijuAgents.AgentsCount, Is.EqualTo(KaijuAgents.Agents.Count));
                 var first = agent.SimulationEntity;
                 go.SetActive(false);
                 yield return null;
                 yield return null;
                 Assert.That(entities.Exists(first), Is.False);
+                Assert.That(KaijuAgents.Agents, Has.None.SameAs(agent));
                 go.SetActive(true);
                 yield return null;
                 yield return null;
+                Assert.That(KaijuAgents.Agents, Has.Some.SameAs(agent));
                 Assert.That(entities.Exists(agent.SimulationEntity));
             }
             finally { Object.Destroy(go); }

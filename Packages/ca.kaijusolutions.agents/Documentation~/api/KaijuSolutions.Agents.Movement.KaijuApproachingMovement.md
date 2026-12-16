@@ -50,10 +50,6 @@ KaijuApproachingMovement
 
 [KaijuTargetMovement.Calculate(Vector2, Single, Vector2, Single)](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_Calculate_Vector2_System_Single_Vector2_System_Single_ "KaijuTargetMovement.Calculate(Vector2, float, Vector2, float);")
 
-[KaijuTargetMovement.EditorRenderVisualizations(Vector3)](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_EditorRenderVisualizations_Vector3_ "KaijuTargetMovement.EditorRenderVisualizations(Vector3);")
-
-[KaijuTargetMovement.RenderDistance(Vector3)](KaijuSolutions.Agents.Movement.KaijuTargetMovement.md#KaijuSolutions_Agents_Movement_KaijuTargetMovement_RenderDistance_Vector3_ "KaijuTargetMovement.RenderDistance(Vector3);")
-
 [KaijuMovement.DefaultWeight](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_DefaultWeight "KaijuMovement.DefaultWeight")
 
 [KaijuMovement.OnStarted](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_OnStarted "KaijuMovement.OnStarted")
@@ -85,10 +81,6 @@ KaijuApproachingMovement
 [KaijuMovement.Performed()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Performed "KaijuMovement.Performed();")
 
 [KaijuMovement.Return()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_Return "KaijuMovement.Return();")
-
-[KaijuMovement.EditorVisualize(Vector3)](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_EditorVisualize_Vector3_ "KaijuMovement.EditorVisualize(Vector3);")
-
-[KaijuMovement.EditorVisualizationColor()](KaijuSolutions.Agents.Movement.KaijuMovement.md#KaijuSolutions_Agents_Movement_KaijuMovement_EditorVisualizationColor "KaijuMovement.EditorVisualizationColor();")
 
 ###### **Namespace**: [KaijuSolutions.Agents.Movement](KaijuSolutions.Agents.Movement.md "KaijuSolutions.Agents.Movement")
 

@@ -190,42 +190,6 @@ public class KaijuCastSensor : KaijuSensor
 
 ### Fields
 
-<a id="KaijuSolutions_Agents_Sensors_KaijuCastSensor_editorHit"></a>
-
-#### editorHit
-
-The visualizations color for hits in the editor.
-
-##### Declaration
-
-```csharp
-public Color editorHit
-```
-
-##### Field Value
-
-| Type | Description |
-| --- | --- |
-| Color |  |
-
-<a id="KaijuSolutions_Agents_Sensors_KaijuCastSensor_editorMiss"></a>
-
-#### editorMiss
-
-The visualizations color for misses in the editor.
-
-##### Declaration
-
-```csharp
-public Color editorMiss
-```
-
-##### Field Value
-
-| Type | Description |
-| --- | --- |
-| Color |  |
-
 <a id="KaijuSolutions_Agents_Sensors_KaijuCastSensor_mask"></a>
 
 #### mask
@@ -531,30 +495,6 @@ public IEnumerable<float> Distances(bool normalize = false)
 | Type | Description |
 | --- | --- |
 | System.Collections.Generic.IEnumerable&lt;System.Single&gt; | The distances of all rays. |
-
-<a id="KaijuSolutions_Agents_Sensors_KaijuCastSensor_EditorVisualize_"></a>
-
-<a id="KaijuSolutions_Agents_Sensors_KaijuCastSensor_EditorVisualize_Vector3_"></a>
-
-#### EditorVisualize(Vector3)
-
-Allow for visualizing in the editor. The position of the [Agent](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Agent "KaijuSensor.Agent").
-
-##### Declaration
-
-```csharp
-public override void EditorVisualize(Vector3 position)
-```
-
-##### Parameters
-
-| Type | Name | Description |
-| --- | --- | --- |
-| Vector3 | position |  |
-
-##### Overrides
-
-[KaijuSensor.EditorVisualize(Vector3)](KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_EditorVisualize_Vector3_ "KaijuSensor.EditorVisualize(Vector3);")
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuCastSensor_Farthest_"></a>
 

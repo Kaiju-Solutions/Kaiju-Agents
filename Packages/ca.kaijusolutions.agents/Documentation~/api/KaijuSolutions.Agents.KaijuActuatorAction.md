@@ -18,4 +18,4 @@ public delegate void KaijuActuatorAction(KaijuActuator actuator);
 
 | Type | Name | Description |
 | --- | --- | --- |
-| KaijuActuator | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |
+| [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator") | actuator | The [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActuator"). |

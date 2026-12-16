@@ -143,66 +143,6 @@ public virtual bool Done()
 | --- | --- |
 | System.Boolean | If the movement is done or not. |
 
-<a id="KaijuSolutions_Agents_Movement_KaijuMovement_EditorRenderVisualizations_"></a>
-
-<a id="KaijuSolutions_Agents_Movement_KaijuMovement_EditorRenderVisualizations_Vector3_"></a>
-
-#### EditorRenderVisualizations(Vector3)
-
-Render the visualization of the movement. The position of the [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent").
-
-##### Declaration
-
-```csharp
-protected virtual void EditorRenderVisualizations(Vector3 position)
-```
-
-##### Parameters
-
-| Type | Name | Description |
-| --- | --- | --- |
-| Vector3 | position |  |
-
-<a id="KaijuSolutions_Agents_Movement_KaijuMovement_EditorVisualizationColor_"></a>
-
-<a id="KaijuSolutions_Agents_Movement_KaijuMovement_EditorVisualizationColor"></a>
-
-#### EditorVisualizationColor()
-
-Get the color for visualizations.
-
-##### Declaration
-
-```csharp
-protected virtual Color EditorVisualizationColor()
-```
-
-##### Returns
-
-| Type | Description |
-| --- | --- |
-| Color | The color for visualizations |
-
-<a id="KaijuSolutions_Agents_Movement_KaijuMovement_EditorVisualize_"></a>
-
-<a id="KaijuSolutions_Agents_Movement_KaijuMovement_EditorVisualize_Vector3_"></a>
-
-#### EditorVisualize(Vector3)
-
-Allow for visualizing in the editor. The position of the [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent").
-
-##### Declaration
-
-```csharp
-public void EditorVisualize(Vector3 position)
-```
-
-##### Parameters
-
-| Type | Name | Description |
-| --- | --- | --- |
-| Vector3 | position |  |
-
 <a id="KaijuSolutions_Agents_Movement_KaijuMovement_Initialize_"></a>
 
 <a id="KaijuSolutions_Agents_Movement_KaijuMovement_Initialize_KaijuSolutions_Agents_KaijuAgent_System_Single_"></a>

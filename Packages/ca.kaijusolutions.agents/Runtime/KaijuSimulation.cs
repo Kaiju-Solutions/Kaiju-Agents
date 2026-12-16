@@ -159,7 +159,7 @@ namespace KaijuSolutions.Agents
         protected override void OnUpdate()
         {
             bool defaultWorld = World == World.DefaultGameObjectInjectionWorld;
-            if (defaultWorld) KaijuAgentsManager.HandlePending(EntityManager);
+            if (defaultWorld) KaijuAgents.HandlePending(EntityManager);
             float delta = SystemAPI.Time.DeltaTime;
             using var links = _bridges.ToComponentDataArray<KaijuAgentBridge>(Allocator.Temp);
             foreach (var link in links)
@@ -169,7 +169,7 @@ namespace KaijuSolutions.Agents
             }
             if (links.Length > 0)
             {
-                if (defaultWorld) KaijuAgentsManager.BeginSensing();
+                if (defaultWorld) KaijuAgents.BeginSensing();
                 try
                 {
                     foreach (var link in links)
@@ -178,7 +178,7 @@ namespace KaijuSolutions.Agents
                         if (agent && agent.isActiveAndEnabled) agent.SenseAutomatic();
                     }
                 }
-                finally { if (defaultWorld) KaijuAgentsManager.EndSensing(); }
+                finally { if (defaultWorld) KaijuAgents.EndSensing(); }
             }
             foreach (var link in links)
             {
@@ -266,7 +266,7 @@ namespace KaijuSolutions.Agents
         protected override void OnUpdate()
         {
             if (World != World.DefaultGameObjectInjectionWorld) return;
-            KaijuAgentsManager.HandlePending(EntityManager);
+            KaijuAgents.HandlePending(EntityManager);
             using var links = _bridges.ToComponentDataArray<KaijuAgentBridge>(Allocator.Temp);
             float delta = SystemAPI.Time.DeltaTime;
             foreach (var link in links)

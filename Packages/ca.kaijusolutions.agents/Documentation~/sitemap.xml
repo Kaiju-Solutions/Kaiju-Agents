@@ -31,31 +31,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Editor.Graphs.GraphCommands.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Editor.Graphs.GraphRescueSample.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Editor.Graphs.GraphTraceCommand.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Editor.Graphs.KaijuGraphTemplates.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Editor.Graphs.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Exercises.Cleaner.Floor.html</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -661,11 +636,6 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.KaijuAgentsManager.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.KaijuAgentsMatcher.KaijuAgentsMatcherMode.html</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
@@ -961,82 +931,17 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliBakeNavigation.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab.Parameters.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliCreateAgentPrefab.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliHelpers.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent.Parameters.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceAgent.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor.Parameters.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceFloor.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh.Parameters.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceNavMesh.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall.Parameters.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Pipeline.Editor.KaijuCliPlaceWall.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Pipeline.Editor.KaijuSkillInstaller.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Pipeline.Editor.html</loc>
-    <changefreq>daily</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
     <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Samples.BoxDestroyer.BoxDestroyerController.html</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Samples.BoxDestroyer.html</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Samples.FloorsAndFlight.FloorsAndFlight.html</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1116,17 +1021,17 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Samples.RescueDecisions.html</loc>
+    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Samples.VisualDecisions.RescueDecisions.html</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Samples.RescueInferenceAgent.html</loc>
+    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Samples.VisualDecisions.RescueInferenceAgent.html</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Samples.html</loc>
+    <loc>https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Samples.VisualDecisions.html</loc>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1196,7 +1101,7 @@
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://agents.kaijusolutions.ca/manual/agent-simulation-and-the-manager-api.html</loc>
+    <loc>https://agents.kaijusolutions.ca/manual/agent-simulation-and-the-kaijuagents-api.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
