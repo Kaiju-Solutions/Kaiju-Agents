@@ -4,7 +4,7 @@
 
 - Upgraded to [Unity 6.7](https://docs.unity.com/en-us/engine/6000.7/manual/whats-new/unity67 "Unity 6.7"). Support for earlier Unity versions dropped.
 - Use the [Universal Render Pipeline (URP)](https://docs.unity.com/en-us/engine/latest/manual/render-pipelines/universal-render-pipeline/urp-introduction "Universal Render Pipeline (URP)") for the project and all sample scenes, prefabs, and materials.
-- Use [Unity CLI and Pipeline](https://docs.unity.com/en-us/unity-cli/unity-cli "Unity CLI") for scene authoring, navigation and skill installation.
+- Added support for [Unity CLI and Pipeline](https://docs.unity.com/en-us/unity-cli/unity-cli "Unity CLI"), replacing the integration with [Coplay](https://www.coplay.dev "Coplay")'s [Unity MCP](https://github.com/CoplayDev/unity-mcp "Unity MCP") which is now dropped.
 - Author state machines, nested state machines, behavior trees, Utility AI, GOAP and HTN in [Unity Graph Toolkit](https://docs.unity.com/en-us/engine/latest/manual/extending-the-editor/gtk-index "Unity Graph Toolkit").
 - Ship offline manuals and project-local skills for Codex, Claude, Gemini and Qwen.
 
