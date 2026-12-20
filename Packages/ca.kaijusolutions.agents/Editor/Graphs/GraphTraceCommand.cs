@@ -6,9 +6,9 @@ using Newtonsoft.Json.Linq;
 using Unity.Pipeline.Commands;
 using UnityEditor;
 using UnityEngine;
-
 namespace KaijuSolutions.Agents.Editor.Graphs
 {
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
     public static class GraphTraceCommand
     {
         private static GraphExecution observed;
@@ -62,6 +62,15 @@ namespace KaijuSolutions.Agents.Editor.Graphs
             records.Add(new { tick, graph = AssetDatabase.GetAssetPath(graph), node = node.ToString(), result = result.ToString() });
         private static void Decision(ulong tick, KaijuGraph graph, Hash128 node, string reason, float value) =>
             records.Add(new { tick, graph = AssetDatabase.GetAssetPath(graph), node = node.ToString(), reason, value });
+        [InitializeOnEnterPlayMode]
+        private static void ResetTrace(EnterPlayModeOptions options)
+        {
+            Detach();
+            records.Clear();
+            stack.Clear();
+            remaining = 0;
+        }
+
         private static void Detach()
         {
             if (observed == null) return;

@@ -1,10 +1,10 @@
 # Sensors
 
-Sensors are all extended from the [`KaijuSensor` class](../api/KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") implementing the [`Run()` method](../api/KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Run "KaijuSensor - Run"). Sensors must be directly attached to or within the child [GameObjects](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") of an [agent](agents.md "Agents"). Sensors can be run either automatically or manually executed via the [`Sense()` method](../api/KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Sense "KaijuSensor - Sense").
+Sensors are all extended from the [`KaijuSensor` class](../api/KaijuSolutions.Agents.Sensors.KaijuSensor.md "KaijuSensor") implementing the [`Run()` method](../api/KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Run "KaijuSensor - Run"). Sensors must be directly attached to or within the child [GameObjects](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") of an [agent](agents.md "Agents"). Sensors can be run either automatically or manually executed via the [`Sense()` method](../api/KaijuSolutions.Agents.Sensors.KaijuSensor.md#KaijuSolutions_Agents_Sensors_KaijuSensor_Sense "KaijuSensor - Sense").
 
 ## Vision Sensor
 
-The [`KaijuVisionSensor`](../api/KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md "KaijuVisionSensor") is the base class for implementing vision detecting for a specific [component](https://docs.unity3d.com/Manual/Components.html "Component") type. It allows for setting a view distance, view angle, and if line-of-sight checks should be performed. If line-of-sight checks are disabled, any objects of the [component](https://docs.unity3d.com/Manual/Components.html "Component") type in the viewing area defined by the distance and angle will be detected. All detected items can be accessed via the [`Observed` property](../api/KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor - Observed").
+The [`KaijuVisionSensor`](../api/KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md "KaijuVisionSensor") is the base class for implementing vision detecting for a specific [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "Component") type. It allows for setting a view distance, view angle, and if line-of-sight checks should be performed. If line-of-sight checks are disabled, any objects of the [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "Component") type in the viewing area defined by the distance and angle will be detected. All detected items can be accessed via the [`Observed` property](../api/KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md#KaijuSolutions_Agents_Sensors_KaijuVisionSensor_1_Observed "KaijuVisionSensor - Observed").
 
 ### Agents Vision Sensor
 
@@ -14,7 +14,7 @@ The [`KaijuAgentsVisionSensor`](../api/KaijuSolutions.Agents.Sensors.KaijuAgents
 
 ### Everything Vision Sensor
 
-The [`KaijuEverythingVisionSensor`](../api/KaijuSolutions.Agents.Sensors.KaijuEverythingVisionSensor.md "KaijuEverythingVisionSensor") checks for all objects in the scene. You can filter by name to get specific [transforms](https://docs.unity3d.com/Manual/class-transform.html "Transform").
+The [`KaijuEverythingVisionSensor`](../api/KaijuSolutions.Agents.Sensors.KaijuEverythingVisionSensor.md "KaijuEverythingVisionSensor") checks for all objects in the scene. You can filter by name to get specific [transforms](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "Transform").
 
 ## Cast Sensor
 

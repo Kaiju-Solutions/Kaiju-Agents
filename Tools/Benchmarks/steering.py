@@ -11,14 +11,16 @@ import tempfile
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import unity_matrix
+from editor_versions import latest_versions
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--source", type=Path, default=unity_matrix.ROOT, help="Checkout to measure")
-parser.add_argument("--versions", nargs="+", default=["6000.7.0b10", "7000.0.0a21"])
+parser.add_argument("--versions", nargs="+")
 parser.add_argument("--baseline", action="store_true", help="Measure the pre-flight API only")
 parser.add_argument("--full-matrix", action="store_true", help="Also run EditMode, PlayMode and sample builds")
 parser.add_argument("--reference", action="store_true", help="Benchmark a flight-capable reference checkout")
 args = parser.parse_args()
+args.versions = args.versions or latest_versions()
 if args.baseline and args.reference:
     parser.error("Choose one reference mode")
 source = args.source.resolve()

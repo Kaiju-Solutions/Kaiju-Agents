@@ -32,7 +32,7 @@ class ExecutionTests(unittest.TestCase):
                     return SimpleNamespace(returncode=0)
                 project = Path(command[command.index("-projectPath") + 1])
                 self.assertNotEqual(root, project)
-                self.assertNotIn("com.unity.ml-agents", json.loads((project / "Packages/manifest.json").read_text())["dependencies"])
+                self.assertIn("com.unity.ml-agents", json.loads((project / "Packages/manifest.json").read_text())["dependencies"])
                 if "KAIJU_TEST_PLAYER_PATH" in environment:
                     seen.append("Player build")
                     self.assertIn("-doNotReportTestResultsBackToEditor", command)
@@ -53,10 +53,10 @@ class ExecutionTests(unittest.TestCase):
             with patch.object(unity_matrix, "ROOT", root), patch.object(unity_matrix, "check_stop"), \
                     patch.object(unity_matrix, "editor_for", return_value=root / "Editor"), \
                     patch.object(unity_matrix.subprocess, "run", side_effect=execute):
-                unity_matrix.validate(root, "6000.7.0b10", ["EditMode", "PlayMode", "Player", "Build"], "minimal", player_runs=2)
+                unity_matrix.validate(root, "6000.7.0b10", ["EditMode", "PlayMode", "Player", "Build"], player_runs=2)
             self.assertEqual(seen, ["EditMode", "PlayMode", "Player build", "Player run", "Player run", "Build"])
-            self.assertTrue((root / "TestResults/6000.7.0b10/minimal/Player-2.xml").is_file())
-            report = ET.parse(root / "TestResults/6000.7.0b10/minimal/Player.xml").getroot()
+            self.assertTrue((root / "TestResults/6000.7.0b10/Player-2.xml").is_file())
+            report = ET.parse(root / "TestResults/6000.7.0b10/Player.xml").getroot()
             self.assertEqual(report.tag, "test-run")
             self.assertEqual(report.find("test-suite").get("passed"), "1")
             self.assertIn("com.unity.ml-agents", json.loads(manifest.read_text())["dependencies"])

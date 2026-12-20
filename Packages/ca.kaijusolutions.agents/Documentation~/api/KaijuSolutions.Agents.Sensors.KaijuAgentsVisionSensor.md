@@ -374,7 +374,7 @@ KaijuSolutions.Agents.Sensors.KaijuVisionSensor&lt;KaijuSolutions.Agents.KaijuAg
 
 #### Implicit(GameObject to KaijuAgentsVisionSensor)
 
-Implicit conversion from a [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject").
+Implicit conversion from a [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject").
 
 ##### Declaration
 
@@ -386,13 +386,13 @@ public static implicit operator KaijuAgentsVisionSensor(GameObject o)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| GameObject | o | The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject"). |
+| GameObject | o | The [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject"). |
 
 ##### Returns
 
 | Type | Description |
 | --- | --- |
-| [KaijuAgentsVisionSensor](KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.md "KaijuAgentsVisionSensor") | The [KaijuVisionSensor&lt;T&gt;](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md "KaijuVisionSensor<T>") attached to the [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") if there was one. |
+| [KaijuAgentsVisionSensor](KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.md "KaijuAgentsVisionSensor") | The [KaijuVisionSensor&lt;T&gt;](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md "KaijuVisionSensor<T>") attached to the [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") if there was one. |
 
 <a id="KaijuSolutions_Agents_Sensors_KaijuAgentsVisionSensor_op_Implicit_"></a>
 
@@ -426,7 +426,7 @@ public static implicit operator KaijuAgent(KaijuAgentsVisionSensor s)
 
 #### Implicit(Transform to KaijuAgentsVisionSensor)
 
-Implicit conversion from a [transform](https://docs.unity3d.com/Manual/class-transform.html "transform").
+Implicit conversion from a [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform").
 
 ##### Declaration
 
@@ -438,10 +438,10 @@ public static implicit operator KaijuAgentsVisionSensor(Transform t)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| Transform | t | The [transform](https://docs.unity3d.com/Manual/class-transform.html "transform"). |
+| Transform | t | The [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform"). |
 
 ##### Returns
 
 | Type | Description |
 | --- | --- |
-| [KaijuAgentsVisionSensor](KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.md "KaijuAgentsVisionSensor") | The [KaijuVisionSensor&lt;T&gt;](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md "KaijuVisionSensor<T>") attached to the [transform](https://docs.unity3d.com/Manual/class-transform.html "transform") if there was one. |
+| [KaijuAgentsVisionSensor](KaijuSolutions.Agents.Sensors.KaijuAgentsVisionSensor.md "KaijuAgentsVisionSensor") | The [KaijuVisionSensor&lt;T&gt;](KaijuSolutions.Agents.Sensors.KaijuVisionSensor-1.md "KaijuVisionSensor<T>") attached to the [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform") if there was one. |

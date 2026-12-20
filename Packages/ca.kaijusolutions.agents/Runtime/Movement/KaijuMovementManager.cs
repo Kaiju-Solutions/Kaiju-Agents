@@ -9,6 +9,9 @@ namespace KaijuSolutions.Agents.Movement
     /// <summary>
     /// Cache <see cref="KaijuSolutions.Agents.Movement.KaijuMovement"/> objects for reuse.
     /// </summary>
+#if UNITY_EDITOR
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
+#endif
     public static class KaijuMovementManager
     {
         /// <summary>

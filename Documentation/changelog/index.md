@@ -2,16 +2,11 @@
 
 ### 2.0.0
 
-- Target Unity 6.7 beta and Unity 7 alpha.
-- Use the Universal Render Pipeline for the project and all sample scenes, prefabs, and materials.
-- Schedule agent simulation in Entities and integrate steering velocities with Burst.
-- Use Unity CLI and Pipeline for scene authoring, navigation and skill installation.
+- Upgraded to [Unity 6.7](https://docs.unity.com/en-us/engine/6000.7/manual/whats-new/unity67 "Unity 6.7"). Support for earlier Unity versions dropped.
+- Use the [Universal Render Pipeline (URP)](https://docs.unity.com/en-us/engine/latest/manual/render-pipelines/universal-render-pipeline/urp-introduction "Universal Render Pipeline (URP)") for the project and all sample scenes, prefabs, and materials.
+- Use [Unity CLI and Pipeline](https://docs.unity.com/en-us/unity-cli/unity-cli "Unity CLI") for scene authoring, navigation and skill installation.
+- Author state machines, nested state machines, behavior trees, Utility AI, GOAP and HTN in [Unity Graph Toolkit](https://docs.unity.com/en-us/engine/latest/manual/extending-the-editor/gtk-index "Unity Graph Toolkit").
 - Ship offline manuals and project-local skills for Codex, Claude, Gemini and Qwen.
-- Author state machines, nested state machines, behavior trees, Utility AI, GOAP and HTN in Unity Graph Toolkit. Graphs can call each other, invoke C# and run optional ML-Agents policies.
-- **Breaking change.** Visual decision graphs replace the legacy Utility brain and Unity Behavior integration.
-- Add multi-floor surface routes, opt-in flight, spatial vision, and the Floors and Flight samples.
-- Isolate prefab pools by source, index nearby vision candidates, and expose strict route inspection and XYZ placement through Unity Pipeline.
-- Preview skill upgrades, validate clean package installations, and benchmark mixed ECS and GameObject populations.
 
 ### 1.4.1
 
@@ -47,7 +42,7 @@
 
 ### 1.1.7
 
-- Added support for [Unity 6.4](https://docs.unity3d.com/6000.4/Documentation/Manual/WhatsNewUnity64.html "Unity 6.4").
+- Added support for [Unity 6.4](https://docs.unity.com/en-us/engine/latest/manual/whats-new/unity64 "Unity 6.4").
 
 ### 1.1.6
 

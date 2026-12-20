@@ -1,5 +1,6 @@
 """Check saved Unity results without starting another Editor."""
 import argparse
+from editor_versions import latest_versions
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
@@ -29,15 +30,13 @@ def passed(xml):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--results", type=Path, default=Path(__file__).resolve().parents[1] / "TestResults")
-    parser.add_argument("--versions", nargs="+", default=["6000.7.0b10", "7000.0.0a21"])
-    parser.add_argument("--profile", choices=["template", "minimal"], default="template")
+    parser.add_argument("--versions", nargs="+")
     parser.add_argument("--stages", nargs="+", choices=["EditMode", "PlayMode", "Player", "Build"],
                         default=["EditMode", "PlayMode", "Player", "Build"])
     args = parser.parse_args()
+    args.versions = args.versions or latest_versions()
     for version in args.versions:
         directory = args.results / version
-        if args.profile == "minimal":
-            directory /= "minimal"
         for stage in args.stages:
             if stage == "Build":
                 log = directory / "Build.log"

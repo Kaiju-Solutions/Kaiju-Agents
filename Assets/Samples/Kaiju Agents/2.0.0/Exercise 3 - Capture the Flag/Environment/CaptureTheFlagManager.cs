@@ -11,6 +11,9 @@ namespace KaijuSolutions.Agents.Exercises.CTF
     [DisallowMultipleComponent]
     [HelpURL("https://agents.kaijusolutions.ca/manual/capture-the-flag.html#capture-the-flag-manager")]
     [AddComponentMenu("Kaiju Solutions/Agents/Exercises/Capture the Flag/Capture the Flag Manager", 31)]
+#if UNITY_EDITOR
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
+#endif
     public class CaptureTheFlagManager : KaijuGlobalController
     {
         /// <summary>

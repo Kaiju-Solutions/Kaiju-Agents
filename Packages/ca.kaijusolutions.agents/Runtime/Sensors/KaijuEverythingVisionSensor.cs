@@ -6,7 +6,7 @@ using UnityEngine;
 namespace KaijuSolutions.Agents.Sensors
 {
     /// <summary>
-    /// <see cref="KaijuSolutions.Agents.Sensors.KaijuVisionSensor{T}"/> based on <see href="https://docs.unity3d.com/Manual/class-Transform.html">transforms</see>, allowing it to see anything. You can optionally filter objects by name to limit what is returned. While this <see cref="KaijuSolutions.Agents.Sensors.KaijuSensor"/> can be highly versatile, if performance is a concern, it is recommended to extend <see cref="KaijuSolutions.Agents.Sensors.KaijuVisionSensor{T}"/> for a specific <see href="https://docs.unity3d.com/Manual/Components.html">component</see> type you are interested in rather than using this.
+    /// <see cref="KaijuSolutions.Agents.Sensors.KaijuVisionSensor{T}"/> based on <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transforms</see>, allowing it to see anything. You can optionally filter objects by name to limit what is returned. While this <see cref="KaijuSolutions.Agents.Sensors.KaijuSensor"/> can be highly versatile, if performance is a concern, it is recommended to extend <see cref="KaijuSolutions.Agents.Sensors.KaijuVisionSensor{T}"/> for a specific <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see> type you are interested in rather than using this.
     /// </summary>
     [DefaultExecutionOrder(int.MinValue)]
 #if UNITY_EDITOR
@@ -80,17 +80,17 @@ namespace KaijuSolutions.Agents.Sensors
         }
         
         /// <summary>
-        /// Implicit conversion from a <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.
+        /// Implicit conversion from a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.
         /// </summary>
-        /// <param name="o">The <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.</param>
-        /// <returns>The <see cref="KaijuSolutions.Agents.Sensors.KaijuEverythingVisionSensor"/> attached to the <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> if there was one.</returns>
+        /// <param name="o">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.</param>
+        /// <returns>The <see cref="KaijuSolutions.Agents.Sensors.KaijuEverythingVisionSensor"/> attached to the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> if there was one.</returns>
         public static implicit operator KaijuEverythingVisionSensor([NotNull] GameObject o) => o.GetComponent<KaijuEverythingVisionSensor>();
         
         /// <summary>
-        /// Implicit conversion from a <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.
+        /// Implicit conversion from a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.
         /// </summary>
-        /// <param name="t">The <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.</param>
-        /// <returns>The <see cref="KaijuSolutions.Agents.Sensors.KaijuEverythingVisionSensor"/> attached to the <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see> if there was one.</returns>
+        /// <param name="t">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.</param>
+        /// <returns>The <see cref="KaijuSolutions.Agents.Sensors.KaijuEverythingVisionSensor"/> attached to the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see> if there was one.</returns>
         public static implicit operator KaijuEverythingVisionSensor([NotNull] Transform t) => t.GetComponent<KaijuEverythingVisionSensor>();
         
         /// <summary>

@@ -10,7 +10,7 @@ Run a rescue mission that combines decision graphs, a movement policy, and a C# 
 
 #### [RescueDecisions](KaijuSolutions.Agents.Samples.VisualDecisions.RescueDecisions.md "RescueDecisions")
 
-Creates the rescue scene and supplies the graph with its pickup action and fallback policy.
+Creates the rescue scene and supplies the graph with its pickup action.
 
 #### [RescueInferenceAgent](KaijuSolutions.Agents.Samples.VisualDecisions.RescueInferenceAgent.md "RescueInferenceAgent")
 

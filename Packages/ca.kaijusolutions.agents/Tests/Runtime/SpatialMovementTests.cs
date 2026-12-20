@@ -12,7 +12,6 @@ namespace KaijuSolutions.Agents.Tests
 {
     public class SpatialMovementTests
     {
-#if COM_UNITY_ML_AGENTS
         [Test]
         public void LearningComponentsAppendClimbAndRespectActionOffsets()
         {
@@ -39,7 +38,6 @@ namespace KaijuSolutions.Agents.Tests
             }
             finally { Object.DestroyImmediate(drone); }
         }
-#endif
 #if UNITY_EDITOR
         [UnityTest]
         public IEnumerator ImportedSamplesReachTheirFirstDestination()

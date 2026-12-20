@@ -91,7 +91,7 @@ public static void AddIdentifier(KaijuAgent agent, uint identifier)
 
 #### AssignComponent&lt;T&gt;(Component, ref T, Boolean, Boolean, Boolean)
 
-Assign a [component](https://docs.unity3d.com/Manual/Components.html "component"), validating if it meets requirements.
+Assign a [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component"), validating if it meets requirements.
 
 ##### Declaration
 
@@ -104,11 +104,11 @@ public static bool AssignComponent<T>(this Component c, ref T current, bool self
 
 | Type | Name | Description |
 | --- | --- | --- |
-| Component | c | A [component](https://docs.unity3d.com/Manual/Components.html "component") of the [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") to assign the [component](https://docs.unity3d.com/Manual/Components.html "component") to. |
-| T | current | The currently assigned value of the [component](https://docs.unity3d.com/Manual/Components.html "component") to validate. |
-| System.Boolean | self | If the [component](https://docs.unity3d.com/Manual/Components.html "component") can be attached to the calling [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject"). |
-| System.Boolean | children | If the [component](https://docs.unity3d.com/Manual/Components.html "component") can be in the children of the calling [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject"). |
-| System.Boolean | parents | If the [component](https://docs.unity3d.com/Manual/Components.html "component") can be in the parents of the calling [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject"). |
+| Component | c | A [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") of the [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") to assign the [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to. |
+| T | current | The currently assigned value of the [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to validate. |
+| System.Boolean | self | If the [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") can be attached to the calling [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject"). |
+| System.Boolean | children | If the [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") can be in the children of the calling [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject"). |
+| System.Boolean | parents | If the [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") can be in the parents of the calling [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject"). |
 
 ##### Returns
 
@@ -120,7 +120,7 @@ public static bool AssignComponent<T>(this Component c, ref T current, bool self
 
 | Name | Description |
 | --- | --- |
-| T | The type of [component](https://docs.unity3d.com/Manual/Components.html "component") to assign. |
+| T | The type of [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to assign. |
 
 <a id="KaijuSolutions_Agents_KaijuAgents_AssignComponent_"></a>
 
@@ -128,7 +128,7 @@ public static bool AssignComponent<T>(this Component c, ref T current, bool self
 
 #### AssignComponent&lt;T&gt;(GameObject, ref T, Boolean, Boolean, Boolean)
 
-Assign a [component](https://docs.unity3d.com/Manual/Components.html "component"), validating if it meets requirements.
+Assign a [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component"), validating if it meets requirements.
 
 ##### Declaration
 
@@ -141,11 +141,11 @@ public static bool AssignComponent<T>(this GameObject go, ref T current, bool se
 
 | Type | Name | Description |
 | --- | --- | --- |
-| GameObject | go | The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") to assign the [component](https://docs.unity3d.com/Manual/Components.html "component") to. |
-| T | current | The currently assigned value of the [component](https://docs.unity3d.com/Manual/Components.html "component") to validate. |
-| System.Boolean | self | If the [component](https://docs.unity3d.com/Manual/Components.html "component") can be attached to the calling [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject"). |
-| System.Boolean | children | If the [component](https://docs.unity3d.com/Manual/Components.html "component") can be in the children of the calling [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject"). |
-| System.Boolean | parents | If the [component](https://docs.unity3d.com/Manual/Components.html "component") can be in the parents of the calling [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject"). |
+| GameObject | go | The [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") to assign the [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to. |
+| T | current | The currently assigned value of the [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to validate. |
+| System.Boolean | self | If the [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") can be attached to the calling [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject"). |
+| System.Boolean | children | If the [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") can be in the children of the calling [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject"). |
+| System.Boolean | parents | If the [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") can be in the parents of the calling [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject"). |
 
 ##### Returns
 
@@ -157,7 +157,7 @@ public static bool AssignComponent<T>(this GameObject go, ref T current, bool se
 
 | Name | Description |
 | --- | --- |
-| T | The type of [component](https://docs.unity3d.com/Manual/Components.html "component") to assign. |
+| T | The type of [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to assign. |
 
 <a id="KaijuSolutions_Agents_KaijuAgents_FindNearby_"></a>
 

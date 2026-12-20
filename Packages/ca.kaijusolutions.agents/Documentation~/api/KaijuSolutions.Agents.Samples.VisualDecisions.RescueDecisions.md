@@ -2,7 +2,7 @@
 
 # Class RescueDecisions
 
-Creates the rescue scene and supplies the graph with its pickup action and fallback policy.
+Creates the rescue scene and supplies the graph with its pickup action.
 
 ##### Inheritance
 
@@ -30,7 +30,7 @@ public sealed class RescueDecisions : MonoBehaviour
 
 #### Register(GraphServices)
 
-Register the pickup action and, when ML-Agents is absent, a scripted approach.
+Register the action that attaches the survivor to the drone.
 
 ##### Declaration
 

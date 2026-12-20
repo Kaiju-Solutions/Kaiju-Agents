@@ -1,4 +1,3 @@
-#if COM_UNITY_ML_AGENTS
 using KaijuSolutions.Agents.Graphs;
 using Unity.MLAgents;
 using Unity.MLAgents.Policies;
@@ -81,4 +80,3 @@ namespace KaijuSolutions.Agents.Learning
         }
     }
 }
-#endif

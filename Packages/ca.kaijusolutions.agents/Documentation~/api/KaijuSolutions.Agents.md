@@ -26,15 +26,15 @@ Helper to match multiple [KaijuAgentsMatcher](KaijuSolutions.Agents.KaijuAgentsM
 
 #### [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour")
 
-Base extended [MonoBehaviour](https://docs.unity3d.com/6000.3/Documentation/Manual/class-MonoBehaviour.html "MonoBehaviour") providing convenient helpers methods, mainly in relation to position and orientation.
+Base extended [MonoBehaviour](https://docs.unity.com/en-us/engine/6000.3/manual/scripting/get-started/fundamental-unity-types/class-mono-behaviour "MonoBehaviour") providing convenient helpers methods, mainly in relation to position and orientation.
 
 #### [KaijuCharacterAgent](KaijuSolutions.Agents.KaijuCharacterAgent.md "KaijuCharacterAgent")
 
-[KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") which moves via a [chracter controller](https://docs.unity3d.com/Manual/character-control-section.html "chracter controller").
+[KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") which moves via a [chracter controller](https://docs.unity.com/en-us/engine/latest/manual/physics-section/physics-overview/character-control-section "chracter controller").
 
 #### [KaijuController](KaijuSolutions.Agents.KaijuController.md "KaijuController")
 
-Base class to inherit for easy interaction with a [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent"). Simply override the methods you need to use callbacks without needing to worry about binding. If you override either [OnEnable](https://docs.unity3d.com/ScriptReference/MonoBehaviour.OnEnable.html "OnEnable") or [OnDisable](https://docs.unity3d.com/ScriptReference/MonoBehaviour.OnDisable.html "OnDisable"), you must call their respective base methods for binding and cleanup.
+Base class to inherit for easy interaction with a [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent"). Simply override the methods you need to use callbacks without needing to worry about binding. If you override either [OnEnable](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/monobehaviour/onenable "OnEnable") or [OnDisable](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/monobehaviour/ondisable "OnDisable"), you must call their respective base methods for binding and cleanup.
 
 #### [KaijuDecisionSystem](KaijuSolutions.Agents.KaijuDecisionSystem.md "KaijuDecisionSystem")
 
@@ -52,11 +52,11 @@ Enables XYZ steering on a Transform or Rigidbody agent.
 
 #### [KaijuGlobalController](KaijuSolutions.Agents.KaijuGlobalController.md "KaijuGlobalController")
 
-Base class to inherit for easy interaction with all [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s in the scene. Simply override the methods you need to use callbacks without needing to worry about binding. If you override either [OnEnable](https://docs.unity3d.com/ScriptReference/MonoBehaviour.OnEnable.html "OnEnable") or [OnDisable](https://docs.unity3d.com/ScriptReference/MonoBehaviour.OnDisable.html "OnDisable"), you must call their respective base methods for binding and cleanup.
+Base class to inherit for easy interaction with all [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s in the scene. Simply override the methods you need to use callbacks without needing to worry about binding. If you override either [OnEnable](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/monobehaviour/onenable "OnEnable") or [OnDisable](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/monobehaviour/ondisable "OnDisable"), you must call their respective base methods for binding and cleanup.
 
 #### [KaijuNavigationAgent](KaijuSolutions.Agents.KaijuNavigationAgent.md "KaijuNavigationAgent")
 
-[KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") which moves via a [navigation mesh agent](https://docs.unity3d.com/ScriptReference/AI.NavMeshAgent.html "navigation mesh agent").
+[KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") which moves via a [navigation mesh agent](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/ai/navmeshagent "navigation mesh agent").
 
 #### [KaijuRadiusAgent](KaijuSolutions.Agents.KaijuRadiusAgent.md "KaijuRadiusAgent")
 
@@ -64,11 +64,11 @@ An [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") type which tri
 
 #### [KaijuRigidbodyAgent](KaijuSolutions.Agents.KaijuRigidbodyAgent.md "KaijuRigidbodyAgent")
 
-[KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") which moves via a [rigidbody](https://docs.unity3d.com/Manual/rigidbody-physics-section.html "rigidbody").
+[KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") which moves via a [rigidbody](https://docs.unity.com/en-us/engine/latest/manual/physics-section/physics-overview/rigidbody "rigidbody").
 
 #### [KaijuTransformAgent](KaijuSolutions.Agents.KaijuTransformAgent.md "KaijuTransformAgent")
 
-[KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") which moves via the [transform](https://docs.unity3d.com/Manual/class-transform.html "transform").
+[KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") which moves via the [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform").
 
 <a id="structs"></a>
 

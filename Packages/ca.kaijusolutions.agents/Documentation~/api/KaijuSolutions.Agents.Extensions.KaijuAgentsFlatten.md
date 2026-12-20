@@ -2,7 +2,7 @@
 
 # Class KaijuAgentsFlatten
 
-Extension methods to flatten objects down to their 2D representation as a [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html "Vector2") from the X and Z axes.
+Extension methods to flatten objects down to their 2D representation as a [Vector2](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2 "Vector2") from the X and Z axes.
 
 ##### Inheritance
 
@@ -30,7 +30,7 @@ public static class KaijuAgentsFlatten
 
 #### Flatten(Component)
 
-Flatten a [component](https://docs.unity3d.com/Manual/Components.html "component") down to the X and Z axes positions.
+Flatten a [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") down to the X and Z axes positions.
 
 ##### Declaration
 
@@ -48,7 +48,7 @@ public static Vector2 Flatten(this Component component)
 
 | Type | Description |
 | --- | --- |
-| Vector2 | The [component](https://docs.unity3d.com/Manual/Components.html "component") flattened down to the X and Z axes positions. |
+| Vector2 | The [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") flattened down to the X and Z axes positions. |
 
 <a id="KaijuSolutions_Agents_Extensions_KaijuAgentsFlatten_Flatten_"></a>
 
@@ -56,7 +56,7 @@ public static Vector2 Flatten(this Component component)
 
 #### Flatten(GameObject)
 
-Flatten a [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") down to the X and Z axes positions.
+Flatten a [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") down to the X and Z axes positions.
 
 ##### Declaration
 
@@ -74,7 +74,7 @@ public static Vector2 Flatten(this GameObject gameObject)
 
 | Type | Description |
 | --- | --- |
-| Vector2 | The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") flattened down to the X and Z axes positions. |
+| Vector2 | The [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") flattened down to the X and Z axes positions. |
 
 <a id="KaijuSolutions_Agents_Extensions_KaijuAgentsFlatten_Flatten_"></a>
 
@@ -82,7 +82,7 @@ public static Vector2 Flatten(this GameObject gameObject)
 
 #### Flatten(Transform)
 
-Flatten a [transform](https://docs.unity3d.com/Manual/class-transform.html "transform") down to the X and Z axes positions.
+Flatten a [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform") down to the X and Z axes positions.
 
 ##### Declaration
 
@@ -100,7 +100,7 @@ public static Vector2 Flatten(this Transform transform)
 
 | Type | Description |
 | --- | --- |
-| Vector2 | The [transform](https://docs.unity3d.com/Manual/class-transform.html "transform") flattened down to the X and Z axes positions. |
+| Vector2 | The [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform") flattened down to the X and Z axes positions. |
 
 <a id="KaijuSolutions_Agents_Extensions_KaijuAgentsFlatten_Flatten_"></a>
 

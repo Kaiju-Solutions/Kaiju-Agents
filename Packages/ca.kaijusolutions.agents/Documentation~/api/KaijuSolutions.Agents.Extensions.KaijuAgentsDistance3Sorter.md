@@ -4179,7 +4179,7 @@ public void Set(Vector3 position, bool farthest = false, KaijuAngleSortMode? mod
 
 #### Implicit(KaijuAgentsDistance3Sorter to Nullable&lt;Vector2&gt;)
 
-Implicit conversion to a nullable [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html "Vector2") from the position.
+Implicit conversion to a nullable [Vector2](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2 "Vector2") from the position.
 
 ##### Declaration
 
@@ -4205,7 +4205,7 @@ public static implicit operator Vector2? (KaijuAgentsDistance3Sorter s)
 
 #### Implicit(KaijuAgentsDistance3Sorter to Nullable&lt;Vector3&gt;)
 
-Implicit conversion to a nullable [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html "Vector3") from the position.
+Implicit conversion to a nullable [Vector3](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3 "Vector3") from the position.
 
 ##### Declaration
 
@@ -4257,7 +4257,7 @@ public static implicit operator string (KaijuAgentsDistance3Sorter s)
 
 #### Implicit(KaijuAgentsDistance3Sorter to Vector2)
 
-Implicit conversion to a [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html "Vector2") from the position.
+Implicit conversion to a [Vector2](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2 "Vector2") from the position.
 
 ##### Declaration
 
@@ -4283,7 +4283,7 @@ public static implicit operator Vector2(KaijuAgentsDistance3Sorter s)
 
 #### Implicit(KaijuAgentsDistance3Sorter to Vector3)
 
-Implicit conversion to a [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html "Vector3") from the position.
+Implicit conversion to a [Vector3](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3 "Vector3") from the position.
 
 ##### Declaration
 

@@ -43,7 +43,7 @@ Open **Rescue Decisions** and enter Play Mode. Watch the sphere approach the sur
 
 Open `Resources/KaijuDecisions/Rescue.kaijufsm` in the sample folder. Follow the child calls through **Mission**, **Tasks**, **Plan**, **Choice**, and **Pickup**. The [visual decision graphs](visual-decision-graphs.md) combine nested state machines, hierarchical task decomposition, goal planning, utility selection, and a behavior tree. Inspect **Pickup** to see where the approach policy hands control to the `rescue.pick-up` action.
 
-With [ML-Agents](https://docs.unity3d.com/Packages/com.unity.ml-agents@4.2/manual/index.html) installed, [`RescueInferenceAgent`](https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Samples.VisualDecisions.RescueInferenceAgent.html) feeds the remaining horizontal distance to the bundled identity model. The model returns that value to control forward movement. Projects without ML-Agents use a scripted approach and the same pickup action.
+[`RescueInferenceAgent`](https://agents.kaijusolutions.ca/api/KaijuSolutions.Agents.Samples.VisualDecisions.RescueInferenceAgent.html) feeds the remaining horizontal distance to the bundled identity model. The model returns that value to control forward movement.
 
 ## Exercises
 

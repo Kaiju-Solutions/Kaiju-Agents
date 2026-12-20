@@ -46,7 +46,7 @@ public class KaijuLearningRotationSensor : KaijuLearningAgentSensor
 
 #### relative
 
-If there is a [transform](https://docs.unity3d.com/Manual/class-transform.html "transform"). in the world that the rotation should be relative to.
+If there is a [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform"). in the world that the rotation should be relative to.
 
 ##### Declaration
 

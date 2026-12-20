@@ -4,7 +4,7 @@ using UnityEngine;
 namespace KaijuSolutions.Agents
 {
     /// <summary>
-    /// <see cref="KaijuSolutions.Agents.KaijuAgent"/> which moves via a <see href="https://docs.unity3d.com/Manual/character-control-section.html">chracter controller</see>.
+    /// <see cref="KaijuSolutions.Agents.KaijuAgent"/> which moves via a <see href="https://docs.unity.com/en-us/engine/latest/manual/physics-section/physics-overview/character-control-section">chracter controller</see>.
     /// </summary>
     [DisallowMultipleComponent]
     [DefaultExecutionOrder(int.MinValue + 2)]
@@ -18,7 +18,7 @@ namespace KaijuSolutions.Agents
     public sealed class KaijuCharacterAgent : KaijuAgent
     {
         /// <summary>
-        /// The <see href="https://docs.unity3d.com/Manual/character-control-section.html">chracter controller</see> which controls the <see cref="KaijuSolutions.Agents.KaijuAgent"/>'s movement.
+        /// The <see href="https://docs.unity.com/en-us/engine/latest/manual/physics-section/physics-overview/character-control-section">chracter controller</see> which controls the <see cref="KaijuSolutions.Agents.KaijuAgent"/>'s movement.
         /// </summary>
 #if UNITY_EDITOR
         [Tooltip("The character controller which controls the agent's movement.")]
@@ -41,7 +41,7 @@ namespace KaijuSolutions.Agents
         private float _velocityY;
         
         /// <summary>
-        /// The <see href="https://docs.unity3d.com/Manual/character-control-section.html">chracter controller</see> which controls the <see cref="KaijuSolutions.Agents.KaijuAgent"/>'s movement.
+        /// The <see href="https://docs.unity.com/en-us/engine/latest/manual/physics-section/physics-overview/character-control-section">chracter controller</see> which controls the <see cref="KaijuSolutions.Agents.KaijuAgent"/>'s movement.
         /// </summary>
         public CharacterController Character => character;
         
@@ -149,24 +149,24 @@ namespace KaijuSolutions.Agents
         }
         
         /// <summary>
-        /// Implicit conversion to get the <see href="https://docs.unity3d.com/Manual/character-control-section.html">chracter controller</see>.
+        /// Implicit conversion to get the <see href="https://docs.unity.com/en-us/engine/latest/manual/physics-section/physics-overview/character-control-section">chracter controller</see>.
         /// </summary>
         /// <param name="a">The agent</param>
-        /// <returns>The <see href="https://docs.unity3d.com/Manual/character-control-section.html">chracter controller</see> of the agent.</returns>
+        /// <returns>The <see href="https://docs.unity.com/en-us/engine/latest/manual/physics-section/physics-overview/character-control-section">chracter controller</see> of the agent.</returns>
         public static implicit operator CharacterController([NotNull] KaijuCharacterAgent a) => a.character;
         
         /// <summary>
-        /// Implicit conversion from a <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.
+        /// Implicit conversion from a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.
         /// </summary>
-        /// <param name="o">The <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.</param>
-        /// <returns>The agent attached to the <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> if there was one.</returns>
+        /// <param name="o">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.</param>
+        /// <returns>The agent attached to the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> if there was one.</returns>
         public static implicit operator KaijuCharacterAgent([NotNull] GameObject o) => o.GetComponent<KaijuCharacterAgent>();
         
         /// <summary>
-        /// Implicit conversion from a <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.
+        /// Implicit conversion from a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.
         /// </summary>
-        /// <param name="t">The <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.</param>
-        /// <returns>The agent attached to the <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see> if there was one.</returns>
+        /// <param name="t">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.</param>
+        /// <returns>The agent attached to the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see> if there was one.</returns>
         public static implicit operator KaijuCharacterAgent([NotNull] Transform t) => t.GetComponent<KaijuCharacterAgent>();
     }
 }

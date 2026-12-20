@@ -2,7 +2,7 @@
 
 # Class KaijuGlobalController
 
-Base class to inherit for easy interaction with all [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s in the scene. Simply override the methods you need to use callbacks without needing to worry about binding. If you override either [OnEnable](https://docs.unity3d.com/ScriptReference/MonoBehaviour.OnEnable.html "OnEnable") or [OnDisable](https://docs.unity3d.com/ScriptReference/MonoBehaviour.OnDisable.html "OnDisable"), you must call their respective base methods for binding and cleanup.
+Base class to inherit for easy interaction with all [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")s in the scene. Simply override the methods you need to use callbacks without needing to worry about binding. If you override either [OnEnable](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/monobehaviour/onenable "OnEnable") or [OnDisable](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/monobehaviour/ondisable "OnDisable"), you must call their respective base methods for binding and cleanup.
 
 ##### Inheritance
 
@@ -764,7 +764,7 @@ protected virtual void OnSensorSense(KaijuSensor sensor)
 
 #### Implicit(GameObject to KaijuGlobalController)
 
-Implicit conversion from a [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject").
+Implicit conversion from a [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject").
 
 ##### Declaration
 
@@ -776,13 +776,13 @@ public static implicit operator KaijuGlobalController(GameObject o)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| GameObject | o | The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject"). |
+| GameObject | o | The [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject"). |
 
 ##### Returns
 
 | Type | Description |
 | --- | --- |
-| [KaijuGlobalController](KaijuSolutions.Agents.KaijuGlobalController.md "KaijuGlobalController") | The global controller attached to the [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") if there was one. |
+| [KaijuGlobalController](KaijuSolutions.Agents.KaijuGlobalController.md "KaijuGlobalController") | The global controller attached to the [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") if there was one. |
 
 <a id="KaijuSolutions_Agents_KaijuGlobalController_op_Implicit_"></a>
 
@@ -842,7 +842,7 @@ public static implicit operator KaijuAgent(KaijuGlobalController c)
 
 #### Implicit(Transform to KaijuGlobalController)
 
-Implicit conversion from a [transform](https://docs.unity3d.com/Manual/class-transform.html "transform").
+Implicit conversion from a [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform").
 
 ##### Declaration
 
@@ -854,10 +854,10 @@ public static implicit operator KaijuGlobalController(Transform t)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| Transform | t | The [transform](https://docs.unity3d.com/Manual/class-transform.html "transform"). |
+| Transform | t | The [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform"). |
 
 ##### Returns
 
 | Type | Description |
 | --- | --- |
-| [KaijuGlobalController](KaijuSolutions.Agents.KaijuGlobalController.md "KaijuGlobalController") | The global controller attached to the [transform](https://docs.unity3d.com/Manual/class-transform.html "transform") if there was one. |
+| [KaijuGlobalController](KaijuSolutions.Agents.KaijuGlobalController.md "KaijuGlobalController") | The global controller attached to the [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform") if there was one. |

@@ -12,7 +12,7 @@ Install Python 3.11+ for the project helpers, and PowerShell 7, Node.js, and Doc
 | Test-DocumentationLinks | Validate every local file and image link in the offline HTML. |
 | Test-LocalSession | Run Edit Mode and Play Mode tests through Pipeline in an open Editor. |
 | Test-LocalReliable | Run the same tests through the official CLI in batch mode with the project closed. |
-| Test-UnityMatrixCache | Verify Library cache isolation by checkout, Editor version and integration profile. |
+| Test-UnityMatrixCache | Verify Library cache isolation by checkout and Editor version. |
 | Test-UnityMatrixExecution | Check stage order and the isolation of test project manifests. |
 | Test-UnityMatrixResults | Read the saved NUnit reports and build log for each requested stage. |
 | Test-UnityMatrixAutomation | Exercise empty and failed result reports, mutual exclusion and graceful stopping. |
@@ -21,20 +21,18 @@ Install Python 3.11+ for the project helpers, and PowerShell 7, Node.js, and Doc
 | Test-SteeringPerformance | Measure serial standalone-player ground, mixed and flight workloads on each supported Editor. |
 | Test-UnityMatrix | Run package Edit Mode and Play Mode tests, build and run a desktop test player, then export the enabled sample scenes as a normal standalone player. |
 
-Run `./Test-UnityMatrix.ps1` on Windows or `bash Test-UnityMatrix.sh` on Linux or macOS. Install the host standalone player build module for each Editor and activate a Unity license on the machine. The default matrix uses 6000.7.0b10 and 7000.0.0a21. Override with --versions followed by exact versions, or --stages EditMode PlayMode to select specific stages. Set UNITY_HUB_EDITORS or pass --hub for a custom Hub Editor directory.
+Run `./Test-UnityMatrix.ps1` on Windows or `bash Test-UnityMatrix.sh` on Linux or macOS. Install the host standalone player build module for each Editor and activate a Unity license on the machine. The default matrix queries Unity for the latest 6000.7 and 7000.0 releases, including prereleases. Override with --versions followed by exact versions, or --stages EditMode PlayMode to select specific stages. Set UNITY_HUB_EDITORS or pass --hub for a custom Hub Editor directory.
 
 The matrix copies the workspace to a temporary project for each version and aligns its built-in packages with the Editor. It closes the batch-mode Editor before starting the standalone tests. The player runs without graphics or an Editor connection and writes its NUnit report directly to disk. Find the report and separate build and runtime logs under `TestResults/<version>/`. Local runs use the installed Editors and the current account’s Unity license. Complete Editor terms acceptance once per version under that account.
 
 ### GitHub Actions validation
 
-Open **Actions → Validate Kaiju Agents → Run workflow**. Both choices run the same two Editor versions and integration profiles, one at a time. Validation, documentation and release share a queue across branches. [GitHub workflow concurrency](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency)
+Open **Actions → Validate Kaiju Agents → Run workflow**. Both choices run the same two Editor versions, one at a time. Validation, documentation and release share a queue across branches. [GitHub workflow concurrency](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-workflow-concurrency)
 
 - **github-hosted** (default) provisions one Editor per standard Ubuntu 24.04 runner. Configure the Actions secret `UNITY_LICENSE_SERIAL` with a serial eligible for unattended activation. Dispatching this option installs the Editor and accepts its software terms on the temporary runner. The job returns the activated seat during cleanup. Standard runners are free for public repositories. Private repositories use the account’s included minutes and billing settings. [GitHub-hosted runner reference](https://docs.github.com/en/actions/reference/runners/github-hosted-runners)
 - **self-hosted** uses an available runner labeled `self-hosted`, `Windows` and `X64`. Install both Editors and their Windows standalone support, then activate Unity and accept each Editor’s terms under the runner service account. Set `UNITY_HUB_EDITORS` on the runner for a custom install location. The job uses that existing license. GitHub queues the job if the selected runner is offline.
 
 For interactive development open the project in the 6.7 Editor and use the [Pipeline command guide](Documentation/manual/unity-cli-and-pipeline.md). Edit manual content under Documentation/manual and run Build-Documentation to refresh the packaged HTML and Markdown. Both HTML editions use the Kaiju DocFX theme in Documentation/custom. The website and package use the same DocFX build and offline support as Kaiju Multiplayer Engine. Keep the third-party notices in the root LICENSE.md synchronized with the package's Third-Party Notices.md. The docs publish the root license as a single page.
-
-The minimal profile omits ML-Agents from the template manifest to exercise a consumer installation. Run it with --profile minimal.
 
 Pass --reuse-cache to Test-UnityMatrix to keep Unity’s generated Library in a stable project directory under the system temporary directory. Each run refreshes the source files and project settings. Keeping the project path stable allows Unity to reuse Bee build graphs that contain absolute paths.
 
@@ -61,7 +59,7 @@ Use `--reference --source <checkout>` for a flight-capable benchmark comparison.
 
 Hybrid fixtures run 200 agents with 0%, 10%, and 100% GameObject bridges. They toggle vision and utility brains independently and compare grid and full-registry sensing. The report includes wall time, explicit job-completion time, simulation-thread allocations, temporary native bridge-array payload, net Unity allocator change across a round, and per-step vision candidates and casts. The native net figure includes frees. It cannot measure cumulative allocation traffic.
 
-Rehearse publication locally with `python Tools/smoke_install.py --local-release --version 6000.7.0b10 7000.0.0a21`. This uses a temporary Git remote and package cache, exercises the same tagged install URL inside two clean projects, and checks command discovery and read-only skill preview. Supply `--url` in place of `--local-release` to verify a published tag.
+Rehearse publication locally with `python Tools/smoke_install.py --local-release`. This uses a temporary Git remote and package cache, exercises the same tagged install URL inside two clean projects, and checks command discovery and read-only skill preview. Supply `--url` in place of `--local-release` to verify a published tag.
 
 ### 2.0.0 audit measurements
 

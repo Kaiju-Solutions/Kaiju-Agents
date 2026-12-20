@@ -16,6 +16,9 @@ namespace KaijuSolutions.Agents
     /// <summary>
     /// Spawn, pool, and query agents registered with the default simulation world.
     /// </summary>
+#if UNITY_EDITOR
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
+#endif
     public static class KaijuAgents
     {
         // Early registrations can precede world initialization, especially with a custom bootstrap.
@@ -425,21 +428,21 @@ namespace KaijuSolutions.Agents
         }
 #endif
         /// <summary>
-        /// Assign a <see href="https://docs.unity3d.com/Manual/Components.html">component</see>, validating if it meets requirements.
+        /// Assign a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see>, validating if it meets requirements.
         /// </summary>
-        /// <param name="go">The <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> to assign the <see href="https://docs.unity3d.com/Manual/Components.html">component</see> to.</param>
-        /// <param name="current">The currently assigned value of the <see href="https://docs.unity3d.com/Manual/Components.html">component</see> to validate.</param>
-        /// <param name="self">If the <see href="https://docs.unity3d.com/Manual/Components.html">component</see> can be attached to the calling <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.</param>
-        /// <param name="children">If the <see href="https://docs.unity3d.com/Manual/Components.html">component</see> can be in the children of the calling <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.</param>
-        /// <param name="parents">If the <see href="https://docs.unity3d.com/Manual/Components.html">component</see> can be in the parents of the calling <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.</param>
-        /// <typeparam name="T">The type of <see href="https://docs.unity3d.com/Manual/Components.html">component</see> to assign.</typeparam>
+        /// <param name="go">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> to assign the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see> to.</param>
+        /// <param name="current">The currently assigned value of the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see> to validate.</param>
+        /// <param name="self">If the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see> can be attached to the calling <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.</param>
+        /// <param name="children">If the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see> can be in the children of the calling <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.</param>
+        /// <param name="parents">If the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see> can be in the parents of the calling <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.</param>
+        /// <typeparam name="T">The type of <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see> to assign.</typeparam>
         /// <returns>If a new assignment was made.</returns>
         public static bool AssignComponent<T>([NotNull] this GameObject go, ref T current, bool self = true, bool children = false, bool parents = false) where T : Component
         {
             // If one currently exists, see if it meets our requirements to be assigned.
             if (current != null)
             {
-                // Grab the <see href="https://docs.unity3d.com/Manual/Components.html">component</see>'s <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.
+                // Grab the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see>'s <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.
                 GameObject other = current.gameObject;
                 
                 // If it is itself.
@@ -456,7 +459,7 @@ namespace KaijuSolutions.Agents
                 }
             }
             
-            // Check on the <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> itself.
+            // Check on the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> itself.
             if (self && go.TryGetComponent(out current))
             {
                 return true;
@@ -482,7 +485,7 @@ namespace KaijuSolutions.Agents
                 }
             }
             
-            // Try and add the <see href="https://docs.unity3d.com/Manual/Components.html">component</see>.
+            // Try and add the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see>.
             if (!self)
             {
                 return false;
@@ -494,14 +497,14 @@ namespace KaijuSolutions.Agents
         }
         
         /// <summary>
-        /// Assign a <see href="https://docs.unity3d.com/Manual/Components.html">component</see>, validating if it meets requirements.
+        /// Assign a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see>, validating if it meets requirements.
         /// </summary>
-        /// <param name="c">A <see href="https://docs.unity3d.com/Manual/Components.html">component</see> of the <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> to assign the <see href="https://docs.unity3d.com/Manual/Components.html">component</see> to.</param>
-        /// <param name="current">The currently assigned value of the <see href="https://docs.unity3d.com/Manual/Components.html">component</see> to validate.</param>
-        /// <param name="self">If the <see href="https://docs.unity3d.com/Manual/Components.html">component</see> can be attached to the calling <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.</param>
-        /// <param name="children">If the <see href="https://docs.unity3d.com/Manual/Components.html">component</see> can be in the children of the calling <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.</param>
-        /// <param name="parents">If the <see href="https://docs.unity3d.com/Manual/Components.html">component</see> can be in the parents of the calling <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.</param>
-        /// <typeparam name="T">The type of <see href="https://docs.unity3d.com/Manual/Components.html">component</see> to assign.</typeparam>
+        /// <param name="c">A <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see> of the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> to assign the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see> to.</param>
+        /// <param name="current">The currently assigned value of the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see> to validate.</param>
+        /// <param name="self">If the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see> can be attached to the calling <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.</param>
+        /// <param name="children">If the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see> can be in the children of the calling <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.</param>
+        /// <param name="parents">If the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see> can be in the parents of the calling <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.</param>
+        /// <typeparam name="T">The type of <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see> to assign.</typeparam>
         /// <returns>If a new assignment was made.</returns>
         public static bool AssignComponent<T>([NotNull] this Component c, ref T current, bool self = true, bool children = false, bool parents = false) where T : Component
         {
@@ -665,8 +668,8 @@ namespace KaijuSolutions.Agents
                 return t;
             }
             
-            // Search through all loaded assemblies in the AppDomain
-            foreach (Assembly assembly in AppDomain.CurrentDomain.GetAssemblies())
+            // Search only assemblies that Unity still has loaded.
+            foreach (Assembly assembly in UnityEngine.Assemblies.CurrentAssemblies.GetLoadedAssemblies())
             {
                 t = assembly.GetType(type);
                 if (t != null)
@@ -684,7 +687,7 @@ namespace KaijuSolutions.Agents
         /// <summary>
         /// Try to set the materials.
         /// </summary>
-        /// <param name="root">The root <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.</param>
+        /// <param name="root">The root <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.</param>
         /// <param name="body">The color for the body.</param>
         /// <param name="eyes">The color for the eyes.</param>
         private static void SetMaterials([NotNull] Transform root, Color? body = null, Color? eyes = null)
@@ -739,13 +742,13 @@ namespace KaijuSolutions.Agents
         /// <summary>
         /// Create a capsule for the default <see cref="KaijuSolutions.Agents.KaijuAgent"/>s.
         /// </summary>
-        /// <param name="parent">The parent <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.</param>
+        /// <param name="parent">The parent <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.</param>
         /// <param name="position">The local position.</param>
         /// <param name="orientation">The local orientation.</param>
         /// <param name="scale">The local scale.</param>
         /// <param name="color">The color.</param>
         /// <param name="name">The name.</param>
-        /// <returns>The <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see> of the spawned object.</returns>
+        /// <returns>The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see> of the spawned object.</returns>
         private static Transform CreateCapsule(Transform parent, Vector3 position, Quaternion orientation, Vector3 scale, Color color, string name)
         {
             // Add the body visuals.

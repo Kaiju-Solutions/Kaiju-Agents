@@ -18,7 +18,7 @@ Base [KaijuActuator](KaijuSolutions.Agents.Actuators.KaijuActuator.md "KaijuActu
 
 #### [KaijuEverythingAttackActuator](KaijuSolutions.Agents.Actuators.KaijuEverythingAttackActuator.md "KaijuEverythingAttackActuator")
 
-[KaijuAttackActuator](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md "KaijuAttackActuator") based on [transforms](https://docs.unity3d.com/Manual/class-Transform.html "transforms"), allowing it to attack anything. You can optionally filter objects by name to limit what is returned. As [transforms](https://docs.unity3d.com/Manual/class-Transform.html "transforms") are directly returned by hits in the underlying class, this is actually quite efficient than compared to making a custom version to get a specific component type.
+[KaijuAttackActuator](KaijuSolutions.Agents.Actuators.KaijuAttackActuator.md "KaijuAttackActuator") based on [transforms](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transforms"), allowing it to attack anything. You can optionally filter objects by name to limit what is returned. As [transforms](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transforms") are directly returned by hits in the underlying class, this is actually quite efficient than compared to making a custom version to get a specific component type.
 
 <a id="structs"></a>
 

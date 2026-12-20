@@ -2,7 +2,7 @@
 
 # Class KaijuAgentsExtractPoints
 
-Extension methods to extract the point vectors from hits. These do not perform any actual casting. For casting, see [KaijuAgentsArcRaycast](KaijuSolutions.Agents.Extensions.KaijuAgentsArcRaycast.md "KaijuAgentsArcRaycast") and [KaijuAgentsArcSphereCast](KaijuSolutions.Agents.Extensions.KaijuAgentsArcSphereCast.md "KaijuAgentsArcSphereCast"). Any [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html "Vector2") values will be expanded via the [Expand(Vector2)](KaijuSolutions.Agents.Extensions.KaijuAgentsExpand.md#KaijuSolutions_Agents_Extensions_KaijuAgentsExpand_Expand_Vector2_ "KaijuAgentsExpand.Expand(Vector2);") method.
+Extension methods to extract the point vectors from hits. These do not perform any actual casting. For casting, see [KaijuAgentsArcRaycast](KaijuSolutions.Agents.Extensions.KaijuAgentsArcRaycast.md "KaijuAgentsArcRaycast") and [KaijuAgentsArcSphereCast](KaijuSolutions.Agents.Extensions.KaijuAgentsArcSphereCast.md "KaijuAgentsArcSphereCast"). Any [Vector2](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2 "Vector2") values will be expanded via the [Expand(Vector2)](KaijuSolutions.Agents.Extensions.KaijuAgentsExpand.md#KaijuSolutions_Agents_Extensions_KaijuAgentsExpand_Expand_Vector2_ "KaijuAgentsExpand.Expand(Vector2);") method.
 
 ##### Inheritance
 

@@ -7,10 +7,10 @@ import shutil
 
 
 @contextmanager
-def workspace(source, version, profile, reuse=False, temp_root=None):
+def workspace(source, version, reuse=False, temp_root=None):
     base = Path(temp_root or tempfile.gettempdir()).resolve()
     key = sha256(str(source.resolve()).encode()).hexdigest()[:16]
-    bucket = base / "KaijuAgents-Libraries" / key / version / profile
+    bucket = base / "KaijuAgents-Libraries" / key / version / "template"
     if not reuse:
         with tempfile.TemporaryDirectory(prefix="KaijuAgents-", dir=base) as temp:
             yield Path(temp)

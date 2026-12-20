@@ -117,7 +117,7 @@ public KaijuSeekMovement(KaijuAgent agent, Component target, float distance = 0.
 | Type | Name | Description |
 | --- | --- | --- |
 | [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
-| Component | target | The [component](https://docs.unity3d.com/Manual/Components.html "component") to seek to. |
+| Component | target | The [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to seek to. |
 | System.Single | distance | The distance from the target to consider this movement done. |
 | System.Single | weight | The weight of this [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |
 
@@ -140,7 +140,7 @@ public KaijuSeekMovement(KaijuAgent agent, GameObject target, float distance = 0
 | Type | Name | Description |
 | --- | --- | --- |
 | [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
-| GameObject | target | The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") to seek to. |
+| GameObject | target | The [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") to seek to. |
 | System.Single | distance | The distance from the target to consider this movement done. |
 | System.Single | weight | The weight of this [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |
 

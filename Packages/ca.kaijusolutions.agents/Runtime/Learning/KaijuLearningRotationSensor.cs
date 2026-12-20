@@ -1,5 +1,4 @@
-﻿#if COM_UNITY_ML_AGENTS
-using Unity.MLAgents.Sensors;
+﻿using Unity.MLAgents.Sensors;
 using UnityEngine;
 
 namespace KaijuSolutions.Agents.Learning
@@ -17,7 +16,7 @@ namespace KaijuSolutions.Agents.Learning
     public class KaijuLearningRotationSensor : KaijuLearningAgentSensor
     {
         /// <summary>
-        /// If there is a <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>. in the world that the rotation should be relative to.
+        /// If there is a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>. in the world that the rotation should be relative to.
         /// </summary>
 #if UNITY_EDITOR
         [Tooltip("If there is a transform in the world that the rotation should be relative to.")]
@@ -42,4 +41,3 @@ namespace KaijuSolutions.Agents.Learning
         }
     }
 }
-#endif

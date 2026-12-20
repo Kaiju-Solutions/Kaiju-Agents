@@ -11,6 +11,9 @@ namespace KaijuSolutions.Agents.Exercises.Microbes
     [DisallowMultipleComponent]
     [HelpURL("https://agents.kaijusolutions.ca/manual/microbes.html#microbe-manager")]
     [AddComponentMenu("Kaiju Solutions/Agents/Exercises/Microbes/Microbe Manager", 23)]
+#if UNITY_EDITOR
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
+#endif
     public class MicrobeManager : KaijuBehaviour
     {
         /// <summary>

@@ -424,7 +424,7 @@ public static event KaijuMovementAction OnStoppedGlobal
 
 #### Implicit(KaijuMovement to GameObject)
 
-Implicit conversion to a [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") from the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent").
+Implicit conversion to a [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") from the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent").
 
 ##### Declaration
 
@@ -442,7 +442,7 @@ public static implicit operator GameObject(KaijuMovement m)
 
 | Type | Description |
 | --- | --- |
-| GameObject | The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") of the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent"). |
+| GameObject | The [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") of the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent"). |
 
 <a id="KaijuSolutions_Agents_Movement_KaijuMovement_op_Implicit_"></a>
 
@@ -606,7 +606,7 @@ public static implicit operator float? (KaijuMovement m)
 
 #### Implicit(KaijuMovement to Nullable&lt;Vector2&gt;)
 
-Implicit conversion to a nullable [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html "Vector2") from the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent")'s position.
+Implicit conversion to a nullable [Vector2](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2 "Vector2") from the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent")'s position.
 
 ##### Declaration
 
@@ -624,7 +624,7 @@ public static implicit operator Vector2? (KaijuMovement m)
 
 | Type | Description |
 | --- | --- |
-| System.Nullable&lt;Vector2&gt; | The [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html "Vector2") from the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent")'s position. |
+| System.Nullable&lt;Vector2&gt; | The [Vector2](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2 "Vector2") from the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent")'s position. |
 
 <a id="KaijuSolutions_Agents_Movement_KaijuMovement_op_Implicit_"></a>
 
@@ -632,7 +632,7 @@ public static implicit operator Vector2? (KaijuMovement m)
 
 #### Implicit(KaijuMovement to Nullable&lt;Vector3&gt;)
 
-Implicit conversion to a nullable [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html "Vector3") from the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent")'s position.
+Implicit conversion to a nullable [Vector3](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3 "Vector3") from the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent")'s position.
 
 ##### Declaration
 
@@ -650,7 +650,7 @@ public static implicit operator Vector3? (KaijuMovement m)
 
 | Type | Description |
 | --- | --- |
-| System.Nullable&lt;Vector3&gt; | The [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html "Vector3") from the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent")'s position. |
+| System.Nullable&lt;Vector3&gt; | The [Vector3](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3 "Vector3") from the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent")'s position. |
 
 <a id="KaijuSolutions_Agents_Movement_KaijuMovement_op_Implicit_"></a>
 
@@ -710,7 +710,7 @@ public static implicit operator string (KaijuMovement m)
 
 #### Implicit(KaijuMovement to Transform)
 
-Implicit conversion to a [transform](https://docs.unity3d.com/Manual/class-transform.html "transform") from the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent").
+Implicit conversion to a [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform") from the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent").
 
 ##### Declaration
 
@@ -728,7 +728,7 @@ public static implicit operator Transform(KaijuMovement m)
 
 | Type | Description |
 | --- | --- |
-| Transform | The [transform](https://docs.unity3d.com/Manual/class-transform.html "transform") of the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent"). |
+| Transform | The [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform") of the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent"). |
 
 <a id="KaijuSolutions_Agents_Movement_KaijuMovement_op_Implicit_"></a>
 
@@ -736,7 +736,7 @@ public static implicit operator Transform(KaijuMovement m)
 
 #### Implicit(KaijuMovement to Vector2)
 
-Implicit conversion to a [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html "Vector2") from the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent")'s position.
+Implicit conversion to a [Vector2](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2 "Vector2") from the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent")'s position.
 
 ##### Declaration
 
@@ -754,7 +754,7 @@ public static implicit operator Vector2(KaijuMovement m)
 
 | Type | Description |
 | --- | --- |
-| Vector2 | The [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html "Vector2") from the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent")'s position. |
+| Vector2 | The [Vector2](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2 "Vector2") from the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent")'s position. |
 
 <a id="KaijuSolutions_Agents_Movement_KaijuMovement_op_Implicit_"></a>
 
@@ -762,7 +762,7 @@ public static implicit operator Vector2(KaijuMovement m)
 
 #### Implicit(KaijuMovement to Vector3)
 
-Implicit conversion to a [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html "Vector3") from the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent")'s position.
+Implicit conversion to a [Vector3](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3 "Vector3") from the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent")'s position.
 
 ##### Declaration
 
@@ -780,4 +780,4 @@ public static implicit operator Vector3(KaijuMovement m)
 
 | Type | Description |
 | --- | --- |
-| Vector3 | The [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html "Vector3") from the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent")'s position. |
+| Vector3 | The [Vector3](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3 "Vector3") from the assigned [Agent](KaijuSolutions.Agents.KaijuController.md#KaijuSolutions_Agents_KaijuController_Agent "KaijuController.Agent")'s position. |

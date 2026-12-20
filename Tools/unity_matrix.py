@@ -1,5 +1,6 @@
 """Run real Editor and player tests serially against isolated copies of this checkout."""
 import argparse
+from editor_versions import latest_versions
 import json
 import os
 from pathlib import Path
@@ -23,16 +24,14 @@ def editor_for(hub, version):
     return next((p for p in candidates if p.is_file()), None)
 
 
-def validate(hub, version, stages, profile, reuse_cache=False, player_runs=1):
+def validate(hub, version, stages, reuse_cache=False, player_runs=1):
     check_stop()
     editor = editor_for(hub, version)
     if not editor:
         raise SystemExit(f"Install Unity {version} in {hub}")
     output = ROOT / "TestResults" / version
-    if profile == "minimal":
-        output = output / "minimal"
     output.mkdir(parents=True, exist_ok=True)
-    with workspace(ROOT, version, profile, reuse_cache) as project:
+    with workspace(ROOT, version, reuse_cache) as project:
         for name in ("Packages", "Assets", "ProjectSettings"):
             shutil.copytree(ROOT / name, project / name)
         (project / "ProjectSettings/ProjectVersion.txt").write_text(f"m_EditorVersion: {version}\n")
@@ -41,9 +40,6 @@ def validate(hub, version, stages, profile, reuse_cache=False, player_runs=1):
         builtins = resources / "PackageManager/BuiltInPackages"
         manifest = project / "Packages/manifest.json"
         data = json.loads(manifest.read_text())
-        if profile == "minimal":
-            for optional in ("com.unity.ml-agents",):
-                data["dependencies"].pop(optional, None)
         for name in data["dependencies"]:
             descriptor = builtins / name / "package.json"
             if descriptor.exists():
@@ -111,13 +107,13 @@ def main():
                "darwin": "/Applications/Unity/Hub/Editor"}[sys.platform]
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--hub", type=Path, default=os.environ.get("UNITY_HUB_EDITORS", default))
-    parser.add_argument("--versions", nargs="+", default=["6000.7.0b10", "7000.0.0a21"])
+    parser.add_argument("--versions", nargs="+")
     parser.add_argument("--stages", nargs="+", choices=["EditMode", "PlayMode", "Player", "Build"],
                         default=["EditMode", "PlayMode", "Player", "Build"])
-    parser.add_argument("--profile", choices=["template", "minimal"], default="template")
     parser.add_argument("--reuse-cache", action="store_true", help="Retain the generated Unity Library between local runs")
     parser.add_argument("--player-runs", type=int, default=1, help="Independent launches of each built test player")
     args = parser.parse_args()
+    args.versions = args.versions or latest_versions()
     if args.player_runs < 1:
         parser.error("--player-runs must be positive")
     with serial_matrix():
@@ -128,7 +124,7 @@ def run_versions(args):
     for version in args.versions:
         if not re.fullmatch(r"(6000\.7|7000\.\d+)\.\d+[abfp]\d+", version):
             raise SystemExit(f"Unsupported Editor version {version}")
-        validate(args.hub, version, args.stages, args.profile, args.reuse_cache, args.player_runs)
+        validate(args.hub, version, args.stages, args.reuse_cache, args.player_runs)
 
 
 if __name__ == "__main__":

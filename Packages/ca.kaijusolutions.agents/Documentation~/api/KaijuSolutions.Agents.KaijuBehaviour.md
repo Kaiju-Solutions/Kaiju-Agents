@@ -2,7 +2,7 @@
 
 # Class KaijuBehaviour
 
-Base extended [MonoBehaviour](https://docs.unity3d.com/6000.3/Documentation/Manual/class-MonoBehaviour.html "MonoBehaviour") providing convenient helpers methods, mainly in relation to position and orientation.
+Base extended [MonoBehaviour](https://docs.unity.com/en-us/engine/6000.3/manual/scripting/get-started/fundamental-unity-types/class-mono-behaviour "MonoBehaviour") providing convenient helpers methods, mainly in relation to position and orientation.
 
 ##### Inheritance
 
@@ -52,7 +52,7 @@ public abstract class KaijuBehaviour : MonoBehaviour
 
 #### ActiveInHierarchy
 
-The active state of the [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") in the Scene hierarchy. True if active, false if inactive.
+The active state of the [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") in the Scene hierarchy. True if active, false if inactive.
 
 ##### Declaration
 
@@ -72,7 +72,7 @@ public bool ActiveInHierarchy { get; }
 
 #### ActiveSelf
 
-The local active state of the [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject"). True if active, false if inactive.
+The local active state of the [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject"). True if active, false if inactive.
 
 ##### Declaration
 
@@ -92,7 +92,7 @@ public bool ActiveSelf { get; }
 
 #### Backwards
 
-A normalized vector representing the negative blue axis of the[transform](https://docs.unity3d.com/Manual/class-transform.html "transform")in world space.
+A normalized vector representing the negative blue axis of the[transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform")in world space.
 
 ##### Declaration
 
@@ -132,7 +132,7 @@ public int ChildCount { get; }
 
 #### ComponentCount
 
-The number of [component](https://docs.unity3d.com/Manual/Components.html "component")s on the [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") as an integer value.
+The number of [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component")s on the [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") as an integer value.
 
 ##### Declaration
 
@@ -152,7 +152,7 @@ public int ComponentCount { get; }
 
 #### Down
 
-A normalized vector representing the negative green axis of the[transform](https://docs.unity3d.com/Manual/class-transform.html "transform")in world space.
+A normalized vector representing the negative green axis of the[transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform")in world space.
 
 ##### Declaration
 
@@ -172,7 +172,7 @@ public Vector3 Down { get; }
 
 #### Forward
 
-A normalized vector representing the blue axis of the[transform](https://docs.unity3d.com/Manual/class-transform.html "transform")in world space along the X and Z axes.
+A normalized vector representing the blue axis of the[transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform")in world space along the X and Z axes.
 
 ##### Declaration
 
@@ -192,7 +192,7 @@ public Vector2 Forward { get; }
 
 #### Forward3
 
-A normalized vector representing the blue axis of the[transform](https://docs.unity3d.com/Manual/class-transform.html "transform")in world space.
+A normalized vector representing the blue axis of the[transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform")in world space.
 
 ##### Declaration
 
@@ -292,7 +292,7 @@ public float GlobalScaleZ { get; }
 
 #### HasChanged
 
-Has the[transform](https://docs.unity3d.com/Manual/class-transform.html "transform")changed since the last time the flag was set to 'false'?
+Has the[transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform")changed since the last time the flag was set to 'false'?
 
 ##### Declaration
 
@@ -312,7 +312,7 @@ public bool HasChanged { get; }
 
 #### HierarchyCapacity
 
-The[transform](https://docs.unity3d.com/Manual/class-transform.html "transform")capacity of the transform's hierarchy data structure.
+The[transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform")capacity of the transform's hierarchy data structure.
 
 ##### Declaration
 
@@ -352,7 +352,7 @@ public int HierarchyCount { get; }
 
 #### IsStatic
 
-Whether there are any Static Editor Flags set for the [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject").
+Whether there are any Static Editor Flags set for the [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject").
 
 ##### Declaration
 
@@ -372,7 +372,7 @@ public bool IsStatic { get; set; }
 
 #### Layer
 
-Integer identifying the layer the [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") is assigned to.
+Integer identifying the layer the [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") is assigned to.
 
 ##### Declaration
 
@@ -392,7 +392,7 @@ public int Layer { get; set; }
 
 #### Left
 
-A normalized vector representing the negative red axis of the[transform](https://docs.unity3d.com/Manual/class-transform.html "transform")in world space.
+A normalized vector representing the negative red axis of the[transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform")in world space.
 
 ##### Declaration
 
@@ -1072,7 +1072,7 @@ public Vector3 Position3 { get; set; }
 
 #### Right
 
-A normalized vector representing the red axis of the[transform](https://docs.unity3d.com/Manual/class-transform.html "transform")in world space.
+A normalized vector representing the red axis of the[transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform")in world space.
 
 ##### Declaration
 
@@ -1112,7 +1112,7 @@ public Transform Root { get; }
 
 #### Scene
 
-The Scene that contains the [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject").
+The Scene that contains the [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject").
 
 ##### Declaration
 
@@ -1132,7 +1132,7 @@ public Scene Scene { get; }
 
 #### Up
 
-A normalized vector representing the green axis of the[transform](https://docs.unity3d.com/Manual/class-transform.html "transform")in world space.
+A normalized vector representing the green axis of the[transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform")in world space.
 
 ##### Declaration
 
@@ -1456,7 +1456,7 @@ public static event KaijuBehaviourAction OnSetScaleGlobal
 
 #### Implicit(GameObject to KaijuBehaviour)
 
-Implicit conversion from a [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject").
+Implicit conversion from a [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject").
 
 ##### Declaration
 
@@ -1468,13 +1468,13 @@ public static implicit operator KaijuBehaviour(GameObject o)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| GameObject | o | The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject"). |
+| GameObject | o | The [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject"). |
 
 ##### Returns
 
 | Type | Description |
 | --- | --- |
-| [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour") | The behaviour attached to the [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") if there was one. |
+| [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour") | The behaviour attached to the [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") if there was one. |
 
 <a id="KaijuSolutions_Agents_KaijuBehaviour_op_Implicit_"></a>
 
@@ -1482,7 +1482,7 @@ public static implicit operator KaijuBehaviour(GameObject o)
 
 #### Implicit(KaijuBehaviour to GameObject)
 
-Implicit conversion to a [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject").
+Implicit conversion to a [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject").
 
 ##### Declaration
 
@@ -1500,7 +1500,7 @@ public static implicit operator GameObject(KaijuBehaviour b)
 
 | Type | Description |
 | --- | --- |
-| GameObject | The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") of the behaviour. |
+| GameObject | The [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") of the behaviour. |
 
 <a id="KaijuSolutions_Agents_KaijuBehaviour_op_Implicit_"></a>
 
@@ -1690,7 +1690,7 @@ public static implicit operator float? (KaijuBehaviour b)
 
 #### Implicit(KaijuBehaviour to Nullable&lt;Vector2&gt;)
 
-Implicit conversion to a nullable [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html "Vector2") from the [Position](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Position "KaijuBehaviour.Position").
+Implicit conversion to a nullable [Vector2](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2 "Vector2") from the [Position](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Position "KaijuBehaviour.Position").
 
 ##### Declaration
 
@@ -1716,7 +1716,7 @@ public static implicit operator Vector2? (KaijuBehaviour b)
 
 #### Implicit(KaijuBehaviour to Nullable&lt;Vector3&gt;)
 
-Implicit conversion to a nullable [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html "Vector3") from the [Position3](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Position3 "KaijuBehaviour.Position3").
+Implicit conversion to a nullable [Vector3](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3 "Vector3") from the [Position3](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Position3 "KaijuBehaviour.Position3").
 
 ##### Declaration
 
@@ -1794,7 +1794,7 @@ public static implicit operator string (KaijuBehaviour b)
 
 #### Implicit(KaijuBehaviour to Transform)
 
-Implicit conversion to a [transform](https://docs.unity3d.com/Manual/class-transform.html "transform").
+Implicit conversion to a [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform").
 
 ##### Declaration
 
@@ -1812,7 +1812,7 @@ public static implicit operator Transform(KaijuBehaviour b)
 
 | Type | Description |
 | --- | --- |
-| Transform | The [transform](https://docs.unity3d.com/Manual/class-transform.html "transform") of the behaviour. |
+| Transform | The [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform") of the behaviour. |
 
 <a id="KaijuSolutions_Agents_KaijuBehaviour_op_Implicit_"></a>
 
@@ -1820,7 +1820,7 @@ public static implicit operator Transform(KaijuBehaviour b)
 
 #### Implicit(KaijuBehaviour to Vector2)
 
-Implicit conversion to a [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html "Vector2") from the [Position](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Position "KaijuBehaviour.Position").
+Implicit conversion to a [Vector2](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2 "Vector2") from the [Position](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Position "KaijuBehaviour.Position").
 
 ##### Declaration
 
@@ -1846,7 +1846,7 @@ public static implicit operator Vector2(KaijuBehaviour b)
 
 #### Implicit(KaijuBehaviour to Vector3)
 
-Implicit conversion to a [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html "Vector3") from the [Position3](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Position3 "KaijuBehaviour.Position3").
+Implicit conversion to a [Vector3](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3 "Vector3") from the [Position3](KaijuSolutions.Agents.KaijuBehaviour.md#KaijuSolutions_Agents_KaijuBehaviour_Position3 "KaijuBehaviour.Position3").
 
 ##### Declaration
 
@@ -1872,7 +1872,7 @@ public static implicit operator Vector3(KaijuBehaviour b)
 
 #### Implicit(Transform to KaijuBehaviour)
 
-Implicit conversion from a [transform](https://docs.unity3d.com/Manual/class-transform.html "transform").
+Implicit conversion from a [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform").
 
 ##### Declaration
 
@@ -1884,10 +1884,10 @@ public static implicit operator KaijuBehaviour(Transform t)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| Transform | t | The [transform](https://docs.unity3d.com/Manual/class-transform.html "transform"). |
+| Transform | t | The [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform"). |
 
 ##### Returns
 
 | Type | Description |
 | --- | --- |
-| [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour") | The behaviour attached to the [transform](https://docs.unity3d.com/Manual/class-transform.html "transform") if there was one. |
+| [KaijuBehaviour](KaijuSolutions.Agents.KaijuBehaviour.md "KaijuBehaviour") | The behaviour attached to the [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform") if there was one. |

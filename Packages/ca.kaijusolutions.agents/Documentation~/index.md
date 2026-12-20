@@ -6,7 +6,7 @@
 
 Kaiju Agents provides an easy-to-learn yet powerful framework for developing and testing AI agents, aimed to speed up research and development and for education. Some of the key features of Kaiju Agents are:
 
-- Visual FSMs, hierarchical state machines, behavior trees, Utility AI, GOAP and HTN with Unity Graph Toolkit, [Unity ML-Agents](https://docs.unity3d.com/Packages/com.unity.ml-agents@latest "Unity ML-Agents"), and the official Unity CLI (Pipeline).
+- Design behaviors with [Graph Toolkit](manual/movement.md "Visual Decision Graphs"), [ML-Agents](manual/ml-agents.md "ML-Agents"), and the [Unity CLI (Pipeline)](manual/unity-cli-and-pipeline.md "Unity CLI and Pipeline").
 - Modularized [sensor](manual/sensors.md "Sensors")-[agent](manual/agents.md "Agents")-[actuator](manual/actuators.md "Actuators") framework to allow for dynamic agent customization.
   - Have sensors run automatically or manually poll them.
   - Vision sensors based on line-of-sight and casting provided.
@@ -29,17 +29,10 @@ Kaiju Agents provides an easy-to-learn yet powerful framework for developing and
   - Sample scenes provided showcasing all agent movements and an example agent controller.
   - Several exercises tailored to help you learn Kaiju Agents or use in an education environment.
 
-## Simulation and project tools
-
-The Entities world registers agents automatically. Start with a [`KaijuTransformAgent`](api/KaijuSolutions.Agents.KaijuTransformAgent.md) for GameObject steering or with [`KaijuSteering`](api/KaijuSolutions.Agents.KaijuSteering.md) and [`LocalTransform`](https://docs.unity3d.com/Packages/com.unity.entities@6.7/api/Unity.Transforms.LocalTransform.html) for entity-only motion. The [simulation guide](manual/agent-simulation-and-the-kaijuagents-api.md) covers update order and pooling.
-
-The package ships the [offline manual](index.md) in Markdown and HTML. Open it from **Tools > Kaiju Solutions > Agents > Offline Documentation**. Use **Tools > Kaiju Solutions > Agents > Install Agent Skills** to import guidance for Codex, Claude, Gemini or Qwen. See the [Unity CLI commands](manual/unity-cli-and-pipeline.md) for scene authoring and the [developer guide](https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/DEVELOPER.md) for local tests and package preparation.
-
 ## Installation
 
-
 1. Install [Git](https://git-scm.com/install "Git Download").
-2. Install [Unity](https://unity.com/download "Unity Download") 6.7 beta or Unity 7 alpha
+2. Install [Unity](https://unity.com/download "Unity Download") 6.7+.
 3. Create a new Unity project or open an existing one.
   - Alternatively, see the [template project](#template-project "Template Project").
 4. In Unity, from the top menu, go to `Window > Package Management > Package Manager` and click the `+` icon in the top left followed by `Install package from git URL...`.

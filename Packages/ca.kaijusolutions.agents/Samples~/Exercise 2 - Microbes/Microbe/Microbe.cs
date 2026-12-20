@@ -17,6 +17,9 @@ namespace KaijuSolutions.Agents.Exercises.Microbes
     [RequireComponent(typeof(KaijuRigidbodyAgent))]
     [HelpURL("https://agents.kaijusolutions.ca/manual/microbes.html#microbe")]
     [AddComponentMenu("Kaiju Solutions/Agents/Exercises/Microbes/Microbe", 19)]
+#if UNITY_EDITOR
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
+#endif
     public class Microbe : KaijuController
     {
         /// <summary>

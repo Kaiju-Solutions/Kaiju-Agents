@@ -24,9 +24,9 @@ SOFTWARE.
 
 Kaiju Agents uses the Unity Editor and Unity packages obtained through the Unity Package Manager. The Unity Editor and its packages are distributed by Unity under their respective terms.
 
-- [AI Navigation](https://docs.unity3d.com/Packages/com.unity.ai.navigation@2.0/manual/index.html), [Entities](https://docs.unity3d.com/Packages/com.unity.entities@6.7/manual/index.html), [Input System](https://docs.unity3d.com/Packages/com.unity.inputsystem@6.7/manual/index.html), [Mathematics](https://docs.unity.com/en-us/engine/6000.7/manual/scripting/programming-math/unity-mathematics), and [Newtonsoft Json](https://docs.unity3d.com/Packages/com.unity.nuget.newtonsoft-json@3.2/manual/index.html) are available under the [Unity Companion License](https://unity.com/legal/licenses/unity-companion-license).
-- [Unity Pipeline](https://docs.unity3d.com/Packages/com.unity.pipeline@1.0/manual/index.html) is available under the [Unity Terms of Service](https://unity.com/legal/terms-of-service).
-- [ML-Agents](https://docs.unity3d.com/Packages/com.unity.ml-agents@4.2/manual/index.html) is available under the [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+- [AI Navigation](https://docs.unity3d.com/Packages/com.unity.ai.navigation@latest), [Entities](https://docs.unity3d.com/Packages/com.unity.entities@latest), [Input System](https://docs.unity3d.com/Packages/com.unity.inputsystem@latest), [Mathematics](https://docs.unity.com/en-us/engine/6000.7/manual/scripting/programming-math/unity-mathematics), and [Newtonsoft Json](https://docs.unity3d.com/Packages/com.unity.nuget.newtonsoft-json@latest) are available under the [Unity Companion License](https://unity.com/legal/licenses/unity-companion-license).
+- [Unity Pipeline](https://docs.unity3d.com/Packages/com.unity.pipeline@latest) is available under the [Unity Terms of Service](https://unity.com/legal/terms-of-service).
+- [ML-Agents](https://docs.unity3d.com/Packages/com.unity.ml-agents@latest) is available under the [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0).
 
 Unity, the Unity logo, and related names are trademarks of Unity Technologies or its affiliates. [Unity Trademarks](https://unity.com/legal/trademarks)
 

@@ -2,7 +2,7 @@
 
 # Class KaijuNavigationAgent
 
-[KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") which moves via a [navigation mesh agent](https://docs.unity3d.com/ScriptReference/AI.NavMeshAgent.html "navigation mesh agent").
+[KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") which moves via a [navigation mesh agent](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/ai/navmeshagent "navigation mesh agent").
 
 ##### Inheritance
 
@@ -474,7 +474,7 @@ public float surfaceSnapDistance
 
 #### Nav
 
-The [navigation mesh agent](https://docs.unity3d.com/ScriptReference/AI.NavMeshAgent.html "navigation mesh agent") which controls the [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")'s movement.
+The [navigation mesh agent](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/ai/navmeshagent "navigation mesh agent") which controls the [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")'s movement.
 
 ##### Declaration
 
@@ -588,7 +588,7 @@ public override void Setup()
 
 #### Implicit(GameObject to KaijuNavigationAgent)
 
-Implicit conversion from a [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject").
+Implicit conversion from a [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject").
 
 ##### Declaration
 
@@ -600,13 +600,13 @@ public static implicit operator KaijuNavigationAgent(GameObject o)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| GameObject | o | The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject"). |
+| GameObject | o | The [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject"). |
 
 ##### Returns
 
 | Type | Description |
 | --- | --- |
-| [KaijuNavigationAgent](KaijuSolutions.Agents.KaijuNavigationAgent.md "KaijuNavigationAgent") | The agent attached to the [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") if there was one. |
+| [KaijuNavigationAgent](KaijuSolutions.Agents.KaijuNavigationAgent.md "KaijuNavigationAgent") | The agent attached to the [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") if there was one. |
 
 <a id="KaijuSolutions_Agents_KaijuNavigationAgent_op_Implicit_"></a>
 
@@ -614,7 +614,7 @@ public static implicit operator KaijuNavigationAgent(GameObject o)
 
 #### Implicit(KaijuNavigationAgent to NavMeshAgent)
 
-Implicit conversion to get the [navigation mesh agent](https://docs.unity3d.com/ScriptReference/AI.NavMeshAgent.html "navigation mesh agent").
+Implicit conversion to get the [navigation mesh agent](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/ai/navmeshagent "navigation mesh agent").
 
 ##### Declaration
 
@@ -632,7 +632,7 @@ public static implicit operator NavMeshAgent(KaijuNavigationAgent a)
 
 | Type | Description |
 | --- | --- |
-| NavMeshAgent | The [https://docs.unity3d.com/ScriptReference/AI.NavMeshAgent.html](https://docs.unity3d.com/ScriptReference/AI.NavMeshAgent.html "https://docs.unity3d.com/ScriptReference/AI.NavMeshAgent.html")navigation mesh agent of the agent. |
+| NavMeshAgent | The [https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/ai/navmeshagent](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/ai/navmeshagent "https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/ai/navmeshagent")navigation mesh agent of the agent. |
 
 <a id="KaijuSolutions_Agents_KaijuNavigationAgent_op_Implicit_"></a>
 
@@ -640,7 +640,7 @@ public static implicit operator NavMeshAgent(KaijuNavigationAgent a)
 
 #### Implicit(Transform to KaijuNavigationAgent)
 
-Implicit conversion from a [transform](https://docs.unity3d.com/Manual/class-transform.html "transform").
+Implicit conversion from a [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform").
 
 ##### Declaration
 
@@ -652,10 +652,10 @@ public static implicit operator KaijuNavigationAgent(Transform t)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| Transform | t | The [transform](https://docs.unity3d.com/Manual/class-transform.html "transform"). |
+| Transform | t | The [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform"). |
 
 ##### Returns
 
 | Type | Description |
 | --- | --- |
-| [KaijuNavigationAgent](KaijuSolutions.Agents.KaijuNavigationAgent.md "KaijuNavigationAgent") | The agent attached to the [transform](https://docs.unity3d.com/Manual/class-transform.html "transform") if there was one. |
+| [KaijuNavigationAgent](KaijuSolutions.Agents.KaijuNavigationAgent.md "KaijuNavigationAgent") | The agent attached to the [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform") if there was one. |

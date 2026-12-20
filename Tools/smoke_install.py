@@ -1,5 +1,6 @@
 """Resolve a released Git URL in a clean Unity consumer and verify its locked package."""
 import argparse
+from editor_versions import latest_versions
 from contextlib import chdir
 import json
 import os
@@ -43,6 +44,9 @@ def smoke(version, url, hub, environment=None):
         if "KAIJU_CONSUMER_VERIFIED" not in log.read_text(encoding="utf-8", errors="replace"):
             raise ValueError(f"Consumer verification did not complete: {log}")
         dependencies = json.loads((project / "Packages/packages-lock.json").read_text())["dependencies"]
+        for required in ("com.unity.ml-agents", "com.unity.pipeline"):
+            if required not in dependencies or required not in dependencies[PACKAGE]["dependencies"]:
+                raise ValueError(f"Missing required package dependency: {required}")
         if "com.unity.render-pipelines.universal" in dependencies:
             raise ValueError("Clean consumer unexpectedly resolved URP")
         locked = dependencies[PACKAGE]
@@ -83,13 +87,14 @@ def rehearse(versions, hub):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--version", nargs="+", required=True)
+    parser.add_argument("--version", nargs="+")
     parser.add_argument("--local-release", action="store_true", help="Rehearse publication against a temporary local Git remote")
     parser.add_argument("--url", default=os.environ.get("KAIJU_INSTALL_URL"))
     default = {"win32": "C:/Program Files/Unity/Hub/Editor", "linux": str(Path.home() / "Unity/Hub/Editor"),
                "darwin": "/Applications/Unity/Hub/Editor"}[sys.platform]
     parser.add_argument("--hub", type=Path, default=os.environ.get("UNITY_HUB_EDITORS", default))
     args = parser.parse_args()
+    args.version = args.version or latest_versions()
     if bool(args.url) == args.local_release:
         parser.error("Select a Git URL or --local-release")
     with serial_matrix():

@@ -76,7 +76,7 @@
 <p><a href="#showcase" title="Showcase"><img src="./img/movement.png" alt="Showcase"></a></p>
 <p>Kaiju Agents provides an easy-to-learn yet powerful framework for developing and testing AI agents, aimed to speed up research and development and for education. Some of the key features of Kaiju Agents are:</p>
 <ul>
-<li>Visual FSMs, hierarchical state machines, behavior trees, Utility AI, GOAP and HTN with Unity Graph Toolkit, <a href="https://docs.unity3d.com/Packages/com.unity.ml-agents@latest" title="Unity ML-Agents" target="_blank">Unity ML-Agents</a>, and the official Unity CLI (Pipeline).</li>
+<li>Design behaviors with <a href="./manual/movement.html" title="Visual Decision Graphs">Graph Toolkit</a>, <a href="./manual/ml-agents.html" title="ML-Agents">ML-Agents</a>, and the <a href="./manual/unity-cli-and-pipeline.html" title="Unity CLI and Pipeline">Unity CLI (Pipeline)</a>.</li>
 <li>Modularized <a href="./manual/sensors.html" title="Sensors">sensor</a>-<a href="./manual/agents.html" title="Agents">agent</a>-<a href="./manual/actuators.html" title="Actuators">actuator</a> framework to allow for dynamic agent customization.<ul>
 <li>Have sensors run automatically or manually poll them.</li>
 <li>Vision sensors based on line-of-sight and casting provided.</li>
@@ -115,13 +115,10 @@
 </ul>
 </li>
 </ul>
-<h2 id="simulation-and-project-tools">Simulation and project tools</h2>
-<p>The Entities world registers agents automatically. Start with a <a href="./api/KaijuSolutions.Agents.KaijuTransformAgent.html" title="KaijuTransformAgent"><code>KaijuTransformAgent</code></a> for GameObject steering or with <a href="./api/KaijuSolutions.Agents.KaijuSteering.html" title="KaijuSteering"><code>KaijuSteering</code></a> and <a href="https://docs.unity3d.com/Packages/com.unity.entities@6.7/api/Unity.Transforms.LocalTransform.html" target="_blank" title="LocalTransform"><code>LocalTransform</code></a> for entity-only motion. The <a href="manual/agent-simulation-and-the-kaijuagents-api.html" title="Agent Simulation and the KaijuAgents API">simulation guide</a> covers update order and pooling.</p>
-<p>The package ships the <a href="index.html" title="Kaiju Agents">offline manual</a> in Markdown and HTML. Open it from <strong>Tools &gt; Kaiju Solutions &gt; Agents &gt; Offline Documentation</strong>. Use <strong>Tools &gt; Kaiju Solutions &gt; Agents &gt; Install Agent Skills</strong> to import guidance for Codex, Claude, Gemini or Qwen. See the <a href="manual/unity-cli-and-pipeline.html" title="Unity CLI and Pipeline">Unity CLI commands</a> for scene authoring and the <a href="https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/DEVELOPER.md" target="_blank" title="developer guide">developer guide</a> for local tests and package preparation.</p>
 <h2 id="installation">Installation</h2>
 <ol>
 <li>Install <a href="https://git-scm.com/install" title="Git Download" target="_blank">Git</a>.</li>
-<li>Install <a href="https://unity.com/download" title="Unity Download" target="_blank">Unity</a> 6.7 beta or Unity 7 alpha</li>
+<li>Install <a href="https://unity.com/download" title="Unity Download" target="_blank">Unity</a> 6.7+.</li>
 <li>Create a new Unity project or open an existing one.<ul>
 <li>Alternatively, see the <a href="#template-project" title="Template Project">template project</a>.</li>
 </ul>

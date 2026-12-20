@@ -11,6 +11,9 @@ namespace KaijuSolutions.Agents.Extensions
     /// <summary>
     /// Extension methods for sorting objects by their angle in degrees from a position towards a target around the global Y axis.
     /// </summary>
+#if UNITY_EDITOR
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
+#endif
     public static class KaijuAgentsSortAngle
     {
 #if UNITY_EDITOR

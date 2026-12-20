@@ -102,7 +102,7 @@ public abstract class KaijuLeavingMovement : KaijuTargetMovement
 
 #### KaijuLeavingMovement(KaijuAgent, Component, Single, Single)
 
-Create a leaving movement for a [component](https://docs.unity3d.com/Manual/Components.html "component").
+Create a leaving movement for a [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component").
 
 ##### Declaration
 
@@ -115,7 +115,7 @@ public KaijuLeavingMovement(KaijuAgent agent, Component target, float distance =
 | Type | Name | Description |
 | --- | --- | --- |
 | [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
-| Component | target | The [component](https://docs.unity3d.com/Manual/Components.html "component") to move away from. |
+| Component | target | The [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to move away from. |
 | System.Single | distance | The distance to consider this move done. |
 | System.Single | weight | The weight of this [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |
 
@@ -125,7 +125,7 @@ public KaijuLeavingMovement(KaijuAgent agent, Component target, float distance =
 
 #### KaijuLeavingMovement(KaijuAgent, GameObject, Single, Single)
 
-Create a leaving movement for a [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject").
+Create a leaving movement for a [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject").
 
 ##### Declaration
 
@@ -138,7 +138,7 @@ public KaijuLeavingMovement(KaijuAgent agent, GameObject target, float distance 
 | Type | Name | Description |
 | --- | --- | --- |
 | [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
-| GameObject | target | The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") to move away from. |
+| GameObject | target | The [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") to move away from. |
 | System.Single | distance | The distance to consider this move done. |
 | System.Single | weight | The weight of this [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |
 
@@ -148,7 +148,7 @@ public KaijuLeavingMovement(KaijuAgent agent, GameObject target, float distance 
 
 #### KaijuLeavingMovement(KaijuAgent, Vector2, Single, Single)
 
-Create a leaving movement for a [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html "Vector2").
+Create a leaving movement for a [Vector2](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2 "Vector2").
 
 ##### Declaration
 
@@ -171,7 +171,7 @@ public KaijuLeavingMovement(KaijuAgent agent, Vector2 target, float distance = 2
 
 #### KaijuLeavingMovement(KaijuAgent, Vector3, Single, Single)
 
-Create a leaving movement for a [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html "Vector3").
+Create a leaving movement for a [Vector3](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3 "Vector3").
 
 ##### Declaration
 

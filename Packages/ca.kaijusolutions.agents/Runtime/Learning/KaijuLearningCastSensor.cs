@@ -1,5 +1,4 @@
-﻿#if COM_UNITY_ML_AGENTS
-using KaijuSolutions.Agents.Sensors;
+﻿using KaijuSolutions.Agents.Sensors;
 using Unity.MLAgents.Sensors;
 using UnityEngine;
 
@@ -85,4 +84,3 @@ namespace KaijuSolutions.Agents.Learning
         }
     }
 }
-#endif

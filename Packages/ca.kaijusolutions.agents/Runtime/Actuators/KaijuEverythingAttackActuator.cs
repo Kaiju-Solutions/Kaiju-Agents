@@ -5,8 +5,8 @@ using UnityEngine;
 namespace KaijuSolutions.Agents.Actuators
 {
     /// <summary>
-    /// <see cref="KaijuSolutions.Agents.Actuators.KaijuAttackActuator"/> based on <see href="https://docs.unity3d.com/Manual/class-Transform.html">transforms</see>, allowing it to attack anything. You can optionally filter objects by name to limit what is returned.
-    /// As <see href="https://docs.unity3d.com/Manual/class-Transform.html">transforms</see> are directly returned by hits in the underlying class, this is actually quite efficient than compared to making a custom version to get a specific component type.
+    /// <see cref="KaijuSolutions.Agents.Actuators.KaijuAttackActuator"/> based on <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transforms</see>, allowing it to attack anything. You can optionally filter objects by name to limit what is returned.
+    /// As <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transforms</see> are directly returned by hits in the underlying class, this is actually quite efficient than compared to making a custom version to get a specific component type.
     /// </summary>
     [DefaultExecutionOrder(int.MinValue + 1)]
 #if UNITY_EDITOR
@@ -106,17 +106,17 @@ namespace KaijuSolutions.Agents.Actuators
         }
         
         /// <summary>
-        /// Implicit conversion from a <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.
+        /// Implicit conversion from a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.
         /// </summary>
-        /// <param name="o">The <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.</param>
-        /// <returns>The everything attack actuator attached to the <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> if there was one.</returns>
+        /// <param name="o">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.</param>
+        /// <returns>The everything attack actuator attached to the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> if there was one.</returns>
         public static implicit operator KaijuEverythingAttackActuator([NotNull] GameObject o) => o.GetComponent<KaijuEverythingAttackActuator>();
         
         /// <summary>
-        /// Implicit conversion from a <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.
+        /// Implicit conversion from a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.
         /// </summary>
-        /// <param name="t">The <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.</param>
-        /// <returns>The everything attack actuator attached to the <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see> if there was one.</returns>
+        /// <param name="t">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.</param>
+        /// <returns>The everything attack actuator attached to the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see> if there was one.</returns>
         public static implicit operator KaijuEverythingAttackActuator([NotNull] Transform t) => t.GetComponent<KaijuEverythingAttackActuator>();
         
         /// <summary>

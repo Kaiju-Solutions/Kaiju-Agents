@@ -14,6 +14,9 @@ namespace KaijuSolutions.Agents.Extensions
     /// <summary>
     /// Extension methods for finding a path.
     /// </summary>
+#if UNITY_EDITOR
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
+#endif
     public static class KaijuAgentsFindPath
     {
 #if UNITY_EDITOR

@@ -70,7 +70,7 @@ public abstract class KaijuTargetMovement : KaijuMovement
 
 #### KaijuTargetMovement(KaijuAgent, Component, Single, Single)
 
-Create the target movement for a [component](https://docs.unity3d.com/Manual/Components.html "component").
+Create the target movement for a [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component").
 
 ##### Declaration
 
@@ -83,7 +83,7 @@ protected KaijuTargetMovement(KaijuAgent agent, Component target, float distance
 | Type | Name | Description |
 | --- | --- | --- |
 | [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
-| Component | target | The [component](https://docs.unity3d.com/Manual/Components.html "component") to move in relation to. |
+| Component | target | The [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to move in relation to. |
 | System.Single | distance | The distance to consider this move done. |
 | System.Single | weight | The weight of this [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |
 
@@ -93,7 +93,7 @@ protected KaijuTargetMovement(KaijuAgent agent, Component target, float distance
 
 #### KaijuTargetMovement(KaijuAgent, GameObject, Single, Single)
 
-Create the target movement for a [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject").
+Create the target movement for a [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject").
 
 ##### Declaration
 
@@ -106,7 +106,7 @@ protected KaijuTargetMovement(KaijuAgent agent, GameObject target, float distanc
 | Type | Name | Description |
 | --- | --- | --- |
 | [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
-| GameObject | target | The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") to move in relation to. |
+| GameObject | target | The [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") to move in relation to. |
 | System.Single | distance | The distance to consider this move done. |
 | System.Single | weight | The weight of this [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |
 
@@ -116,7 +116,7 @@ protected KaijuTargetMovement(KaijuAgent agent, GameObject target, float distanc
 
 #### KaijuTargetMovement(KaijuAgent, Vector2, Single, Single)
 
-Create the target movement for a [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html "Vector2").
+Create the target movement for a [Vector2](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2 "Vector2").
 
 ##### Declaration
 
@@ -139,7 +139,7 @@ protected KaijuTargetMovement(KaijuAgent agent, Vector2 target, float distance, 
 
 #### KaijuTargetMovement(KaijuAgent, Vector3, Single, Single)
 
-Create the target movement for a [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html "Vector3").
+Create the target movement for a [Vector3](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3 "Vector3").
 
 ##### Declaration
 
@@ -286,7 +286,7 @@ public KaijuAgent TargetAgent { get; set; }
 
 #### TargetComponent
 
-The [component](https://docs.unity3d.com/Manual/Components.html "component") to move in relation to.
+The [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to move in relation to.
 
 ##### Declaration
 
@@ -306,7 +306,7 @@ public Component TargetComponent { set; }
 
 #### TargetGameObject
 
-The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") to move in relation to.
+The [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") to move in relation to.
 
 ##### Declaration
 
@@ -326,7 +326,7 @@ public GameObject TargetGameObject { get; set; }
 
 #### TargetTransform
 
-The [transform](https://docs.unity3d.com/Manual/class-transform.html "transform") to move in relation to.
+The [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform") to move in relation to.
 
 ##### Declaration
 
@@ -416,7 +416,7 @@ public void Initialize(KaijuAgent agent, Component target, float distance, float
 | Type | Name | Description |
 | --- | --- | --- |
 | [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
-| Component | target | The [component](https://docs.unity3d.com/Manual/Components.html "component") to move in relation to. |
+| Component | target | The [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to move in relation to. |
 | System.Single | distance | The distance to consider this move done. |
 | System.Single | weight | The weight of this [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |
 
@@ -439,7 +439,7 @@ public void Initialize(KaijuAgent agent, GameObject target, float distance, floa
 | Type | Name | Description |
 | --- | --- | --- |
 | [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
-| GameObject | target | The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") to move in relation to. |
+| GameObject | target | The [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") to move in relation to. |
 | System.Single | distance | The distance to consider this move done. |
 | System.Single | weight | The weight of this [KaijuMovement](KaijuSolutions.Agents.Movement.KaijuMovement.md "KaijuMovement"). |
 
@@ -548,7 +548,7 @@ protected override void Reset()
 
 #### Implicit(KaijuTargetMovement to GameObject)
 
-Implicit conversion to a [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") from the target.
+Implicit conversion to a [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") from the target.
 
 ##### Declaration
 
@@ -566,7 +566,7 @@ public static implicit operator GameObject(KaijuTargetMovement t)
 
 | Type | Description |
 | --- | --- |
-| GameObject | The target [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject"). |
+| GameObject | The target [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject"). |
 
 <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_op_Implicit_"></a>
 
@@ -600,7 +600,7 @@ public static implicit operator KaijuAgent(KaijuTargetMovement t)
 
 #### Implicit(KaijuTargetMovement to Nullable&lt;Vector2&gt;)
 
-Implicit conversion to a nullable [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html "Vector2") from the target.
+Implicit conversion to a nullable [Vector2](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2 "Vector2") from the target.
 
 ##### Declaration
 
@@ -626,7 +626,7 @@ public static implicit operator Vector2? (KaijuTargetMovement t)
 
 #### Implicit(KaijuTargetMovement to Nullable&lt;Vector3&gt;)
 
-Implicit conversion to a nullable [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html "Vector3") from the target.
+Implicit conversion to a nullable [Vector3](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3 "Vector3") from the target.
 
 ##### Declaration
 
@@ -652,7 +652,7 @@ public static implicit operator Vector3? (KaijuTargetMovement t)
 
 #### Implicit(KaijuTargetMovement to Transform)
 
-Implicit conversion to a [transform](https://docs.unity3d.com/Manual/class-transform.html "transform") from the target.
+Implicit conversion to a [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform") from the target.
 
 ##### Declaration
 
@@ -670,7 +670,7 @@ public static implicit operator Transform(KaijuTargetMovement t)
 
 | Type | Description |
 | --- | --- |
-| Transform | The target [transform](https://docs.unity3d.com/Manual/class-transform.html "transform"). |
+| Transform | The target [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform"). |
 
 <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_op_Implicit_"></a>
 
@@ -678,7 +678,7 @@ public static implicit operator Transform(KaijuTargetMovement t)
 
 #### Implicit(KaijuTargetMovement to Vector2)
 
-Implicit conversion to a [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html "Vector2") from the target.
+Implicit conversion to a [Vector2](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2 "Vector2") from the target.
 
 ##### Declaration
 
@@ -704,7 +704,7 @@ public static implicit operator Vector2(KaijuTargetMovement t)
 
 #### Implicit(KaijuTargetMovement to Vector3)
 
-Implicit conversion to a [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html "Vector3") from the target.
+Implicit conversion to a [Vector3](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3 "Vector3") from the target.
 
 ##### Declaration
 

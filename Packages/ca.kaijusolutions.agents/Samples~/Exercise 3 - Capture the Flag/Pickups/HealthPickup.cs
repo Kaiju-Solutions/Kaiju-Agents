@@ -11,6 +11,9 @@ namespace KaijuSolutions.Agents.Exercises.CTF
     /// </summary>
     [HelpURL("https://agents.kaijusolutions.ca/manual/capture-the-flag.html#health-pickup")]
     [AddComponentMenu("Kaiju Solutions/Agents/Exercises/Capture the Flag/Health Pickup", 34)]
+#if UNITY_EDITOR
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
+#endif
     public class HealthPickup : NumberPickup
     {
         /// <summary>

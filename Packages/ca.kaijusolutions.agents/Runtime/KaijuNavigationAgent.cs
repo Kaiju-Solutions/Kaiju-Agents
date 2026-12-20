@@ -5,7 +5,7 @@ using UnityEngine.AI;
 namespace KaijuSolutions.Agents
 {
     /// <summary>
-    /// <see cref="KaijuSolutions.Agents.KaijuAgent"/> which moves via a <see href="https://docs.unity3d.com/ScriptReference/AI.NavMeshAgent.html">navigation mesh agent</see>.
+    /// <see cref="KaijuSolutions.Agents.KaijuAgent"/> which moves via a <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/ai/navmeshagent">navigation mesh agent</see>.
     /// </summary>
     [DisallowMultipleComponent]
     [DefaultExecutionOrder(int.MinValue + 2)]
@@ -19,12 +19,12 @@ namespace KaijuSolutions.Agents
     public sealed class KaijuNavigationAgent : KaijuAgent
     {
         /// <summary>
-        /// The <see href="https://docs.unity3d.com/ScriptReference/AI.NavMeshAgent.html">navigation mesh agent</see> which controls the <see cref="KaijuSolutions.Agents.KaijuAgent"/>'s movement.
+        /// The <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/ai/navmeshagent">navigation mesh agent</see> which controls the <see cref="KaijuSolutions.Agents.KaijuAgent"/>'s movement.
         /// </summary>
         public NavMeshAgent Nav => nav;
         
         /// <summary>
-        /// The <see href="https://docs.unity3d.com/ScriptReference/AI.NavMeshAgent.html">navigation mesh agent</see> which controls the <see cref="KaijuSolutions.Agents.KaijuAgent"/>'s movement.
+        /// The <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/ai/navmeshagent">navigation mesh agent</see> which controls the <see cref="KaijuSolutions.Agents.KaijuAgent"/>'s movement.
         /// </summary>
 #if UNITY_EDITOR
         [Tooltip("The navigation mesh agent which controls the agent's movement.")]
@@ -198,24 +198,24 @@ namespace KaijuSolutions.Agents
         }
         
         /// <summary>
-        /// Implicit conversion to get the <see href="https://docs.unity3d.com/ScriptReference/AI.NavMeshAgent.html">navigation mesh agent</see>.
+        /// Implicit conversion to get the <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/ai/navmeshagent">navigation mesh agent</see>.
         /// </summary>
         /// <param name="a">The agent.</param>
-        /// <returns>The <see href="https://docs.unity3d.com/ScriptReference/AI.NavMeshAgent.html"/>navigation mesh agent of the agent.</returns>
+        /// <returns>The <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/ai/navmeshagent"/>navigation mesh agent of the agent.</returns>
         public static implicit operator NavMeshAgent([NotNull] KaijuNavigationAgent a) => a.nav;
         
         /// <summary>
-        /// Implicit conversion from a <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.
+        /// Implicit conversion from a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.
         /// </summary>
-        /// <param name="o">The <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.</param>
-        /// <returns>The agent attached to the <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> if there was one.</returns>
+        /// <param name="o">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.</param>
+        /// <returns>The agent attached to the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> if there was one.</returns>
         public static implicit operator KaijuNavigationAgent([NotNull] GameObject o) => o.GetComponent<KaijuNavigationAgent>();
         
         /// <summary>
-        /// Implicit conversion from a <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.
+        /// Implicit conversion from a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.
         /// </summary>
-        /// <param name="t">The <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.</param>
-        /// <returns>The agent attached to the <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see> if there was one.</returns>
+        /// <param name="t">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.</param>
+        /// <returns>The agent attached to the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see> if there was one.</returns>
         public static implicit operator KaijuNavigationAgent([NotNull] Transform t) => t.GetComponent<KaijuNavigationAgent>();
     }
 }

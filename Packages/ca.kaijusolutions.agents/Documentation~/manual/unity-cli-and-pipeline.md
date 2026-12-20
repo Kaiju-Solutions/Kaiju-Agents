@@ -1,6 +1,6 @@
 # Unity CLI and Pipeline
 
-Open the project in Unity 6.7 or Unity 7 with com.unity.pipeline installed. Run these commands from the project root.
+To test out the CLI, run these commands from the project root.
 
 ~~~sh
 unity status
@@ -15,7 +15,7 @@ The [`position`](https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/Packa
 
 For project-local AI guidance run [`unity command kaiju-agents install-skills --provider codex`](https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/Packages/ca.kaijusolutions.agents/Editor/Pipeline/KaijuSkillInstaller.cs#L27) or choose a provider under Tools > Kaiju Solutions > Agents > Install Agent Skills. Claude, Gemini, and Qwen have corresponding provider names in lowercase. Re-run after upgrading to refresh the package-owned skill. Your project's other skills and root instructions are preserved.
 
-Use `unity command --query test` and `unity command --query console` to discover the test and diagnostics commands available from the installed Pipeline.
+Use `unity command --query test` and `unity command --query console` to discover the test and diagnostics commands available through Pipeline.
 
 Use [`worldPosition`](https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/Packages/ca.kaijusolutions.agents/Editor/Pipeline/KaijuCliPlaceFloor.cs#L86) for an explicit XYZ position with [`place-agent`](https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/Packages/ca.kaijusolutions.agents/Editor/Pipeline/KaijuCliPlaceAgent.cs#L16), [`place-floor`](https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/Packages/ca.kaijusolutions.agents/Editor/Pipeline/KaijuCliPlaceFloor.cs#L15), or [`place-wall`](https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/Packages/ca.kaijusolutions.agents/Editor/Pipeline/KaijuCliPlaceWall.cs#L14). For walls, Y is the base elevation. Outer walls inherit their floor's elevation. Supply only one position convention per command.
 

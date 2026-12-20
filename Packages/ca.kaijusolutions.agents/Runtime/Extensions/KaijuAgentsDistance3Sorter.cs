@@ -1512,28 +1512,28 @@ namespace KaijuSolutions.Agents.Extensions
         public static implicit operator string([NotNull] KaijuAgentsDistance3Sorter s) => s.ToString();
         
         /// <summary>
-        /// Implicit conversion to a <see href="https://docs.unity3d.com/ScriptReference/Vector2.html">Vector2</see> from the position.
+        /// Implicit conversion to a <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2">Vector2</see> from the position.
         /// </summary>
         /// <param name="s">The sorter.</param>
         /// <returns>The string from the <see cref="ToString"/> method.</returns>
         public static implicit operator Vector2([NotNull] KaijuAgentsDistance3Sorter s) => s.Position2;
         
         /// <summary>
-        /// Implicit conversion to a nullable <see href="https://docs.unity3d.com/ScriptReference/Vector2.html">Vector2</see> from the position.
+        /// Implicit conversion to a nullable <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2">Vector2</see> from the position.
         /// </summary>
         /// <param name="s">The sorter.</param>
         /// <returns>The string from the <see cref="ToString"/> method.</returns>
         public static implicit operator Vector2?([NotNull] KaijuAgentsDistance3Sorter s) => s.Position2;
         
         /// <summary>
-        /// Implicit conversion to a <see href="https://docs.unity3d.com/ScriptReference/Vector3.html">Vector3</see> from the position.
+        /// Implicit conversion to a <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3">Vector3</see> from the position.
         /// </summary>
         /// <param name="s">The sorter.</param>
         /// <returns>The string from the <see cref="ToString"/> method.</returns>
         public static implicit operator Vector3([NotNull] KaijuAgentsDistance3Sorter s) => s.Position;
         
         /// <summary>
-        /// Implicit conversion to a nullable <see href="https://docs.unity3d.com/ScriptReference/Vector3.html">Vector3</see> from the position.
+        /// Implicit conversion to a nullable <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3">Vector3</see> from the position.
         /// </summary>
         /// <param name="s">The sorter.</param>
         /// <returns>The string from the <see cref="ToString"/> method.</returns>

@@ -1,4 +1,4 @@
-"""Verify reuse is isolated by checkout, Editor and package configuration."""
+"""Verify reuse is isolated by checkout and Editor version."""
 from pathlib import Path
 import tempfile
 import unittest
@@ -9,8 +9,8 @@ class CacheTests(unittest.TestCase):
     def test_only_library_is_reused(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)
-            def open_project(version="6000.7.0b10", profile="template", repo="checkout"):
-                return workspace(root / repo, version, profile, True, root)
+            def open_project(version="6000.7.0b10", repo="checkout"):
+                return workspace(root / repo, version, True, root)
             with open_project() as first:
                 (first / "Library").mkdir()
                 (first / "Library/imported").touch()
@@ -19,7 +19,7 @@ class CacheTests(unittest.TestCase):
                 self.assertEqual(first, second)
                 self.assertTrue((second / "Library/imported").is_file())
                 self.assertFalse((second / "stale-source").exists())
-            for args in ({"version": "7000.0.0a21"}, {"profile": "minimal"}, {"repo": "other"}):
+            for args in ({"version": "7000.0.0a21"}, {"repo": "other"}):
                 with open_project(**args) as isolated:
                     self.assertFalse((isolated / "Library").exists())
 

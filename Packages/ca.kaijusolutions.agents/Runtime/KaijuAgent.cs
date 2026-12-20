@@ -23,8 +23,9 @@ namespace KaijuSolutions.Agents
     [SelectionBase]
     [Icon("Packages/ca.kaijusolutions.agents/Editor/Icon.png")]
     [HelpURL("https://agents.kaijusolutions.ca/manual/agents.html")]
+    [Unity.Scripting.LifecycleManagement.AutoStaticsCleanup]
 #endif
-    public abstract class KaijuAgent : KaijuBehaviour
+    public abstract partial class KaijuAgent : KaijuBehaviour
     {
         /// <summary>
         /// Movement speed changed callback.
@@ -523,7 +524,7 @@ namespace KaijuSolutions.Agents
         private Vector3? _lookVector3;
         
         /// <summary>
-        /// The <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see> to look at.
+        /// The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see> to look at.
         /// </summary>
         private Transform _lookTransform;
         
@@ -692,7 +693,7 @@ namespace KaijuSolutions.Agents
         }
         
         /// <summary>
-        /// The <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see> to look at.
+        /// The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see> to look at.
         /// </summary>
         public Transform LookTransform
         {
@@ -711,7 +712,7 @@ namespace KaijuSolutions.Agents
         }
         
         /// <summary>
-        /// The <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> to look at.
+        /// The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> to look at.
         /// </summary>
         public GameObject LookGameObject
         {
@@ -720,7 +721,7 @@ namespace KaijuSolutions.Agents
         }
         
         /// <summary>
-        /// The <see href="https://docs.unity3d.com/Manual/Components.html">component</see> to look at.
+        /// The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see> to look at.
         /// </summary>
         public Component LookComponent
         {
@@ -737,7 +738,7 @@ namespace KaijuSolutions.Agents
         }
         
         /// <summary>
-        /// The <see href="https://docs.unity3d.com/Manual/Components.html">component</see> to look at.
+        /// The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see> to look at.
         /// </summary>
         public Component TargetComponent
         {
@@ -1373,9 +1374,9 @@ namespace KaijuSolutions.Agents
         }
         
         /// <summary>
-        /// Stop existing target movements in relation to a <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.
+        /// Stop existing target movements in relation to a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.
         /// </summary>
-        /// <param name="go">The <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> to stop moving in relation to.</param>
+        /// <param name="go">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> to stop moving in relation to.</param>
         /// <returns>The number of target movements which were stopped.</returns>
         public int Stop([NotNull] GameObject go)
         {
@@ -1397,9 +1398,9 @@ namespace KaijuSolutions.Agents
         }
         
         /// <summary>
-        /// Stop an existing target movement in relation to a <see href="https://docs.unity3d.com/Manual/Components.html">component</see>.
+        /// Stop an existing target movement in relation to a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see>.
         /// </summary>
-        /// <param name="c">The <see href="https://docs.unity3d.com/Manual/Components.html">component</see> to stop moving in relation to.</param>
+        /// <param name="c">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see> to stop moving in relation to.</param>
         /// <returns>The number of target movements which were stopped.</returns>
         public int Stop([NotNull] Component c)
         {
@@ -2234,11 +2235,13 @@ namespace KaijuSolutions.Agents
         /// <summary>
         /// Handle caching agents we need to validate.
         /// </summary>
+        [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
         private static readonly HashSet<KaijuAgent> AgentsToValidate = new();
         
         /// <summary>
         /// Flag an extra validation.
         /// </summary>
+        [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
         private static bool _willValidate;
         
         /// <summary>
@@ -2641,17 +2644,17 @@ namespace KaijuSolutions.Agents
         }
         
         /// <summary>
-        /// Implicit conversion from a <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.
+        /// Implicit conversion from a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.
         /// </summary>
-        /// <param name="o">The <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.</param>
-        /// <returns>The agent attached to the <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> if there was one.</returns>
+        /// <param name="o">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.</param>
+        /// <returns>The agent attached to the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> if there was one.</returns>
         public static implicit operator KaijuAgent([NotNull] GameObject o) => o.GetComponent<KaijuAgent>();
         
         /// <summary>
-        /// Implicit conversion from a <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.
+        /// Implicit conversion from a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.
         /// </summary>
-        /// <param name="t">The <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.</param>
-        /// <returns>The agent attached to the <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see> if there was one.</returns>
+        /// <param name="t">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.</param>
+        /// <returns>The agent attached to the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see> if there was one.</returns>
         public static implicit operator KaijuAgent([NotNull] Transform t) => t.GetComponent<KaijuAgent>();
         
         /// <summary>

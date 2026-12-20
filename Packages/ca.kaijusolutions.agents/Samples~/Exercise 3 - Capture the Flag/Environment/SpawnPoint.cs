@@ -15,6 +15,9 @@ namespace KaijuSolutions.Agents.Exercises.CTF
     [DefaultExecutionOrder(int.MinValue)]
     [AddComponentMenu("Kaiju Solutions/Agents/Exercises/Capture the Flag/Spawn Point", 36)]
     [HelpURL("https://agents.kaijusolutions.ca/manual/capture-the-flag.html#spawn-point")]
+#if UNITY_EDITOR
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
+#endif
     public class SpawnPoint : KaijuBehaviour, IComparable<SpawnPoint>
     {
         /// <summary>

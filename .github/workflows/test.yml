@@ -39,15 +39,15 @@ jobs:
       max-parallel: 1
       fail-fast: false
       matrix:
-        editor: ["6000.7.0b10", "7000.0.0a21"]
-    env:
-      EDITOR_VERSION: ${{ matrix.editor }}
+        editor: ["6000.7", "7000.0"]
     steps:
       - uses: actions/checkout@v6
       - uses: actions/setup-python@v6
         if: inputs.runner != 'self-hosted'
         with:
           python-version: "3.13"
+      - name: Resolve latest Unity release
+        run: python Tools/editor_versions.py "${{ matrix.editor }}" --github-env
       - run: python Tools/csharp_style.py
       - run: python Tools/prepare.py --check
       - run: python -m unittest discover -s Tools -p "test_*.py"
@@ -82,22 +82,20 @@ jobs:
           unity terms accept "$EDITOR_VERSION" --yes --non-interactive
           echo "UNITY_HUB_EDITORS=$RUNNER_TEMP/editors" >> "$GITHUB_ENV"
       - if: ${{ !inputs.performance && !inputs.smoke_url }}
-        run: python Tools/unity_matrix.py --versions "${{ matrix.editor }}"
+        run: python Tools/unity_matrix.py --versions "${{ env.EDITOR_VERSION }}"
       - if: inputs.performance
-        run: python Tools/Benchmarks/steering.py --versions "${{ matrix.editor }}" --full-matrix
-      - if: ${{ !inputs.smoke_url }}
-        run: python Tools/unity_matrix.py --versions "${{ matrix.editor }}" --profile minimal --stages EditMode PlayMode
+        run: python Tools/Benchmarks/steering.py --versions "${{ env.EDITOR_VERSION }}" --full-matrix
       - if: inputs.smoke_url
         env:
           KAIJU_INSTALL_URL: ${{ inputs.smoke_url }}
-        run: python Tools/smoke_install.py --version "${{ matrix.editor }}"
+        run: python Tools/smoke_install.py --version "${{ env.EDITOR_VERSION }}"
       - name: Return hosted Unity seat
         if: always() && steps.activate.outcome == 'success'
         run: unity license return --yes --non-interactive
       - uses: actions/upload-artifact@v7
         if: always()
         with:
-          name: ${{ inputs.smoke_url && 'consumer' || 'unity' }}-test-results-${{ matrix.editor }}
+          name: ${{ inputs.smoke_url && 'consumer' || 'unity' }}-test-results-${{ env.EDITOR_VERSION }}
           path: |
-            TestResults/${{ matrix.editor }}/
+            TestResults/${{ env.EDITOR_VERSION }}/
             TestResults/steering-benchmark/candidate/

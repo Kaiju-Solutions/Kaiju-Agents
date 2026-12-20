@@ -2,7 +2,7 @@
 
 # Class KaijuCharacterAgent
 
-[KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") which moves via a [chracter controller](https://docs.unity3d.com/Manual/character-control-section.html "chracter controller").
+[KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") which moves via a [chracter controller](https://docs.unity.com/en-us/engine/latest/manual/physics-section/physics-overview/character-control-section "chracter controller").
 
 ##### Inheritance
 
@@ -476,7 +476,7 @@ public bool gravity
 
 #### Character
 
-The [chracter controller](https://docs.unity3d.com/Manual/character-control-section.html "chracter controller") which controls the [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")'s movement.
+The [chracter controller](https://docs.unity.com/en-us/engine/latest/manual/physics-section/physics-overview/character-control-section "chracter controller") which controls the [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent")'s movement.
 
 ##### Declaration
 
@@ -570,7 +570,7 @@ public override void Setup()
 
 #### Implicit(GameObject to KaijuCharacterAgent)
 
-Implicit conversion from a [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject").
+Implicit conversion from a [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject").
 
 ##### Declaration
 
@@ -582,13 +582,13 @@ public static implicit operator KaijuCharacterAgent(GameObject o)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| GameObject | o | The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject"). |
+| GameObject | o | The [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject"). |
 
 ##### Returns
 
 | Type | Description |
 | --- | --- |
-| [KaijuCharacterAgent](KaijuSolutions.Agents.KaijuCharacterAgent.md "KaijuCharacterAgent") | The agent attached to the [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") if there was one. |
+| [KaijuCharacterAgent](KaijuSolutions.Agents.KaijuCharacterAgent.md "KaijuCharacterAgent") | The agent attached to the [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") if there was one. |
 
 <a id="KaijuSolutions_Agents_KaijuCharacterAgent_op_Implicit_"></a>
 
@@ -596,7 +596,7 @@ public static implicit operator KaijuCharacterAgent(GameObject o)
 
 #### Implicit(KaijuCharacterAgent to CharacterController)
 
-Implicit conversion to get the [chracter controller](https://docs.unity3d.com/Manual/character-control-section.html "chracter controller").
+Implicit conversion to get the [chracter controller](https://docs.unity.com/en-us/engine/latest/manual/physics-section/physics-overview/character-control-section "chracter controller").
 
 ##### Declaration
 
@@ -614,7 +614,7 @@ public static implicit operator CharacterController(KaijuCharacterAgent a)
 
 | Type | Description |
 | --- | --- |
-| CharacterController | The [chracter controller](https://docs.unity3d.com/Manual/character-control-section.html "chracter controller") of the agent. |
+| CharacterController | The [chracter controller](https://docs.unity.com/en-us/engine/latest/manual/physics-section/physics-overview/character-control-section "chracter controller") of the agent. |
 
 <a id="KaijuSolutions_Agents_KaijuCharacterAgent_op_Implicit_"></a>
 
@@ -622,7 +622,7 @@ public static implicit operator CharacterController(KaijuCharacterAgent a)
 
 #### Implicit(Transform to KaijuCharacterAgent)
 
-Implicit conversion from a [transform](https://docs.unity3d.com/Manual/class-transform.html "transform").
+Implicit conversion from a [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform").
 
 ##### Declaration
 
@@ -634,10 +634,10 @@ public static implicit operator KaijuCharacterAgent(Transform t)
 
 | Type | Name | Description |
 | --- | --- | --- |
-| Transform | t | The [transform](https://docs.unity3d.com/Manual/class-transform.html "transform"). |
+| Transform | t | The [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform"). |
 
 ##### Returns
 
 | Type | Description |
 | --- | --- |
-| [KaijuCharacterAgent](KaijuSolutions.Agents.KaijuCharacterAgent.md "KaijuCharacterAgent") | The agent attached to the [transform](https://docs.unity3d.com/Manual/class-transform.html "transform") if there was one. |
+| [KaijuCharacterAgent](KaijuSolutions.Agents.KaijuCharacterAgent.md "KaijuCharacterAgent") | The agent attached to the [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform") if there was one. |

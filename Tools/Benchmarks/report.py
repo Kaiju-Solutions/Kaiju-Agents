@@ -5,6 +5,10 @@ import json
 import re
 from pathlib import Path
 from statistics import median
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from editor_versions import latest_versions
 
 
 def completed(folder, run_id, versions, expected_revision=None):
@@ -71,12 +75,13 @@ def summarize(folder, populations, label):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--results", type=Path, default=Path(__file__).resolve().parents[2] / "TestResults/steering-benchmark")
-    parser.add_argument("--versions", nargs="+", default=["6000.7.0b10", "7000.0.0a21"])
+    parser.add_argument("--versions", nargs="+")
     parser.add_argument("--baseline-run")
     parser.add_argument("--candidate-run")
     parser.add_argument("--baseline-revision", help="Require this exact source revision/digest")
     parser.add_argument("--candidate-revision", help="Require this exact source revision/digest")
     args = parser.parse_args()
+    args.versions = args.versions or latest_versions()
     baseline, old = completed(args.results / "baseline", args.baseline_run, args.versions, args.baseline_revision)
     candidate, new = completed(args.results / "candidate", args.candidate_run, args.versions, args.candidate_revision)
     for run in (old, new):

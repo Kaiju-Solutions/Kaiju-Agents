@@ -1,18 +1,16 @@
 using KaijuSolutions.Agents.Graphs;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-#if COM_UNITY_ML_AGENTS
 using KaijuSolutions.Agents.Learning;
 using Unity.InferenceEngine;
 using Unity.MLAgents;
 using Unity.MLAgents.Actuators;
 using Unity.MLAgents.Policies;
 using Unity.MLAgents.Sensors;
-#endif
 
 namespace KaijuSolutions.Agents.Samples.VisualDecisions
 {
-    /// <summary>Creates the rescue scene and supplies the graph with its pickup action and fallback policy.</summary>
+    /// <summary>Creates the rescue scene and supplies the graph with its pickup action.</summary>
     public sealed class RescueDecisions : MonoBehaviour, IGraphServiceProvider
     {
         [SerializeField] private Material rescueMaterial;
@@ -39,7 +37,6 @@ namespace KaijuSolutions.Agents.Samples.VisualDecisions
             if (rescueMaterial) drone.GetComponent<Renderer>().sharedMaterial = rescueMaterial;
             drone.transform.SetParent(transform, false);
             drone.transform.localScale = Vector3.one * 0.5f;
-#if COM_UNITY_ML_AGENTS
             var behavior = gameObject.AddComponent<BehaviorParameters>();
             behavior.BehaviorName = "Kaiju rescue";
             behavior.BrainParameters.VectorObservationSize = 1;
@@ -49,19 +46,15 @@ namespace KaijuSolutions.Agents.Samples.VisualDecisions
             behavior.Model = Resources.Load<ModelAsset>("KaijuDecisions/IdentityPolicy");
             gameObject.AddComponent<RescueInferenceAgent>();
             gameObject.AddComponent<KaijuGraphPolicy>();
-#endif
             runner = gameObject.AddComponent<KaijuGraphRunner>();
             runner.Graph = Resources.Load<KaijuGraph>("KaijuDecisions/Rescue");
             gameObject.SetActive(true);
         }
 
-        /// <summary>Register the pickup action and, when ML-Agents is absent, a scripted approach.</summary>
+        /// <summary>Register the action that attaches the survivor to the drone.</summary>
         public void Register(GraphServices services)
         {
             services.Actions.Add("rescue.pick-up", () => new Pickup(survivor, transform));
-#if !COM_UNITY_ML_AGENTS
-            services.Policies.Add("policy", () => new Approach(transform));
-#endif
         }
 
         private sealed class Pickup : IGraphAction
@@ -79,23 +72,8 @@ namespace KaijuSolutions.Agents.Samples.VisualDecisions
             public void Cancel(GraphContext context) { }
         }
 
-#if !COM_UNITY_ML_AGENTS
-        private sealed class Approach : IGraphAction
-        {
-            private readonly Transform drone;
-            internal Approach(Transform drone) => this.drone = drone;
-            public GraphResult Begin(GraphContext context) => GraphResult.Running;
-            public GraphResult Tick(GraphContext context, float delta)
-            {
-                drone.position = Vector3.MoveTowards(drone.position, Vector3.right, delta * 8);
-                return GraphResult.Running;
-            }
-            public void Cancel(GraphContext context) { }
-        }
-#endif
     }
 
-#if COM_UNITY_ML_AGENTS
     /// <summary>Steers the rescue drone using the bundled identity policy.</summary>
     public sealed class RescueInferenceAgent : Agent
     {
@@ -108,5 +86,4 @@ namespace KaijuSolutions.Agents.Samples.VisualDecisions
                 transform.position += Vector3.right * (actions.ContinuousActions[0] * 8 * Time.fixedDeltaTime);
         }
     }
-#endif
 }

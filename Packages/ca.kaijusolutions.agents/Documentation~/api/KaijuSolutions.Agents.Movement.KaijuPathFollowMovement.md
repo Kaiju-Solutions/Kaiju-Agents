@@ -79,7 +79,7 @@ public KaijuPathFollowMovement(KaijuAgent agent, Component target, NavMeshQueryF
 | Type | Name | Description |
 | --- | --- | --- |
 | [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
-| Component | target | The [component](https://docs.unity3d.com/Manual/Components.html "component") to pathfind to. |
+| Component | target | The [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to pathfind to. |
 | NavMeshQueryFilter | filter | Filter for the navigation calculations. |
 | System.Single | distance | The distance from the target to consider this movement done. |
 | System.Nullable&lt;System.Single&gt; | autoCalculateDistance | The distance to automatically recalculate the path from, with NULL not performing recalculations automatically. |
@@ -106,7 +106,7 @@ public KaijuPathFollowMovement(KaijuAgent agent, Component target, int mask = de
 | Type | Name | Description |
 | --- | --- | --- |
 | [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
-| Component | target | The [component](https://docs.unity3d.com/Manual/Components.html "component") to pathfind to. |
+| Component | target | The [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to pathfind to. |
 | System.Int32 | mask | A bitfield mask specifying which navigation mesh areas can be used for the path. |
 | System.Single | distance | The distance from the target to consider this movement done. |
 | System.Nullable&lt;System.Single&gt; | autoCalculateDistance | The distance to automatically recalculate the path from, with NULL not performing recalculations automatically. |
@@ -133,7 +133,7 @@ public KaijuPathFollowMovement(KaijuAgent agent, GameObject target, NavMeshQuery
 | Type | Name | Description |
 | --- | --- | --- |
 | [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
-| GameObject | target | The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") to pathfind to. |
+| GameObject | target | The [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") to pathfind to. |
 | NavMeshQueryFilter | filter | Filter for the navigation calculations. |
 | System.Single | distance | The distance from the target to consider this movement done. |
 | System.Nullable&lt;System.Single&gt; | autoCalculateDistance | The distance to automatically recalculate the path from, with NULL not performing recalculations automatically. |
@@ -160,7 +160,7 @@ public KaijuPathFollowMovement(KaijuAgent agent, GameObject target, int mask = d
 | Type | Name | Description |
 | --- | --- | --- |
 | [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
-| GameObject | target | The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") to pathfind to. |
+| GameObject | target | The [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") to pathfind to. |
 | System.Int32 | mask | A bitfield mask specifying which navigation mesh areas can be used for the path. |
 | System.Single | distance | The distance from the target to consider this movement done. |
 | System.Nullable&lt;System.Single&gt; | autoCalculateDistance | The distance to automatically recalculate the path from, with NULL not performing recalculations automatically. |
@@ -678,7 +678,7 @@ public KaijuAgent TargetAgent { get; set; }
 
 #### TargetComponent
 
-The [component](https://docs.unity3d.com/Manual/Components.html "component") to move in relation to.
+The [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to move in relation to.
 
 ##### Declaration
 
@@ -698,7 +698,7 @@ public Component TargetComponent { set; }
 
 #### TargetGameObject
 
-The [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") to move in relation to.
+The [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") to move in relation to.
 
 ##### Declaration
 
@@ -718,7 +718,7 @@ public GameObject TargetGameObject { get; set; }
 
 #### TargetTransform
 
-The [transform](https://docs.unity3d.com/Manual/class-transform.html "transform") to move in relation to.
+The [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform") to move in relation to.
 
 ##### Declaration
 
@@ -1057,7 +1057,7 @@ public void Initialize(KaijuAgent agent, Component target, float distance, NavMe
 | Type | Name | Description |
 | --- | --- | --- |
 | [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
-| Component | target | The [component](https://docs.unity3d.com/Manual/Components.html "component") to move in relation to. |
+| Component | target | The [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to move in relation to. |
 | System.Single | distance | The distance to consider this move done. |
 | NavMeshQueryFilter | filter | Filter for the navigation calculations. |
 | System.Nullable&lt;System.Single&gt; | autoCalculateDistance | The distance to automatically recalculate the path from, with NULL not performing recalculations automatically. |
@@ -1084,7 +1084,7 @@ public void Initialize(KaijuAgent agent, Component target, float distance, int m
 | Type | Name | Description |
 | --- | --- | --- |
 | [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
-| Component | target | The [component](https://docs.unity3d.com/Manual/Components.html "component") to move in relation to. |
+| Component | target | The [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to move in relation to. |
 | System.Single | distance | The distance to consider this move done. |
 | System.Int32 | mask | A bitfield mask specifying which navigation mesh areas can be used for the path. |
 | System.Nullable&lt;System.Single&gt; | autoCalculateDistance | The distance to automatically recalculate the path from, with NULL not performing recalculations automatically. |
@@ -1111,7 +1111,7 @@ public void Initialize(KaijuAgent agent, GameObject target, float distance, NavM
 | Type | Name | Description |
 | --- | --- | --- |
 | [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
-| GameObject | target | The [component](https://docs.unity3d.com/Manual/Components.html "component") to move in relation to. |
+| GameObject | target | The [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to move in relation to. |
 | System.Single | distance | The distance to consider this move done. |
 | NavMeshQueryFilter | filter | Filter for the navigation calculations. |
 | System.Nullable&lt;System.Single&gt; | autoCalculateDistance | The distance to automatically recalculate the path from, with NULL not performing recalculations automatically. |
@@ -1138,7 +1138,7 @@ public void Initialize(KaijuAgent agent, GameObject target, float distance, int 
 | Type | Name | Description |
 | --- | --- | --- |
 | [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
-| GameObject | target | The [component](https://docs.unity3d.com/Manual/Components.html "component") to move in relation to. |
+| GameObject | target | The [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to move in relation to. |
 | System.Single | distance | The distance to consider this move done. |
 | System.Int32 | mask | A bitfield mask specifying which navigation mesh areas can be used for the path. |
 | System.Nullable&lt;System.Single&gt; | autoCalculateDistance | The distance to automatically recalculate the path from, with NULL not performing recalculations automatically. |
@@ -1165,7 +1165,7 @@ public void Initialize(KaijuAgent agent, Vector2 target, float distance, NavMesh
 | Type | Name | Description |
 | --- | --- | --- |
 | [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
-| Vector2 | target | The [component](https://docs.unity3d.com/Manual/Components.html "component") to move in relation to. |
+| Vector2 | target | The [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to move in relation to. |
 | System.Single | distance | The distance to consider this move done. |
 | NavMeshQueryFilter | filter | Filter for the navigation calculations. |
 | System.Nullable&lt;System.Single&gt; | autoCalculateDistance | The distance to automatically recalculate the path from, with NULL not performing recalculations automatically. |
@@ -1192,7 +1192,7 @@ public void Initialize(KaijuAgent agent, Vector2 target, float distance, int mas
 | Type | Name | Description |
 | --- | --- | --- |
 | [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
-| Vector2 | target | The [component](https://docs.unity3d.com/Manual/Components.html "component") to move in relation to. |
+| Vector2 | target | The [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to move in relation to. |
 | System.Single | distance | The distance to consider this move done. |
 | System.Int32 | mask | A bitfield mask specifying which navigation mesh areas can be used for the path. |
 | System.Nullable&lt;System.Single&gt; | autoCalculateDistance | The distance to automatically recalculate the path from, with NULL not performing recalculations automatically. |
@@ -1219,7 +1219,7 @@ public void Initialize(KaijuAgent agent, Vector3 target, float distance, NavMesh
 | Type | Name | Description |
 | --- | --- | --- |
 | [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
-| Vector3 | target | The [component](https://docs.unity3d.com/Manual/Components.html "component") to move in relation to. |
+| Vector3 | target | The [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to move in relation to. |
 | System.Single | distance | The distance to consider this move done. |
 | NavMeshQueryFilter | filter | Filter for the navigation calculations. |
 | System.Nullable&lt;System.Single&gt; | autoCalculateDistance | The distance to automatically recalculate the path from, with NULL not performing recalculations automatically. |
@@ -1246,7 +1246,7 @@ public void Initialize(KaijuAgent agent, Vector3 target, float distance, int mas
 | Type | Name | Description |
 | --- | --- | --- |
 | [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") | agent | The [KaijuAgent](KaijuSolutions.Agents.KaijuAgent.md "KaijuAgent") this is assigned to. |
-| Vector3 | target | The [component](https://docs.unity3d.com/Manual/Components.html "component") to move in relation to. |
+| Vector3 | target | The [component](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components "component") to move in relation to. |
 | System.Single | distance | The distance to consider this move done. |
 | System.Int32 | mask | A bitfield mask specifying which navigation mesh areas can be used for the path. |
 | System.Nullable&lt;System.Single&gt; | autoCalculateDistance | The distance to automatically recalculate the path from, with NULL not performing recalculations automatically. |
@@ -1313,7 +1313,7 @@ protected override void Reset()
 
 #### Implicit(KaijuPathFollowMovement to GameObject)
 
-Implicit conversion to a [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject") from the target.
+Implicit conversion to a [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject") from the target.
 
 ##### Declaration
 
@@ -1331,7 +1331,7 @@ public static implicit operator GameObject(KaijuPathFollowMovement t)
 
 | Type | Description |
 | --- | --- |
-| GameObject | The target [GameObject](https://docs.unity3d.com/Manual/class-GameObject.html "GameObject"). |
+| GameObject | The target [GameObject](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object "GameObject"). |
 
 <a id="KaijuSolutions_Agents_Movement_KaijuPathFollowMovement_op_Implicit_"></a>
 
@@ -1365,7 +1365,7 @@ public static implicit operator KaijuAgent(KaijuPathFollowMovement t)
 
 #### Implicit(KaijuPathFollowMovement to Nullable&lt;Vector2&gt;)
 
-Implicit conversion to a nullable [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html "Vector2") from the target.
+Implicit conversion to a nullable [Vector2](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2 "Vector2") from the target.
 
 ##### Declaration
 
@@ -1391,7 +1391,7 @@ public static implicit operator Vector2? (KaijuPathFollowMovement t)
 
 #### Implicit(KaijuPathFollowMovement to Nullable&lt;Vector3&gt;)
 
-Implicit conversion to a nullable [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html "Vector3") from the target.
+Implicit conversion to a nullable [Vector3](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3 "Vector3") from the target.
 
 ##### Declaration
 
@@ -1417,7 +1417,7 @@ public static implicit operator Vector3? (KaijuPathFollowMovement t)
 
 #### Implicit(KaijuPathFollowMovement to Transform)
 
-Implicit conversion to a [transform](https://docs.unity3d.com/Manual/class-transform.html "transform") from the target.
+Implicit conversion to a [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform") from the target.
 
 ##### Declaration
 
@@ -1435,7 +1435,7 @@ public static implicit operator Transform(KaijuPathFollowMovement t)
 
 | Type | Description |
 | --- | --- |
-| Transform | The target [transform](https://docs.unity3d.com/Manual/class-transform.html "transform"). |
+| Transform | The target [transform](https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform "transform"). |
 
 <a id="KaijuSolutions_Agents_Movement_KaijuPathFollowMovement_op_Implicit_"></a>
 
@@ -1443,7 +1443,7 @@ public static implicit operator Transform(KaijuPathFollowMovement t)
 
 #### Implicit(KaijuPathFollowMovement to Vector2)
 
-Implicit conversion to a [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html "Vector2") from the target.
+Implicit conversion to a [Vector2](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2 "Vector2") from the target.
 
 ##### Declaration
 
@@ -1469,7 +1469,7 @@ public static implicit operator Vector2(KaijuPathFollowMovement t)
 
 #### Implicit(KaijuPathFollowMovement to Vector3)
 
-Implicit conversion to a [Vector3](https://docs.unity3d.com/ScriptReference/Vector3.html "Vector3") from the target.
+Implicit conversion to a [Vector3](https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3 "Vector3") from the target.
 
 ##### Declaration
 

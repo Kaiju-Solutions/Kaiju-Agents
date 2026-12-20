@@ -1,4 +1,3 @@
-#if COM_UNITY_ML_AGENTS
 using KaijuSolutions.Agents.Graphs;
 using KaijuSolutions.Agents.Learning;
 using NUnit.Framework;
@@ -111,4 +110,3 @@ namespace KaijuSolutions.Agents.Tests
         }
     }
 }
-#endif
