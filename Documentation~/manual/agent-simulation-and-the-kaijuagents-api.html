@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Agent Simulation and the KaijuAgents API | Kaiju Agents</title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="Agent Simulation and the KaijuAgents API | Kaiju Agents ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
+                <img id="logo" class="svg" src="../logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle" title="Show / Hide Table of Contents">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="">
+<h1 id="agent-simulation-and-the-kaijuagents-api">Agent Simulation and the KaijuAgents API</h1>
+
+<p>Add an agent to a scene and enter Play Mode. The default Entities world registers the agent and exposes its entity through <a href="../api/KaijuSolutions.Agents.KaijuAgent.html#KaijuSolutions_Agents_KaijuAgent_SimulationEntity" title="KaijuAgent.SimulationEntity"><code>KaijuAgent.SimulationEntity</code></a> after the next simulation update. Use <a href="../api/KaijuSolutions.Agents.KaijuAgents.html" title="KaijuAgents"><code>KaijuAgents</code></a> to spawn, pool, and query agents.</p>
+<p><a href="../api/KaijuSolutions.Agents.KaijuFixedSimulationSystem.html" title="KaijuFixedSimulationSystem"><code>KaijuFixedSimulationSystem</code></a> moves physics agents using their previous velocity, runs automatic sensors and actuators, gathers weighted movement requests, and integrates the new velocity with Burst. <a href="../api/KaijuSolutions.Agents.KaijuFrameSimulationSystem.html" title="KaijuFrameSimulationSystem"><code>KaijuFrameSimulationSystem</code></a> moves other agents and updates facing. <a href="https://docs.unity.com/en-us/engine/6000.7/script-reference/unityengine/rigidbody" target="_blank" title="Rigidbody"><code>Rigidbody</code></a>, <a href="https://docs.unity.com/en-us/engine/6000.7/script-reference/unityengine/charactercontroller" target="_blank" title="CharacterController"><code>CharacterController</code></a>, <a href="https://docs.unity.com/en-us/engine/6000.7/script-reference/unityengine/ai/navmeshagent" target="_blank" title="NavMeshAgent"><code>NavMeshAgent</code></a>, custom movement callbacks and sensor queries use their UnityEngine implementations on the main thread.</p>
+<h2 id="entity-only-agents">Entity-Only Agents</h2>
+<p>Create an entity with <a href="../api/KaijuSolutions.Agents.KaijuSteering.html" title="KaijuSteering"><code>KaijuSteering</code></a> and <a href="https://docs.unity3d.com/Packages/com.unity.entities@latest?subfolder=/api/Unity.Transforms.LocalTransform.html" target="_blank" title="Unity.Transforms.LocalTransform"><code>Unity.Transforms.LocalTransform</code></a>. Set the initial transform including scale, <a href="../api/KaijuSolutions.Agents.KaijuSteering.html#KaijuSolutions_Agents_KaijuSteering_DesiredVelocity" title="KaijuSteering.DesiredVelocity"><code>DesiredVelocity</code></a> in world XZ units per second, <a href="../api/KaijuSolutions.Agents.KaijuSteering.html#KaijuSolutions_Agents_KaijuSteering_MaxSpeed" title="KaijuSteering.MaxSpeed"><code>MaxSpeed</code></a>, and <a href="../api/KaijuSolutions.Agents.KaijuSteering.html#KaijuSolutions_Agents_KaijuSteering_Acceleration" title="KaijuSteering.Acceleration"><code>Acceleration</code></a>. Each fixed step clamps speed, applies the acceleration blend and integrates the local position. Use unparented entities for world-space motion. With zero acceleration, velocity follows the clamped request immediately. Use <a href="https://docs.unity.com/en-us/engine/latest/script-reference/unity/entities/updatebeforeattribute" target="_blank" title="UpdateBeforeAttribute"><code>UpdateBeforeAttribute</code></a> to order input systems ahead of <a href="../api/KaijuSolutions.Agents.KaijuFixedSimulationSystem.html" title="KaijuFixedSimulationSystem"><code>KaijuFixedSimulationSystem</code></a> in the fixed-step group.</p>
+<p>For a GameObject agent, set <a href="../api/KaijuSolutions.Agents.KaijuAgent.html#KaijuSolutions_Agents_KaijuAgent_Control" title="KaijuAgent.Control"><code>Control</code></a>, <a href="../api/KaijuSolutions.Agents.KaijuAgent.html#KaijuSolutions_Agents_KaijuAgent_MoveSpeed" title="KaijuAgent.MoveSpeed"><code>MoveSpeed</code></a> and <a href="../api/KaijuSolutions.Agents.KaijuAgent.html#KaijuSolutions_Agents_KaijuAgent_MoveAcceleration" title="KaijuAgent.MoveAcceleration"><code>MoveAcceleration</code></a> on its MonoBehaviour. Its steering state is gathered each fixed step. Disabling an agent removes its simulation entity on the next simulation update. Re-read <a href="../api/KaijuSolutions.Agents.KaijuAgent.html#KaijuSolutions_Agents_KaijuAgent_SimulationEntity" title="KaijuAgent.SimulationEntity"><code>SimulationEntity</code></a> after enabling a pooled agent.</p>
+<h2 id="steering-sensors-and-decisions">Steering, Sensors and Decisions</h2>
+<p>Add a <a href="../api/KaijuSolutions.Agents.KaijuMovementInput.html" title="KaijuMovementInput"><code>KaijuMovementInput</code></a> buffer for weighted steering. Each entry supplies a velocity, seek target or flee target and a weight. For point targets use <a href="../api/KaijuSolutions.Agents.KaijuMovementInput.html#KaijuSolutions_Agents_KaijuMovementInput_Value" title="KaijuMovementInput.Value"><code>Value</code></a> in XZ coordinates. For moving targets set <a href="../api/KaijuSolutions.Agents.KaijuMovementInput.html#KaijuSolutions_Agents_KaijuMovementInput_Target" title="KaijuMovementInput.Target"><code>Target</code></a> to an unparented entity with <a href="https://docs.unity3d.com/Packages/com.unity.entities@latest?subfolder=/api/Unity.Transforms.LocalTransform.html" target="_blank" title="LocalTransform"><code>LocalTransform</code></a>. Missing targets contribute zero. Inputs add to <a href="../api/KaijuSolutions.Agents.KaijuSteering.html#KaijuSolutions_Agents_KaijuSteering_DesiredVelocity" title="KaijuSteering.DesiredVelocity"><code>DesiredVelocity</code></a> before the speed clamp.</p>
+<p>A <a href="../api/KaijuSolutions.Agents.KaijuRangeSensor.html" title="KaijuRangeSensor"><code>KaijuRangeSensor</code></a> reads its <a href="../api/KaijuSolutions.Agents.KaijuRangeSensor.html#KaijuSolutions_Agents_KaijuRangeSensor_Target" title="KaijuRangeSensor.Target"><code>Target</code></a> and <a href="../api/KaijuSolutions.Agents.KaijuRangeSensor.html#KaijuSolutions_Agents_KaijuRangeSensor_Radius" title="KaijuRangeSensor.Radius"><code>Radius</code></a> and writes <a href="../api/KaijuSolutions.Agents.KaijuRangeSensor.html#KaijuSolutions_Agents_KaijuRangeSensor_Detected" title="KaijuRangeSensor.Detected"><code>Detected</code></a> during the fixed step. <a href="../api/KaijuSolutions.Agents.KaijuUtilityScore.html" title="KaijuUtilityScore"><code>KaijuUtilityScore</code></a> buffers hold action scores in selection order. Add <a href="../api/KaijuSolutions.Agents.KaijuDecision.html" title="KaijuDecision"><code>KaijuDecision</code></a> to receive <a href="../api/KaijuSolutions.Agents.KaijuDecision.html#KaijuSolutions_Agents_KaijuDecision_Selected" title="KaijuDecision.Selected"><code>Selected</code></a> from <a href="../api/KaijuSolutions.Agents.KaijuDecisionSystem.html" title="KaijuDecisionSystem"><code>KaijuDecisionSystem</code></a> after steering. An empty buffer produces -1. Equal scores choose the first candidate. For authored decision logic, use a visual decision graph with a <a href="../api/KaijuSolutions.Agents.Graphs.KaijuGraphRunner.html" title="KaijuGraphRunner"><code>KaijuGraphRunner</code></a>.</p>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <input type="text" class="form-control" id="affix-filter" placeholder="Filter..." style="margin-bottom: 10px;" onkeyup="filterAffix()">
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top" title="Back to top">Back to top</a>
+            </span>
+            <a href="../license/index.html" title="MIT License">MIT License © 2026</a> <a href="https://kaijusolutions.ca" title="Kaiju Solutions Inc." target="_blank">Kaiju Solutions Inc.</a>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript">if (window.location.protocol === 'file:') { document.write('<script type="text/javascript" src="../styles/lunr.min.js"><\/script><script type="text/javascript" src="../styles/offline.js"><\/script>'); }</script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

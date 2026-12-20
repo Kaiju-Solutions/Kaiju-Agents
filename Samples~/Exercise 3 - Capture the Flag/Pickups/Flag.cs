@@ -13,6 +13,9 @@ namespace KaijuSolutions.Agents.Exercises.CTF
     /// </summary>
     [HelpURL("https://agents.kaijusolutions.ca/manual/capture-the-flag.html#flag")]
     [AddComponentMenu("Kaiju Solutions/Agents/Exercises/Capture the Flag/Flag", 35)]
+#if UNITY_EDITOR
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
+#endif
     public class Flag : Pickup
     {
         /// <summary>

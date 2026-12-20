@@ -1,0 +1,9 @@
+{
+  "name": "ca.kaijusolutions.agents.samples.decisions",
+  "references": [
+    "ca.kaijusolutions.agents",
+    "Unity.ML-Agents",
+    "Unity.InferenceEngine"
+  ],
+  "versionDefines": []
+}

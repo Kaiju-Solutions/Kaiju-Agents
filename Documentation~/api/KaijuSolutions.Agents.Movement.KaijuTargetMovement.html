@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Class KaijuTargetMovement | Kaiju Agents</title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="Class KaijuTargetMovement | Kaiju Agents ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
+                <img id="logo" class="svg" src="../logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle" title="Show / Hide Table of Contents">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement">
+  
+  
+  <h1 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement" class="text-break">Class KaijuTargetMovement
+  </h1>
+  <div class="markdown level0 summary"><p>Base movement class for moving in relation to a single target.</p>
+</div>
+  <div class="markdown level0 conceptual"></div>
+  <div class="inheritance">
+    <h5>Inheritance</h5>
+    <div class="level0"><span class="xref">System.Object</span></div>
+    <div class="level1"><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a></div>
+    <div class="level2"><span class="xref">KaijuTargetMovement</span></div>
+      <div class="level3"><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuApproachingMovement.html" title="KaijuApproachingMovement">KaijuApproachingMovement</a></div>
+      <div class="level3"><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuLeavingMovement.html" title="KaijuLeavingMovement">KaijuLeavingMovement</a></div>
+  </div>
+  <div class="inheritedMembers">
+    <h5>Inherited Members</h5>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_DefaultWeight" title="KaijuMovement.DefaultWeight">KaijuMovement.DefaultWeight</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_OnStarted" title="KaijuMovement.OnStarted">KaijuMovement.OnStarted</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_OnStartedGlobal" title="KaijuMovement.OnStartedGlobal">KaijuMovement.OnStartedGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_OnStopped" title="KaijuMovement.OnStopped">KaijuMovement.OnStopped</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_OnStoppedGlobal" title="KaijuMovement.OnStoppedGlobal">KaijuMovement.OnStoppedGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_OnPerformed" title="KaijuMovement.OnPerformed">KaijuMovement.OnPerformed</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_OnPerformedGlobal" title="KaijuMovement.OnPerformedGlobal">KaijuMovement.OnPerformedGlobal</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Agent" title="KaijuMovement.Agent">KaijuMovement.Agent</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Weight" title="KaijuMovement.Weight">KaijuMovement.Weight</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Initialize_KaijuSolutions_Agents_KaijuAgent_System_Single_" title="KaijuMovement.Initialize(KaijuAgent, float);">KaijuMovement.Initialize(KaijuAgent, Single)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Setup" title="KaijuMovement.Setup();">KaijuMovement.Setup()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Move3_Vector3_System_Single_" title="KaijuMovement.Move3(Vector3, float);">KaijuMovement.Move3(Vector3, Single)</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Started" title="KaijuMovement.Started();">KaijuMovement.Started()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Stopped" title="KaijuMovement.Stopped();">KaijuMovement.Stopped()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Performed" title="KaijuMovement.Performed();">KaijuMovement.Performed()</a>
+    </div>
+    <div>
+      <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Return" title="KaijuMovement.Return();">KaijuMovement.Return()</a>
+    </div>
+  </div>
+  <h6><strong>Namespace</strong>: <a class="xref" href="KaijuSolutions.Agents.Movement.html" title="KaijuSolutions.Agents.Movement">KaijuSolutions.Agents.Movement</a></h6>
+  
+  <h5 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_syntax">Syntax</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public abstract class KaijuTargetMovement : KaijuMovement</code></pre>
+  </div>
+  <h3 id="constructors">Constructors
+  </h3>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement__ctor_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.#ctor*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement__ctor_KaijuSolutions_Agents_KaijuAgent_Component_System_Single_System_Single_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.#ctor(KaijuSolutions.Agents.KaijuAgent,Component,System.Single,System.Single)">KaijuTargetMovement(KaijuAgent, Component, Single, Single)</h4>
+  <div class="markdown level1 summary"><p>Create the target movement for a <a href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components" target="_blank" title="component">component</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected KaijuTargetMovement(KaijuAgent agent, Component target, float distance, float weight = 1F)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a></td>
+        <td><span class="parametername">agent</span></td>
+        <td><p>The <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> this is assigned to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">Component</span></td>
+        <td><span class="parametername">target</span></td>
+        <td><p>The <a href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components" target="_blank" title="component">component</a> to move in relation to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">distance</span></td>
+        <td><p>The distance to consider this move done.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">weight</span></td>
+        <td><p>The weight of this <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement__ctor_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.#ctor*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement__ctor_KaijuSolutions_Agents_KaijuAgent_GameObject_System_Single_System_Single_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.#ctor(KaijuSolutions.Agents.KaijuAgent,GameObject,System.Single,System.Single)">KaijuTargetMovement(KaijuAgent, GameObject, Single, Single)</h4>
+  <div class="markdown level1 summary"><p>Create the target movement for a <a href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object" target="_blank" title="GameObject">GameObject</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected KaijuTargetMovement(KaijuAgent agent, GameObject target, float distance, float weight = 1F)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a></td>
+        <td><span class="parametername">agent</span></td>
+        <td><p>The <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> this is assigned to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">GameObject</span></td>
+        <td><span class="parametername">target</span></td>
+        <td><p>The <a href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object" target="_blank" title="GameObject">GameObject</a> to move in relation to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">distance</span></td>
+        <td><p>The distance to consider this move done.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">weight</span></td>
+        <td><p>The weight of this <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement__ctor_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.#ctor*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement__ctor_KaijuSolutions_Agents_KaijuAgent_Vector2_System_Single_System_Single_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.#ctor(KaijuSolutions.Agents.KaijuAgent,Vector2,System.Single,System.Single)">KaijuTargetMovement(KaijuAgent, Vector2, Single, Single)</h4>
+  <div class="markdown level1 summary"><p>Create the target movement for a <a href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2" target="_blank" title="Vector2">Vector2</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected KaijuTargetMovement(KaijuAgent agent, Vector2 target, float distance, float weight = 1F)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a></td>
+        <td><span class="parametername">agent</span></td>
+        <td><p>The <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> this is assigned to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">Vector2</span></td>
+        <td><span class="parametername">target</span></td>
+        <td><p>The vector to move in relation to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">distance</span></td>
+        <td><p>The distance to consider this move done.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">weight</span></td>
+        <td><p>The weight of this <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement__ctor_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.#ctor*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement__ctor_KaijuSolutions_Agents_KaijuAgent_Vector3_System_Single_System_Single_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.#ctor(KaijuSolutions.Agents.KaijuAgent,Vector3,System.Single,System.Single)">KaijuTargetMovement(KaijuAgent, Vector3, Single, Single)</h4>
+  <div class="markdown level1 summary"><p>Create the target movement for a <a href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3" target="_blank" title="Vector3">Vector3</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected KaijuTargetMovement(KaijuAgent agent, Vector3 target, float distance, float weight = 1F)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a></td>
+        <td><span class="parametername">agent</span></td>
+        <td><p>The <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> this is assigned to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">Vector3</span></td>
+        <td><span class="parametername">target</span></td>
+        <td><p>The vector to move in relation to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">distance</span></td>
+        <td><p>The distance to consider this move done.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">weight</span></td>
+        <td><p>The weight of this <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="properties">Properties
+  </h3>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_CurrentDistance_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.CurrentDistance*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_CurrentDistance" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.CurrentDistance">CurrentDistance</h4>
+  <div class="markdown level1 summary"><p>The current distance between the <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> and the target.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float CurrentDistance { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_CurrentDistance3_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.CurrentDistance3*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_CurrentDistance3" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.CurrentDistance3">CurrentDistance3</h4>
+  <div class="markdown level1 summary"><p>The current distance between the <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> and the target across all axes.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float CurrentDistance3 { get; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Distance_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Distance*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Distance" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Distance">Distance</h4>
+  <div class="markdown level1 summary"><p>The distance at which we can consider this behaviour done.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public float Distance { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Target_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Target*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Target" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Target">Target</h4>
+  <div class="markdown level1 summary"><p>The position to move in relation to.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Vector2 Target { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector2</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Target3_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Target3*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Target3" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Target3">Target3</h4>
+  <div class="markdown level1 summary"><p>The position to move in relation to.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Vector3 Target3 { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector3</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_TargetAgent_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.TargetAgent*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_TargetAgent" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.TargetAgent">TargetAgent</h4>
+  <div class="markdown level1 summary"><p>The <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> to move in relation to.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public KaijuAgent TargetAgent { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_TargetComponent_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.TargetComponent*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_TargetComponent" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.TargetComponent">TargetComponent</h4>
+  <div class="markdown level1 summary"><p>The <a href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components" target="_blank" title="component">component</a> to move in relation to.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Component TargetComponent { set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Component</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_TargetGameObject_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.TargetGameObject*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_TargetGameObject" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.TargetGameObject">TargetGameObject</h4>
+  <div class="markdown level1 summary"><p>The <a href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object" target="_blank" title="GameObject">GameObject</a> to move in relation to.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public GameObject TargetGameObject { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">GameObject</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_TargetTransform_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.TargetTransform*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_TargetTransform" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.TargetTransform">TargetTransform</h4>
+  <div class="markdown level1 summary"><p>The <a href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform" target="_blank" title="transform">transform</a> to move in relation to.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public Transform TargetTransform { get; set; }</code></pre>
+  </div>
+  <h5 class="propertyValue">Property Value</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Transform</span></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+  <h3 id="methods">Methods
+  </h3>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Calculate_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Calculate*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Calculate_Vector2_System_Single_Vector2_System_Single_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Calculate(Vector2,System.Single,Vector2,System.Single)">Calculate(Vector2, Single, Vector2, Single)</h4>
+  <div class="markdown level1 summary"><p>Calculate the movement.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected abstract Vector2 Calculate(Vector2 position, float speed, Vector2 target, float delta)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector2</span></td>
+        <td><span class="parametername">position</span></td>
+        <td><p>The <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>&apos;s current position.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">speed</span></td>
+        <td><p>The <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>&apos;s maximum movement speed.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">Vector2</span></td>
+        <td><span class="parametername">target</span></td>
+        <td><p>The position to move in relation to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">delta</span></td>
+        <td><p>The time step.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector2</span></td>
+        <td><p>The calculated move vector.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Done_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Done*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Done" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Done">Done()</h4>
+  <div class="markdown level1 summary"><p>Determine if the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a> is done or not.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override bool Done()</code></pre>
+  </div>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Boolean</span></td>
+        <td><p>If the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a> is done or not.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="overrides">Overrides</h5>
+  <div><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Done" title="KaijuMovement.Done();">KaijuMovement.Done()</a></div>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Initialize_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Initialize*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Initialize_KaijuSolutions_Agents_KaijuAgent_Component_System_Single_System_Single_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Initialize(KaijuSolutions.Agents.KaijuAgent,Component,System.Single,System.Single)">Initialize(KaijuAgent, Component, Single, Single)</h4>
+  <div class="markdown level1 summary"><p>Initialize the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Initialize(KaijuAgent agent, Component target, float distance, float weight = 1F)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a></td>
+        <td><span class="parametername">agent</span></td>
+        <td><p>The <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> this is assigned to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">Component</span></td>
+        <td><span class="parametername">target</span></td>
+        <td><p>The <a href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components" target="_blank" title="component">component</a> to move in relation to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">distance</span></td>
+        <td><p>The distance to consider this move done.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">weight</span></td>
+        <td><p>The weight of this <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Initialize_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Initialize*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Initialize_KaijuSolutions_Agents_KaijuAgent_GameObject_System_Single_System_Single_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Initialize(KaijuSolutions.Agents.KaijuAgent,GameObject,System.Single,System.Single)">Initialize(KaijuAgent, GameObject, Single, Single)</h4>
+  <div class="markdown level1 summary"><p>Initialize the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Initialize(KaijuAgent agent, GameObject target, float distance, float weight = 1F)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a></td>
+        <td><span class="parametername">agent</span></td>
+        <td><p>The <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> this is assigned to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">GameObject</span></td>
+        <td><span class="parametername">target</span></td>
+        <td><p>The <a href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object" target="_blank" title="GameObject">GameObject</a> to move in relation to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">distance</span></td>
+        <td><p>The distance to consider this move done.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">weight</span></td>
+        <td><p>The weight of this <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Initialize_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Initialize*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Initialize_KaijuSolutions_Agents_KaijuAgent_Vector2_System_Single_System_Single_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Initialize(KaijuSolutions.Agents.KaijuAgent,Vector2,System.Single,System.Single)">Initialize(KaijuAgent, Vector2, Single, Single)</h4>
+  <div class="markdown level1 summary"><p>Initialize the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Initialize(KaijuAgent agent, Vector2 target, float distance, float weight = 1F)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a></td>
+        <td><span class="parametername">agent</span></td>
+        <td><p>The <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> this is assigned to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">Vector2</span></td>
+        <td><span class="parametername">target</span></td>
+        <td><p>The vector to move in relation to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">distance</span></td>
+        <td><p>The distance to consider this move done.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">weight</span></td>
+        <td><p>The weight of this <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Initialize_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Initialize*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Initialize_KaijuSolutions_Agents_KaijuAgent_Vector3_System_Single_System_Single_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Initialize(KaijuSolutions.Agents.KaijuAgent,Vector3,System.Single,System.Single)">Initialize(KaijuAgent, Vector3, Single, Single)</h4>
+  <div class="markdown level1 summary"><p>Initialize the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public void Initialize(KaijuAgent agent, Vector3 target, float distance, float weight = 1F)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a></td>
+        <td><span class="parametername">agent</span></td>
+        <td><p>The <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> this is assigned to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">Vector3</span></td>
+        <td><span class="parametername">target</span></td>
+        <td><p>The vector to move in relation to.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">distance</span></td>
+        <td><p>The distance to consider this move done.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">weight</span></td>
+        <td><p>The weight of this <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Move_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Move*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Move_Vector2_System_Single_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Move(Vector2,System.Single)">Move(Vector2, Single)</h4>
+  <div class="markdown level1 summary"><p>Get the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public override Vector2 Move(Vector2 position, float delta)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector2</span></td>
+        <td><span class="parametername">position</span></td>
+        <td><p>The position of the <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Agent" title="KaijuMovement.Agent">Agent</a>.</p>
+</td>
+      </tr>
+      <tr>
+        <td><span class="xref">System.Single</span></td>
+        <td><span class="parametername">delta</span></td>
+        <td><p>The time step.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector2</span></td>
+        <td><p>The calculated move vector.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="overrides">Overrides</h5>
+  <div><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Move_Vector2_System_Single_" title="KaijuMovement.Move(Vector2, float);">KaijuMovement.Move(Vector2, Single)</a></div>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Reset_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Reset*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_Reset" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.Reset">Reset()</h4>
+  <div class="markdown level1 summary"><p>Perform any needed reset operations.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">protected override void Reset()</code></pre>
+  </div>
+  <h5 class="overrides">Overrides</h5>
+  <div><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html#KaijuSolutions_Agents_Movement_KaijuMovement_Reset" title="KaijuMovement.Reset();">KaijuMovement.Reset()</a></div>
+  <h3 id="operators">Operators
+  </h3>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_op_Implicit_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.op_Implicit*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_op_Implicit_KaijuSolutions_Agents_Movement_KaijuTargetMovement__GameObject" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.op_Implicit(KaijuSolutions.Agents.Movement.KaijuTargetMovement)~GameObject">Implicit(KaijuTargetMovement to GameObject)</h4>
+  <div class="markdown level1 summary"><p>Implicit conversion to a <a href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object" target="_blank" title="GameObject">GameObject</a> from the target.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator GameObject(KaijuTargetMovement t)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuTargetMovement.html" title="KaijuTargetMovement">KaijuTargetMovement</a></td>
+        <td><span class="parametername">t</span></td>
+        <td><p>The target movement.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">GameObject</span></td>
+        <td><p>The target <a href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object" target="_blank" title="GameObject">GameObject</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_op_Implicit_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.op_Implicit*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_op_Implicit_KaijuSolutions_Agents_Movement_KaijuTargetMovement__KaijuSolutions_Agents_KaijuAgent" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.op_Implicit(KaijuSolutions.Agents.Movement.KaijuTargetMovement)~KaijuSolutions.Agents.KaijuAgent">Implicit(KaijuTargetMovement to KaijuAgent)</h4>
+  <div class="markdown level1 summary"><p>Implicit conversion to a <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> from the target.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator KaijuAgent(KaijuTargetMovement t)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuTargetMovement.html" title="KaijuTargetMovement">KaijuTargetMovement</a></td>
+        <td><span class="parametername">t</span></td>
+        <td><p>The target movement.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a></td>
+        <td><p>The target <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> from the target.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_op_Implicit_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.op_Implicit*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_op_Implicit_KaijuSolutions_Agents_Movement_KaijuTargetMovement__System_Nullable_Vector2_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.op_Implicit(KaijuSolutions.Agents.Movement.KaijuTargetMovement)~System.Nullable{Vector2}">Implicit(KaijuTargetMovement to Nullable&lt;Vector2&gt;)</h4>
+  <div class="markdown level1 summary"><p>Implicit conversion to a nullable <a href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2" target="_blank" title="Vector2">Vector2</a> from the target.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Vector2? (KaijuTargetMovement t)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuTargetMovement.html" title="KaijuTargetMovement">KaijuTargetMovement</a></td>
+        <td><span class="parametername">t</span></td>
+        <td><p>The target movement.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Nullable</span>&lt;<span class="xref">Vector2</span>&gt;</td>
+        <td><p>The target.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_op_Implicit_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.op_Implicit*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_op_Implicit_KaijuSolutions_Agents_Movement_KaijuTargetMovement__System_Nullable_Vector3_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.op_Implicit(KaijuSolutions.Agents.Movement.KaijuTargetMovement)~System.Nullable{Vector3}">Implicit(KaijuTargetMovement to Nullable&lt;Vector3&gt;)</h4>
+  <div class="markdown level1 summary"><p>Implicit conversion to a nullable <a href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3" target="_blank" title="Vector3">Vector3</a> from the target.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Vector3? (KaijuTargetMovement t)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuTargetMovement.html" title="KaijuTargetMovement">KaijuTargetMovement</a></td>
+        <td><span class="parametername">t</span></td>
+        <td><p>The target movement.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">System.Nullable</span>&lt;<span class="xref">Vector3</span>&gt;</td>
+        <td><p>The target.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_op_Implicit_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.op_Implicit*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_op_Implicit_KaijuSolutions_Agents_Movement_KaijuTargetMovement__Transform" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.op_Implicit(KaijuSolutions.Agents.Movement.KaijuTargetMovement)~Transform">Implicit(KaijuTargetMovement to Transform)</h4>
+  <div class="markdown level1 summary"><p>Implicit conversion to a <a href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform" target="_blank" title="transform">transform</a> from the target.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Transform(KaijuTargetMovement t)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuTargetMovement.html" title="KaijuTargetMovement">KaijuTargetMovement</a></td>
+        <td><span class="parametername">t</span></td>
+        <td><p>The target movement.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Transform</span></td>
+        <td><p>The target <a href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform" target="_blank" title="transform">transform</a>.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_op_Implicit_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.op_Implicit*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_op_Implicit_KaijuSolutions_Agents_Movement_KaijuTargetMovement__Vector2" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.op_Implicit(KaijuSolutions.Agents.Movement.KaijuTargetMovement)~Vector2">Implicit(KaijuTargetMovement to Vector2)</h4>
+  <div class="markdown level1 summary"><p>Implicit conversion to a <a href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2" target="_blank" title="Vector2">Vector2</a> from the target.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Vector2(KaijuTargetMovement t)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuTargetMovement.html" title="KaijuTargetMovement">KaijuTargetMovement</a></td>
+        <td><span class="parametername">t</span></td>
+        <td><p>The target movement.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector2</span></td>
+        <td><p>The target.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <a id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_op_Implicit_" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.op_Implicit*"></a>
+  <h4 id="KaijuSolutions_Agents_Movement_KaijuTargetMovement_op_Implicit_KaijuSolutions_Agents_Movement_KaijuTargetMovement__Vector3" data-uid="KaijuSolutions.Agents.Movement.KaijuTargetMovement.op_Implicit(KaijuSolutions.Agents.Movement.KaijuTargetMovement)~Vector3">Implicit(KaijuTargetMovement to Vector3)</h4>
+  <div class="markdown level1 summary"><p>Implicit conversion to a <a href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3" target="_blank" title="Vector3">Vector3</a> from the target.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+  <h5 class="decalaration">Declaration</h5>
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public static implicit operator Vector3(KaijuTargetMovement t)</code></pre>
+  </div>
+  <h5 class="parameters">Parameters</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><a class="xref" href="KaijuSolutions.Agents.Movement.KaijuTargetMovement.html" title="KaijuTargetMovement">KaijuTargetMovement</a></td>
+        <td><span class="parametername">t</span></td>
+        <td><p>The target movement.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+  <h5 class="returns">Returns</h5>
+  <table class="table table-bordered table-striped table-condensed">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="xref">Vector3</span></td>
+        <td><p>The target.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+</article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <input type="text" class="form-control" id="affix-filter" placeholder="Filter..." style="margin-bottom: 10px;" onkeyup="filterAffix()">
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top" title="Back to top">Back to top</a>
+            </span>
+            <a href="../license/index.html" title="MIT License">MIT License © 2026</a> <a href="https://kaijusolutions.ca" title="Kaiju Solutions Inc." target="_blank">Kaiju Solutions Inc.</a>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript">if (window.location.protocol === 'file:') { document.write('<script type="text/javascript" src="../styles/lunr.min.js"><\/script><script type="text/javascript" src="../styles/offline.js"><\/script>'); }</script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

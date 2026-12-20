@@ -11,6 +11,9 @@ namespace KaijuSolutions.Agents.Extensions
     /// <summary>
     /// Extension methods for sorting objects by their distance to a given position along the X and Z axes. All three-dimensional vectors will be flattened via methods in <see cref="KaijuAgentsFlatten"/>.
     /// </summary>
+#if UNITY_EDITOR
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
+#endif
     public static class KaijuAgentsSortDistance
     {
 #if UNITY_EDITOR

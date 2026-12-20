@@ -8,7 +8,10 @@ namespace KaijuSolutions.Agents.Movement
     /// <summary>
     /// Base movement class.
     /// </summary>
-    public abstract class KaijuMovement
+#if UNITY_EDITOR
+    [Unity.Scripting.LifecycleManagement.AutoStaticsCleanup]
+#endif
+    public abstract partial class KaijuMovement
     {
         /// <summary>
         /// The default <see cref="Weight"/> for movement.
@@ -98,6 +101,13 @@ namespace KaijuSolutions.Agents.Movement
         /// <param name="delta">The time step.</param>
         /// <returns>The calculated move vector.</returns>
         public abstract Vector2 Move(Vector2 position, float delta);
+
+        /// <summary>Spatial steering for flight. Existing planar movements contribute horizontal velocity.</summary>
+        public virtual Vector3 Move3(Vector3 position, float delta)
+        {
+            Vector2 horizontal = Move(new Vector2(position.x, position.z), delta);
+            return new Vector3(horizontal.x, 0, horizontal.y);
+        }
         
         /// <summary>
         /// Invoke started callbacks.
@@ -199,45 +209,45 @@ namespace KaijuSolutions.Agents.Movement
         public static implicit operator KaijuAgent([NotNull] KaijuMovement m) => m.Agent;
         
         /// <summary>
-        /// Implicit conversion to a <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see> from the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>.
+        /// Implicit conversion to a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see> from the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>.
         /// </summary>
         /// <param name="m">The movement.</param>
-        /// <returns>The <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see> of the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>.</returns>
+        /// <returns>The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see> of the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>.</returns>
         public static implicit operator Transform([NotNull] KaijuMovement m) => m.Agent;
         
         /// <summary>
-        /// Implicit conversion to a <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> from the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>.
+        /// Implicit conversion to a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> from the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>.
         /// </summary>
         /// <param name="m">The movement.</param>
-        /// <returns>The <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> of the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>.</returns>
+        /// <returns>The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> of the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>.</returns>
         public static implicit operator GameObject([NotNull] KaijuMovement m) => m.Agent;
         
         /// <summary>
-        /// Implicit conversion to a <see href="https://docs.unity3d.com/ScriptReference/Vector2.html">Vector2</see> from the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>'s position.
+        /// Implicit conversion to a <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2">Vector2</see> from the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>'s position.
         /// </summary>
         /// <param name="m">The movement.</param>
-        /// <returns>The <see href="https://docs.unity3d.com/ScriptReference/Vector2.html">Vector2</see> from the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>'s position.</returns>
+        /// <returns>The <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2">Vector2</see> from the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>'s position.</returns>
         public static implicit operator Vector2([NotNull] KaijuMovement m) => m.Agent;
         
         /// <summary>
-        /// Implicit conversion to a nullable <see href="https://docs.unity3d.com/ScriptReference/Vector2.html">Vector2</see> from the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>'s position.
+        /// Implicit conversion to a nullable <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2">Vector2</see> from the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>'s position.
         /// </summary>
         /// <param name="m">The movement.</param>
-        /// <returns>The <see href="https://docs.unity3d.com/ScriptReference/Vector2.html">Vector2</see> from the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>'s position.</returns>
+        /// <returns>The <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2">Vector2</see> from the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>'s position.</returns>
         public static implicit operator Vector2?([NotNull] KaijuMovement m) => m.Agent;
         
         /// <summary>
-        /// Implicit conversion to a <see href="https://docs.unity3d.com/ScriptReference/Vector3.html">Vector3</see> from the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>'s position.
+        /// Implicit conversion to a <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3">Vector3</see> from the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>'s position.
         /// </summary>
         /// <param name="m">The movement.</param>
-        /// <returns>The <see href="https://docs.unity3d.com/ScriptReference/Vector3.html">Vector3</see> from the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>'s position.</returns>
+        /// <returns>The <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3">Vector3</see> from the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>'s position.</returns>
         public static implicit operator Vector3([NotNull] KaijuMovement m) => m.Agent;
         
         /// <summary>
-        /// Implicit conversion to a nullable <see href="https://docs.unity3d.com/ScriptReference/Vector3.html">Vector3</see> from the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>'s position.
+        /// Implicit conversion to a nullable <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3">Vector3</see> from the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>'s position.
         /// </summary>
         /// <param name="m">The movement.</param>
-        /// <returns>The <see href="https://docs.unity3d.com/ScriptReference/Vector3.html">Vector3</see> from the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>'s position.</returns>
+        /// <returns>The <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3">Vector3</see> from the assigned <see cref="KaijuSolutions.Agents.KaijuController.Agent"/>'s position.</returns>
         public static implicit operator Vector3?([NotNull] KaijuMovement m) => m.Agent;
         
         /// <summary>

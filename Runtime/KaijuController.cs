@@ -9,7 +9,7 @@ namespace KaijuSolutions.Agents
     /// <summary>
     /// Base class to inherit for easy interaction with a <see cref="KaijuSolutions.Agents.KaijuAgent"/>.
     /// Simply override the methods you need to use callbacks without needing to worry about binding.
-    /// If you override either <see href="https://docs.unity3d.com/ScriptReference/MonoBehaviour.OnEnable.html">OnEnable</see> or <see href="https://docs.unity3d.com/ScriptReference/MonoBehaviour.OnDisable.html">OnDisable</see>, you must call their respective base methods for binding and cleanup.
+    /// If you override either <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/monobehaviour/onenable">OnEnable</see> or <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/monobehaviour/ondisable">OnDisable</see>, you must call their respective base methods for binding and cleanup.
     /// </summary>
     [DefaultExecutionOrder(int.MinValue + 5)]
     [RequireComponent(typeof(KaijuAgent))]
@@ -335,17 +335,17 @@ namespace KaijuSolutions.Agents
         }
         
         /// <summary>
-        /// Implicit conversion from a <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.
+        /// Implicit conversion from a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.
         /// </summary>
-        /// <param name="o">The <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.</param>
-        /// <returns>The controller attached to the <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> if there was one.</returns>
+        /// <param name="o">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.</param>
+        /// <returns>The controller attached to the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> if there was one.</returns>
         public static implicit operator KaijuController([NotNull] GameObject o) => o.GetComponent<KaijuController>();
         
         /// <summary>
-        /// Implicit conversion from a <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.
+        /// Implicit conversion from a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.
         /// </summary>
-        /// <param name="t">The <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.</param>
-        /// <returns>The controller attached to the <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see> if there was one.</returns>
+        /// <param name="t">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.</param>
+        /// <returns>The controller attached to the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see> if there was one.</returns>
         public static implicit operator KaijuController([NotNull] Transform t) => t.GetComponent<KaijuController>();
         
         /// <summary>

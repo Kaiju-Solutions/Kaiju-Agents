@@ -5,7 +5,7 @@ using UnityEngine.AI;
 namespace KaijuSolutions.Agents
 {
     /// <summary>
-    /// <see cref="KaijuSolutions.Agents.KaijuAgent"/> which moves via a <see href="https://docs.unity3d.com/ScriptReference/AI.NavMeshAgent.html">navigation mesh agent</see>.
+    /// <see cref="KaijuSolutions.Agents.KaijuAgent"/> which moves via a <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/ai/navmeshagent">navigation mesh agent</see>.
     /// </summary>
     [DisallowMultipleComponent]
     [DefaultExecutionOrder(int.MinValue + 2)]
@@ -19,12 +19,12 @@ namespace KaijuSolutions.Agents
     public sealed class KaijuNavigationAgent : KaijuAgent
     {
         /// <summary>
-        /// The <see href="https://docs.unity3d.com/ScriptReference/AI.NavMeshAgent.html">navigation mesh agent</see> which controls the <see cref="KaijuSolutions.Agents.KaijuAgent"/>'s movement.
+        /// The <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/ai/navmeshagent">navigation mesh agent</see> which controls the <see cref="KaijuSolutions.Agents.KaijuAgent"/>'s movement.
         /// </summary>
         public NavMeshAgent Nav => nav;
         
         /// <summary>
-        /// The <see href="https://docs.unity3d.com/ScriptReference/AI.NavMeshAgent.html">navigation mesh agent</see> which controls the <see cref="KaijuSolutions.Agents.KaijuAgent"/>'s movement.
+        /// The <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/ai/navmeshagent">navigation mesh agent</see> which controls the <see cref="KaijuSolutions.Agents.KaijuAgent"/>'s movement.
         /// </summary>
 #if UNITY_EDITOR
         [Tooltip("The navigation mesh agent which controls the agent's movement.")]
@@ -33,6 +33,38 @@ namespace KaijuSolutions.Agents
         [SerializeField]
         private NavMeshAgent nav;
         
+        [Tooltip("Maximum distance from a requested destination to its walkable surface.")]
+        [Min(0.01f)] public float surfaceSnapDistance = 0.5f;
+        /// <summary>Position on the supporting surface, accounting for the agent pivot offset.</summary>
+        public Vector3 SurfacePosition => nav && nav.isOnNavMesh ? nav.nextPosition - transform.up * nav.baseOffset : transform.position;
+        internal Movement.KaijuPathFollowMovement SurfaceRoute { get; private set; }
+
+        private float _savedStoppingDistance;
+
+        internal bool StartRoute(Movement.KaijuPathFollowMovement owner, NavMeshPath path)
+        {
+            if (!nav || !nav.isOnNavMesh) return false;
+            if (!nav.SetPath(path)) return false;
+            var previous = SurfaceRoute;
+            if (previous == null) _savedStoppingDistance = nav.stoppingDistance;
+            SurfaceRoute = owner;
+            if (previous != null && !ReferenceEquals(previous, owner)) Stop(previous);
+            nav.stoppingDistance = Mathf.Min(_savedStoppingDistance, owner.Distance);
+            nav.isStopped = false;
+            return true;
+        }
+
+        internal void EndRoute(Movement.KaijuPathFollowMovement owner)
+        {
+            if (!ReferenceEquals(SurfaceRoute, owner)) return;
+            SurfaceRoute = null;
+            if (!nav) return;
+            nav.stoppingDistance = _savedStoppingDistance;
+            if (!nav.isOnNavMesh) return;
+            nav.ResetPath();
+            nav.isStopped = true;
+        }
+
         /// <summary>
         /// Get the radius of an <see cref="KaijuSolutions.Agents.KaijuAgent"/>.
         /// </summary>
@@ -113,6 +145,7 @@ namespace KaijuSolutions.Agents
             OnAutoRotate -= ChangedAutoRotate;
             OnLookTarget -= ChangedAutoRotate;
             
+            if (SurfaceRoute != null) EndRoute(SurfaceRoute);
             if (nav && nav.isOnNavMesh)
             {
                 nav.ResetPath();
@@ -152,7 +185,7 @@ namespace KaijuSolutions.Agents
         public override void Move(float delta)
         {
             // Offset the current position by the movement velocity.
-            nav.Move(Velocity3 * delta);
+            if (SurfaceRoute == null && nav && nav.isOnNavMesh) nav.Move(Velocity3 * delta);
         }
         
         /// <summary>
@@ -165,24 +198,24 @@ namespace KaijuSolutions.Agents
         }
         
         /// <summary>
-        /// Implicit conversion to get the <see href="https://docs.unity3d.com/ScriptReference/AI.NavMeshAgent.html">navigation mesh agent</see>.
+        /// Implicit conversion to get the <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/ai/navmeshagent">navigation mesh agent</see>.
         /// </summary>
         /// <param name="a">The agent.</param>
-        /// <returns>The <see href="https://docs.unity3d.com/ScriptReference/AI.NavMeshAgent.html"/>navigation mesh agent of the agent.</returns>
+        /// <returns>The <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/ai/navmeshagent"/>navigation mesh agent of the agent.</returns>
         public static implicit operator NavMeshAgent([NotNull] KaijuNavigationAgent a) => a.nav;
         
         /// <summary>
-        /// Implicit conversion from a <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.
+        /// Implicit conversion from a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.
         /// </summary>
-        /// <param name="o">The <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.</param>
-        /// <returns>The agent attached to the <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> if there was one.</returns>
+        /// <param name="o">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.</param>
+        /// <returns>The agent attached to the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> if there was one.</returns>
         public static implicit operator KaijuNavigationAgent([NotNull] GameObject o) => o.GetComponent<KaijuNavigationAgent>();
         
         /// <summary>
-        /// Implicit conversion from a <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.
+        /// Implicit conversion from a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.
         /// </summary>
-        /// <param name="t">The <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.</param>
-        /// <returns>The agent attached to the <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see> if there was one.</returns>
+        /// <param name="t">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.</param>
+        /// <returns>The agent attached to the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see> if there was one.</returns>
         public static implicit operator KaijuNavigationAgent([NotNull] Transform t) => t.GetComponent<KaijuNavigationAgent>();
     }
 }

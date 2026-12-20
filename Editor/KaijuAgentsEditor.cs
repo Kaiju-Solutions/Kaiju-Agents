@@ -1,4 +1,4 @@
-﻿#if UNITY_EDITOR
+#if UNITY_EDITOR
 using System;
 using System.Collections.Generic;
 using System.Diagnostics.CodeAnalysis;
@@ -67,6 +67,14 @@ namespace KaijuSolutions.Agents.Editor
             Application.OpenURL("https://agents.kaijusolutions.ca");
         }
         
+        [MenuItem("Tools/Kaiju Solutions/Agents/Offline Documentation", false, int.MaxValue - 1)]
+        private static void OfflineDocumentation()
+        {
+            var package = UnityEditor.PackageManager.PackageInfo.FindForAssembly(typeof(KaijuAgentsEditor).Assembly);
+            string index = System.IO.Path.Combine(package.resolvedPath, "Documentation~", "index.html");
+            Application.OpenURL(new Uri(index).AbsoluteUri);
+        }
+
         /// <summary>
         /// Create a <see cref="KaijuSolutions.Agents.KaijuAgent"/>.
         /// </summary>
@@ -139,11 +147,11 @@ namespace KaijuSolutions.Agents.Editor
                     container.Add(Header("Visualizations"));
                     container.Add(ToggleSetting("All Agents", () => KaijuMovementManager.EditorVisualizationsAll, value => KaijuMovementManager.EditorVisualizationsAll = value, KaijuMovementManager.EditorResetVisualizationsAll, refreshActions, "If all visualizations should be rendered for all agents or only the selected agent."));
                     container.Add(ToggleSetting("Labels", () => KaijuMovementManager.EditorVisualizationsLabels, value => KaijuMovementManager.EditorVisualizationsLabels = value, KaijuMovementManager.EditorResetVisualizationsLabels, refreshActions, "If labels should be displayed for the agents. If there is only one agent in the scene, no label is displayed regardless of this setting."));
-                    container.Add(FloatSetting("Label Offset", () => KaijuAgentsManager.EditorLabelOffset, value => KaijuAgentsManager.EditorLabelOffset = value, KaijuAgentsManager.EditorResetLabelOffset, refreshActions, "How much to offset labels in the scene view."));
+                    container.Add(FloatSetting("Label Offset", () => KaijuAgents.EditorLabelOffset, value => KaijuAgents.EditorLabelOffset = value, KaijuAgents.EditorResetLabelOffset, refreshActions, "How much to offset labels in the scene view."));
                     
                     // Add options for all colors for visualizations.
                     container.Add(Header("Colors"));
-                    container.Add(ColorSetting("Agents", () => KaijuAgentsManager.EditorAgentColor, color => KaijuAgentsManager.EditorAgentColor = color, KaijuAgentsManager.EditorResetAgentColor, refreshActions, "The color for visualizations which are directly part of the agent."));
+                    container.Add(ColorSetting("Agents", () => KaijuAgents.EditorAgentColor, color => KaijuAgents.EditorAgentColor = color, KaijuAgents.EditorResetAgentColor, refreshActions, "The color for visualizations which are directly part of the agent."));
                     container.Add(ColorSetting("Seek", () => KaijuMovementManager.EditorSeekColor, color => KaijuMovementManager.EditorSeekColor = color, KaijuMovementManager.EditorResetSeekColor, refreshActions, "The color for seek visualizations."));
                     container.Add(ColorSetting("Pursue", () => KaijuMovementManager.EditorPursueColor, color => KaijuMovementManager.EditorPursueColor = color, KaijuMovementManager.EditorResetPursueColor, refreshActions, "The color for pursue visualizations."));
                     container.Add(ColorSetting("Flee", () => KaijuMovementManager.EditorFleeColor, color => KaijuMovementManager.EditorFleeColor = color, KaijuMovementManager.EditorResetFleeColor, refreshActions, "The color for flee visualizations."));
@@ -191,14 +199,14 @@ namespace KaijuSolutions.Agents.Editor
                     "Wander",
                     "Sensors",
                     "Actuators",
-                    "Behavior",
+                    "Graph Toolkit",
                     "Behaviour",
-                    "Utility",
+                    "Utility AI",
                     "Machine Learning",
                     "ML",
                     "Assistant",
-                    "MCP",
-                    "Model Context Protocol"
+                    "Entities",
+                    "Unity CLI"
                 })
             };
         }
@@ -421,16 +429,6 @@ namespace KaijuSolutions.Agents.Editor
         private static void CreateKaijuGlobalController()
         {
             CreateScript("KaijuGlobalController");
-        }
-        
-        /// <summary>
-        /// Create a new <see cref="KaijuSolutions.Agents.Utility.KaijuUtilityBrain"/>.
-        /// </summary>
-        [MenuItem("Tools/Kaiju Solutions/Agents/Scripts/KaijuUtilityBrain Script", priority = 16)]
-        [MenuItem("Assets/Create/Kaiju Solutions/Agents/KaijuUtilityBrain Script", priority = 19)]
-        private static void CreateKaijuUtilityBrain()
-        {
-            CreateScript("KaijuUtilityBrain");
         }
         
         /// <summary>

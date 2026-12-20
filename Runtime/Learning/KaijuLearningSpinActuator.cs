@@ -1,5 +1,4 @@
-﻿#if COM_UNITY_ML_AGENTS
-using Unity.MLAgents.Actuators;
+﻿using Unity.MLAgents.Actuators;
 using UnityEngine;
 
 namespace KaijuSolutions.Agents.Learning
@@ -21,7 +20,7 @@ namespace KaijuSolutions.Agents.Learning
         public override ActionSpec ActionSpec => ActionSpec.MakeContinuous(1);
         
         /// <summary>
-        /// Method called in order to allow object to execute actions based on the <see cref="actionBuffers"/> contents. The structure of the contents in the <see cref="actionBuffers"/> are defined by the action spec.
+        /// Method called in order to allow object to execute actions based on the <paramref name="actionBuffers"/> contents. The structure of the contents in the <paramref name="actionBuffers"/> are defined by the action spec.
         /// </summary>
         /// <param name="actionBuffers">The data structure containing the action buffers for this object.</param>
         public override void OnActionReceived(ActionBuffers actionBuffers)
@@ -36,7 +35,7 @@ namespace KaijuSolutions.Agents.Learning
         public override void WriteDiscreteActionMask(IDiscreteActionMask actionMask) { }
 
         /// <summary>
-        /// Method called on objects which are expected to fill out the <see cref="actionBuffersOut"/> data structure. Object that implement this interface should be careful to be consistent in the placement of their actions in the <see cref="actionBuffersOut"/> data structure.
+        /// Method called on objects which are expected to fill out the <paramref name="actionBuffersOut"/> data structure. Object that implement this interface should be careful to be consistent in the placement of their actions in the <paramref name="actionBuffersOut"/> data structure.
         /// </summary>
         /// <param name="actionBuffersOut">The action buffers data structure to be filled by the object implementing this interface.</param>
         public override void Heuristic(in ActionBuffers actionBuffersOut)
@@ -45,4 +44,3 @@ namespace KaijuSolutions.Agents.Learning
         }
     }
 }
-#endif

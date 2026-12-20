@@ -21,6 +21,7 @@ namespace KaijuSolutions.Agents.Movement
             {
                 _transform = null;
                 _vector = value;
+                _height = null;
             }
         }
         
@@ -29,16 +30,17 @@ namespace KaijuSolutions.Agents.Movement
         /// </summary>
         public Vector3 Target3
         {
-            get => _transform ? _transform.position : _vector?.Expand() ?? (Agent ? Agent.transform.position : Vector3.zero);
+            get => _transform ? _transform.position : (_vector.HasValue ? new Vector3(_vector.Value.x, _height ?? (Agent && Agent.FreeFlight ? Agent.Position3.y : 0), _vector.Value.y) : (Agent ? Agent.Position3 : Vector3.zero));
             set
             {
                 _transform = null;
                 _vector = value.Flatten();
+                _height = value.y;
             }
         }
         
         /// <summary>
-        /// The <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see> to move in relation to.
+        /// The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see> to move in relation to.
         /// </summary>
         public Transform TargetTransform
         {
@@ -51,7 +53,7 @@ namespace KaijuSolutions.Agents.Movement
         }
         
         /// <summary>
-        /// The <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> to move in relation to.
+        /// The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> to move in relation to.
         /// </summary>
         public GameObject TargetGameObject
         {
@@ -69,7 +71,7 @@ namespace KaijuSolutions.Agents.Movement
         }
         
         /// <summary>
-        /// The <see href="https://docs.unity3d.com/Manual/Components.html">component</see> to move in relation to.
+        /// The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see> to move in relation to.
         /// </summary>
         public Component TargetComponent
         {
@@ -96,7 +98,7 @@ namespace KaijuSolutions.Agents.Movement
         public float CurrentDistance3 => Done() ? 0 : Target3.Distance3(Agent.Position3);
         
         /// <summary>
-        /// The internal <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see> value.
+        /// The internal <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see> value.
         /// </summary>
         private Transform _transform;
         
@@ -104,6 +106,7 @@ namespace KaijuSolutions.Agents.Movement
         /// The internal vector value.
         /// </summary>
         private Vector2? _vector;
+        private float? _height;
         
         /// <summary>
         /// The distance at which we can consider this behaviour done.
@@ -111,7 +114,7 @@ namespace KaijuSolutions.Agents.Movement
         private float _distance;
         
         /// <summary>
-        /// Create the target movement for a <see href="https://docs.unity3d.com/ScriptReference/Vector2.html">Vector2</see>.
+        /// Create the target movement for a <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2">Vector2</see>.
         /// </summary>
         /// <param name="agent">The <see cref="KaijuSolutions.Agents.KaijuAgent"/> this is assigned to.</param>
         /// <param name="target">The vector to move in relation to.</param>
@@ -124,7 +127,7 @@ namespace KaijuSolutions.Agents.Movement
         }
         
         /// <summary>
-        /// Create the target movement for a <see href="https://docs.unity3d.com/ScriptReference/Vector3.html">Vector3</see>.
+        /// Create the target movement for a <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3">Vector3</see>.
         /// </summary>
         /// <param name="agent">The <see cref="KaijuSolutions.Agents.KaijuAgent"/> this is assigned to.</param>
         /// <param name="target">The vector to move in relation to.</param>
@@ -137,10 +140,10 @@ namespace KaijuSolutions.Agents.Movement
         }
         
         /// <summary>
-        /// Create the target movement for a <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.
+        /// Create the target movement for a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.
         /// </summary>
         /// <param name="agent">The <see cref="KaijuSolutions.Agents.KaijuAgent"/> this is assigned to.</param>
-        /// <param name="target">The <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> to move in relation to.</param>
+        /// <param name="target">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> to move in relation to.</param>
         /// <param name="distance">The distance to consider this move done.</param>
         /// <param name="weight">The weight of this <see cref="KaijuSolutions.Agents.Movement.KaijuMovement"/>.</param>
         protected KaijuTargetMovement([NotNull] KaijuAgent agent, [NotNull] GameObject target, float distance, float weight = DefaultWeight) : base(agent, weight)
@@ -150,10 +153,10 @@ namespace KaijuSolutions.Agents.Movement
         }
         
         /// <summary>
-        /// Create the target movement for a <see href="https://docs.unity3d.com/Manual/Components.html">component</see>.
+        /// Create the target movement for a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see>.
         /// </summary>
         /// <param name="agent">The <see cref="KaijuSolutions.Agents.KaijuAgent"/> this is assigned to.</param>
-        /// <param name="target">The <see href="https://docs.unity3d.com/Manual/Components.html">component</see> to move in relation to.</param>
+        /// <param name="target">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see> to move in relation to.</param>
         /// <param name="distance">The distance to consider this move done.</param>
         /// <param name="weight">The weight of this <see cref="KaijuSolutions.Agents.Movement.KaijuMovement"/>.</param>
         protected KaijuTargetMovement([NotNull] KaijuAgent agent, [NotNull] Component target, float distance, float weight = DefaultWeight) : base(agent, weight)
@@ -194,7 +197,7 @@ namespace KaijuSolutions.Agents.Movement
         /// Initialize the <see cref="KaijuSolutions.Agents.Movement.KaijuMovement"/>.
         /// </summary>
         /// <param name="agent">The <see cref="KaijuSolutions.Agents.KaijuAgent"/> this is assigned to.</param>
-        /// <param name="target">The <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> to move in relation to.</param>
+        /// <param name="target">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> to move in relation to.</param>
         /// <param name="distance">The distance to consider this move done.</param>
         /// <param name="weight">The weight of this <see cref="KaijuSolutions.Agents.Movement.KaijuMovement"/>.</param>
         public void Initialize([NotNull] KaijuAgent agent, [NotNull] GameObject target, float distance, float weight = DefaultWeight)
@@ -208,7 +211,7 @@ namespace KaijuSolutions.Agents.Movement
         /// Initialize the <see cref="KaijuSolutions.Agents.Movement.KaijuMovement"/>.
         /// </summary>
         /// <param name="agent">The <see cref="KaijuSolutions.Agents.KaijuAgent"/> this is assigned to.</param>
-        /// <param name="target">The <see href="https://docs.unity3d.com/Manual/Components.html">component</see> to move in relation to.</param>
+        /// <param name="target">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see> to move in relation to.</param>
         /// <param name="distance">The distance to consider this move done.</param>
         /// <param name="weight">The weight of this <see cref="KaijuSolutions.Agents.Movement.KaijuMovement"/>.</param>
         public void Initialize([NotNull] KaijuAgent agent, [NotNull] Component target, float distance, float weight = DefaultWeight)
@@ -293,45 +296,45 @@ namespace KaijuSolutions.Agents.Movement
         }
         
         /// <summary>
-        /// Implicit conversion to a nullable <see href="https://docs.unity3d.com/ScriptReference/Vector2.html">Vector2</see> from the target.
+        /// Implicit conversion to a nullable <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2">Vector2</see> from the target.
         /// </summary>
         /// <param name="t">The target movement.</param>
         /// <returns>The target.</returns>
         public static implicit operator Vector2?([NotNull] KaijuTargetMovement t) => t.Target;
         
         /// <summary>
-        /// Implicit conversion to a <see href="https://docs.unity3d.com/ScriptReference/Vector2.html">Vector2</see> from the target.
+        /// Implicit conversion to a <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2">Vector2</see> from the target.
         /// </summary>
         /// <param name="t">The target movement.</param>
         /// <returns>The target.</returns>
         public static implicit operator Vector2([NotNull] KaijuTargetMovement t) => t.Target;
         
         /// <summary>
-        /// Implicit conversion to a nullable <see href="https://docs.unity3d.com/ScriptReference/Vector3.html">Vector3</see> from the target.
+        /// Implicit conversion to a nullable <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3">Vector3</see> from the target.
         /// </summary>
         /// <param name="t">The target movement.</param>
         /// <returns>The target.</returns>
         public static implicit operator Vector3?([NotNull] KaijuTargetMovement t) => t.Target3;
         
         /// <summary>
-        /// Implicit conversion to a <see href="https://docs.unity3d.com/ScriptReference/Vector3.html">Vector3</see> from the target.
+        /// Implicit conversion to a <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3">Vector3</see> from the target.
         /// </summary>
         /// <param name="t">The target movement.</param>
         /// <returns>The target.</returns>
         public static implicit operator Vector3([NotNull] KaijuTargetMovement t) => t.Target3;
         
         /// <summary>
-        /// Implicit conversion to a <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see> from the target.
+        /// Implicit conversion to a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see> from the target.
         /// </summary>
         /// <param name="t">The target movement.</param>
-        /// <returns>The target <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.</returns>
+        /// <returns>The target <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.</returns>
         public static implicit operator Transform([NotNull] KaijuTargetMovement t) => t.TargetTransform;
         
         /// <summary>
-        /// Implicit conversion to a <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> from the target.
+        /// Implicit conversion to a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> from the target.
         /// </summary>
         /// <param name="t">The target movement.</param>
-        /// <returns>The target <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.</returns>
+        /// <returns>The target <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.</returns>
         public static implicit operator GameObject([NotNull] KaijuTargetMovement t) => t.TargetGameObject;
         
         /// <summary>

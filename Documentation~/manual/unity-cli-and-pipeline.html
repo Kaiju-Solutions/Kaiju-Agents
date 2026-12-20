@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<!--[if IE]><![endif]-->
+<html>
+  
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <title>Unity CLI and Pipeline | Kaiju Agents</title>
+    <meta name="viewport" content="width=device-width">
+    <meta name="title" content="Unity CLI and Pipeline | Kaiju Agents ">
+    <meta name="generator" content="docfx 2.59.4.0">
+    
+    <link rel="shortcut icon" href="../favicon.ico">
+    <link rel="stylesheet" href="../styles/docfx.vendor.css">
+    <link rel="stylesheet" href="../styles/docfx.css">
+    <link rel="stylesheet" href="../styles/main.css">
+    <meta property="docfx:navrel" content="../toc.html">
+    <meta property="docfx:tocrel" content="toc.html">
+    
+    <meta property="docfx:rel" content="../">
+    
+  </head>
+  <body data-spy="scroll" data-target="#affix" data-offset="120">
+    <div id="wrapper">
+      <header>
+        
+        <nav id="autocollapse" class="navbar navbar-inverse ng-scope" role="navigation">
+          <div class="container">
+            <div class="navbar-header">
+              <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              
+              <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
+                <img id="logo" class="svg" src="../logo.svg" alt="">
+              </a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar">
+              <form class="navbar-form navbar-right" role="search" id="search">
+                <div class="form-group">
+                  <input type="text" class="form-control" id="search-query" placeholder="Search" autocomplete="off">
+                </div>
+              </form>
+            </div>
+          </div>
+        </nav>
+        
+        <div class="subnav navbar navbar-default">
+          <div class="container hide-when-search" id="breadcrumb">
+            <ul class="breadcrumb">
+              <li></li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="container body-content">
+        
+        <div id="search-results">
+          <div class="search-list">Search Results for <span></span></div>
+          <div class="sr-items">
+            <p><i class="glyphicon glyphicon-refresh index-loading"></i></p>
+          </div>
+          <ul id="pagination" data-first="First" data-prev="Previous" data-next="Next" data-last="Last"></ul>
+        </div>
+      </div>
+      <div role="main" class="container body-content hide-when-search">
+        
+        <div class="sidenav hide-when-search">
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle" title="Show / Hide Table of Contents">Show / Hide Table of Contents</a>
+          <div class="sidetoggle collapse" id="sidetoggle">
+            <div id="sidetoc"></div>
+          </div>
+        </div>
+        <div class="article row grid-right">
+          <div class="col-md-10">
+            <article class="content wrap" id="_content" data-uid="">
+<h1 id="unity-cli-and-pipeline">Unity CLI and Pipeline</h1>
+
+<p>To test out the CLI, run these commands from the project root.</p>
+<pre><code class="lang-sh">unity status
+unity command --query kaiju-agents
+unity command kaiju-agents place-floor --options &#39;{&quot;name&quot;:&quot;Training Floor&quot;,&quot;scale&quot;:20,&quot;outerWalls&quot;:false}&#39;
+unity command kaiju-agents create-agent-prefab --options &#39;{&quot;path&quot;:&quot;Assets/Scout.prefab&quot;,&quot;type&quot;:&quot;TRANSFORM&quot;}&#39;
+unity command kaiju-agents place-agent --options &#39;{&quot;path&quot;:&quot;Assets/Scout.prefab&quot;,&quot;position&quot;:{&quot;x&quot;:2,&quot;y&quot;:3}}&#39;
+unity command kaiju-agents place-navmesh --options &#39;{&quot;build&quot;:true}&#39;
+</code></pre><p>The <a href="https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/Packages/ca.kaijusolutions.agents/Editor/Pipeline/KaijuCliPlaceAgent.cs#L71" target="_blank" title="position"><code>position</code></a> field uses X and Z on the ground plane. The second JSON coordinate is named y. Agent types include TRANSFORM, CHARACTER, RIGIDBODY and NAVIGATION. Use <a href="https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/Packages/ca.kaijusolutions.agents/Editor/Pipeline/KaijuCliPlaceWall.cs#L14" target="_blank" title="place-wall"><code>place-wall</code></a> to add a carving obstacle, and <a href="https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/Packages/ca.kaijusolutions.agents/Editor/Pipeline/KaijuCliBakeNavigation.cs#L30" target="_blank" title="bake-navigation"><code>bake-navigation</code></a> to rebuild active NavMesh surfaces. Save your scene after placement. Use the CLI&#39;s --project-path option to target a specific open project.</p>
+<p>For project-local AI guidance run <a href="https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/Packages/ca.kaijusolutions.agents/Editor/Pipeline/KaijuSkillInstaller.cs#L27" target="_blank" title="unity command kaiju-agents install-skills --provider codex"><code>unity command kaiju-agents install-skills --provider codex</code></a> or choose a provider under Tools &gt; Kaiju Solutions &gt; Agents &gt; Install Agent Skills. Claude, Gemini, and Qwen have corresponding provider names in lowercase. Re-run after upgrading to refresh the package-owned skill. Your project&#39;s other skills and root instructions are preserved.</p>
+<p>Use <code>unity command --query test</code> and <code>unity command --query console</code> to discover the test and diagnostics commands available through Pipeline.</p>
+<p>Use <a href="https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/Packages/ca.kaijusolutions.agents/Editor/Pipeline/KaijuCliPlaceFloor.cs#L86" target="_blank" title="worldPosition"><code>worldPosition</code></a> for an explicit XYZ position with <a href="https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/Packages/ca.kaijusolutions.agents/Editor/Pipeline/KaijuCliPlaceAgent.cs#L16" target="_blank" title="place-agent"><code>place-agent</code></a>, <a href="https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/Packages/ca.kaijusolutions.agents/Editor/Pipeline/KaijuCliPlaceFloor.cs#L15" target="_blank" title="place-floor"><code>place-floor</code></a>, or <a href="https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/Packages/ca.kaijusolutions.agents/Editor/Pipeline/KaijuCliPlaceWall.cs#L14" target="_blank" title="place-wall"><code>place-wall</code></a>. For walls, Y is the base elevation. Outer walls inherit their floor&#39;s elevation. Supply only one position convention per command.</p>
+<pre><code class="lang-sh">unity command kaiju-agents place-floor --options &#39;{&quot;name&quot;:&quot;Upper floor&quot;,&quot;worldPosition&quot;:{&quot;x&quot;:0,&quot;y&quot;:4,&quot;z&quot;:0},&quot;scale&quot;:8}&#39;
+unity command kaiju-agents check-route --options &#39;{&quot;start&quot;:{&quot;x&quot;:0,&quot;y&quot;:0,&quot;z&quot;:0},&quot;goal&quot;:{&quot;x&quot;:0,&quot;y&quot;:4,&quot;z&quot;:0},&quot;snapDistance&quot;:0.5}&#39;
+unity command kaiju-agents install-skills --provider codex --check true
+</code></pre><p>Bake the surfaces and link the floors before checking connectivity. The read-only <a href="https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/Packages/ca.kaijusolutions.agents/Editor/Pipeline/KaijuCliBakeNavigation.cs#L14" target="_blank" title="check-route"><code>check-route</code></a> command reports <code>status</code>, <code>mappedEndpoint</code>, and <code>cornerCount</code>. A skill preview reports each file as missing, current, update, or modified. Installation preserves locally modified files by default. Use <code>--force true</code> to explicitly replace them.</p>
+<h2 id="decision-graphs">Decision Graphs</h2>
+<p>Create an HTN template from either shell with the JSON options for <a href="https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/Packages/ca.kaijusolutions.agents/Editor/Graphs/GraphCommands.cs#L17" target="_blank" title="create-graph"><code>create-graph</code></a>. Validate it with <a href="https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/Packages/ca.kaijusolutions.agents/Editor/Graphs/GraphCommands.cs#L27" target="_blank" title="unity command kaiju-agents validate-graph --path Assets/Rescue.kaijugraph"><code>unity command kaiju-agents validate-graph --path Assets/Rescue.kaijugraph</code></a>. To reimport and validate, use <a href="https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/Packages/ca.kaijusolutions.agents/Editor/Graphs/GraphCommands.cs#L35" target="_blank" title="compile-graph"><code>compile-graph</code></a> with the same path. A state machine uses the .kaijufsm extension.</p>
+<p>For a headless scenario, <a href="https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/Packages/ca.kaijusolutions.agents/Editor/Graphs/GraphCommands.cs#L42" target="_blank" title="run-graph"><code>run-graph</code></a> accepts path, ticks, delta, typed inputs, and signals keyed by tick. Use <a href="https://github.com/Kaiju-Solutions/Kaiju-Agents/blob/main/Packages/ca.kaijusolutions.agents/Editor/Graphs/GraphTraceCommand.cs#L27" target="_blank" title="trace-agent"><code>trace-agent</code></a> to capture decisions on a live agent with its own C# and ML providers in Play Mode. The <a href="visual-decision-graphs.html" title="Visual Decision Graphs">visual graph guide</a> describes port bindings and status values.</p>
+<pre><code class="lang-sh">unity command kaiju-agents create-graph --options &#39;{&quot;path&quot;:&quot;Assets/Tasks.kaijugraph&quot;,&quot;family&quot;:&quot;Htn&quot;}&#39;
+unity command kaiju-agents create-graph --options &#39;{&quot;path&quot;:&quot;Assets/Mission.kaijufsm&quot;,&quot;family&quot;:&quot;StateMachine&quot;,&quot;child&quot;:&quot;Assets/Tasks.kaijugraph&quot;}&#39;
+unity command kaiju-agents compile-graph --path Assets/Mission.kaijufsm
+unity command kaiju-agents run-graph --options &#39;{&quot;path&quot;:&quot;Assets/Mission.kaijufsm&quot;,&quot;ticks&quot;:16}&#39; --format json
+</code></pre><p>During Play Mode, select an agent by its GameObject hierarchy path. Save its trace as JSON in the working directory.</p>
+<pre><code class="lang-sh">unity command kaiju-agents trace-agent --options &#39;{&quot;operation&quot;:&quot;start&quot;,&quot;path&quot;:&quot;/Scout&quot;,&quot;ticks&quot;:120}&#39;
+unity command kaiju-agents trace-agent --options &#39;{&quot;operation&quot;:&quot;read&quot;}&#39; --format json &gt; scout-trace.json
+</code></pre></article>
+          </div>
+          
+          <div class="hidden-sm col-md-2" role="complementary">
+            <div class="sideaffix">
+              <nav class="bs-docs-sidebar hidden-print hidden-xs hidden-sm affix" id="affix">
+                <h5>In This Article</h5>
+                <input type="text" class="form-control" id="affix-filter" placeholder="Filter..." style="margin-bottom: 10px;" onkeyup="filterAffix()">
+                <div></div>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <footer>
+        <div class="grad-bottom"></div>
+        <div class="footer">
+          <div class="container">
+            <span class="pull-right">
+              <a href="#top" title="Back to top">Back to top</a>
+            </span>
+            <a href="../license/index.html" title="MIT License">MIT License © 2026</a> <a href="https://kaijusolutions.ca" title="Kaiju Solutions Inc." target="_blank">Kaiju Solutions Inc.</a>
+            
+          </div>
+        </div>
+      </footer>
+    </div>
+    
+    <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript">if (window.location.protocol === 'file:') { document.write('<script type="text/javascript" src="../styles/lunr.min.js"><\/script><script type="text/javascript" src="../styles/offline.js"><\/script>'); }</script>
+    <script type="text/javascript" src="../styles/docfx.js"></script>
+    <script type="text/javascript" src="../styles/main.js"></script>
+  </body>
+</html>

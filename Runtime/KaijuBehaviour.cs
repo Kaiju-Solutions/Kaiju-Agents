@@ -6,14 +6,15 @@ using UnityEngine.SceneManagement;
 namespace KaijuSolutions.Agents
 {
     /// <summary>
-    /// Base extended <see href="https://docs.unity3d.com/6000.3/Documentation/Manual/class-MonoBehaviour.html">MonoBehaviour</see> providing convenient helpers methods, mainly in relation to position and orientation.
+    /// Base extended <see href="https://docs.unity.com/en-us/engine/6000.3/manual/scripting/get-started/fundamental-unity-types/class-mono-behaviour">MonoBehaviour</see> providing convenient helpers methods, mainly in relation to position and orientation.
     /// </summary>
     [DefaultExecutionOrder(int.MinValue + 6)]
 #if UNITY_EDITOR
     [Icon("Packages/ca.kaijusolutions.agents/Editor/Icon.png")]
     [HelpURL("https://agents.kaijusolutions.ca")]
+    [Unity.Scripting.LifecycleManagement.AutoStaticsCleanup]
 #endif
-    public abstract class KaijuBehaviour : MonoBehaviour
+    public abstract partial class KaijuBehaviour : MonoBehaviour
     {
         /// <summary>
         /// Callback for before the position has been set.
@@ -702,37 +703,37 @@ namespace KaijuSolutions.Agents
         public Matrix4x4 WorldToLocal => transform.worldToLocalMatrix;
         
         /// <summary>
-        /// A normalized vector representing the blue axis of the<see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>in world space along the X and Z axes.
+        /// A normalized vector representing the blue axis of the<see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>in world space along the X and Z axes.
         /// </summary>
         public Vector2 Forward => Forward3.Flatten();
         
         /// <summary>
-        /// A normalized vector representing the blue axis of the<see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>in world space.
+        /// A normalized vector representing the blue axis of the<see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>in world space.
         /// </summary>
         public Vector3 Forward3 => transform.forward;
         
         /// <summary>
-        /// A normalized vector representing the negative blue axis of the<see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>in world space.
+        /// A normalized vector representing the negative blue axis of the<see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>in world space.
         /// </summary>
         public Vector3 Backwards => -transform.forward;
         
         /// <summary>
-        /// A normalized vector representing the green axis of the<see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>in world space.
+        /// A normalized vector representing the green axis of the<see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>in world space.
         /// </summary>
         public Vector3 Up => transform.up;
         
         /// <summary>
-        /// A normalized vector representing the negative green axis of the<see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>in world space.
+        /// A normalized vector representing the negative green axis of the<see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>in world space.
         /// </summary>
         public Vector3 Down => -transform.up;
         
         /// <summary>
-        /// A normalized vector representing the red axis of the<see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>in world space.
+        /// A normalized vector representing the red axis of the<see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>in world space.
         /// </summary>
         public Vector3 Right => transform.right;
         
         /// <summary>
-        /// A normalized vector representing the negative red axis of the<see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>in world space.
+        /// A normalized vector representing the negative red axis of the<see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>in world space.
         /// </summary>
         public Vector3 Left => -transform.right;
         
@@ -752,7 +753,7 @@ namespace KaijuSolutions.Agents
         public int ChildCount => transform.childCount;
         
         /// <summary>
-        /// Has the<see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>changed since the last time the flag was set to 'false'?
+        /// Has the<see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>changed since the last time the flag was set to 'false'?
         /// </summary>
         public bool HasChanged => transform.hasChanged;
         
@@ -762,7 +763,7 @@ namespace KaijuSolutions.Agents
         public int HierarchyCount => transform.hierarchyCount;
         
         /// <summary>
-        /// The<see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>capacity of the transform's hierarchy data structure.
+        /// The<see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>capacity of the transform's hierarchy data structure.
         /// </summary>
         public int HierarchyCapacity
         {
@@ -771,7 +772,7 @@ namespace KaijuSolutions.Agents
         }
         
         /// <summary>
-        /// Integer identifying the layer the <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> is assigned to.
+        /// Integer identifying the layer the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> is assigned to.
         /// </summary>
         public int Layer
         {
@@ -780,22 +781,22 @@ namespace KaijuSolutions.Agents
         }
         
         /// <summary>
-        /// The number of <see href="https://docs.unity3d.com/Manual/Components.html">component</see>s on the <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> as an integer value.
+        /// The number of <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/unity-components/components">component</see>s on the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> as an integer value.
         /// </summary>
         public int ComponentCount => gameObject.GetComponentCount();
         
         /// <summary>
-        /// The active state of the <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> in the Scene hierarchy. True if active, false if inactive.
+        /// The active state of the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> in the Scene hierarchy. True if active, false if inactive.
         /// </summary>
         public bool ActiveInHierarchy => gameObject.activeInHierarchy;
         
         /// <summary>
-        /// The local active state of the <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>. True if active, false if inactive.
+        /// The local active state of the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>. True if active, false if inactive.
         /// </summary>
         public bool ActiveSelf => gameObject.activeSelf;
         
         /// <summary>
-        /// Whether there are any Static Editor Flags set for the <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.
+        /// Whether there are any Static Editor Flags set for the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.
         /// </summary>
         public bool IsStatic
         {
@@ -804,7 +805,7 @@ namespace KaijuSolutions.Agents
         }
         
         /// <summary>
-        /// The Scene that contains the <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.
+        /// The Scene that contains the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.
         /// </summary>
         public Scene Scene => gameObject.scene;
         
@@ -846,28 +847,28 @@ namespace KaijuSolutions.Agents
         public static implicit operator double?([NotNull] KaijuBehaviour b) => b.Orientation;
         
         /// <summary>
-        /// Implicit conversion to a <see href="https://docs.unity3d.com/ScriptReference/Vector2.html">Vector2</see> from the <see cref="Position"/>.
+        /// Implicit conversion to a <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2">Vector2</see> from the <see cref="Position"/>.
         /// </summary>
         /// <param name="b">The behaviour.</param>
         /// <returns>The <see cref="KaijuSolutions.Agents.KaijuAgent"/>'s <see cref="Position"/>.</returns>
         public static implicit operator Vector2([NotNull] KaijuBehaviour b) => b.Position;
         
         /// <summary>
-        /// Implicit conversion to a nullable <see href="https://docs.unity3d.com/ScriptReference/Vector2.html">Vector2</see> from the <see cref="Position"/>.
+        /// Implicit conversion to a nullable <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2">Vector2</see> from the <see cref="Position"/>.
         /// </summary>
         /// <param name="b">The behaviour.</param>
         /// <returns>The <see cref="KaijuSolutions.Agents.KaijuAgent"/>'s <see cref="Position"/>.</returns>
         public static implicit operator Vector2?([NotNull] KaijuBehaviour b) => b.Position;
         
         /// <summary>
-        /// Implicit conversion to a <see href="https://docs.unity3d.com/ScriptReference/Vector3.html">Vector3</see> from the <see cref="Position3"/>.
+        /// Implicit conversion to a <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3">Vector3</see> from the <see cref="Position3"/>.
         /// </summary>
         /// <param name="b">The behaviour.</param>
         /// <returns>The <see cref="KaijuSolutions.Agents.KaijuAgent"/>'s <see cref="Position"/>.</returns>
         public static implicit operator Vector3([NotNull] KaijuBehaviour b) => b.Position3;
         
         /// <summary>
-        /// Implicit conversion to a nullable <see href="https://docs.unity3d.com/ScriptReference/Vector3.html">Vector3</see> from the <see cref="Position3"/>.
+        /// Implicit conversion to a nullable <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector3">Vector3</see> from the <see cref="Position3"/>.
         /// </summary>
         /// <param name="b">The behaviour.</param>
         /// <returns>The <see cref="KaijuSolutions.Agents.KaijuAgent"/>'s <see cref="Position3"/>.</returns>
@@ -888,31 +889,31 @@ namespace KaijuSolutions.Agents
         public static implicit operator Quaternion?([NotNull] KaijuBehaviour b) => b.OrientationQuaternion;
         
         /// <summary>
-        /// Implicit conversion to a <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.
+        /// Implicit conversion to a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.
         /// </summary>
         /// <param name="b">The behaviour.</param>
-        /// <returns>The <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> of the behaviour.</returns>
+        /// <returns>The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> of the behaviour.</returns>
         public static implicit operator GameObject([NotNull] KaijuBehaviour b) => b.gameObject;
         
         /// <summary>
-        /// Implicit conversion from a <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.
+        /// Implicit conversion from a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.
         /// </summary>
-        /// <param name="o">The <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.</param>
-        /// <returns>The behaviour attached to the <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> if there was one.</returns>
+        /// <param name="o">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.</param>
+        /// <returns>The behaviour attached to the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> if there was one.</returns>
         public static implicit operator KaijuBehaviour([NotNull] GameObject o) => o.GetComponent<KaijuBehaviour>();
         
         /// <summary>
-        /// Implicit conversion to a <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.
+        /// Implicit conversion to a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.
         /// </summary>
         /// <param name="b">The behaviour.</param>
-        /// <returns>The <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see> of the behaviour.</returns>
+        /// <returns>The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see> of the behaviour.</returns>
         public static implicit operator Transform([NotNull] KaijuBehaviour b) => b.transform;
         
         /// <summary>
-        /// Implicit conversion from a <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.
+        /// Implicit conversion from a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.
         /// </summary>
-        /// <param name="t">The <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.</param>
-        /// <returns>The behaviour attached to the <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see> if there was one.</returns>
+        /// <param name="t">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.</param>
+        /// <returns>The behaviour attached to the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see> if there was one.</returns>
         public static implicit operator KaijuBehaviour([NotNull] Transform t) => t.GetComponent<KaijuBehaviour>();
         
         /// <summary>

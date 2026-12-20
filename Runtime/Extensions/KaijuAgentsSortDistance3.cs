@@ -9,8 +9,11 @@ using UnityEditor;
 namespace KaijuSolutions.Agents.Extensions
 {
     /// <summary>
-    /// Extension methods for sorting objects by their distance to a given position along all three axes. Any <see href="https://docs.unity3d.com/ScriptReference/Vector2.html">Vector2</see> values will be expanded via the <see cref="KaijuAgentsExpand.Expand"/> method.
+    /// Extension methods for sorting objects by their distance to a given position along all three axes. Any <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/vector2">Vector2</see> values will be expanded via the <see cref="KaijuAgentsExpand.Expand"/> method.
     /// </summary>
+#if UNITY_EDITOR
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
+#endif
     public static class KaijuAgentsSortDistance3
     {
 #if UNITY_EDITOR

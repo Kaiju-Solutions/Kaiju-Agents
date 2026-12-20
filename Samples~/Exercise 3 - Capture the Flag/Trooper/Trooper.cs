@@ -19,6 +19,9 @@ namespace KaijuSolutions.Agents.Exercises.CTF
     [RequireComponent(typeof(KaijuRigidbodyAgent))]
     [AddComponentMenu("Kaiju Solutions/Agents/Exercises/Capture the Flag/Trooper", 25)]
     [HelpURL("https://agents.kaijusolutions.ca/manual/capture-the-flag.html#trooper")]
+#if UNITY_EDITOR
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
+#endif
     public class Trooper : KaijuController
     {
         /// <summary>
@@ -208,6 +211,8 @@ namespace KaijuSolutions.Agents.Exercises.CTF
         /// </summary>
         private static void Domain()
         {
+            OnTrooperHitGlobal = null;
+            OnTrooperEliminatedGlobal = null;
             Active.Clear();
             ActiveOne.Clear();
             ActiveTwo.Clear();

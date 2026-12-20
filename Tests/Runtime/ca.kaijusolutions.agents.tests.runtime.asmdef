@@ -1,0 +1,17 @@
+{
+  "name": "ca.kaijusolutions.agents.tests.runtime",
+  "references": [
+    "ca.kaijusolutions.agents",
+    "Unity.Entities",
+    "Unity.Transforms",
+    "Unity.Mathematics",
+    "Unity.ML-Agents",
+    "Unity.InferenceEngine"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "includePlatforms": [],
+  "versionDefines": [],
+  "autoReferenced": false
+}

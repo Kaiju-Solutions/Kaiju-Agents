@@ -103,7 +103,7 @@ namespace KaijuSolutions.Agents.Actuators
         public bool checkParents = true;
         
         /// <summary>
-        /// The <see href="https://docs.unity3d.com/ScriptReference/LineRenderer.html">line renderer</see> for visualizing the attacks.
+        /// The <see href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/linerenderer">line renderer</see> for visualizing the attacks.
         /// </summary>
 #if UNITY_EDITOR
         [Header("Visualizations")]
@@ -177,7 +177,7 @@ namespace KaijuSolutions.Agents.Actuators
             // Ensure the charge time has passed.
             if (_charging < charge)
             {
-                _charging += Time.deltaTime;
+                _charging += StepDeltaTime;
                 return KaijuActuatorState.Executing;
             }
             
@@ -255,12 +255,12 @@ namespace KaijuSolutions.Agents.Actuators
         /// <summary>
         /// Frame-rate independent MonoBehaviour.FixedUpdate message for physics calculations.
         /// </summary>
-        private void FixedUpdate()
+        protected override void Tick(float delta)
         {
             // Cool down between uses.
             if (_cooling > 0)
             {
-                _cooling -= Time.deltaTime;
+                _cooling -= delta;
             }
         }
         
@@ -342,17 +342,17 @@ namespace KaijuSolutions.Agents.Actuators
         }
         
         /// <summary>
-        /// Implicit conversion from a <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.
+        /// Implicit conversion from a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.
         /// </summary>
-        /// <param name="o">The <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see>.</param>
-        /// <returns>The attack actuator attached to the <see href="https://docs.unity3d.com/Manual/class-GameObject.html">GameObject</see> if there was one.</returns>
+        /// <param name="o">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see>.</param>
+        /// <returns>The attack actuator attached to the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/gameobject-fundamentals/class-game-object">GameObject</see> if there was one.</returns>
         public static implicit operator KaijuAttackActuator([NotNull] GameObject o) => o.GetComponent<KaijuAttackActuator>();
         
         /// <summary>
-        /// Implicit conversion from a <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.
+        /// Implicit conversion from a <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.
         /// </summary>
-        /// <param name="t">The <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see>.</param>
-        /// <returns>The attack actuator attached to the <see href="https://docs.unity3d.com/Manual/class-transform.html">transform</see> if there was one.</returns>
+        /// <param name="t">The <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see>.</param>
+        /// <returns>The attack actuator attached to the <see href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform">transform</see> if there was one.</returns>
         public static implicit operator KaijuAttackActuator([NotNull] Transform t) => t.GetComponent<KaijuAttackActuator>();
         
         /// <summary>
