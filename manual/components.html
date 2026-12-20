@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href="..">
+              <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
                 <img id="logo" class="svg" src="../logo.svg" alt="">
               </a>
             </div>
@@ -69,7 +69,7 @@
       <div role="main" class="container body-content hide-when-search">
         
         <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle" title="Show / Hide Table of Contents">Show / Hide Table of Contents</a>
           <div class="sidetoggle collapse" id="sidetoggle">
             <div id="sidetoc"></div>
           </div>
@@ -81,13 +81,13 @@
 
 <p>Kaiju Agents works by breaking agents apart into several components being:</p>
 <ol>
-<li>The <a href="/manual/agents.md" title="Agents">agents</a> themselves.</li>
-<li><a href="/manual/sensors.md" title="Sensors">Sensors</a> to read the environment.</li>
-<li><a href="/manual/sensors.md" title="Sensors">Actuators</a> to interact with the environment.</li>
+<li>The <a href="../manual/agents.html" title="Agents">agents</a> themselves.</li>
+<li><a href="../manual/sensors.html" title="Sensors">Sensors</a> to read the environment.</li>
+<li><a href="../manual/sensors.html" title="Sensors">Actuators</a> to interact with the environment.</li>
 </ol>
-<p>All of these components have a multitude of <a href="https://learn.microsoft.com/dotnet/standard/events" title="C# Events" target="_blank">C# events</a> you can listen to for designing behaviours. For your convenience, <a href="/manual/agents.md" title="Controllers">controllers abstract classes</a> have been made which automatically listen to all of these events. This allows for easily extending from <a href="/manual/agents.md" title="Controllers">controller</a> and overriding the methods for the callbacks you are interested in, allowing you to listen to the <a href="https://learn.microsoft.com/dotnet/standard/events" title="C# Events" target="_blank">C# events</a> you are interested in without worrying about bindings.</p>
-<p>All scenes will also have an <a href="/manual/manager.md" title="Agent Manager">agent manager</a> which is automatically added to the scene as needed. This is a <a href="https://en.wikipedia.org/wiki/Singleton_pattern" title="Singleton Pattern" target="_blank">singleton</a> meaning only one instance ever exists.</p>
-<p>If you are looking to create a basic script inheriting from <a href="https://docs.unity3d.com/ScriptReference/MonoBehaviour.html" title="MonoBehaviour" target="_blank"><code>MonoBehaviour</code></a>, you may consider inheriting from the <a href="/api/KaijuSolutions.Agents.KaijuBehaviour.html" title="KaijuBehaviour"><code>KaijuBehaviour</code> class</a> instead. <a href="/api/KaijuSolutions.Agents.KaijuBehaviour.html" title="KaijuBehaviour">KaijuBehaviour class</a> itself inherits from <a href="https://docs.unity3d.com/ScriptReference/MonoBehaviour.html" title="MonoBehaviour" target="_blank"><code>MonoBehaviour</code></a> and has many additioal properties to speed up your development.</p>
+<p>All of these components have a multitude of <a href="https://learn.microsoft.com/dotnet/standard/events" title="C# Events" target="_blank">C# events</a> you can listen to for designing behaviours. For your convenience, <a href="../manual/agents.html" title="Controllers">controllers abstract classes</a> have been made which automatically listen to all of these events. This allows for easily extending from <a href="../manual/agents.html" title="Controllers">controller</a> and overriding the methods for the callbacks you are interested in, allowing you to listen to the <a href="https://learn.microsoft.com/dotnet/standard/events" title="C# Events" target="_blank">C# events</a> you are interested in without worrying about bindings.</p>
+<p>The <a href="agent-simulation-and-the-kaijuagents-api.html" title="Agent Simulation and the KaijuAgents API">Entities simulation</a> registers agents when enabled.</p>
+<p>If you are looking to create a basic script inheriting from <a href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/monobehaviour" title="MonoBehaviour" target="_blank"><code>MonoBehaviour</code></a>, you may consider inheriting from the <a href="../api/KaijuSolutions.Agents.KaijuBehaviour.html" title="KaijuBehaviour"><code>KaijuBehaviour</code> class</a> instead. <a href="../api/KaijuSolutions.Agents.KaijuBehaviour.html" title="KaijuBehaviour">KaijuBehaviour class</a> itself inherits from <a href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/monobehaviour" title="MonoBehaviour" target="_blank"><code>MonoBehaviour</code></a> and has many additioal properties to speed up your development.</p>
 </article>
           </div>
           
@@ -108,9 +108,9 @@
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="#top">Back to top</a>
+              <a href="#top" title="Back to top">Back to top</a>
             </span>
-            <a href="/license" href="License">MIT License © 2026</a> <a href="https://kaijusolutions.ca" title="Kaiju Solutions Inc." target="_blank">Kaiju Solutions Inc.</a>
+            <a href="../license/index.html" title="MIT License">MIT License © 2026</a> <a href="https://kaijusolutions.ca" title="Kaiju Solutions Inc." target="_blank">Kaiju Solutions Inc.</a>
             
           </div>
         </div>
@@ -118,6 +118,7 @@
     </div>
     
     <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript">if (window.location.protocol === 'file:') { document.write('<script type="text/javascript" src="../styles/lunr.min.js"><\/script><script type="text/javascript" src="../styles/offline.js"><\/script>'); }</script>
     <script type="text/javascript" src="../styles/docfx.js"></script>
     <script type="text/javascript" src="../styles/main.js"></script>
   </body>

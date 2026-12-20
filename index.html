@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href=".">
+              <a class="navbar-brand" href="index.html" title="Kaiju Agents">
                 <img id="logo" class="svg" src="logo.svg" alt="">
               </a>
             </div>
@@ -73,22 +73,23 @@
 <h1 id="kaiju-agents">Kaiju Agents</h1>
 
 <p><strong>Framework to quickly prototype AI agents in Unity aimed at researchers and educators.</strong></p>
-<p><a href="#showcase" title="Showcase"><img src="/img/movement.png" alt="Showcase"></a></p>
+<p><a href="#showcase" title="Showcase"><img src="./img/movement.png" alt="Showcase"></a></p>
 <p>Kaiju Agents provides an easy-to-learn yet powerful framework for developing and testing AI agents, aimed to speed up research and development and for education. Some of the key features of Kaiju Agents are:</p>
 <ul>
-<li>Integrations with <a href="https://docs.unity3d.com/Packages/com.unity.behavior@latest" title="Unity Behavior" target="_blank">Unity Behavior</a>, <a href="https://docs.unity3d.com/Packages/com.unity.ml-agents@latest" title="Unity ML-Agents" target="_blank">Unity ML-Agents</a>, and <a href="https://www.coplay.dev" title="Coplay" target="_blank">Coplay</a>&#39;s <a href="https://github.com/CoplayDev/unity-mcp" title="Unity MCP" target="_blank">Unity MCP</a>.</li>
-<li>Modularized <a href="/manual/sensors.html" title="Sensors">sensor</a>-<a href="/manual/agents.html" title="Agents">agent</a>-<a href="/manual/autuators.html" title="Actuators">actuator</a> framework to allow for dynamic agent customization.<ul>
+<li>Design behaviors with <a href="./manual/movement.html" title="Visual Decision Graphs">Graph Toolkit</a>, <a href="./manual/ml-agents.html" title="ML-Agents">ML-Agents</a>, and the <a href="./manual/unity-cli-and-pipeline.html" title="Unity CLI and Pipeline">Unity CLI (Pipeline)</a>.</li>
+<li>Modularized <a href="./manual/sensors.html" title="Sensors">sensor</a>-<a href="./manual/agents.html" title="Agents">agent</a>-<a href="./manual/actuators.html" title="Actuators">actuator</a> framework to allow for dynamic agent customization.<ul>
 <li>Have sensors run automatically or manually poll them.</li>
 <li>Vision sensors based on line-of-sight and casting provided.</li>
 <li>Casting-based actuator to destroy objects included.</li>
 </ul>
 </li>
-<li>Full <a href="/manual/movement.html" title="Movement">movement and navigation</a> framework.<ul>
+<li>Full <a href="./manual/movement.html" title="Movement">movement and navigation</a> framework.<ul>
 <li>Includes seek, flee, pursue, evade, wander, separation, and obstacle avoidance steering behaviours.</li>
+<li>Keep planar steering for ground agents, follow connected floors with a navigation agent, or add Free Flight to steer a Transform or Rigidbody agent in XYZ. Try the <strong>Floors and Flight</strong> package sample.</li>
 <li>Full navigation and pathfinding built on top of <a href="https://docs.unity3d.com/Packages/com.unity.ai.navigation@latest" title="AI Navigation" target="_blank">Unity&#39;s navigation meshes</a>.</li>
 </ul>
 </li>
-<li><a href="/manual/agents.html" title="Agents">Multiple agent types</a>.<ul>
+<li><a href="./manual/agents.html" title="Agents">Multiple agent types</a>.<ul>
 <li>Have your agents move via a rigidbody, character controller, navigation mesh agent, or directly with the transform.<ul>
 <li>Pathfinding and navigation work with all agents types, not just the navigation mesh agents!</li>
 </ul>
@@ -104,7 +105,7 @@
 <li>A multitude of C# events allow you to listen for all agent-related actions allowing for rapid and decoupled development.</li>
 </ul>
 </li>
-<li><a href="/manual/extensions.html" title="Extensions">Powerful extension methods</a> to speed up your development.<ul>
+<li><a href="./manual/extensions.html" title="Extensions">Powerful extension methods</a> to speed up your development.<ul>
 <li>Helpful methods to easy work with vectors, positions, rotations, distances, area-checks, line-of-sight, and more.</li>
 </ul>
 </li>
@@ -117,7 +118,7 @@
 <h2 id="installation">Installation</h2>
 <ol>
 <li>Install <a href="https://git-scm.com/install" title="Git Download" target="_blank">Git</a>.</li>
-<li>Install <a href="https://unity.com/download" title="Unity Download" target="_blank">Unity</a> version 6.3+</li>
+<li>Install <a href="https://unity.com/download" title="Unity Download" target="_blank">Unity</a> 6.7+.</li>
 <li>Create a new Unity project or open an existing one.<ul>
 <li>Alternatively, see the <a href="#template-project" title="Template Project">template project</a>.</li>
 </ul>
@@ -138,27 +139,26 @@
 </code></pre><h2 id="updating">Updating</h2>
 <ul>
 <li><strong>Important:</strong> Kaiju Agents and any other Git-installed packages in your Unity project will not appear as needing updates under the <code>Updates</code> tab, and hence why you need to manually choose to update.</li>
-<li><strong>Recommended:</strong> Delete all existing <a href="/manual/samples-and-exercises.html" title="Samples and Exercises">samples and exercises</a> from your project&#39;s <code>Assets</code> folder.</li>
+<li><strong>Recommended:</strong> Delete all existing <a href="./manual/samples-and-exercises.html" title="Samples and Exercises">samples and exercises</a> from your project&#39;s <code>Assets</code> folder.</li>
 <li>In Unity, from the top menu, go to <code>Window &gt; Package Management &gt; Package Manager</code> and select <code>In Project</code>.</li>
 <li>Select <code>Kaiju Agents</code> and click the <code>Manage</code> button followed by <code>Update</code>.</li>
 </ul>
 <h2 id="next-steps">Next Steps</h2>
-<p>See the <a href="/manual/getting-started.html" title="Getting Started">getting started documentation</a> to get up and running with Kaiju Agents.</p>
+<p>See the <a href="./manual/getting-started.html" title="Getting Started">getting started documentation</a> to get up and running with Kaiju Agents.</p>
 <h1 id="showcase">Showcase</h1>
-<p><a href="/manual/behavior-graph.html" title="Unity Behavior Integration"><img src="/img/behavior.png" alt="Unity Behavior Integration"></a></p>
-<p><a href="/manual/behavior-graph.html" title="Unity Behavior Integration">Integration</a> with <a href="https://docs.unity3d.com/Packages/com.unity.behavior@latest" title="Unity Behavior" target="_blank">Unity Behavior</a></p>
-<p><a href="/manual/sensors.html#vision-sensor" title="Vision Sensor"><img src="/img/vision.png" alt="Vision Sensor"></a></p>
-<p>The <a href="/manual/sensors.html#vision-sensor" title="Vision Sensor">vision sensor</a> provided with Kaiju Agents.</p>
-<p><a href="/manual/sensors.html#cast-sensor" title="Cast Sensor"><img src="/img/cast.png" alt="Cast Sensor"></a></p>
-<p>The <a href="/manual/sensors.html#cast-sensor" title="Cast Sensor">cast sensor</a> provided with Kaiju Agents.</p>
-<p><a href="/manual/samples-and-exercises.html#box-destroyer" title="Box Destroyer"><img src="/img/box-destroyer.png" alt="Box Destroyer"></a></p>
-<p>The <a href="/manual/samples-and-exercises.html#box-destroyer" title="Box Destroyer">&quot;Box Destroyer&quot; sample</a> provided with Kaiju Agents.</p>
-<p><a href="/manual/cleaner.html" title="Cleaner"><img src="/img/cleaner.png" alt="Cleaner"></a></p>
-<p>The <a href="/manual/cleaner.html" title="Cleaner">&quot;Cleaner&quot; exercise</a> provided by Kaiju Agents.</p>
-<p><a href="/manual/microbes.html" title="Microbes"><img src="/img/microbes.png" alt="Microbes"></a></p>
-<p>The <a href="/manual/microbes.html" title="Microbes">&quot;Microbes&quot; exercise</a> provided by Kaiju Agents.</p>
-<p><a href="/manual/capture-the-flag.html" title="Capture the Flag"><img src="/img/capture-the-flag.png" alt="Capture the Flag"></a></p>
-<p>The <a href="/manual/capture-the-flag.html" title="Capture the Flag">&quot;Capture the Flag&quot; exercise</a> provided by Kaiju Agents.</p>
+<p>The <strong>Visual Decisions</strong> sample links all five graph families, a timed ML policy, and a C# pickup action. <a href="manual/visual-decision-graphs.html" title="Visual Decision Graphs">Visual decision graph guide</a></p>
+<p><a href="./manual/sensors.html#vision-sensor" title="Vision Sensor"><img src="./img/vision.png" alt="Vision Sensor"></a></p>
+<p>The <a href="./manual/sensors.html#vision-sensor" title="Vision Sensor">vision sensor</a> provided with Kaiju Agents.</p>
+<p><a href="./manual/sensors.html#cast-sensor" title="Cast Sensor"><img src="./img/cast.png" alt="Cast Sensor"></a></p>
+<p>The <a href="./manual/sensors.html#cast-sensor" title="Cast Sensor">cast sensor</a> provided with Kaiju Agents.</p>
+<p><a href="./manual/samples-and-exercises.html#box-destroyer" title="Box Destroyer"><img src="./img/box-destroyer.png" alt="Box Destroyer"></a></p>
+<p>The <a href="./manual/samples-and-exercises.html#box-destroyer" title="Box Destroyer">&quot;Box Destroyer&quot; sample</a> provided with Kaiju Agents.</p>
+<p><a href="./manual/cleaner.html" title="Cleaner"><img src="./img/cleaner.png" alt="Cleaner"></a></p>
+<p>The <a href="./manual/cleaner.html" title="Cleaner">&quot;Cleaner&quot; exercise</a> provided by Kaiju Agents.</p>
+<p><a href="./manual/microbes.html" title="Microbes"><img src="./img/microbes.png" alt="Microbes"></a></p>
+<p>The <a href="./manual/microbes.html" title="Microbes">&quot;Microbes&quot; exercise</a> provided by Kaiju Agents.</p>
+<p><a href="./manual/capture-the-flag.html" title="Capture the Flag"><img src="./img/capture-the-flag.png" alt="Capture the Flag"></a></p>
+<p>The <a href="./manual/capture-the-flag.html" title="Capture the Flag">&quot;Capture the Flag&quot; exercise</a> provided by Kaiju Agents.</p>
 </article>
           </div>
           
@@ -179,9 +179,9 @@
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="#top">Back to top</a>
+              <a href="#top" title="Back to top">Back to top</a>
             </span>
-            <a href="/license" href="License">MIT License © 2026</a> <a href="https://kaijusolutions.ca" title="Kaiju Solutions Inc." target="_blank">Kaiju Solutions Inc.</a>
+            <a href="./license/index.html" title="MIT License">MIT License © 2026</a> <a href="https://kaijusolutions.ca" title="Kaiju Solutions Inc." target="_blank">Kaiju Solutions Inc.</a>
             
           </div>
         </div>
@@ -189,6 +189,7 @@
     </div>
     
     <script type="text/javascript" src="styles/docfx.vendor.js"></script>
+    <script type="text/javascript">if (window.location.protocol === 'file:') { document.write('<script type="text/javascript" src="styles/lunr.min.js"><\/script><script type="text/javascript" src="styles/offline.js"><\/script>'); }</script>
     <script type="text/javascript" src="styles/docfx.js"></script>
     <script type="text/javascript" src="styles/main.js"></script>
   </body>

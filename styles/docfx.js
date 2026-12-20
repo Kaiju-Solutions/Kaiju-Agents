@@ -14,12 +14,16 @@ $(function () {
 
   renderTables();
   renderAlerts();
-  renderLinks();
+  if (window.location.protocol !== 'file:') {
+    renderLinks();
+  }
   renderNavbar();
   renderSidebar();
   renderAffix();
   renderFooter();
-  renderLogo();
+  if (window.location.protocol !== 'file:') {
+    renderLogo();
+  }
 
   breakText();
   renderTabs();
@@ -127,11 +131,15 @@ $(function () {
       return;
     }
     try {
-      var worker = new Worker(relHref + 'styles/search-worker.js');
-      if (!worker && !window.worker) {
-        localSearch();
+      if (window.location.protocol === 'file:') {
+        localSearch(true);
       } else {
-        webWorkerSearch();
+        var worker = new Worker(relHref + 'styles/search-worker.js');
+        if (!worker && !window.worker) {
+          localSearch();
+        } else {
+          webWorkerSearch();
+        }
       }
 
       renderSearchBox();
@@ -164,35 +172,73 @@ $(function () {
     }
 
     // Search factory
-    function localSearch() {
-      console.log("using local search");
-      var lunrIndex = lunr(function () {
-        this.ref('href');
-        this.field('title', { boost: 50 });
-        this.field('keywords', { boost: 20 });
-      });
-      lunr.tokenizer.seperator = /[\s\-\.]+/;
+    function localSearch(offline) {
+      lunr.tokenizer.separator = /[\s\-\.\(\)]+/;
+      var lunrIndex;
       var searchData = {};
-      var searchDataRequest = new XMLHttpRequest();
+      var loadingOfflineIndex = false;
 
-      var indexPath = relHref + "index.json";
-      if (indexPath) {
-        searchDataRequest.open('GET', indexPath);
-        searchDataRequest.onload = function () {
-          if (this.status != 200) {
-            return;
-          }
-          searchData = JSON.parse(this.responseText);
+      function buildSearchIndex() {
+        lunrIndex = lunr(function () {
+          this.ref('href');
+          this.field('title', { boost: 50 });
+          this.field('keywords', { boost: 20 });
           for (var prop in searchData) {
             if (searchData.hasOwnProperty(prop)) {
-              lunrIndex.add(searchData[prop]);
+              this.add(searchData[prop]);
             }
           }
-        }
-        searchDataRequest.send();
+        });
       }
 
-      $("body").bind("queryReady", function () {
+      if (!offline) {
+        var searchDataRequest = new XMLHttpRequest();
+        var indexPath = relHref + "index.json";
+        if (indexPath) {
+          searchDataRequest.open('GET', indexPath);
+          searchDataRequest.onload = function () {
+            if (this.status != 200) {
+              return;
+            }
+            searchData = JSON.parse(this.responseText);
+            buildSearchIndex();
+            runQuery();
+          }
+          searchDataRequest.send();
+        }
+      }
+
+      function loadOfflineIndex() {
+        if (loadingOfflineIndex) {
+          return;
+        }
+        loadingOfflineIndex = true;
+        var results = $('#search-results>.sr-items');
+        results.html('<p role="status">Loading search indexâ€¦</p>');
+        var script = document.createElement('script');
+        function showError() {
+          results.html('<p role="status">Unable to load the offline search index.</p>');
+        }
+        script.src = relHref + 'styles/offline-search.js';
+        script.onload = function () {
+          var search = window.kaijuOfflineSearch;
+          if (!search) {
+            showError();
+            return;
+          }
+          searchData = search.documents;
+          lunrIndex = lunr.Index.load(search.index);
+          delete window.kaijuOfflineSearch;
+          runQuery();
+        };
+        script.onerror = showError;
+        document.head.appendChild(script);
+      }
+
+      function runQuery() {
+        if (!lunrIndex || !query || query.length < 3) {
+          return;
+        }
         var hits = lunrIndex.search(query);
         var results = [];
         hits.forEach(function (hit) {
@@ -200,6 +246,14 @@ $(function () {
           results.push({ 'href': item.href, 'title': item.title, 'keywords': item.keywords });
         });
         handleSearchResults(results);
+      }
+
+      $("body").bind("queryReady", function () {
+        if (offline && !lunrIndex) {
+          loadOfflineIndex();
+          return;
+        }
+        runQuery();
       });
     }
 

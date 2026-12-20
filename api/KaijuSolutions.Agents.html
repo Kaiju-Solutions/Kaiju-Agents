@@ -34,7 +34,7 @@
                 <span class="icon-bar"></span>
               </button>
               
-              <a class="navbar-brand" href="..">
+              <a class="navbar-brand" href="../index.html" title="Kaiju Agents">
                 <img id="logo" class="svg" src="../logo.svg" alt="">
               </a>
             </div>
@@ -69,7 +69,7 @@
       <div role="main" class="container body-content hide-when-search">
         
         <div class="sidenav hide-when-search">
-          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle">Show / Hide Table of Contents</a>
+          <a class="btn toc-toggle collapse" data-toggle="collapse" href="#sidetoggle" aria-expanded="false" aria-controls="sidetoggle" title="Show / Hide Table of Contents">Show / Hide Table of Contents</a>
           <div class="sidetoggle collapse" id="sidetoggle">
             <div id="sidetoc"></div>
           </div>
@@ -86,88 +86,121 @@
   <div class="markdown level0 remarks"></div>
     <h3 id="classes">Classes
   </h3>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html">KaijuAgent</a></h4>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a></h4>
       <section><p>Base agent class.</p>
 </section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAgents.html">KaijuAgents</a></h4>
-      <section><p>Methods to help with <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html">KaijuAgent</a> creation.</p>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAgents.html" title="KaijuAgents">KaijuAgents</a></h4>
+      <section><p>Spawn, pool, and query agents registered with the default simulation world.</p>
 </section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAgentsManager.html">KaijuAgentsManager</a></h4>
-      <section><p>Manager <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html">KaijuAgent</a>s.</p>
-</section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAgentsMatcher.html">KaijuAgentsMatcher</a></h4>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAgentsMatcher.html" title="KaijuAgentsMatcher">KaijuAgentsMatcher</a></h4>
       <section><p>Helper to allow for matching and comparing objects.</p>
 </section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAgentsMultiMatcher.html">KaijuAgentsMultiMatcher</a></h4>
-      <section><p>Helper to match multiple <a class="xref" href="KaijuSolutions.Agents.KaijuAgentsMatcher.html">KaijuAgentsMatcher</a> instances together which all must succeed.</p>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAgentsMultiMatcher.html" title="KaijuAgentsMultiMatcher">KaijuAgentsMultiMatcher</a></h4>
+      <section><p>Helper to match multiple <a class="xref" href="KaijuSolutions.Agents.KaijuAgentsMatcher.html" title="KaijuAgentsMatcher">KaijuAgentsMatcher</a> instances together which all must succeed.</p>
 </section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html">KaijuBehaviour</a></h4>
-      <section><p>Base extended <a href="https://docs.unity3d.com/6000.3/Documentation/Manual/class-MonoBehaviour.html" target="_blank">MonoBehaviour</a> providing convenient helpers methods, mainly in relation to position and orientation.</p>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuBehaviour.html" title="KaijuBehaviour">KaijuBehaviour</a></h4>
+      <section><p>Base extended <a href="https://docs.unity.com/en-us/engine/6000.3/manual/scripting/get-started/fundamental-unity-types/class-mono-behaviour" target="_blank" title="MonoBehaviour">MonoBehaviour</a> providing convenient helpers methods, mainly in relation to position and orientation.</p>
 </section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuCharacterAgent.html">KaijuCharacterAgent</a></h4>
-      <section><p><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html">KaijuAgent</a> which moves via a <a href="https://docs.unity3d.com/Manual/character-control-section.html" target="_blank">chracter controller</a>.</p>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuCharacterAgent.html" title="KaijuCharacterAgent">KaijuCharacterAgent</a></h4>
+      <section><p><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> which moves via a <a href="https://docs.unity.com/en-us/engine/latest/manual/physics-section/physics-overview/character-control-section" target="_blank" title="chracter controller">chracter controller</a>.</p>
 </section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuController.html">KaijuController</a></h4>
-      <section><p>Base class to inherit for easy interaction with a <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html">KaijuAgent</a>.
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuController.html" title="KaijuController">KaijuController</a></h4>
+      <section><p>Base class to inherit for easy interaction with a <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>.
 Simply override the methods you need to use callbacks without needing to worry about binding.
-If you override either <a href="https://docs.unity3d.com/ScriptReference/MonoBehaviour.OnEnable.html" target="_blank">OnEnable</a> or <a href="https://docs.unity3d.com/ScriptReference/MonoBehaviour.OnDisable.html" target="_blank">OnDisable</a>, you must call their respective base methods for binding and cleanup.</p>
+If you override either <a href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/monobehaviour/onenable" target="_blank" title="OnEnable">OnEnable</a> or <a href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/monobehaviour/ondisable" target="_blank" title="OnDisable">OnDisable</a>, you must call their respective base methods for binding and cleanup.</p>
 </section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuDeveloperUI.html">KaijuDeveloperUI</a></h4>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuDecisionSystem.html" title="KaijuDecisionSystem">KaijuDecisionSystem</a></h4>
+      <section></section>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuDeveloperUI.html" title="KaijuDeveloperUI">KaijuDeveloperUI</a></h4>
       <section><p>Helpful developer UI. This displays buttons to select cameras on the left side and buttons to select scenes on the right side.</p>
 </section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuGlobalController.html">KaijuGlobalController</a></h4>
-      <section><p>Base class to inherit for easy interaction with all <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html">KaijuAgent</a>s in the scene.
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuFixedSimulationSystem.html" title="KaijuFixedSimulationSystem">KaijuFixedSimulationSystem</a></h4>
+      <section></section>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuFrameSimulationSystem.html" title="KaijuFrameSimulationSystem">KaijuFrameSimulationSystem</a></h4>
+      <section></section>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuFreeFlight.html" title="KaijuFreeFlight">KaijuFreeFlight</a></h4>
+      <section><p>Enables XYZ steering on a Transform or Rigidbody agent.</p>
+</section>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuGlobalController.html" title="KaijuGlobalController">KaijuGlobalController</a></h4>
+      <section><p>Base class to inherit for easy interaction with all <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>s in the scene.
 Simply override the methods you need to use callbacks without needing to worry about binding.
-If you override either <a href="https://docs.unity3d.com/ScriptReference/MonoBehaviour.OnEnable.html" target="_blank">OnEnable</a> or <a href="https://docs.unity3d.com/ScriptReference/MonoBehaviour.OnDisable.html" target="_blank">OnDisable</a>, you must call their respective base methods for binding and cleanup.</p>
+If you override either <a href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/monobehaviour/onenable" target="_blank" title="OnEnable">OnEnable</a> or <a href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/monobehaviour/ondisable" target="_blank" title="OnDisable">OnDisable</a>, you must call their respective base methods for binding and cleanup.</p>
 </section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuNavigationAgent.html">KaijuNavigationAgent</a></h4>
-      <section><p><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html">KaijuAgent</a> which moves via a <a href="https://docs.unity3d.com/ScriptReference/AI.NavMeshAgent.html" target="_blank">navigation mesh agent</a>.</p>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuNavigationAgent.html" title="KaijuNavigationAgent">KaijuNavigationAgent</a></h4>
+      <section><p><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> which moves via a <a href="https://docs.unity.com/en-us/engine/latest/script-reference/unityengine/ai/navmeshagent" target="_blank" title="navigation mesh agent">navigation mesh agent</a>.</p>
 </section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuRadiusAgent.html">KaijuRadiusAgent</a></h4>
-      <section><p>An <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html">KaijuAgent</a> type which tries to get its radius from colliders or otherwise manually assigns them.</p>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuRadiusAgent.html" title="KaijuRadiusAgent">KaijuRadiusAgent</a></h4>
+      <section><p>An <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> type which tries to get its radius from colliders or otherwise manually assigns them.</p>
 </section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuRigidbodyAgent.html">KaijuRigidbodyAgent</a></h4>
-      <section><p><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html">KaijuAgent</a> which moves via a <a href="https://docs.unity3d.com/Manual/rigidbody-physics-section.html" target="_blank">rigidbody</a>.</p>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuRigidbodyAgent.html" title="KaijuRigidbodyAgent">KaijuRigidbodyAgent</a></h4>
+      <section><p><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> which moves via a <a href="https://docs.unity.com/en-us/engine/latest/manual/physics-section/physics-overview/rigidbody" target="_blank" title="rigidbody">rigidbody</a>.</p>
 </section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuTransformAgent.html">KaijuTransformAgent</a></h4>
-      <section><p><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html">KaijuAgent</a> which moves via the <a href="https://docs.unity3d.com/Manual/class-transform.html" target="_blank">transform</a>.</p>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuTransformAgent.html" title="KaijuTransformAgent">KaijuTransformAgent</a></h4>
+      <section><p><a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> which moves via the <a href="https://docs.unity.com/en-us/engine/latest/manual/working-with-gameobjects/transforms/class-transform" target="_blank" title="transform">transform</a>.</p>
+</section>
+    <h3 id="structs">Structs
+  </h3>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuDecision.html" title="KaijuDecision">KaijuDecision</a></h4>
+      <section></section>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuFlightInput.html" title="KaijuFlightInput">KaijuFlightInput</a></h4>
+      <section><p>A weighted velocity or world-space target. An entity target uses its LocalTransform.</p>
+</section>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuFlightSteering.html" title="KaijuFlightSteering">KaijuFlightSteering</a></h4>
+      <section><p>Flight steering in world XYZ coordinates, measured in units per second.</p>
+</section>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuMovementInput.html" title="KaijuMovementInput">KaijuMovementInput</a></h4>
+      <section><p>A weighted velocity or ground-plane target. An entity target uses its LocalTransform.</p>
+</section>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuRangeSensor.html" title="KaijuRangeSensor">KaijuRangeSensor</a></h4>
+      <section><p>Ground-plane range sensor. Reads target transforms before movement each fixed step.</p>
+</section>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuSphericalRangeSensor.html" title="KaijuSphericalRangeSensor">KaijuSphericalRangeSensor</a></h4>
+      <section><p>Spherical range sensor. Reads target transforms before movement each fixed step.</p>
+</section>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuSteering.html" title="KaijuSteering">KaijuSteering</a></h4>
+      <section><p>Planar steering in world XZ coordinates, measured in units per second.</p>
+</section>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuUtilityScore.html" title="KaijuUtilityScore">KaijuUtilityScore</a></h4>
+      <section><p>A candidate action score. Highest score wins, with ties resolved by buffer order.</p>
 </section>
     <h3 id="enums">Enums
   </h3>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAgentsMatcher.KaijuAgentsMatcherMode.html">KaijuAgentsMatcher.KaijuAgentsMatcherMode</a></h4>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAgentsMatcher.KaijuAgentsMatcherMode.html" title="KaijuAgentsMatcher.KaijuAgentsMatcherMode">KaijuAgentsMatcher.KaijuAgentsMatcherMode</a></h4>
       <section><p>How for matchers to compare.</p>
 </section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAgentType.html">KaijuAgentType</a></h4>
-      <section><p>The type of <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html">KaijuAgent</a> to spawn.</p>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAgentType.html" title="KaijuAgentType">KaijuAgentType</a></h4>
+      <section><p>The type of <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> to spawn.</p>
 </section>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuSteeringMode.html" title="KaijuSteeringMode">KaijuSteeringMode</a></h4>
+      <section></section>
     <h3 id="delegates">Delegates
   </h3>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAction.html">KaijuAction</a></h4>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAction.html" title="KaijuAction">KaijuAction</a></h4>
       <section><p>An empty action.</p>
 </section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuActuatorAction.html">KaijuActuatorAction</a></h4>
-      <section><p>An action for an <a class="xref" href="KaijuSolutions.Agents.Actuators.KaijuActuator.html">KaijuActuator</a>.</p>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuActuatorAction.html" title="KaijuActuatorAction">KaijuActuatorAction</a></h4>
+      <section><p>An action for an <a class="xref" href="KaijuSolutions.Agents.Actuators.KaijuActuator.html" title="KaijuActuator">KaijuActuator</a>.</p>
 </section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAgentAction.html">KaijuAgentAction</a></h4>
-      <section><p>An action for an <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html">KaijuAgent</a>.</p>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAgentAction.html" title="KaijuAgentAction">KaijuAgentAction</a></h4>
+      <section><p>An action for an <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a>.</p>
 </section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAgentActuatorAction.html">KaijuAgentActuatorAction</a></h4>
-      <section><p>An action for an <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html">KaijuAgent</a> and an <a class="xref" href="KaijuSolutions.Agents.Actuators.KaijuActuator.html">KaijuActuator</a>.</p>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAgentActuatorAction.html" title="KaijuAgentActuatorAction">KaijuAgentActuatorAction</a></h4>
+      <section><p>An action for an <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> and an <a class="xref" href="KaijuSolutions.Agents.Actuators.KaijuActuator.html" title="KaijuActuator">KaijuActuator</a>.</p>
 </section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAgentMovementAction.html">KaijuAgentMovementAction</a></h4>
-      <section><p>An action for an <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html">KaijuAgent</a> and a <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html">KaijuMovement</a>.</p>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAgentMovementAction.html" title="KaijuAgentMovementAction">KaijuAgentMovementAction</a></h4>
+      <section><p>An action for an <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> and a <a class="xref" href="KaijuSolutions.Agents.Movement.KaijuMovement.html" title="KaijuMovement">KaijuMovement</a>.</p>
 </section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAgentSensorAction.html">KaijuAgentSensorAction</a></h4>
-      <section><p>An action for an <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html">KaijuAgent</a> and a <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuSensor.html">KaijuSensor</a>.</p>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuAgentSensorAction.html" title="KaijuAgentSensorAction">KaijuAgentSensorAction</a></h4>
+      <section><p>An action for an <a class="xref" href="KaijuSolutions.Agents.KaijuAgent.html" title="KaijuAgent">KaijuAgent</a> and a <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuSensor.html" title="KaijuSensor">KaijuSensor</a>.</p>
 </section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuBehaviourAction.html">KaijuBehaviourAction</a></h4>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuBehaviourAction.html" title="KaijuBehaviourAction">KaijuBehaviourAction</a></h4>
       <section><p>An action for a behaviour.</p>
 </section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuMovementAction.html">KaijuMovementAction</a></h4>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuMovementAction.html" title="KaijuMovementAction">KaijuMovementAction</a></h4>
       <section><p>An action for a movement.</p>
 </section>
-      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuSensorAction.html">KaijuSensorAction</a></h4>
-      <section><p>An action for a <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuSensor.html">KaijuSensor</a>.</p>
+      <h4><a class="xref" href="KaijuSolutions.Agents.KaijuSensorAction.html" title="KaijuSensorAction">KaijuSensorAction</a></h4>
+      <section><p>An action for a <a class="xref" href="KaijuSolutions.Agents.Sensors.KaijuSensor.html" title="KaijuSensor">KaijuSensor</a>.</p>
 </section>
 </article>
           </div>
@@ -189,9 +222,9 @@ If you override either <a href="https://docs.unity3d.com/ScriptReference/MonoBeh
         <div class="footer">
           <div class="container">
             <span class="pull-right">
-              <a href="#top">Back to top</a>
+              <a href="#top" title="Back to top">Back to top</a>
             </span>
-            <a href="/license" href="License">MIT License © 2026</a> <a href="https://kaijusolutions.ca" title="Kaiju Solutions Inc." target="_blank">Kaiju Solutions Inc.</a>
+            <a href="../license/index.html" title="MIT License">MIT License © 2026</a> <a href="https://kaijusolutions.ca" title="Kaiju Solutions Inc." target="_blank">Kaiju Solutions Inc.</a>
             
           </div>
         </div>
@@ -199,6 +232,7 @@ If you override either <a href="https://docs.unity3d.com/ScriptReference/MonoBeh
     </div>
     
     <script type="text/javascript" src="../styles/docfx.vendor.js"></script>
+    <script type="text/javascript">if (window.location.protocol === 'file:') { document.write('<script type="text/javascript" src="../styles/lunr.min.js"><\/script><script type="text/javascript" src="../styles/offline.js"><\/script>'); }</script>
     <script type="text/javascript" src="../styles/docfx.js"></script>
     <script type="text/javascript" src="../styles/main.js"></script>
   </body>
