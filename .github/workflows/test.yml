@@ -42,6 +42,9 @@ jobs:
         editor: ["6000.7", "7000.0"]
     steps:
       - uses: actions/checkout@v6
+        with:
+          # Keep the project available after publication moves the tag to the package root.
+          ref: ${{ github.sha }}
       - uses: actions/setup-python@v6
         if: inputs.runner != 'self-hosted'
         with:

@@ -53,7 +53,9 @@ The ground-only median stayed within the baseline range on 6.7 and fell below it
 
 ### Auditing and publishing 2.0.0
 
-Pull requests run package checks without opening an Editor. Dispatch **Publish validated package** at the intended source commit. It runs both supported Editors serially, publishes the package tree at the release branch and immutable version tag in one Git push, installs the tagged Git URL in a clean consumer, then writes release notes. A retry accepts an existing tag only if its tree matches. The version comes from package.json.
+Pull requests run package checks without opening an Editor. Push a tag matching the version in `Packages/ca.kaijusolutions.agents/package.json` (for example, `2.0.1` or `2.1.0-rc.1`) to start **Publish validated package** on GitHub-hosted runners. Alternatively, dispatch the workflow on the source branch before tagging to choose a runner.
+
+Both supported Editors run serially before publication. The publisher updates `release` and the version tag in one atomic push. A pushed project tag moves once to the package root, so refresh your local copy afterward with `git fetch origin tag 2.0.1 --force` using your version. The workflow verifies the tagged Git URL in a clean consumer and writes the GitHub release notes. Published package tags are immutable. Retries accept matching package contents and reject unrelated tags.
 
 Use `--reference --source <checkout>` for a flight-capable benchmark comparison. Report selection defaults to the latest completed run covering all requested Editors for each role. Pin specific runs with `--baseline-run` and `--candidate-run`. The report verifies every log against its run manifest and prints the measured source revision. A dirty or unversioned checkout is identified by its content digest.
 

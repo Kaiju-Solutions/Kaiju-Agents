@@ -40,6 +40,29 @@ class ReleaseAuditTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     publish(commit())
                 self.assertEqual(git("ls-remote", "--refs", "origin"), before)
+
+                for version, kind in (("2.0.1", ["-a", "-m", "release"]), ("2.1.0-rc.1", [])):
+                    (package / "package.json").write_text(json.dumps({"version": version}))
+                    source = commit()
+                    git("-c", "user.name=test", "-c", "user.email=test@example.com", "tag", *kind, version)
+                    with self.assertRaisesRegex(ValueError, "no longer exists"):
+                        publish(source, source_tag=version)
+                    git("push", "origin", f"refs/tags/{version}")
+                    before = git("ls-remote", "--refs", "origin")
+                    with self.assertRaisesRegex(ValueError, "does not match"):
+                        publish(source, source_tag="2.0.0")
+                    with self.assertRaisesRegex(ValueError, "different package contents"):
+                        publish(source)
+                    Path("unrelated").write_text(version)
+                    git("add", "unrelated")
+                    with self.assertRaisesRegex(ValueError, "different package contents"):
+                        publish(commit(), source_tag=version)
+                    self.assertEqual(git("ls-remote", "--refs", "origin"), before)
+                    self.assertEqual(publish(version, source_tag=version), version)
+                    published = git("ls-remote", "--refs", "origin", f"refs/tags/{version}").split()[0]
+                    self.assertEqual(git("ls-remote", "origin", "refs/heads/release").split()[0], published)
+                    self.assertEqual(git("rev-parse", f"{published}^{{tree}}"), git("rev-parse", f"{source}:{package.as_posix()}"))
+                    self.assertEqual(publish(source, source_tag=version), version)
             finally:
                 os.chdir(previous)
 

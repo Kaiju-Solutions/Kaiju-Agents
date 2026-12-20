@@ -1,5 +1,7 @@
 name: Publish validated package
 on:
+  push:
+    tags: ['[0-9]+.[0-9]+.[0-9]+', '[0-9]+.[0-9]+.[0-9]+-*']
   workflow_dispatch:
     inputs:
       runner:
@@ -13,7 +15,7 @@ jobs:
   validate:
     uses: ./.github/workflows/test.yml
     with:
-      runner: ${{ inputs.runner }}
+      runner: ${{ inputs.runner || 'github-hosted' }}
     secrets: inherit
   publish:
     needs: validate
@@ -29,6 +31,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
+          ref: ${{ github.sha }}
           fetch-depth: 0
       - id: package
         run: python Tools/publish_package.py
@@ -36,7 +39,7 @@ jobs:
     needs: publish
     uses: ./.github/workflows/test.yml
     with:
-      runner: ${{ inputs.runner }}
+      runner: ${{ inputs.runner || 'github-hosted' }}
       smoke_url: ${{ needs.publish.outputs.url }}
     secrets: inherit
   notes:
@@ -52,11 +55,15 @@ jobs:
       - shell: bash
         run: |
           set -eu
-          printf 'Install with Unity Package Manager using this Git URL.\n\n`%s`\n' "$INSTALL_URL" > "$RUNNER_TEMP/notes.md"
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release $TAG already exists. Preserving its title and notes."
+            exit 0
+          fi
+          cat > "$RUNNER_TEMP/notes.md" <<EOF
+          To install this package in Unity, add the following URL to Package Manager:
+          $INSTALL_URL
+          See release notes at: https://agents.kaijusolutions.ca/changelog
+          EOF
           flags=()
           if [[ "$TAG" == *-* ]]; then flags+=(--prerelease); fi
-          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --notes-file "$RUNNER_TEMP/notes.md"
-          else
-            gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --verify-tag --title "$TAG" --notes-file "$RUNNER_TEMP/notes.md" "${flags[@]}"
-          fi
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --verify-tag --title "Release $TAG" --notes-file "$RUNNER_TEMP/notes.md" "${flags[@]}"
